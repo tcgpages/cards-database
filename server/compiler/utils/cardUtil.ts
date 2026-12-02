@@ -94,7 +94,11 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 
 	const variants = variantsForLanguage(card.variants, lang)
 	const name = resolveText(card.name, lang) as string
-	const products = tcgplayerProductsForCard(lang, card.set.id, localId, name, Array.isArray(variants) ? variants : undefined)
+	const products = tcgplayerProductsForCard(lang, card.set.id, localId, name, {
+		variants: Array.isArray(variants) ? variants : undefined,
+		officialCount: card.set.cardCount?.official,
+		rootProductId: card.thirdParty?.tcgplayer,
+	})
 
 	return {
 		category: translate('category', card.category, lang) as any,

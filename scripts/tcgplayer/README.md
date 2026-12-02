@@ -15,8 +15,26 @@ node scripts/tcgplayer/build-jp151-product-evidence.cjs \
   --prices "$inputs/85-prices.json" --prior-prices "$inputs/prior-prices.json" \
   --species "$inputs/pokemon_species_names.csv" --output "$work/jp151.jsonl"
 bun scripts/compile-tcgplayer-products.ts "$work/products.json" "$work/jp151.jsonl"
-cmp "$work/products.json" server/compiler/data/tcgplayer-products.json
 bun test scripts/tcgplayer-products.test.ts
 ```
 
 The generator verifies the current checkout’s intact card files, matches both languages’ species names or source-cited Trainer/Energy names, and checks the complete group for a unique product and printing subtype. Review any change in source scope, input hashes, newly matched or skipped printings before updating the catalog. Normal compilation reads the checked-in JSON.
+
+## English and Japanese release candidates
+
+The broader candidate file joins tcgpages provider identities to original TCGplayer categories 3 and 85. English rows require a matching published release mapping and exact product name. Japanese rows require the marketplace's exact printed set code and an independent species-name translation. The compiler checks the current source language, name, collector ID, declared printing, and Japanese printed denominator. Existing card or variant IDs can veto a candidate. Historical first-edition, stamped, oversized, and other unverified treatments stay outside this join.
+
+Use the inputs pinned in [localized-inputs.json](localized-inputs.json), including the checked-in public card identities and candidate product IDs. This compressed input is limited to entries reproduced in the generated registry. The relative group and price paths match those in the 151 example. The full catalog is reproducible with the following commands after creating `$work/jp151.jsonl` above.
+
+```sh
+python3 scripts/tcgplayer/build-localized-product-evidence.py \
+  --catalog scripts/tcgplayer/localized-source-identities.json.gz --market "$inputs" \
+  --species "$inputs/pokemon_species_names.csv" --release-map "$inputs/pokemon-groups-map.json" \
+  --jp151-proof "$work/jp151.jsonl" --output "$work/localized.jsonl" \
+  --singleton-output "$work/unique-market-products.json"
+bun scripts/compile-tcgplayer-products.ts "$work/all-products.json" "$work/jp151.jsonl" "$work/localized.jsonl"
+cmp "$work/all-products.json" server/compiler/data/tcgplayer-products.json
+cmp "$work/unique-market-products.json" scripts/tcgplayer/unique-market-products.json
+```
+
+After compilation, Linux CI compares the actual generated English and Japanese cards to their declared source printings and reports separate totals for additions, pre-existing IDs, and eligible card-level IDs. The downloadable JSONL contains public catalog identities whose complete declared variants agree on one product and pass the marketplace checks for ambiguous numbers and reprints. Its receipt includes the source commit, PR head and content checksum. From `server/`, reproduce it with `bun ../scripts/tcgplayer/report-compiled-coverage.ts "$work/tcgplayer-scalar-ids.jsonl"`.

@@ -1,0 +1,18 @@
+{
+  "speciesSha256": "dccdc3dfaae50ab69802b97eeeb7418d5aadf00664366d0c91f73c02345850ce",
+  "releaseMapCanonicalSha256": "e18fcfc462c935847693556b0560d6683bc593abfcc7dfbb78ad58dc1498f77b",
+  "releaseMap": "https://raw.githubusercontent.com/novaoc/rarebox-data/a366c6de78924aa7273fcd1dfd78bdc9e464b0f0/maps/groups-pokemon.json",
+  "marketSha256": {
+    "3-groups.json": "4d85bddea7860ee52152b5453982ccaa419684082546af919edd08bafaff91a8",
+    "3-products.json": "051a5b7e62e1403d043d7a4e8f0998891f00f5f2e57c4580c02335f465cc1c06",
+    "3-prices.json": "b049bb9bc02c3b41fdf7adb640fda6e34e7207ec59415c54d67456b88874a67f",
+    "85-groups.json": "899604f1d9ae8af4801eb624d698f8ced454d5e58cb1c8168d7bb0842c7aba20",
+    "85-products.json": "1ac5c968254faf6e9edba62b2bddc386e631d914c7060e99730de001f57598c4",
+    "85-prices.json": "e468650158ce83ab22787d868942c47620093b727b5176cd47a1924bab3ba41a"
+  },
+  "marketCommit": "031d0e0a32c0e97655237bec01f73e00e09e7e46",
+  "jp151ProofSha256": "6837e5b41f7654fa22ec844cbd1347acd240e2d75a0b1e332d240844f0e5548f",
+  "inputCatalogProjectionSha256": "9d29f4df1d8d1a46cd5463d01c068f8ed9d00119df893ffd0dba9c7485320bc7",
+  "catalogProjectionSha256": "7c789c1883d05722c28b970efb91a170e6caae00e1a9e6d0e44dbe2b3f78e405",
+  "sourceIdentityScope": "Public English and Japanese card names, collector numbers and marketplace references."
+}
