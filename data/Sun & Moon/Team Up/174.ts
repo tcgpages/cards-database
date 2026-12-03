@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Du kannst diese Karte nur spielen, wenn du 4 oder weniger andere Karten auf deiner Hand hast. Ziehe 1 Karte für jedes Pokémon deines Gegners im Spiel. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183933 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 183933
-	},
 }
 
 export default card

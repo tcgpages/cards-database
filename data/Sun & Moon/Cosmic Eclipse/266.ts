@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Mische I Pokémon und 1 Pokémon-Ausrüstung aus deinem Ablagestapel in dein Deck. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 	trainerType: "Item",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201631 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 201631
-	},
 }
 
 export default card

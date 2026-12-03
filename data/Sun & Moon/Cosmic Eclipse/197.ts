@@ -29,9 +29,18 @@ const card: Card = {
 	trainerType: "Item",
 
 	hp: 30,
-	thirdParty: {
-		tcgplayer: 201318
-	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201318 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201318 }
+		}
+	]
 }
 
 export default card

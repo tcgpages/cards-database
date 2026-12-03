@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Du kannst diese Karte nur spielen, wenn du kein Pokémon mit Fähigkeiten im Spiel hast. Durchsuche dein Deck nach bis zu 2 Trainerkarten, zeige sie deinem Gegner und nimm sie auf deine Hand. Mische anschließend dein Deck. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189278 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 189278
-	},
 }
 
 export default card

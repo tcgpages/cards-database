@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Durchsuche dein Deck nach bis zu 3 Basis-Pokémon verschiedenen Typs und lege sie auf deine Bank. Mische anschließend dein Deck. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201981 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 201981
-	},
 }
 
 export default card

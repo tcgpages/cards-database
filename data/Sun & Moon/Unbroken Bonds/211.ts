@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Das Aktive Pokémon deines Gegners ist jetzt verwirrt und vergiftet. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189282 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 189282
-	},
 }
 
 export default card

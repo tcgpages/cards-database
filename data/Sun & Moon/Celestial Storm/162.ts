@@ -35,10 +35,14 @@ const card: Card = {
 		de: "Mische 1 Karte aus deiner Hand in dein Deck. Wenn du das machst, ziehe 3 Karten. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 171014 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 171014
-	},
 }
 
 export default card
