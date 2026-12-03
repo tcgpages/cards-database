@@ -30,6 +30,7 @@ const card: Card = {
 	trainerType: "Stadium",
 
 	thirdParty: {
+		tcgplayer: 195262,
 		cardmarket: 388812
 	}
 }
