@@ -83,6 +83,12 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 85501 },
+			languages: ["en"],
+			type: "holo"
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo"
 		},
 		{
