@@ -68,6 +68,9 @@ const card: Card = {
 	description: {
 		en: "If it bonds with a person, it will gently envelop the friend with its soft wings, then hum.",
 	},
+	thirdParty: {
+		tcgplayer: 83520
+	},
 }
 
 export default card

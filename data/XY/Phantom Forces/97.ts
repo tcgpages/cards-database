@@ -28,6 +28,7 @@ const card: Card = {
 	trainerType: "Tool",
 
 	thirdParty: {
+		tcgplayer: 94665,
 		cardmarket: 281904
 	}
 }

@@ -61,6 +61,12 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 85097 },
+			languages: ["en"],
+			type: "normal"
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal"
 		},
 		{
@@ -68,6 +74,13 @@ const card: Card = {
 			stamp: ["set-logo"]
 		},
 		{
+			thirdParty: { tcgplayer: 479543 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["jun-hasebe"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jun-hasebe"]
 		},

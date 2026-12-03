@@ -23,6 +23,13 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 90055 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["worlds-2008"],
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["worlds-2008"],
 		},
@@ -39,6 +46,13 @@ const card: Card = {
 			stamp: ["worlds-2008","semi-finalist"],
 		},
 		{
+			thirdParty: { tcgplayer: 97811 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["worlds-2008","staff"],
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["worlds-2008","staff"],
 		},
