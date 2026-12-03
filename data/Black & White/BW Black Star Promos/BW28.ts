@@ -19,10 +19,51 @@ const card: Card = {
 		fr: "Une seule fois pendant le tour de chaque joueur, ce joueur peut piocher des cartes jusqu'à ce qu'il ait 7 cartes dans sa main. Dans ce cas, son tour est terminé.",
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011"],
+			thirdParty: { tcgplayer: 90048 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "staff"],
+			thirdParty: { tcgplayer: 96874 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "top-thirty-two"],
+			thirdParty: { tcgplayer: 96869 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "top-sixteen"],
+			thirdParty: { tcgplayer: 96870 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "quarter-finalist"],
+			thirdParty: { tcgplayer: 96871 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "semi-finalist"],
+			thirdParty: { tcgplayer: 96872 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2011", "finalist"],
+			thirdParty: { tcgplayer: 96873 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 90048
-	},
 }
 
 export default card

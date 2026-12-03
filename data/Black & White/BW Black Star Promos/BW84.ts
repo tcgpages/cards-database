@@ -71,9 +71,20 @@ const card: Card = {
 	description: {
 		en: "Its programming was modified to enable work in alien dimensions. It did not work as planned.",
 	},
-	thirdParty: {
-		tcgplayer: 88318
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release"],
+			thirdParty: { tcgplayer: 88318 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release", "staff"],
+			thirdParty: { tcgplayer: 97091 }
+		}
+	]
 }
 
 export default card

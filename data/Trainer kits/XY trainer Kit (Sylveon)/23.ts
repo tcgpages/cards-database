@@ -26,9 +26,13 @@ const card: Card = {
 	},
 
 	trainerType: "Item",
-	thirdParty: {
-		tcgplayer: 97988
-	}
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 97988 }
+		}
+	]
 }
 
 export default card

@@ -28,9 +28,15 @@ const card: Card = {
 	trainerType: "Tool",
 
 	thirdParty: {
-		tcgplayer: 94666,
 		cardmarket: 281905
-	}
+	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 94666 }
+		}
+	]
 }
 
 export default card

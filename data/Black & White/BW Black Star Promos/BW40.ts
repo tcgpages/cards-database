@@ -71,9 +71,20 @@ const card: Card = {
 	description: {
 		en: "A sea of fire engulfs the surroundings of their battles, since they use their six wings to scatter their ember scales.",
 	},
-	thirdParty: {
-		tcgplayer: 90403
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release"],
+			thirdParty: { tcgplayer: 90403 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release", "staff"],
+			thirdParty: { tcgplayer: 97093 }
+		}
+	]
 }
 
 export default card
