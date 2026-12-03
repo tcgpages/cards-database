@@ -66,9 +66,15 @@ const card: Card = {
 	retreat: 1,
 
 	thirdParty: {
-		tcgplayer: 123434,
 		cardmarket: 293005
-	}
+	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 123434 }
+		}
+	]
 }
 
 export default card

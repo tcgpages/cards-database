@@ -23,9 +23,15 @@ const card: Card = {
 	trainerType: "Tool",
 
 	thirdParty: {
-		tcgplayer: 114009,
 		cardmarket: 289819
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 114009 }
+		}
+	]
 }
 
 export default card
