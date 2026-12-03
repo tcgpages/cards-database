@@ -76,6 +76,12 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 86724 },
+			languages: ["en"],
+			type: "normal"
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal"
 		},
 		{
