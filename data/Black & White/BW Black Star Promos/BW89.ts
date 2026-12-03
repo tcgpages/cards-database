@@ -74,9 +74,13 @@ const card: Card = {
 	description: {
 		en: "Its cell composition is similar to water molecules. As a result, it can melt away into water.",
 	},
-	thirdParty: {
-		tcgplayer: 90289
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90289 }
+		}
+	]
 }
 
 export default card

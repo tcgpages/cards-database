@@ -73,9 +73,13 @@ const card: Card = {
 	description: {
 		en: "The tip of its tail shines brightly. In the olden days, people sent signals using the tail's light.",
 	},
-	thirdParty: {
-		tcgplayer: 83548
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 83548 }
+		}
+	]
 }
 
 export default card

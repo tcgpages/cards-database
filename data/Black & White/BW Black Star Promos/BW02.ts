@@ -55,9 +55,13 @@ const card: Card = {
 	description: {
 		en: "It blows fire through its nose. When it catches a cold, the fire becomes pitch-black smoke instead.",
 	},
-	thirdParty: {
-		tcgplayer: 89881
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 89881 }
+		}
+	]
 }
 
 export default card

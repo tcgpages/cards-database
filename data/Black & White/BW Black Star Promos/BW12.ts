@@ -60,9 +60,13 @@ const card: Card = {
 	description: {
 		en: "To protect themselves from danger, they hide their true identities by transforming into people and Pokémon.",
 	},
-	thirdParty: {
-		tcgplayer: 90760
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90760 }
+		}
+	]
 }
 
 export default card

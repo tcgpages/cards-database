@@ -67,9 +67,13 @@ const card: Card = {
 	description: {
 		en: "It can throw a fire punch by setting its fists on fire with its fiery chin. It cares deeply about its friends.",
 	},
-	thirdParty: {
-		tcgplayer: 85183
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85183 }
+		}
+	]
 }
 
 export default card

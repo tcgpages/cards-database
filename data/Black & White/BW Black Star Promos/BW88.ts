@@ -74,9 +74,13 @@ const card: Card = {
 	description: {
 		en: "Inhaled air is heated in the flame sac in its body to an intense fire over 3,000 degrees Fahrenheit.",
 	},
-	thirdParty: {
-		tcgplayer: 91599
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 91599 }
+		}
+	]
 }
 
 export default card

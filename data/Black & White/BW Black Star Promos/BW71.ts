@@ -69,9 +69,13 @@ const card: Card = {
 	description: {
 		en: "This Pokémon came to the defense of Pokémon that had lost their homes in a war among humans.",
 	},
-	thirdParty: {
-		tcgplayer: 89889
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 89889 }
+		}
+	]
 }
 
 export default card

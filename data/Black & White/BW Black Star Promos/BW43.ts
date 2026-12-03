@@ -75,9 +75,13 @@ const card: Card = {
 	description: {
 		en: "Lands visited by Landorus grant such bountiful crops that it has been hailed as \"The Guardian of the Fields.\"",
 	},
-	thirdParty: {
-		tcgplayer: 86592
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86592 }
+		}
+	]
 }
 
 export default card

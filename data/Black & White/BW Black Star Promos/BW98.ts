@@ -65,9 +65,13 @@ const card: Card = {
 	description: {
 		en: "Because it can use all kinds of moves, many scientists believe Mew to be the ancestor of Pokémon.",
 	},
-	thirdParty: {
-		tcgplayer: 87406
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87406 }
+		}
+	]
 }
 
 export default card

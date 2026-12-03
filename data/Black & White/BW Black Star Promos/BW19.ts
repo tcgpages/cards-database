@@ -79,9 +79,13 @@ const card: Card = {
 	description: {
 		en: "Bonds between these Pokémon are very strong. It protects the safety of its pack by tricking its opponents.",
 	},
-	thirdParty: {
-		tcgplayer: 90752
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90752 }
+		}
+	]
 }
 
 export default card

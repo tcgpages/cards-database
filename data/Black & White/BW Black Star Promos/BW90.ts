@@ -73,9 +73,13 @@ const card: Card = {
 	description: {
 		en: "By controlling its body heat, it can freeze the atmosphere around it to make a diamond-dust flurry.",
 	},
-	thirdParty: {
-		tcgplayer: 85748
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85748 }
+		}
+	]
 }
 
 export default card
