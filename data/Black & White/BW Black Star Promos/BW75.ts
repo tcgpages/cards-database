@@ -72,6 +72,20 @@ const card: Card = {
 	description: {
 		en: "With four linked brains, it's more intelligent than a supercomputer, and it uses calculations to analyze foes.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release"],
+			thirdParty: { tcgplayer: 87344 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release", "staff"],
+			thirdParty: { tcgplayer: 97090 }
+		}
+	]
 }
 
 export default card
