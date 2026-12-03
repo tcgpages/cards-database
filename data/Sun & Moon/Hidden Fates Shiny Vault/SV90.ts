@@ -29,6 +29,13 @@ const card: Card = {
 		de: "Lege zwischen den Zügen 1 Schadensmarke auf jedes Pokémon-GX und Pokémon-EX (deine und die deines Gegners) Diese Karte bleibt im Spiel, wenn du sie spielst. Lege diese Karte ab, sobald eine weitere Stadionkarte ins Spiel kommt. Wenn eine andere Karte mit dem gleichen Namen im Spiel ist, kannst du diese Karte nicht spielen."
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197844 }
+		}
+	]
 
 }
 

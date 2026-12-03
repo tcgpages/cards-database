@@ -25,11 +25,18 @@ const card: Card = {
 	regulationMark: "I",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907735,
 				tcgplayer: 716517
+			}
+		}, {
+			type: "reverse",
+			stamp: ["30th-anniversary"],
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 729917
 			}
 		}
 	],

@@ -21,6 +21,18 @@ const card: Card = {
 		de: "Verschiebe beliebig viele {W}-Energien von deinen Pokémon beliebig auf deine Enton, Seeper, Sterndu, Starmie-GX, Karpador, Garados oder Lapras. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197720 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197720 }
+		}
+	]
 
 }
 
