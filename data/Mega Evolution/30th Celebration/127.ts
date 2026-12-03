@@ -32,6 +32,13 @@ const card: Card = {
 				cardmarket: 907734,
 				tcgplayer: 716516
 			}
+		}, {
+			type: "reverse",
+			stamp: ["30th-anniversary"],
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 729918
+			}
 		}
 	],
 }
