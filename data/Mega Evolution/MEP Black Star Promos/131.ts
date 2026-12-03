@@ -30,7 +30,10 @@ const card: Card = {
 	retreat: 1,
 	description: { en: "It has small electric sacs on both its cheeks. When in a tough spot, this Pokémon discharges electricity." },
 	regulationMark: "J",
-	variants: [{ type: "normal" }]
+	variants: [{ type: "normal" }],
+	thirdParty: {
+		tcgplayer: 723261
+	}
 }
 
 export default card
