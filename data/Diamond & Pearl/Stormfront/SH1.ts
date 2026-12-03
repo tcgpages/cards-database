@@ -95,13 +95,18 @@ const card: Card = {
 	],
 
 	thirdParty: {
-		tcgplayer: 84958,
 		cardmarket: 278297
 	},
 
 	variants: [
 		{
-			type: "holo"
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 84958 }
+		},
+		{
+			type: "holo",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	]
 }

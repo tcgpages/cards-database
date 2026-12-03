@@ -65,15 +65,16 @@ const card: Card = {
 
 	variants: [
 		{
-			type: 'normal',
-			thirdParty: {
-				cardmarket: 281145
-			}
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { cardmarket: 281145, tcgplayer: 89964 }
 		},
+		{
+			type: "normal",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			thirdParty: { cardmarket: 281145 }
+		}
 	],
-	thirdParty: {
-		tcgplayer: 89964
-	},
 }
 
 export default card
