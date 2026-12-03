@@ -15,6 +15,7 @@ const card: Card = {
 	energyType: "Normal",
 
 	thirdParty: {
+		tcgplayer: 127385,
 		cardmarket: 295670
 	}
 }
