@@ -67,6 +67,9 @@ const card: Card = {
 	description: {
 		en: "When it is resolute, its body fills with power and it becomes swifter. Its jumps are then too fast to follow.",
 	},
+	thirdParty: {
+		tcgplayer: 96885
+	},
 }
 
 export default card

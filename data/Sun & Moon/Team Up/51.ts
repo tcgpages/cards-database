@@ -87,6 +87,9 @@ const card: Card = {
 		en: "It confuses its enemies by flying too quickly for the eye to follow. It has a hair-trigger temper but forgets what made it angry an instant later.",
 		de: "Mit atemberaubendem Tempo bringt es Gegner aus dem Konzept. Es ist aufbrausend, vergisst aber sofort, warum es so wütend geworden ist."
 	},
+	thirdParty: {
+		tcgplayer: 183826
+	},
 }
 
 export default card

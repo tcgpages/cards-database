@@ -97,6 +97,9 @@ const card: Card = {
 		en: "Said to live in another world, this Pokémon devours light, drawing the moonless dark veil of night over the brightness of day.",
 		de: "Man sagt, es komme aus einer anderen Welt. Es verschlingt unaufhörlich Licht und sorgt so auch am helllichten Tag für Dunkelheit."
 	},
+	thirdParty: {
+		tcgplayer: 157679
+	},
 }
 
 export default card

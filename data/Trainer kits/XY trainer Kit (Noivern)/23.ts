@@ -29,7 +29,10 @@ const card: Card = {
 	resistances: [{
 		type: "Fighting",
 		value: "-20"
-	}]
+	}],
+	thirdParty: {
+		tcgplayer: 98020
+	}
 }
 
 export default card

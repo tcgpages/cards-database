@@ -70,6 +70,9 @@ const card: Card = {
 	description: {
 		en: "By reading the auras of all things, it can tell how others are feeling from over half a mile away.",
 	},
+	thirdParty: {
+		tcgplayer: 86885
+	},
 }
 
 export default card
