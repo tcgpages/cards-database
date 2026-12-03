@@ -15,11 +15,14 @@ const card: Card = {
 		{
 			type: "reverse",
 			languages: ["en"],
+			foil: "mirror",
+			stamp: ["regional-championships"],
 			thirdParty: { tcgplayer: 199681 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
+			foil: "mirror",
 			stamp: ["regional-championships", "staff"],
 			thirdParty: { tcgplayer: 206297 }
 		}

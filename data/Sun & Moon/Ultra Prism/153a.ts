@@ -13,30 +13,31 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "reverse"
-		},
-		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["1st-place"],
+			foil: "mirror",
+			stamp: ["league-challenge", "1st-place"],
 			thirdParty: { tcgplayer: 198228 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["2nd-place"],
+			foil: "mirror",
+			stamp: ["league-challenge", "2nd-place"],
 			thirdParty: { tcgplayer: 198229 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["3rd-place"],
+			foil: "mirror",
+			stamp: ["league-challenge", "3rd-place"],
 			thirdParty: { tcgplayer: 198230 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["4th-place"],
+			foil: "mirror",
+			stamp: ["league-challenge", "4th-place"],
 			thirdParty: { tcgplayer: 198231 }
 		}
 	]

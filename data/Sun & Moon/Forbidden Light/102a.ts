@@ -12,15 +12,19 @@ const card: Card = {
 	effect: { en: "You can play this card only if your opponent has exactly 3 or 4 Prize cards remaining.\nSearch your deck for up to 2 basic Energy cards and attach them to 1 of your Ultra Beasts. Then, shuffle your deck." },
 
 	variants: [
+		{ type: "reverse" },
 		{
 			type: "reverse",
 			languages: ["en"],
+			foil: "mirror",
+			stamp: ["league-cup"],
 			thirdParty: { tcgplayer: 191904 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["staff"],
+			foil: "mirror",
+			stamp: ["league-cup", "staff"],
 			thirdParty: { tcgplayer: 191905 }
 		}
 	]

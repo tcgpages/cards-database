@@ -15,12 +15,15 @@ const card: Card = {
 		{
 			type: "reverse",
 			languages: ["en"],
+			foil: "mirror",
+			stamp: ["league-cup"],
 			thirdParty: { tcgplayer: 200192 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["staff"],
+			foil: "mirror",
+			stamp: ["league-cup", "staff"],
 			thirdParty: { tcgplayer: 200193 }
 		}
 	]

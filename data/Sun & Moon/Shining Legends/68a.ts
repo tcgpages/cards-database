@@ -12,15 +12,17 @@ const card: Card = {
 	effect: { en: "Discard 2 cards from your hand. If you do, search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck." },
 
 	variants: [
+		{ type: "reverse" },
 		{
 			type: "reverse",
 			languages: ["en"],
+			stamp: ["league-cup"],
 			thirdParty: { tcgplayer: 185721 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			stamp: ["staff"],
+			stamp: ["league-cup", "staff"],
 			thirdParty: { tcgplayer: 185983 }
 		}
 	]
