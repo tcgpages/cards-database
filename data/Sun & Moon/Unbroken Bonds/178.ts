@@ -35,10 +35,19 @@ const card: Card = {
 		de: "Du kannst diese Karte nur spielen, wenn du mehr verbleibende Preiskarten hast als dein Gegner. Du kannst während dieses Zuges 3 Unterstützerkarten (einschließlich dieser Karte) spielen. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189283 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189283 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 189283
-	},
 }
 
 export default card
