@@ -72,6 +72,9 @@ const card: Card = {
 			}
 		},
 	],
+	thirdParty: {
+		tcgplayer: 89113
+	},
 }
 
 export default card
