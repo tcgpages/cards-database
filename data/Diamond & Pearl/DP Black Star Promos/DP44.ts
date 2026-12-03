@@ -81,11 +81,14 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87117 }
+		},
+		{
+			type: "holo",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	],
-	thirdParty: {
-		tcgplayer: 87117
-	},
 }
 
 export default card
