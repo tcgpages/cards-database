@@ -64,9 +64,13 @@ const card: Card = {
 		en: "One of the Ultra Beast life-forms, it was observed cutting down a gigantic steel tower with one stroke of its blade.",
 		de: "Diese Ultrabestie wurde dabei beobachtet, wie sie einen riesigen stählernen Turm mit nur einem Hieb ihrer Klingen zerteilte."
 	},
-	thirdParty: {
-		tcgplayer: 197798
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197798 }
+		}
+	]
 }
 
 export default card

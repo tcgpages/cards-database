@@ -74,9 +74,13 @@ const card: Card = {
 		en: "In battle, it uses its bladed tail to counter any Zangoose. It secretes a deadly venom in its tail.",
 		de: "Die flinken Angriffe von Sengo kontert es mit seinem messerscharfen Schweif, aus dem Gift austritt."
 	},
-	thirdParty: {
-		tcgplayer: 197769
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197769 }
+		}
+	]
 }
 
 export default card

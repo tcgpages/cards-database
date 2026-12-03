@@ -75,9 +75,13 @@ const card: Card = {
 		en: "Shiny objects are its passion. It can be found in its cave, scarcely moving, its gaze fixed on the jewels it's amassed or Carbink it has caught.",
 		de: "Es liebt funkelnde Dinge. Edelsteine und gefangene Rocara nimmt es mit in sein Nest, um sich an ihrem Anblick zu weiden."
 	},
-	thirdParty: {
-		tcgplayer: 197807
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197807 }
+		}
+	]
 }
 
 export default card

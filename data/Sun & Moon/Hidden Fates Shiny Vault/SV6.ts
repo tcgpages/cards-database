@@ -59,9 +59,13 @@ const card: Card = {
 		en: "From the time it is born, a flame burns at the tip of its tail. Its life would end if the flame were to go out.",
 		de: "Von Geburt an brennt die Flamme auf seiner Schwanzspitze. Sobald sie erlischt, erlischt auch sein Lebenslicht."
 	},
-	thirdParty: {
-		tcgplayer: 197744
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197744 }
+		}
+	]
 }
 
 export default card

@@ -29,10 +29,19 @@ const card: Card = {
 		de: "Onix-GX (deinen und denen deines Gegners) werden durch Attacken des Gegners 40 Schadenspunkte weniger zugefügt (nachdem Schwäche und Resistenz verrechnet wurden). Diese Karte bleibt im Spiel, wenn du sie spielst. Lege diese Karte ab, sobald eine weitere Stadionkarte ins Spiel kommt. Wenn eine andere Karte mit dem gleichen Namen im Spiel ist, kannst du diese Karte nicht spielen."
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197702 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197702 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 197702
-	},
 }
 
 export default card

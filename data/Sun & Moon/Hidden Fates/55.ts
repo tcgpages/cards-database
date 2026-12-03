@@ -21,10 +21,19 @@ const card: Card = {
 		de: "Lege 1 Energiekarte aus deiner Hand an 1 deiner Kleinstein, Georok, Geowaz, Onix-GX, Tragosso, Rihorn, Rizeros oder Mogelbaum an. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197704 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197704 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 197704
-	},
 }
 
 export default card

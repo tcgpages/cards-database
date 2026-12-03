@@ -80,9 +80,13 @@ const card: Card = {
 		en: "A sudden transformation of Carbink, its pink, glimmering body is said to be the loveliest sight in the whole world.",
 		de: "Dieses Pokémon ist eine Mutation von Rocara. Sein rosafarben schimmernder Körper gilt als schönster Anblick überhaupt."
 	},
-	thirdParty: {
-		tcgplayer: 197802
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197802 }
+		}
+	]
 }
 
 export default card

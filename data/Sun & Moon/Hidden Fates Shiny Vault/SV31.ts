@@ -82,9 +82,13 @@ const card: Card = {
 		en: "When two Beldum link together, their psychic power is doubled. Their intelligence, however, remains unchanged.",
 		de: "Zwei Tanhel haben sich vereinigt und so ihre Psycho-Kräfte verdoppelt. Ihre Denkfähigkeit bleibt dabei aber unverändert."
 	},
-	thirdParty: {
-		tcgplayer: 197794
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197794 }
+		}
+	]
 }
 
 export default card

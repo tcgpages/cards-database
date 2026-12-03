@@ -29,10 +29,14 @@ const card: Card = {
 		de: "Nimm 4 Basis-Energiekarten aus deinem Ablagestapel auf deine Hand. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197837 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 197837
-	},
 }
 
 export default card

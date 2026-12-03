@@ -63,9 +63,13 @@ const card: Card = {
 		en: "Its cells are all magnets. It uses magnetism to communicate with others of its kind.",
 		de: "Seine Zellen sind magnetisch geladen. Es kommuniziert mit anderen, indem es magnetische Impulse aussendet."
 	},
-	thirdParty: {
-		tcgplayer: 197793
-	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197793 }
+		}
+	]
 }
 
 export default card
