@@ -43,10 +43,14 @@ const card: Card = {
 			fr: "Défaussez une carte Énergie attachée au Pokémon Défenseur."
 		}
 	}],
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85997 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 85997
-	},
 }
 
 export default card

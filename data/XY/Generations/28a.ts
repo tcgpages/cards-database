@@ -73,13 +73,17 @@ const card: Card = {
 			value: "-20"
 		},
 	],
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131697 }
+		}
+	]
 
 
 
 
-	thirdParty: {
-		tcgplayer: 131697
-	},
 }
 
 export default card

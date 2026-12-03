@@ -62,14 +62,16 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
-			thirdParty: {
-				cardmarket: 891893
-			}
+			languages: ["en"],
+			stamp: ["30th-anniversary"],
+			thirdParty: { cardmarket: 891893, tcgplayer: 709976 }
 		},
+		{
+			type: "holo",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			thirdParty: { cardmarket: 891893 }
+		}
 	],
-	thirdParty: {
-		tcgplayer: 709976
-	},
 }
 
 export default card

@@ -77,9 +77,18 @@ const card: Card = {
 		en: "It scans its surroundings by raising its ears out of the grass. Its toxic horn is for protection.",
 		de: "Es untersucht die Umgebung, indem es die Ohren spitzt und lauscht. Sein giftiges Horn schützt es."
 	},
-	thirdParty: {
-		tcgplayer: 183835
-	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183835 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183835 }
+		}
+	]
 }
 
 export default card

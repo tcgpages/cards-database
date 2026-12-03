@@ -30,9 +30,13 @@ const card: Card = {
 		type: "Fighting",
 		value: "-20"
 	}],
-	thirdParty: {
-		tcgplayer: 98020
-	}
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 98020 }
+		}
+	]
 }
 
 export default card

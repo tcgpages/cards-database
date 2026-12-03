@@ -65,12 +65,16 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 89908 }
+		}
+	]
 
 
 
-	thirdParty: {
-		tcgplayer: 89908
-	},
 }
 
 export default card

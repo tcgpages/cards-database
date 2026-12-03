@@ -51,12 +51,15 @@ const card: Card = {
 
 	variants: [
 		{
-			type:"normal"
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86051 }
+		},
+		{
+			type: "normal",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
-	],
-	thirdParty: {
-		tcgplayer: 86051
-	}
+	]
 }
 
 export default card
