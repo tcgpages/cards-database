@@ -78,6 +78,13 @@ const card: Card = {
 		en: "When it swings its burning tail, it elevates the air temperature to unbearably high levels.",
 		de: "Wenn Glutexo mit seinem Schwanz schwingt, steigt die Temperatur ins Unermessliche."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197745 }
+		}
+	]
 }
 
 export default card

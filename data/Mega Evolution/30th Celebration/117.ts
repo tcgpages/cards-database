@@ -61,11 +61,18 @@ const card: Card = {
 	regulationMark: "J",
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
 				cardmarket: 907724,
 				tcgplayer: 696832
+			}
+		}, {
+			type: "reverse",
+			stamp: ["30th-anniversary"],
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 729916
 			}
 		}
 	],

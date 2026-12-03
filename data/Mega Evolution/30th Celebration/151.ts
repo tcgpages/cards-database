@@ -84,6 +84,16 @@ const card: Card = {
 	regulationMark: "J",
 	variants: [
 		{
+			languages: ["en"],
+			type: "holo",
+			stamp: ["30th-anniversary"],
+			thirdParty: {
+				tcgplayer: 717603,
+				cardmarket: 908353
+			}
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["30th-anniversary"],
 			thirdParty: {
