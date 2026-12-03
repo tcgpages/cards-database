@@ -28,9 +28,15 @@ const card: Card = {
 	trainerType: "Item",
 
 	thirdParty: {
-		tcgplayer: 88211,
 		cardmarket: 281302
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 88211 }
+		}
+	]
 }
 
 export default card
