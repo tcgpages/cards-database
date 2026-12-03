@@ -28,6 +28,7 @@ const card: Card = {
 	trainerType: "Supporter",
 
 	thirdParty: {
+		tcgplayer: 121228,
 		cardmarket: 291551
 	}
 }

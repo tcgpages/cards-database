@@ -39,6 +39,9 @@ const card: Card = {
 	description: {
 		en: "Professor's Research (Magnolia)",
 		de: "Forschung des Professors (Prof. Magnolica)"
+	},
+	thirdParty: {
+		tcgplayer: 223062
 	}
 }
 

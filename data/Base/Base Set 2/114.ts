@@ -23,7 +23,10 @@ const card: Card = {
 				cardmarket: 274037
 			}
 		}
-	]
+	],
+	thirdParty: {
+		tcgplayer: 106359
+	}
 }
 
 export default card
