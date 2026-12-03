@@ -74,6 +74,9 @@ const card: Card = {
 	description: {
 		en: "It will reveal itself before a pure-hearted Trainer by shining its bright, rainbow-colored wings.",
 	},
+	thirdParty: {
+		tcgplayer: 121948
+	},
 }
 
 export default card

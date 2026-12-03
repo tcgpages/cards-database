@@ -78,6 +78,7 @@ const card: Card = {
 	retreat: 2,
 
 	thirdParty: {
+		tcgplayer: 96416,
 		cardmarket: 289706
 	}
 }

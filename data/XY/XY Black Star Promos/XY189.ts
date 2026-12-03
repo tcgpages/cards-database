@@ -72,6 +72,7 @@ const card: Card = {
 	},
 
 	thirdParty: {
+		tcgplayer: 127137,
 		cardmarket: 553953
 	}
 }
