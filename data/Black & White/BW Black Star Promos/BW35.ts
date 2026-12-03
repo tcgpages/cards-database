@@ -70,6 +70,9 @@ const card: Card = {
 	description: {
 		en: "It is nocturnal in nature. If it spots something shiny, its eyes glitter brightly.",
 	},
+	thirdParty: {
+		tcgplayer: 87327
+	},
 }
 
 export default card

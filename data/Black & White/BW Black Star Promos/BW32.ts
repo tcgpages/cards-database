@@ -67,6 +67,9 @@ const card: Card = {
 	description: {
 		en: "This Pokémon brings victory. It is said that Trainers with Victini always win, regardless of the type of encounter.",
 	},
+	thirdParty: {
+		tcgplayer: 90346
+	},
 }
 
 export default card

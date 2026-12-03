@@ -72,6 +72,9 @@ const card: Card = {
 	description: {
 		en: "This Pokémon appears in legends. In its tail, it has a giant generator that creates electricity.",
 	},
+	thirdParty: {
+		tcgplayer: 90733
+	},
 }
 
 export default card

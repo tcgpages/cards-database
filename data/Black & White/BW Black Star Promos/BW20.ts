@@ -73,6 +73,9 @@ const card: Card = {
 	description: {
 		en: "They raise their heads to intimidate opponents but only give their all when fighting a powerful opponent.",
 	},
+	thirdParty: {
+		tcgplayer: 89071
+	},
 }
 
 export default card

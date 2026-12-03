@@ -56,6 +56,9 @@ const card: Card = {
 	description: {
 		en: "When attacked, it uses its feathers to splash water, escaping under cover of the spray.",
 	},
+	thirdParty: {
+		tcgplayer: 84992
+	},
 }
 
 export default card

@@ -69,6 +69,9 @@ const card: Card = {
 	description: {
 		en: "Thanks to its unstable genetic makeup, this special Pokémon conceals many different possible evolutions.",
 	},
+	thirdParty: {
+		tcgplayer: 85095
+	},
 }
 
 export default card

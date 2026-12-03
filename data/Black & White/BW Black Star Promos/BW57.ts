@@ -75,6 +75,9 @@ const card: Card = {
 	description: {
 		en: "Their sturdy tusks will stay sharp even if used to cut steel beams. These Pokémon are covered in hard armor.",
 	},
+	thirdParty: {
+		tcgplayer: 86035
+	},
 }
 
 export default card

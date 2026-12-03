@@ -50,6 +50,9 @@ const card: Card = {
 	description: {
 		en: "They use their tusks to crush the berries they eat. Repeated regrowth makes their tusks strong and sharp.",
 	},
+	thirdParty: {
+		tcgplayer: 83667
+	},
 }
 
 export default card

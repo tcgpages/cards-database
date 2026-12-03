@@ -80,6 +80,9 @@ const card: Card = {
 	description: {
 		en: "When exposed to the moon's aura, the rings on its body glow faintly and it gains a mysterious power.",
 	},
+	thirdParty: {
+		tcgplayer: 90150
+	},
 }
 
 export default card

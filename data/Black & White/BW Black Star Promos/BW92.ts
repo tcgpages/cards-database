@@ -71,6 +71,9 @@ const card: Card = {
 	description: {
 		en: "Its fur is so sensitive, it can sense minute shifts in the air and predict the weather.",
 	},
+	thirdParty: {
+		tcgplayer: 85326
+	},
 }
 
 export default card
