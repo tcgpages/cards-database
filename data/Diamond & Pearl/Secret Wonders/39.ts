@@ -73,9 +73,21 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90233 }
+		},
+		{
+			type: "normal",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		},
 		{
 			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90233 }
+		},
+		{
+			type: "reverse",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	]
 }
