@@ -11,7 +11,19 @@ const card: Card = {
 	trainerType: "Item",
 	effect: { en: "You can play this card only if your opponent has exactly 3 or 4 Prize cards remaining.\nSearch your deck for up to 2 basic Energy cards and attach them to 1 of your Ultra Beasts. Then, shuffle your deck." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 191904 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["staff"],
+			thirdParty: { tcgplayer: 191905 }
+		}
+	]
 }
 
 export default card

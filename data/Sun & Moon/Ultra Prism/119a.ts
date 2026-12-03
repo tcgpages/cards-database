@@ -11,7 +11,19 @@ const card: Card = {
 	trainerType: "Supporter",
 	effect: { en: "Shuffle your hand into your deck. Then, draw 6 cards." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 198218 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["regional-championships", "staff"],
+			thirdParty: { tcgplayer: 198219 }
+		}
+	]
 }
 
 export default card

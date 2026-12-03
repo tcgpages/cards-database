@@ -11,7 +11,19 @@ const card: Card = {
 	trainerType: "Item",
 	effect: { en: "Search your deck for a Pokémon-GX, reveal it, and put it into your hand. Then, shuffle your deck." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 205311 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["staff"],
+			thirdParty: { tcgplayer: 205312 }
+		}
+	]
 }
 
 export default card

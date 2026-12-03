@@ -11,7 +11,19 @@ const card: Card = {
 	trainerType: "Item",
 	effect: { en: "Discard 2 cards from your hand. If you do, search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 185721 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["staff"],
+			thirdParty: { tcgplayer: 185983 }
+		}
+	]
 }
 
 export default card

@@ -11,7 +11,19 @@ const card: Card = {
 	trainerType: "Item",
 	effect: { en: "Look at the top 7 cards of your deck. You may reveal a Supporter card you find there and put it into your hand. Shuffle the other cards back into your deck." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 200192 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["staff"],
+			thirdParty: { tcgplayer: 200193 }
+		}
+	]
 }
 
 export default card
