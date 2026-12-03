@@ -21,9 +21,58 @@ const card: Card = {
 	},
 
 	thirdParty: {
-		tcgplayer: 199330,
 		cardmarket: 281314
-	}
+	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016"],
+			thirdParty: { tcgplayer: 199330 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "staff"],
+			thirdParty: { tcgplayer: 199329 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "top-thirty-two"],
+			thirdParty: { tcgplayer: 199328 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "top-sixteen"],
+			thirdParty: { tcgplayer: 199327 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "quarter-finalist"],
+			thirdParty: { tcgplayer: 199325 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "semi-finalist"],
+			thirdParty: { tcgplayer: 199324 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "finalist"],
+			thirdParty: { tcgplayer: 199322 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["worlds-2016", "champion"],
+			thirdParty: { tcgplayer: 199321 }
+		}
+	]
 }
 
 export default card
