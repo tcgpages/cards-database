@@ -76,9 +76,18 @@ const card: Card = {
 	description: {
 		en: "Small and very docile, it protects itself with its small, poisonous horn when attacked.",
 	},
-	thirdParty: {
-		tcgplayer: 95964
-	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 95964 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 95964 }
+		}
+	]
 }
 
 export default card

@@ -74,9 +74,13 @@ const card: Card = {
 	description: {
 		en: "Dr.オーヤマ考案「日米交流カード」パーティ気分で和洋せっちゅう。",
 	},
-	thirdParty: {
-		tcgplayer: 124122
-	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124122 }
+		}
+	]
 }
 
 export default card

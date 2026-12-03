@@ -35,10 +35,19 @@ const card: Card = {
 		de: "Verhindere allen Schaden, der dem Fairy-Pokémon, an das diese Karte angelegt ist, durch Attacken von Lightning-Pokémon-GX und Lightning-Pokémon-EX deines Gegners zugefügt wird."
 	},
 	trainerType: "Tool",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189273 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189273 }
+		}
+	]
 
-	thirdParty: {
-		tcgplayer: 189273
-	},
 }
 
 export default card

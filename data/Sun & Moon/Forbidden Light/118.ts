@@ -36,9 +36,18 @@ const card: Card = {
 	},
 
 energyType: "Special",
-	thirdParty: {
-		tcgplayer: 165790
-	},
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165790 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165790 }
+		}
+	]
 }
 
 export default card
