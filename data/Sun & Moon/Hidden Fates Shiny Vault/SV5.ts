@@ -73,6 +73,13 @@ const card: Card = {
 		en: "One of the Ultra Beasts. It refuses to touch anything, perhaps because it senses some uncleanness in this world.",
 		de: "Diese Ultrabestie scheint diese Welt für unrein zu halten und zieht es daher vor, mit nichts und niemandem in Berührung zu kommen."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197743 }
+		}
+	]
 }
 
 export default card

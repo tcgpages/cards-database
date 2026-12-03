@@ -24,6 +24,15 @@ const card: Card = {
 
 	variants: [
 		{
+			languages: ["en"],
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 88234,
+				cardmarket: 276376
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			thirdParty: {
 				cardmarket: 276376
