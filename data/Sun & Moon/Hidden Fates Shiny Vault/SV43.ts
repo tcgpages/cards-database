@@ -63,6 +63,9 @@ const card: Card = {
 		en: "They live in pitch black caves. Their enormous ears can emit ultrasonic waves of 200,000 hertz.",
 		de: "Es lebt im Inneren pechschwarzer Höhlen. Seine riesigen Ohren setzen Ultraschallwellen von 200 000 Hz frei."
 	},
+	thirdParty: {
+		tcgplayer: 197815
+	},
 }
 
 export default card

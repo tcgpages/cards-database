@@ -81,6 +81,9 @@ const card: Card = {
 		en: "The protuberances on its head serve as sensors. It can even detect distant prey.",
 		de: "Die beiden Fortsätze an seinem Kopf haben die Funktion eines Sensors. Mit ihnen kann es auch weit entfernte Beute aufspüren."
 	},
+	thirdParty: {
+		tcgplayer: 197809
+	},
 }
 
 export default card

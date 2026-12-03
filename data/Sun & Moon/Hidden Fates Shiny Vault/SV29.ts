@@ -84,6 +84,9 @@ const card: Card = {
 		en: "As it zooms through the sky, this Pokémon seems to be receiving signals of unknown origin, while transmitting signals of unknown purpose.",
 		de: "Es heißt, dass es beim Herumfliegen mysteriöse Funkwellen aussende und unbekannte empfange."
 	},
+	thirdParty: {
+		tcgplayer: 197792
+	},
 }
 
 export default card

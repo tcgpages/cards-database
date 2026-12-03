@@ -77,6 +77,9 @@ const card: Card = {
 		en: "They can detect the species of a living being—and its emotions—from over half a mile away. They control auras and hunt their prey in packs.",
 		de: "Es kann aus 1 km Entfernung die Art und auch die Gefühle von Lebewesen erfassen. Es jagt im Rudel und manipuliert die Aura der Beute."
 	},
+	thirdParty: {
+		tcgplayer: 197779
+	},
 }
 
 export default card

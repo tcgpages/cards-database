@@ -73,6 +73,9 @@ const card: Card = {
 		en: "The heavy control mask it wears suppresses its intrinsic capabilities. This Pokémon has some hidden special power.",
 		de: "Seine schwere Maske unterdrückt seine wahre Macht. In ihm schlummern nämlich besondere Kräfte."
 	},
+	thirdParty: {
+		tcgplayer: 197819
+	},
 }
 
 export default card

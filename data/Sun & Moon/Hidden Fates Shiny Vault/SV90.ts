@@ -30,6 +30,9 @@ const card: Card = {
 	},
 	trainerType: "Stadium",
 
+	thirdParty: {
+		tcgplayer: 197844
+	},
 }
 
 export default card

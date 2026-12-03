@@ -57,6 +57,9 @@ const card: Card = {
 		en: "It skulks in caves, and when prey or an enemy passes by, it leaps out and chomps them. The force of its attack sometimes chips its teeth.",
 		de: "Es verbirgt sich in kleinen Höhlen, aus denen es herausspringt und vorbeilaufende Gegner beißt. Manchmal bricht dabei ein Zahn ab."
 	},
+	thirdParty: {
+		tcgplayer: 197805
+	},
 }
 
 export default card

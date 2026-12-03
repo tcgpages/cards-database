@@ -74,6 +74,9 @@ const card: Card = {
 		en: "It lures prey close with hypnotic motions, then wraps its tentacles around it before finishing it off with digestive fluids.",
 		de: "Mit seinen hypnotischen Kräften lockt es Gegner an, hält sie mit den Tentakeln an seinem Kopf fest und zersetzt sie dann mit Verdauungssekret."
 	},
+	thirdParty: {
+		tcgplayer: 197773
+	},
 }
 
 export default card

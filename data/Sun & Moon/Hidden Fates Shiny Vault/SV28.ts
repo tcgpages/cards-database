@@ -82,6 +82,9 @@ const card: Card = {
 		en: "It has about three times the electrical power of Magnemite. For some reason, outbreaks of this Pokémon happen when lots of sunspots appear.",
 		de: "Seine Stromstärke ist fast dreimal so hoch wie die eines Magnetilos. Es erscheint vermehrt, wenn Flecken auf der Sonne auftauchen."
 	},
+	thirdParty: {
+		tcgplayer: 197790
+	},
 }
 
 export default card
