@@ -22,6 +22,7 @@ const card: Card = {
 	trainerType: "Item",
 
 	thirdParty: {
+		tcgplayer: 88186,
 		cardmarket: 277609
 	},
 

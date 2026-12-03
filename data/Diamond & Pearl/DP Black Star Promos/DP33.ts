@@ -94,6 +94,9 @@ const card: Card = {
 			type: "holo",
 		}
 	],
+	thirdParty: {
+		tcgplayer: 85039
+	},
 }
 
 export default card

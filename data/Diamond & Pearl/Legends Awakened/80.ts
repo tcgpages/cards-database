@@ -86,7 +86,10 @@ const card: Card = {
 		{
 			type: "reverse"
 		}
-	]
+	],
+	thirdParty: {
+		tcgplayer: 90241
+	}
 }
 
 export default card
