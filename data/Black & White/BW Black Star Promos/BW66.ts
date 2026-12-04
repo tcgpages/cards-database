@@ -69,6 +69,13 @@ const card: Card = {
 	description: {
 		en: "Its nine tails are said to be imbued with a mystic power. It can live for a thousand years.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87779 }
+		}
+	]
 }
 
 export default card

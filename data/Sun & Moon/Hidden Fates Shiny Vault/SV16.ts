@@ -73,6 +73,13 @@ const card: Card = {
 		en: "It loves vengeful emotions and hangs in rows under the eaves of houses where vengeful people live.",
 		de: "Es liebt Rachegefühle. Diese Pokémon hängen sich an Dachrinnen von Häusern, in denen Rachsüchtige leben."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197771 }
+		}
+	]
 }
 
 export default card

@@ -78,6 +78,13 @@ const card: Card = {
 		en: "Usually found in power plants. Easily mistaken for a Poké Ball, it has zapped many people.",
 		de: "Dieses Pokémon wird oftmals mit einem Pokéball verwechselt. Es lebt vorwiegend in Kraftwerken."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197767 }
+		}
+	]
 }
 
 export default card

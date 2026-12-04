@@ -27,6 +27,18 @@ const card: Card = {
 		fr: "Défaussez votre main et piochez 7 cartes.",
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 133814 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 133813 }
+		}
+	]
 
 }
 
