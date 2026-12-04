@@ -35,6 +35,13 @@ const card: Card = {
 		de: "Lege die obersten 6 Karten deines Decks auf deinen Ablagestapel. Wenn unter jenen Karten Basis-Energiekarten sind, lege sie an 1 {N}-Pokémon auf deiner Bank an. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201979 }
+		}
+	]
 
 }
 

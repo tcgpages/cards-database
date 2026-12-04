@@ -21,6 +21,16 @@ const card: Card = {
 
 	variants: [
 		{
+			languages: ["en"],
+			type: "reverse",
+			stamp: ["set-logo"],
+			thirdParty: {
+				tcgplayer: 88784,
+				cardmarket: 276381
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "reverse",
 			stamp: ["set-logo"],
 			thirdParty: {
@@ -28,6 +38,15 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["en"],
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 88784,
+				cardmarket: 276381
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			thirdParty: {
 				cardmarket: 276381

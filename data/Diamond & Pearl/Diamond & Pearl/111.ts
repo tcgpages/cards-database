@@ -27,12 +27,31 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 88202 },
+			languages: ["en"],
 			type: "normal",
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+		},
+		{
+			thirdParty: { tcgplayer: 88202 },
+			languages: ["en"],
 			type: "reverse"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse"
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479805 },
+			type: "normal",
+			stamp: ["paul-atanassov"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["paul-atanassov"]
 		}

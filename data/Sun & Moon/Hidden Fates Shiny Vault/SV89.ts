@@ -21,6 +21,13 @@ const card: Card = {
 		de: "Einmal während des Zuges jedes Spielers kann der Spieler 2 {M}-Energiekarten aus seinem Ablagestapel auf seine Hand nehmen. Diese Karte bleibt im Spiel, wenn du sie spielst. Lege diese Karte ab, sobald eine weitere Stadionkarte ins Spiel kommt. Wenn eine andere Karte mit dem gleichen Namen im Spiel ist, kannst du diese Karte nicht spielen."
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197843 }
+		}
+	]
 
 }
 

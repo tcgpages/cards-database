@@ -74,28 +74,75 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 90210 },
+			languages: ["en"],
 			type: "normal"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal"
+		},
+		{
+			thirdParty: { tcgplayer: 90210 },
+			languages: ["en"],
 			type: "reverse"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse"
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479967 },
 			type: "normal",
 			stamp: ["tsubasa-nakamura"]
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["tsubasa-nakamura"]
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479968 },
 			type: "normal",
 			stamp: ["stephen-silvestro"]
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["stephen-silvestro"]
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479969 },
 			type: "normal",
 			stamp: ["jason-martinez"]
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["jason-martinez"]
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479970 },
 			type: "normal",
 			stamp: ["david-cohen"]
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["david-cohen"]
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480119 },
+			type: "normal",
+			stamp: ["michael-pramawat"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["michael-pramawat"]
 		}
