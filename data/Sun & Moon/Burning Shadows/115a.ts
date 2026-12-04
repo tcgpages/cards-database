@@ -11,7 +11,22 @@ const card: Card = {
 	trainerType: "Supporter",
 	effect: { en: "Switch 1 of your opponent's Benched Pokémon with their Active Pokémon. If you do, switch your Active Pokémon with 1 of your Benched Pokémon." },
 
-	variants: [{ type: "reverse" }]
+	variants: [
+		{
+			type: "reverse",
+			languages: ["en"],
+			foil: "mirror",
+			stamp: ["regional-championships"],
+			thirdParty: { tcgplayer: 188355 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			foil: "mirror",
+			stamp: ["regional-championships", "staff"],
+			thirdParty: { tcgplayer: 188634 }
+		}
+	]
 }
 
 export default card
