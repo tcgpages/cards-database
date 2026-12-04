@@ -39,6 +39,16 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["en"],
+			type: "reverse",
+			stamp: ["set-logo"],
+			thirdParty: {
+				tcgplayer: 88234,
+				cardmarket: 276376
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "reverse",
 			stamp: ["set-logo"],
 			thirdParty: {
@@ -46,6 +56,16 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["en"],
+			type: "normal",
+			stamp: ["takashi-yoneda"],
+			thirdParty: {
+				tcgplayer: 477566,
+				cardmarket: 276376
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["takashi-yoneda"],
 			thirdParty: {
@@ -53,6 +73,16 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["en"],
+			type: "normal",
+			stamp: ["miska-saari"],
+			thirdParty: {
+				tcgplayer: 477896,
+				cardmarket: 276376
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["miska-saari"],
 			thirdParty: {
@@ -60,6 +90,16 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["en"],
+			type: "normal",
+			stamp: ["jimmy-ballard"],
+			thirdParty: {
+				tcgplayer: 477895,
+				cardmarket: 276376
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jimmy-ballard"],
 			thirdParty: {
