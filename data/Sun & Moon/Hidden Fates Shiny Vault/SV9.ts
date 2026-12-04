@@ -68,6 +68,13 @@ const card: Card = {
 		en: "When the temperature cools in the evening, they emerge from water to seek food along the shore.",
 		de: "Wenn es am Abend kühler wird, kommen sie an Land, um nach Nahrung zu suchen."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197763 }
+		}
+	]
 }
 
 export default card

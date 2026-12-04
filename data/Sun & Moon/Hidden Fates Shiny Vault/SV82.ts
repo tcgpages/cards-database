@@ -21,6 +21,13 @@ const card: Card = {
 		de: "Mische deine Handkarten in dein Deck. Ziehe anschließend 6 Karten. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197836 }
+		}
+	]
 
 }
 

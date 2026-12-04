@@ -35,6 +35,18 @@ const card: Card = {
 		de: "Ziehe am Ende dieses Zuges so lang Karten, bis du 8 Karten auf deiner Hand hast. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195218 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195218 }
+		}
+	]
 
 }
 

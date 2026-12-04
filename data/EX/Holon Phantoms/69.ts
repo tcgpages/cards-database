@@ -57,9 +57,22 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 87038 },
+			languages: ["en"],
 			type: "normal"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal"
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87038 },
+			type: "reverse",
+			stamp: ["set-logo"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},

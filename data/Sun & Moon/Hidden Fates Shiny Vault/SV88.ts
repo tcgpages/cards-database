@@ -21,6 +21,13 @@ const card: Card = {
 		de: "Einmal während des Zuges jedes Spielers kann der Spieler sein Deck nach 1 {W}-Basis-Pokémon oder 1 {F}-Basis-Pokémon durchsuchen, es auf seine Bank legen und sein Deck mischen. Diese Karte bleibt im Spiel, wenn du sie spielst. Lege diese Karte ab, sobald eine weitere Stadionkarte ins Spiel kommt. Wenn eine andere Karte mit dem gleichen Namen im Spiel ist, kannst du diese Karte nicht spielen."
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197842 }
+		}
+	]
 
 }
 
