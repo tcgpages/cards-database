@@ -19,56 +19,6 @@ const card: Card = {
 		fr: "Une seule fois pendant le tour de chaque joueur, si ce joueur a 6 Pokémon en jeu, il peut soigner 10 dégâts à chacun de ses Pokémon.",
 	},
 	trainerType: "Stadium",
-	variants: [
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013"],
-			thirdParty: { tcgplayer: 84162 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "staff"],
-			thirdParty: { tcgplayer: 96572 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "top-thirty-two"],
-			thirdParty: { tcgplayer: 96567 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "top-sixteen"],
-			thirdParty: { tcgplayer: 96568 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "quarter-finalist"],
-			thirdParty: { tcgplayer: 96569 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "semi-finalist"],
-			thirdParty: { tcgplayer: 96570 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "finalist"],
-			thirdParty: { tcgplayer: 96571 }
-		},
-		{
-			type: "normal",
-			languages: ["en"],
-			stamp: ["worlds-2013", "champion"],
-			thirdParty: { tcgplayer: 97089 }
-		}
-	]
 
 }
 

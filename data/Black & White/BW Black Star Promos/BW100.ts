@@ -27,19 +27,6 @@ const card: Card = {
 		fr: "Chaque joueur mélange sa main avec son deck. Ensuite, chaque joueur pioche une carte pour chacune des cartes Récompense qu'il lui reste.",
 	},
 	trainerType: "Supporter",
-	variants: [
-		{
-			type: "normal",
-			languages: ["en"],
-			thirdParty: { tcgplayer: 123622 }
-		},
-		{
-			type: "reverse",
-			languages: ["en"],
-			stamp: ["pokemon-league"],
-			thirdParty: { tcgplayer: 87677 }
-		}
-	]
 
 }
 
