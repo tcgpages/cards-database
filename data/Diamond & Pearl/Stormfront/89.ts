@@ -47,6 +47,13 @@ const card: Card = {
 			type: "reverse"
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479939 },
+			type: "normal",
+			stamp: ["david-cohen"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["david-cohen"]
 		}

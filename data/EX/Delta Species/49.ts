@@ -98,10 +98,24 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87384 },
+			type: "reverse",
+			stamp: ["set-logo"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 232882 },
+			type: "normal",
+			stamp: ["pre-release"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["pre-release"]
 		},

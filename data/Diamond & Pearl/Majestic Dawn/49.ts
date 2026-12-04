@@ -84,10 +84,24 @@ const card: Card = {
 			type: "reverse"
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480120 },
 			type: "normal",
 			stamp: ["mychael-bryan"]
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["mychael-bryan"]
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480121 },
+			type: "normal",
+			stamp: ["yuka-furusawa"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["yuka-furusawa"]
 		}
