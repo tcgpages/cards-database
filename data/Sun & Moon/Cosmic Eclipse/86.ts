@@ -96,6 +96,11 @@ const card: Card = {
 		de: "Dieses Pokémon wurde lange Zeit erforscht, um als Energiequelle für einen besonderen Motor zu dienen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201260 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201260 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408074,
 		tcgplayer: 201260

@@ -27,6 +27,10 @@ const card: Card = {
 
 	trainerType: "Stadium",
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201626 } },
+	],
+
 	thirdParty: {
 		cardmarket: 410644,
 		tcgplayer: 201626

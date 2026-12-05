@@ -100,6 +100,11 @@ const card: Card = {
 		de: "In seinem Inneren befinden sich mehr als 100 verschiedene Toxine. Seine Lebenskraft zieht es aus den chemischen Reaktionen zwischen ihnen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201174 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201174 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408304,
 		tcgplayer: 201174

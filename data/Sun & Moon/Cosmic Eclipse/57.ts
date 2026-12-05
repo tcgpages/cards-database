@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Steigt die Meerestemperatur, bläst es seinen Schwimmbeutel auf und treibt in Schwärmen auf dem Wasser."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201233 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201233 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407934,
 		tcgplayer: 201233

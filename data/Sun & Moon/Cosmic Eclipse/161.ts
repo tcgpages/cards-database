@@ -79,6 +79,11 @@ const card: Card = {
 		de: "Mit der Schuppe an seinem Kopf schlägt es laut auf Steine oder auf den Boden, um seine Gegner einzuschüchtern oder Freunde zu rufen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201282 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201282 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408434,
 		tcgplayer: 201282

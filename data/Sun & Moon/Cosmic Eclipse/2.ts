@@ -67,6 +67,11 @@ const card: Card = {
 		de: "Tagsüber versteckt es sich in der kalten Erde, um die Sonne zu meiden. Es wächst im Mondschein."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201132 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201132 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407664,
 		tcgplayer: 201132

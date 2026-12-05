@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Ein Pokémon mit ausgeprägtem Urteilsvermögen. Befindet es seinen Gegner für zu stark, zieht es den Schwanz ein und sucht sofort das Weite."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201296 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201296 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408494,
 		tcgplayer: 201296

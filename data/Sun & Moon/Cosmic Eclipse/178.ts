@@ -107,6 +107,11 @@ const card: Card = {
 		de: "Unter Washakwil gelten Narben an der Stirnseite als Beweis für Mut. Diejenigen, die viele Narben auf der Rückseite vorweisen, werden verhöhnt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201300 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201300 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408514,
 		tcgplayer: 201300

@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Befehle, die ihm nicht zusagen, missachtet es einfach. Um den Gegner zu besiegen, nimmt es auch Verletzungen in Kauf."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201161 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201161 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408269,
 		tcgplayer: 201161

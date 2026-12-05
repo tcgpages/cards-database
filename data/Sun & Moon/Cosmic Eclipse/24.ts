@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Dieses Pokémon verfolgt schnelle Objekte in der Hoffnung, ein Wettrennen gegen sie zu gewinnen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201195 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201195 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407769,
 		tcgplayer: 201195

@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Wenn es wild mit seinen Armen wedelt, ist das eine warnende Drohgebärde. Wem sein Leben lieb ist, sollte schleunigst die Flucht ergreifen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201304 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201304 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408534,
 		tcgplayer: 201304

@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Mit seinen kräftigen Beinen und robusten Krallen kann es selbst die harte Schale eines Muschas aufbrechen und das Innere herauspicken."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201299 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201299 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408509,
 		tcgplayer: 201299

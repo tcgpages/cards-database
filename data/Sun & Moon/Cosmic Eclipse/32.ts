@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Je mehr es frisst, desto stärker werden die Flammen in seinem Magen. Dies führt zu rapiden Energieschüben."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201210 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201210 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407809,
 		tcgplayer: 201210

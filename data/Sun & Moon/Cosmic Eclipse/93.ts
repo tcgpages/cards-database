@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Es imitiert die Stimme eines Kindes, um Menschen tief in den Wald zu locken. Es hofft, so neue Freunde zu machen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201267 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201267 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408109,
 		tcgplayer: 201267

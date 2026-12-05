@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Es führt seine beiden Klauen zusammen, dreht sich rapide um die eigene Achse und gräbt sich ratzfatz durch das Erdreich."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201146 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201146 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408219,
 		tcgplayer: 201146

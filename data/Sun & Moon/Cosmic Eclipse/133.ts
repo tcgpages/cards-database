@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Nur sein Erscheinen ist unheilvoll. Die Menschen sind ihm dankbar, weil es ihre Felder beschützt und sie vor drohenden Katastrophen warnt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201177 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201177 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408314,
 		tcgplayer: 201177

@@ -79,6 +79,11 @@ const card: Card = {
 		de: "Weicht flink gegnerischen Angriffen aus und schießt Flammen aus dem Rüssel, mit denen es gern auch mal Nüsse röstet."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201209 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201209 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407804,
 		tcgplayer: 201209

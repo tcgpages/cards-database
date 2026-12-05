@@ -67,6 +67,11 @@ const card: Card = {
 		de: "Aufgrund der Ranken, die seinen Körper bedecken, kennt keiner seine wahre Form. Die blauen Ranken wachsen immer weiter."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201140 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201140 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407679,
 		tcgplayer: 201140

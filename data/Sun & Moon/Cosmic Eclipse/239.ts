@@ -70,6 +70,10 @@ const card: Card = {
 		de: "Einmischung kann es gar nicht leiden. Es ist bockig und fasst nur schwer Zutrauen zu seinem Trainer."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201350 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398504,
 		tcgplayer: 201350

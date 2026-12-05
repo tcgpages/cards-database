@@ -79,6 +79,11 @@ const card: Card = {
 		de: "Es bekämpft seine Gegner mithilfe der Flammen, die es aus seinen fünf Hörnern auf sie abfeuert. Diese erreichen Temperaturen bis zu 3 000 °C."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201212 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201212 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407819,
 		tcgplayer: 201212

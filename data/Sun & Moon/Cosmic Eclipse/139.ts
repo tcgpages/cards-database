@@ -108,6 +108,11 @@ const card: Card = {
 		de: "Hoher Druck und hohe Temperaturen haben seinen Körper härter als Stahl werden lassen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201184 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201184 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398559,
 		tcgplayer: 201184

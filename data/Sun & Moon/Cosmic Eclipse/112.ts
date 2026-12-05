@@ -100,6 +100,11 @@ const card: Card = {
 		de: "Es lebte an Land und jagte im Meer nach Beute. Seine scharfen Klauen waren seine größte Waffe."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201144 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201144 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408209,
 		tcgplayer: 201144

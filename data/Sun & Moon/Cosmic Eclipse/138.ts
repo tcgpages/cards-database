@@ -104,6 +104,11 @@ const card: Card = {
 		de: "Es rast in hohem Tempo durch den Schnee. Seine Krallen sind groß und scharf, damit es sich leichter durchgraben kann."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201182 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201182 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408339,
 		tcgplayer: 201182

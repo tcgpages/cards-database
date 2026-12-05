@@ -87,6 +87,11 @@ const card: Card = {
 		de: "Dieses Pokémon jagt über das Land. Man sagt, in jedem neuen Vulkan wird ein Entei geboren."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201201 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201201 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407789,
 		tcgplayer: 201201

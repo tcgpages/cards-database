@@ -89,6 +89,11 @@ const card: Card = {
 		de: "Um sich vor Vulkanausbrüchen zu schützen, floh es in verschneites Gebirge. Sein Eispanzer ist hart wie Stahl."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201181 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201181 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408334,
 		tcgplayer: 201181

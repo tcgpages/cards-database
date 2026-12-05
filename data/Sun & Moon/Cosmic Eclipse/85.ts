@@ -103,6 +103,11 @@ const card: Card = {
 		de: "Man sagt, dass es verlorene Seelen in seinem biegsamen Körper nach Hause geleite."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201928 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201928 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408069,
 		tcgplayer: 201928

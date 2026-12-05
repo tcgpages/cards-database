@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Die Strommenge, die ein Elezard mit ausgebreiteten Hautlappen durch Umwandlung von Sonnenstrahlen erzeugt, genügt zur Versorgung eines Wolkenkratzers."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201302 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201302 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408524,
 		tcgplayer: 201302

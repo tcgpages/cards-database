@@ -89,6 +89,11 @@ const card: Card = {
 		de: "Ein boshaftes Pokémon, das alle, die sich ihm nähern, mit Gift bespritzt. Einzig mit Moruda versteht es sich aus unbekannten Gründen gut."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201266 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201266 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408104,
 		tcgplayer: 201266

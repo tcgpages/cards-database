@@ -97,6 +97,11 @@ const card: Card = {
 		de: "An seinem Geweih kann man ablesen, wann eine neue Jahreszeit beginnt. Sein Revier wechselt mit jeder neuen Jahreszeit."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201925 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201925 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407734,
 		tcgplayer: 201925

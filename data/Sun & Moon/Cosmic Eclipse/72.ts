@@ -104,6 +104,11 @@ const card: Card = {
 		de: "In Lanturns Antennen leben Bakterien, die seine Körperflüssigkeiten aufnehmen und so ein eindrucksvolles Lichtspektakel auslösen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201246 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201246 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408009,
 		tcgplayer: 201246

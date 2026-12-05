@@ -68,6 +68,11 @@ const card: Card = {
 		de: "Es versteckt sich regungslos zwischen Algen, um Angriffe von großen Pokémon zu vermeiden. Verfaulter Seetang ist seine bevorzugte Speise."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201265 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201265 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408099,
 		tcgplayer: 201265

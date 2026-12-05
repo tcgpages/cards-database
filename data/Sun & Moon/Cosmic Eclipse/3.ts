@@ -74,6 +74,11 @@ const card: Card = {
 		de: "Dieses Pokémon sondert einen übelriechenden Geruch ab. Trotzdem halten einige Leute es im Haus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201133 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201133 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407669,
 		tcgplayer: 201133

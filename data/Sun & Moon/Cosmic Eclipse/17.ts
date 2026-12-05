@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Es schleudert messerscharfe Federn auf seine Gegner. Aber auch seine Tritte sind nicht zu unterschätzen, denn es hat sehr kräftige Beine."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201171 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201171 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407739,
 		tcgplayer: 201171

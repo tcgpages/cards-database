@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Seit Generationen ist es mit Vipitis verfeindet. Seine scharfen Klauen sind seine stärksten Waffen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201295 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201295 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408489,
 		tcgplayer: 201295

@@ -106,6 +106,11 @@ const card: Card = {
 		de: "Ein gefürchtetes Waldungeheuer. Holzfäller betreten den Wald daher nur in Begleitung von Feuer-Pokémon, die Trombork verabscheut."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201268 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201268 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408114,
 		tcgplayer: 201268

@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Es wird seit uralten Zeiten durch eine Energie rätselhaften Ursprungs angetrieben. Manche gehen davon aus, dass diese bald erschöpft ist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201263 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201263 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408089,
 		tcgplayer: 201263

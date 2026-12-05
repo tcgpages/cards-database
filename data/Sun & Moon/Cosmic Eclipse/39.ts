@@ -81,6 +81,11 @@ const card: Card = {
 		de: "Wer sich Vulpix leichtsinnig nähert, weil es doch so süß ist, wird sogleich von Vulnona, dem Anführer des Rudels, eingefroren."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201215 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201215 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407844,
 		tcgplayer: 201215
