@@ -76,6 +76,11 @@ const card: Card = {
 		de: "Dieses beliebte Pokémon hat Seltenheitswert. Wer leichtsinnig damit prahlt, eins zu haben, könnte in das Visier von Dieben geraten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197683 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197683 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394597,
 		tcgplayer: 197683

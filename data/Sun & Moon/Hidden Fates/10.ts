@@ -56,6 +56,11 @@ const card: Card = {
 		de: "Mit seinem brennenden Körper und glühenden Atem heizt es seine Umgebung auf. Beim Niesen stößt es Flammen aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197652 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197652 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394822,
 		tcgplayer: 197652

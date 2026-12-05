@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Im Alter hört es auf, sich zu häuten. Der Panzer betagter Geowaz ist mit dichtem, grünem Moos bewachsen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197679 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197679 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394697,
 		tcgplayer: 197679

@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Sieht es ein Raupy, das von Vogel-Pokémon angegriffen wird, schlägt es diese mit seinem hochgiftigen Flügelstaub in die Flucht."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197645 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197645 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394797,
 		tcgplayer: 197645

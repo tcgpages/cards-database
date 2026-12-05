@@ -81,6 +81,11 @@ const card: Card = {
 		de: "Es lebt meist an klaren Gewässern. Wittert es einen feindlichen Angriff, verschwindet es ins Wasser und macht sich unsichtbar."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 197662 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197662 } },
+	],
+
 	thirdParty: {
 		cardmarket: 396607,
 		tcgplayer: 197662

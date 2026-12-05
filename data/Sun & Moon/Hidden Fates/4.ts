@@ -69,6 +69,11 @@ const card: Card = {
 		de: "In Alola sind Paras’ Pilze etwas unterentwickelt. Vielleicht mangelt es ihm hier an Feuchtigkeit oder Nährstoffen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197646 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197646 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394687,
 		tcgplayer: 197646

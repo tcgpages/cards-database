@@ -56,6 +56,11 @@ const card: Card = {
 		de: "Es beherrscht alle möglichen Attacken, daher sieht man in ihm den Vorfahren aller Pokémon."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197676 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197676 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394812,
 		tcgplayer: 197676

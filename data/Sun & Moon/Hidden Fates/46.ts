@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Es hat gelernt, rasch davonzulaufen, da es viele Pokémon auf die nahrhaften und köstlichen Eier abgesehen haben, die es legt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197691 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197691 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394712,
 		tcgplayer: 197691

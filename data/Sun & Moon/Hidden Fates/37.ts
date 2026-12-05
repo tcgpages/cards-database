@@ -59,6 +59,11 @@ const card: Card = {
 		de: "Der Schädel auf seinem Kopf gehörte seiner verstorbenen Mutter. Überwindet es diesen Verlust, setzt angeblich die Entwicklung ein."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197681 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197681 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394657,
 		tcgplayer: 197681

@@ -57,6 +57,11 @@ const card: Card = {
 		de: "Es hängt seinen Kiefer aus und verschlingt so selbst größere Beute am Stück. Danach rollt es sich zusammen und ruht sich aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197670 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197670 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394767,
 		tcgplayer: 197670

@@ -76,6 +76,11 @@ const card: Card = {
 		de: "Pumpt sich eines der zwei Smogon auf, lässt das andere Luft ab. So findet ein Giftgasaustausch statt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197673 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197673 } },
+	],
+
 	thirdParty: {
 		cardmarket: 381228,
 		tcgplayer: 197673
