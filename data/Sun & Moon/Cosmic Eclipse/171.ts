@@ -79,6 +79,11 @@ const card: Card = {
 		de: "Findet es Honig, leuchtet die Sichel auf seinem Kopf. Es leckt oft seine mit Honig bedeckten Pfoten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201293 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201293 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408479,
 		tcgplayer: 201293

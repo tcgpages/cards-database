@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Die Müllanlagen Alolas beherbergen  rund hundert Exemplare dieses Pokémon. Sie sind fleißig dabei, riesige Mengen an Müll zu verilgen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201172 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201172 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408299,
 		tcgplayer: 201172

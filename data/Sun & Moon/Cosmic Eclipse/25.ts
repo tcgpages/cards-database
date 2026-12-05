@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Wenn es tief einatmet, bereitet es gerade einen Angriff vor. Es kann bis zu 1 700 °C heiße Flammen speien."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201197 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201197 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407774,
 		tcgplayer: 201197

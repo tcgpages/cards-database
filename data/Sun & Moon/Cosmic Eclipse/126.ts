@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Die Schaufel auf seinem Kopf ist sein größter Schatz. Versucht ein Kind, sich seine Schaufel zurückzuholen, gibt es diese nicht kampflos auf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201166 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201166 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408279,
 		tcgplayer: 201166

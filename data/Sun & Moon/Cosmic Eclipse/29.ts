@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Am Rauch, den es aus seinem Panzer ausstößt, erkennt man seine Verfassung. Stößt es diesen kraftvoll aus, geht es ihm gut."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201206 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201206 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398524,
 		tcgplayer: 201206

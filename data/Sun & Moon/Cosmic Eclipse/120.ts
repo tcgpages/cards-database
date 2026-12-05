@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Ein ungezügeltes Pokémon, das mit seinen Fäusten ordentlich austeilen kann. Viele Trainer sind völlig vernarrt in sein energisches Wesen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201152 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201152 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408249,
 		tcgplayer: 201152

@@ -57,6 +57,11 @@ const card: Card = {
 		de: "Dieses Pokémon lebt am Wasser. An Land bewegt es sich schnell, indem es auf seinem großen Schweif hüpft."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201190 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201190 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408374,
 		tcgplayer: 201190

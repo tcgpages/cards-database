@@ -90,6 +90,11 @@ const card: Card = {
 		de: "Das schwache Licht seiner zwei Antennen zieht andere Pokémon an. Es ist somit ein idealer Begleiter beim Nachtangeln."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201245 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201245 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408004,
 		tcgplayer: 201245

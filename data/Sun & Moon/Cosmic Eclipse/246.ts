@@ -97,6 +97,10 @@ const card: Card = {
 		de: "Seine zu Stahl weiterentwickelten Bohrer kriegen selbst Eisenplatten klein. Im Tunnelbau ist es ein absolutes Ass."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201357 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398554,
 		tcgplayer: 201357

@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Ein launenhaftes und selbstsüchtiges Pokémon. Manche Trainer geben ihm nur zu gerne die Aufmerksamkeit, nach der es sich sehnt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201169 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201169 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408289,
 		tcgplayer: 201169

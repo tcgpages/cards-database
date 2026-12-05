@@ -94,6 +94,11 @@ const card: Card = {
 		de: "Da es alle Gerüche perfekt unterscheiden kann, findet es sogar Nahrung, die tief im Erdreich ist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201294 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201294 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408484,
 		tcgplayer: 201294

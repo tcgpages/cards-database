@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Es gibt sich affektiert und legt großen Wert auf Sauberkeit. Wenn man es nicht ordentlich pflegt, widersetzt es sich manchmal sogar Befehlen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201175 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201175 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407749,
 		tcgplayer: 201175

@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Mit dem Alter werden sie immer angriffslustiger und wilder. Trainer, die damit nicht umgehen können, setzen sie deshalb oft aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201158 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201158 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408264,
 		tcgplayer: 201158

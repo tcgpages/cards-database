@@ -27,6 +27,10 @@ const card: Card = {
 
 	energyType: "Special",
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201636 } },
+	],
+
 	thirdParty: {
 		cardmarket: 410684,
 		tcgplayer: 201636

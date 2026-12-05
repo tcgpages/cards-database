@@ -99,6 +99,11 @@ const card: Card = {
 		de: "Wenn es die Beulen an seinen Fäusten zum Schwingen bringt, kann es doppelt so fest zuschlagen und Felsen zertrümmern."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201149 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201149 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408234,
 		tcgplayer: 201149

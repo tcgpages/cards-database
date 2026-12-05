@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Der Verzehr gewaltiger Mengen an Lichtenergie bringt diese Form hervor. Es verschießt Laserstrahlen aus seinem ganzen Körper."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201648 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201648 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408449,
 		tcgplayer: 201648

@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Es erfasst warme Gefühle von Menschen und Pokémon mit seinen Hörnern und wärmt sich daran auf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201255 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201255 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408044,
 		tcgplayer: 201255

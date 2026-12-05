@@ -98,6 +98,11 @@ const card: Card = {
 		de: "In Schriftstücken aus längst vergangenen Zeiten wird es als „Mondbringer“ bezeichnet."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201277 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201277 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408154,
 		tcgplayer: 201277

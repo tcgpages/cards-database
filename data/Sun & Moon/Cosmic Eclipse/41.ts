@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Es bringt selbst schnelle Fisch-Pokémon zum Stillstand und ergreift sie anschließend mit Leichtigkeit."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201217 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201217 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407854,
 		tcgplayer: 201217

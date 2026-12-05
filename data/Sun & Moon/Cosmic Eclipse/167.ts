@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Evoli ist das einzige Pokémon mit einem höchst instabilen Erbmaterial. Die Ursache dafür ist nach wie vor unklar."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201289 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201289 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408459,
 		tcgplayer: 201289

@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Blitza verfügt über ein Organ in der Lunge, das Elektrizität erzeugt. Wenn dieses Pokémon ausatmet, hört man ein elektrisches Knistern."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201244 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201244 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407999,
 		tcgplayer: 201244

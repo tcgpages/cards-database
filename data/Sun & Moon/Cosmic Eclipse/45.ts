@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Es schwimmt mit offenem Maul und nimmt mit dem Wasser sein Futter auf. Überschüssiges Wasser stößt es durch seine Nasenlöcher aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201221 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201221 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407874,
 		tcgplayer: 201221

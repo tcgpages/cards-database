@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Dieses Pokémon gräbt auf seiner Suche nach Futter lange Tunnel, in denen sich später Digda einnisten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201134 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201134 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408169,
 		tcgplayer: 201134

@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Steht der Sommer bevor, werden die Blätter um das Gesicht dieses Pokémon aktiv und lebhaft."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201155 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201155 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407694,
 		tcgplayer: 201155

@@ -109,6 +109,11 @@ const card: Card = {
 		de: "Es steuert kleine Einheiten, die man Mininasen nennt. Leider verirren sie sich manchmal, und es heißt, dass einige von ihnen nie wiederkehren."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201186 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201186 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408354,
 		tcgplayer: 201186

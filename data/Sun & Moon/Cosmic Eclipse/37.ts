@@ -95,6 +95,11 @@ const card: Card = {
 		de: "Männliche Exemplare faulenzen die meiste Zeit. Wird ihr Rudel von starken Gegnern angegriffen, verteidigen sie dieses jedoch mit ihrem Leben."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201214 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201214 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407834,
 		tcgplayer: 201214

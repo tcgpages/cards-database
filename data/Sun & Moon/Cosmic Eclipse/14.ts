@@ -74,6 +74,11 @@ const card: Card = {
 		de: "Wenn es ruft, verschränkt es seine messerartigen Arme vor der Brust. Es komponiert aus dem Stegreif."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201164 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201164 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407724,
 		tcgplayer: 201164

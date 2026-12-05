@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Dieses ängstliche Pokémon jagt nicht, wenn es allein ist. Aber sobald sich fünf von ihnen versammeln, geraten sie in Rage."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201176 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201176 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408309,
 		tcgplayer: 201176

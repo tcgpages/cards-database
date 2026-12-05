@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Wenn eines der Kinder, mit denen es befreundet ist, von jemandem gehänselt wird, sucht es das Haus des Übeltäters auf und brennt es nieder."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201280 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201280 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408424,
 		tcgplayer: 201280

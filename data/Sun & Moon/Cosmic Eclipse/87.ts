@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Wohnt in dunklen Wäldern und Höhlen. Es sendet Ultraschallwellen mit seiner Nase aus, um die Gegend abzutasten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201261 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201261 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408079,
 		tcgplayer: 201261

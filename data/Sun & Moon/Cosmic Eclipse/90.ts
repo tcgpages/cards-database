@@ -105,6 +105,11 @@ const card: Card = {
 		de: "Es heißt, Golgantes sei von einem alten Volk erschaffen worden, um diesem als Arbeiter zu dienen. Deshalb befolgt es ergeben Befehle."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201264 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201264 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408094,
 		tcgplayer: 201264

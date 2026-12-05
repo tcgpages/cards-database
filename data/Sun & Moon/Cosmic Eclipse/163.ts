@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Hat es seine Beute erlegt, stößt es ein Heulen aus, was von seinen Artgenossen nah und fern mit einem metallischen Rasseln gefeiert wird."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201647 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201647 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408444,
 		tcgplayer: 201647

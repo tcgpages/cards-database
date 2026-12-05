@@ -85,6 +85,10 @@ const card: Card = {
 		de: "Diese Form nehmen Lusardin an, um ihrem Gegner zu trotzen. Aufgrund der enormen Stärke nennt man sie auch „Ungeheuer der Meere“."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201351 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398509,
 		tcgplayer: 201351

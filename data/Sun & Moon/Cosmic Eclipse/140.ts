@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Ein verschlagenes Pokémon, das sich niedlich gibt, um die Beute in Sicherheit zu wiegen. Dann verschlingt es diese mit seinem riesigen Kiefer."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201185 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201185 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408349,
 		tcgplayer: 201185
