@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Über das Augenmuster auf der Innenseite seiner Ohren setzt es seine Psycho-Kräfte frei. Da diese aber viel zu stark sind, hält es das Muster bedeckt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165696 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165696 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355564,
 		tcgplayer: 165696

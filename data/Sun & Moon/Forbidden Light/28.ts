@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es nutzt seine diamantförmigen Kristalle, um im Nu eine Wand aus Eis zur Abwehr gegnerischer Angriffe zu erschaffen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165679 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165679 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355547,
 		tcgplayer: 165679

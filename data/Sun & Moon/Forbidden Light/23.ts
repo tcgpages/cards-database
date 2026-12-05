@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Seine Flinkheit sucht ihresgleichen. Es kann einen 600 m hohen Turm in weniger als einer Minute erklimmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165672 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165672 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355543,
 		tcgplayer: 165672

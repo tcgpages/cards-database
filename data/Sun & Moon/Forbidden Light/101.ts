@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Die Ultraschallwellen aus seinen Ohren zermalmen Felsen zu kleinen Kieseln. Greift stets im Schutz der Dunkelheit an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165763 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165763 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355614,
 		tcgplayer: 165763

@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Es lebte schon immer mit Menschen zusammen und kann spüren, wenn sein Trainer traurig ist. Es weicht dann nicht mehr von seiner Seite."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165729 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165729 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355590,
 		tcgplayer: 165729

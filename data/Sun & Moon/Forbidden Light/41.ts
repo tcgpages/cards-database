@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Man sagt, dass durch sein Auftauchen Menschen die Intelligenz erhielten, ihr Leben zu verbessern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165692 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165692 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355560,
 		tcgplayer: 165692

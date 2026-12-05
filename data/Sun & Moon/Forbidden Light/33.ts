@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist fürsorglicher, als es aussieht. Findet es einen kleinen, schwachen Artgenossen, gewährt es ihm Einlass in seine Wasserblase."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165684 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165684 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355552,
 		tcgplayer: 165684

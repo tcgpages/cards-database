@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Arme und Beine verfügen über eigene Gehirne, was ihnen relative Bewegungsfreiheit gewährt. Sie ordnen sich jedoch zumeist den Befehlen des Kopfes unter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165719 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165719 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355585,
 		tcgplayer: 165719

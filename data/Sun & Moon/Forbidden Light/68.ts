@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Mit seinem gewaltigen Kiefer kann dieses Pokémon, das vor 100 Millionen Jahren lebte, ein Auto so leicht zermalmen, als wäre es ein reifer Apfel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165720 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165720 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355586,
 		tcgplayer: 165720

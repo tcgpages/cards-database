@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Mit seinen übernatürlichen Kräften kontrolliert es einen 3 000 °C heißen Flammenwirbel, mit dem es seine Gegner umhüllt und sie verbrennt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165664 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165664 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355537,
 		tcgplayer: 165664

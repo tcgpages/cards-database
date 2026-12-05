@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Je nach Klima und geographischer Beschaffenheit seines Habitats ändert sich die Musterung seiner Flügel. Es verstreut bunten Flügelstaub."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165655 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165655 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355529,
 		tcgplayer: 165655

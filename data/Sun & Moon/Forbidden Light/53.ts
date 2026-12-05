@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es heißt, dass die Besatzung von Schiffen, die sich in Tandraks Hoheitsgebiet begeben, nicht mehr lebend zurückkehrt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165703 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165703 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355572,
 		tcgplayer: 165703

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es friert seine Gegner mittels eines -100 °C kalten Luftstromes ein. Mit seinen Artgenossen lebt es herdenweise auf Bergen inmitten des ewigen Eises."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165680 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165680 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355548,
 		tcgplayer: 165680

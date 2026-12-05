@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Der Wachstumsschub machte seine Psycho-Kräfte überflüssig. Stattdessen wurden die in ihm schlafenden Drachen-Kräfte geweckt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165649 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165649 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355523,
 		tcgplayer: 165649

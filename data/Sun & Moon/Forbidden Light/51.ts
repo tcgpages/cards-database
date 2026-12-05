@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Mit seinen hypnotischen Kräften lockt es Gegner an, hält sie mit den Tentakeln an seinem Kopf fest und zersetzt sie dann mit Verdauungssekret."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165701 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165701 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355570,
 		tcgplayer: 165701

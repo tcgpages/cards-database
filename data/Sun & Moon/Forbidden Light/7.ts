@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Der Schnabel eines Vogel-Pokémon kann seinem harten Körper keinen Kratzer zufügen. Es verteidigt sich, indem es Puder spuckt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165654 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165654 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355528,
 		tcgplayer: 165654

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Wer dieses Pokémon nicht ernst nimmt, bekommt es mit seinen Fühlern zu tun oder wird von seinem Schwanz umgehauen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165754 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165754 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355608,
 		tcgplayer: 165754

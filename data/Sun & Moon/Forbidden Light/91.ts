@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Sein Körper ist von einer schleimigen Schutzschicht umhüllt, die voller Bakterien steckt. Nach dem Anfassen also Hände waschen!"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165751 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165751 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355605,
 		tcgplayer: 165751

@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Nicht einmal ein Meister des Schwertkampfs kann den komplizierten aufeinanderfolgenden Angriffen der zwei Schwerter ausweichen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165699 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165699 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355567,
 		tcgplayer: 165699

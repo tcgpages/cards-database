@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Eine gefährliche Ultrabestie, die ununterbrochen mit Fressen beschäftigt zu sein scheint. Es wurden jedoch nie Exkremente gefunden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165736 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165736 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 320584,
 		tcgplayer: 165736

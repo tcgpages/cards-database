@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Mit seinem Blatt erspürt es die Bewegungen des Gegners. Es ist sehr grob und streitlustig, hält aber stets zu seinen Artgenossen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165732 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165732 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355593,
 		tcgplayer: 165732

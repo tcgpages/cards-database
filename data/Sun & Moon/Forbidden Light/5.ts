@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es reguliert seine Körpertemperatur mit dem Puder, das seinen Körper bedeckt, und kommt deswegen in jedem Klima und jeder Region zurecht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165652 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165652 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355526,
 		tcgplayer: 165652

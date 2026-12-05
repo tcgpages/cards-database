@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es verfügt zwar über genug Psycho-Kräfte, um Objekte in einem Umkreis von 100 m wegzublasen, aber es kann sie noch nicht gut kontrollieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165695 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165695 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355563,
 		tcgplayer: 165695

@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Hat es Beute entdeckt, wedelt es mit seinen bandförmigen Fühlern, um diese abzulenken. Bei Erfolg stürzt es sich auf sie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165745 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165745 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355601,
 		tcgplayer: 165745

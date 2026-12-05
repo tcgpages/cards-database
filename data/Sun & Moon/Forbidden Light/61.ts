@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es liebt funkelnde Dinge. Edelsteine und gefangene Rocara nimmt es mit in sein Nest, um sich an ihrem Anblick zu weiden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165713 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165713 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355579,
 		tcgplayer: 165713

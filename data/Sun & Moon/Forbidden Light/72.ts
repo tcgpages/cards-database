@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Man nimmt an, dass es das Ökosystem beobachtet und über geheime Kräfte verfügt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165724 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165724 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355658,
 		tcgplayer: 165724

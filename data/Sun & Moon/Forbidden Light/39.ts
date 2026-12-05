@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es ist durch die Ultrapforte erschienen. Seine Überfälle auf Kraftwerke lassen vermuten, dass es seine Lebensenergie aus Strom bezieht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165690 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165690 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355558,
 		tcgplayer: 165690
