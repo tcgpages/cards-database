@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Manchmal rastet es so aus, dass es auf der Stelle tot umfällt. Sein Gesichtsausdruck ist danach jedoch äußerst friedlich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149074 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149074 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311901,
 		tcgplayer: 149074

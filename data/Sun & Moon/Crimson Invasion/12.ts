@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Die Knochen in seinem Besitz stammen von der Mutter. Nach ihrem Tod wurde ihre Trauer zu Flammen, die Knogga nun schützen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149033 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149033 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311862,
 		tcgplayer: 149033

@@ -98,6 +98,24 @@ const card: Card = {
 		de: "Dieses Pokémon verfügt über immense Muskelkraft und ist äußerst gefährlich. Sein Habitat ist generell Sperrgebiet."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149079 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149079 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 161363 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 311906,
 		tcgplayer: 149079

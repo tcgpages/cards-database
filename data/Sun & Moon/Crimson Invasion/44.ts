@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es entsteht aus der Vereinigung einer in der Welt der Lebenden gefangenen Seele mit einem Kürbis. Es wird erst nach Sonnenuntergang aktiv."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149067 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149067 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311894,
 		tcgplayer: 149067

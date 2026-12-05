@@ -107,6 +107,19 @@ const card: Card = {
 		de: "In alten Zeiten glaubte man, das Heulen dieses Pokémon sei der Ruf des Todes."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149082 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149082 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311908,
 		tcgplayer: 149082

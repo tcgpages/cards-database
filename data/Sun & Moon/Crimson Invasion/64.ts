@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Mit seinem friedlichen Gesicht bringt es Gegner zur Selbstgefälligkeit und beißt anschließend mit seinem riesigen Kiefer gnadenlos zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149087 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149087 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311912,
 		tcgplayer: 149087

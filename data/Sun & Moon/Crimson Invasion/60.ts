@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Da es nichts sehen kann, sucht es seine Umgebung mit Rempel- und Bissattacken ab und ist immer mit Wunden übersät."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149083 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149083 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311909,
 		tcgplayer: 149083

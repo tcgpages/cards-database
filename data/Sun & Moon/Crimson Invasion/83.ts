@@ -108,6 +108,19 @@ const card: Card = {
 		de: "Die Muskeln in seinen Flügeln und Beinen sind stark. Es kann im Flug sogar ein anderes Pokémon tragen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149108 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149108 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311930,
 		tcgplayer: 149108

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es verkriecht sich gerne in Löchern, von wo aus es Gegner mit Tinte beschießt. Es bevorzugt Felsspalten und Vasen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149044 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149044 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311873,
 		tcgplayer: 149044

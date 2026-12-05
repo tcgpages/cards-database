@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Im Laufe der Jahrtausende, die es unterirdisch lebte, wurde sein Körper durch Druck und Wärme hart."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149092 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149092 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311916,
 		tcgplayer: 149092

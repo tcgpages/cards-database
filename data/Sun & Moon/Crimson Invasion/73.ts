@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Legenden nach kann dieses Pokémon ewiges Leben spenden. In Gestalt eines Baumes ist es aus seinem tausendjährigen Schlaf erwacht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149099 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149099 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311921,
 		tcgplayer: 149099

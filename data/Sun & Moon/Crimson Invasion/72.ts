@@ -108,6 +108,19 @@ const card: Card = {
 		de: "Pünktlich zum Wechsel der Jahreszeiten streift es sein kuschelig weiches Fell ab. Der Stoff, der sich daraus spinnen lässt, gilt als Luxusgut."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149098 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149098 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311920,
 		tcgplayer: 149098

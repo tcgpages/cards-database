@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Ihr Schwarm ist stets groß. Obwohl es kleine Pokémon sind, schwingen sie ihre Flügel mit enormer Kraft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149107 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149107 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311928,
 		tcgplayer: 149107

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es rastet häufig völlig unvermittelt aus. Danach findet es sich oft mutterseelenallein wieder. Das macht es schließlich noch wütender."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149073 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149073 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311900,
 		tcgplayer: 149073

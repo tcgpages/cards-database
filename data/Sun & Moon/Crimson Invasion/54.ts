@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es hat starke Regenerationskräfte. Selbst wenn Fisch-Pokémon ein Stück von ihm abbeißen, wächst es innerhalb weniger Stunden nach."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149077 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149077 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311904,
 		tcgplayer: 149077

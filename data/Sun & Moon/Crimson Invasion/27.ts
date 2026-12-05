@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Milotic soll das schönste aller Pokémon sein. Es hat schon so manchem Künstler als Quelle der Inspiration gedient."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149049 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149049 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311877,
 		tcgplayer: 149049

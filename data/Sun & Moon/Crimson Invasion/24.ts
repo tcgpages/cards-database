@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Egal, wie schmutzig der Fluss ist, in dem sie leben, sie passen sich daran an und vermehren sich. Sie sind hart im Nehmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149045 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149045 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311874,
 		tcgplayer: 149045

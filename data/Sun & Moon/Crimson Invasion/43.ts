@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Mit seinem Saugnapf hängt es sich an Äste oder unter Vordächer. Es kennt sieben verschiedene Schreie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149066 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149066 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311893,
 		tcgplayer: 149066

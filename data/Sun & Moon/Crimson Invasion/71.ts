@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es kann tief einatmen und seinen Bauch mit Luft füllen, um ein sonderbares Lied anzustimmen. Wer dieses hört, schläft auf der Stelle ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149097 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149097 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311919,
 		tcgplayer: 149097

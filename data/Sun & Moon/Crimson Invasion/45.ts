@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Unter unheimlichen Gesängen durchstreift es in Neumondnächten Städte und Dörfer. Wer dem unheilvollen Gesang lauscht, wird verflucht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149068 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149068 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311895,
 		tcgplayer: 149068

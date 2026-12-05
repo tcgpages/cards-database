@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Wenn es einen Gegner sieht, rasselt es drohend mit seinen Schwanzschuppen. Schwache Gegner verlieren dadurch die Fassung und fliehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149103 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149103 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311924,
 		tcgplayer: 149103

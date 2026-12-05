@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Trotz kurzer Beine rutscht es auf eisigen Flächen nicht aus, da seine Hufe ihm genügend Halt bieten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149041 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149041 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311870,
 		tcgplayer: 149041

@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Mit seinen großen Ohren schaufelt es sich einen Bau. Es kann die ganze Nacht ohne Pause durchschaufeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149112 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149112 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311934,
 		tcgplayer: 149112

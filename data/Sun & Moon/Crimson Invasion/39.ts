@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es lässt nichts unversucht, um Menschen zu erschrecken und ihnen Lebensenergie abzusaugen. Dafür übt es regelmäßig."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149062 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149062 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311889,
 		tcgplayer: 149062

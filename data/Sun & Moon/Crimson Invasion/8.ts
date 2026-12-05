@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Hält sich ein Laukaps in seiner Nähe auf und kommen beide mit Strom in Berührung, entwickeln sie sich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149029 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149029 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311858,
 		tcgplayer: 149029

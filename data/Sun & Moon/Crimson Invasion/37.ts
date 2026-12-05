@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Es lauert Menschen im Dunkeln auf und leckt sie mit seiner kalten Zunge. Danach werden sie von Tag zu Tag schwächer, bis sie dahinscheiden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149060 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149060 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311887,
 		tcgplayer: 149060

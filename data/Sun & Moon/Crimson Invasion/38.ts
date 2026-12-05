@@ -105,6 +105,24 @@ const card: Card = {
 		de: "Läuft es einem plötzlich eiskalt den Rücken hinunter, wurde man von Gengar als nächstes Opfer auserkoren. Widerstand ist zwecklos."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149061 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149061 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 164116 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 311888,
 		tcgplayer: 149061

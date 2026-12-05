@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Flackert in einem verlassenen alten Gebäude plötzlich ein rätselhaftes Licht auf, hält sich dort ein Nebulak versteckt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149059 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149059 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311886,
 		tcgplayer: 149059

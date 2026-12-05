@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Auf Nahrungssuche schnüffelt es am Boden entlang. Es entdeckt dabei manchmal auch heiße Quellen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149040 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149040 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311869,
 		tcgplayer: 149040

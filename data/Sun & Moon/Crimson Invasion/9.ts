@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Seit es die schwere Muschel abgestreift hat, ist es viel leichter. Nun gleichen seine Kampfbewegungen denen eines Ninja."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149030 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149030 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311859,
 		tcgplayer: 149030

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Sie begrüßen einander, indem sie ihr Gegenüber mithilfe ihres Schweifs säubern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149110 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149110 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311932,
 		tcgplayer: 149110

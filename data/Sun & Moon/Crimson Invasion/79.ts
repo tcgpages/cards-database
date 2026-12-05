@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Aus irgendeinem Grund setzt es sich gerne auf den Kopf von Menschen und tut so, als sei es ein Hut."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149105 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149105 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311926,
 		tcgplayer: 149105

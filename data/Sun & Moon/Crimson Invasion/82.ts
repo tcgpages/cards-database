@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es neigt dazu, sich in großen Gruppen zu bewegen. Zwischen ihnen kommt es zu heftigen Kämpfen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149299 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149299 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311929,
 		tcgplayer: 149299

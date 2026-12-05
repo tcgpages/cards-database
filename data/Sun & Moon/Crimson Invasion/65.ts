@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Normalerweise lebt es in dunklen Bergen. Ist es hungrig, frisst es auch Eisenbahnschienen und Autos."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149088 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149088 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311913,
 		tcgplayer: 149088
