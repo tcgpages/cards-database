@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Es fügt seiner Schale schichtenweise Baumrinde hinzu. Die zusätzliche Belastung ist ihm gleich."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281487,
 		tcgplayer: 91137

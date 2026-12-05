@@ -68,6 +68,11 @@ const card: Card = {
 		de: "Es frisst einfach alles und kann daher auch in verschmutzter Umgebung leben. Niemand beachtet es."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281505,
 		tcgplayer: 91155

@@ -101,6 +101,11 @@ const card: Card = {
 		de: "Es liebt Blütenhonig. Es findet selbst Blumen, die sehr wenig Pollen haben."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281486,
 		tcgplayer: 91136

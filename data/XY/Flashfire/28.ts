@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Es schwimmt, indem es seine beiden Schweife wie eine Schiffsschraube rotieren lässt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281511,
 		tcgplayer: 91161

@@ -67,6 +67,11 @@ const card: Card = {
 		de: "Mit dem Stiel auf seinem Kopf hängt es sich an Äste. Bei starkem Wind fällt es durchaus einmal herunter."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281488,
 		tcgplayer: 91138

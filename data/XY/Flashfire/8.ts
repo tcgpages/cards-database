@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Aus seinen Händen verströmt es jeweils ein anderes Gift. Je stärker Roselia duftet, desto gesünder ist es."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281491,
 		tcgplayer: 91141
