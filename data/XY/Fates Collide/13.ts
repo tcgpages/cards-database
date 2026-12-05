@@ -105,7 +105,21 @@ const card: Card = {
 	thirdParty: {
 		cardmarket: 289839,
 		tcgplayer: 117776
-	}
+	},
+
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 123465 } },
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 117776 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 117776 }
+		}
+	]
 }
 
 export default card
