@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es geht mit Schallgeschwindigkeit fliegend auf die Jagd und leistet sich mit Brutalanda Luftkämpfe um das Vorrecht auf die Beute."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195068 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195068 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 377496,
 		tcgplayer: 195068

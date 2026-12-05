@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Aufgrund der Annahme, es könne das Wetter beeinflussen, finden sich an Seen, die es bewohnt, viele Opfergaben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195144 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195144 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388537,
 		tcgplayer: 195144

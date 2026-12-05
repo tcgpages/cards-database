@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es lenkt die Menschen durch sein süßes Verhalten ab, um sie zu bestehlen. Ist es wütend, kratzt es gern mal."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195106 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195106 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388472,
 		tcgplayer: 195106

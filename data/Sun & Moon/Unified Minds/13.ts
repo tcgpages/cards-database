@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Fällt ein Trainer auf sein Äußeres herein, das komischerweise einem Pokéball ähnelt, besprüht es ihn mit Giftsporen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194929 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194929 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387897,
 		tcgplayer: 194929

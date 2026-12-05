@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Es ernährt sich hauptsächlich von Eis und Schnee. Im warmen Alola kann es daher nur an wenigen Orten überleben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194958 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194958 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388012,
 		tcgplayer: 194958

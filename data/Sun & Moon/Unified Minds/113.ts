@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es liebt funkelnde Dinge. Sieht es ein Zobiris, das ein Rocara jagt, stürzt es sich wütend auf den Verfolger."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195066 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195066 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388367,
 		tcgplayer: 195066

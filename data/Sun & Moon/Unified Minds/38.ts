@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Wanderer, die durch verschneite Berge stapfen, friert es ein und nimmt sie mit in seinen Bau. Allerdings nur jene, die es als schön erachtet."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194959 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194959 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388017,
 		tcgplayer: 194959

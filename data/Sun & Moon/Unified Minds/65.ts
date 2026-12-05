@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Schlingt sich um Gegner, lähmt sie über die rund gemaserten Flächen an seinem Körper mit Strom und beißt beherzt zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194991 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194991 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388147,
 		tcgplayer: 194991

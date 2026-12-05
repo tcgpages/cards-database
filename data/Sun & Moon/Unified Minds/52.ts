@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Das heutzutage übliche Gufa-Schleudern ist aus dem Brauch entstanden, angespülte Gufa wieder ins Meer zurückzuwerfen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194975 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194975 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388087,
 		tcgplayer: 194975

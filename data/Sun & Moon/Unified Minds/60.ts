@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es überwacht sein Territorium mithilfe seines Radars. Entdeckt es Eindringlinge, greift es sie unvermittelt mit einem Hyperstrahl an."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194986 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194986 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388122,
 		tcgplayer: 194986

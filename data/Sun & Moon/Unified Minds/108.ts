@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Seine kurzen Arme dehnen sich aus, wenn es zuschlägt. Seine Technik ähnelt der von Profi-Boxern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195061 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195061 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388342,
 		tcgplayer: 195061

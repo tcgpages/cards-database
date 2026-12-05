@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Seine Flügel geben schimmernde Partikel ab, die wie ein Schleier herabrieseln. Man sagt, es verkörpere die Mondsichel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195019 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195019 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388242,
 		tcgplayer: 195019

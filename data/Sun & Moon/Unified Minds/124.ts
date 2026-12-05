@@ -90,6 +90,19 @@ const card: Card = {
 		de: "In dieser Form vereint Zygarde 10 % seiner Zellen in sich. Mit seinen spitzen Fangzähnen stürzt es sich auf den Körper des Gegners."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195081 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195081 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388422,
 		tcgplayer: 195081

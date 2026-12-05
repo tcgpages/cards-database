@@ -99,6 +99,19 @@ const card: Card = {
 		de: "In dieser Welt wirkt sein Aussehen gefährlich und fremdartig, doch in seiner ursprünglichen Welt ist es ein ganz gewöhnliches Lebewesen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194996 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194996 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388172,
 		tcgplayer: 194996

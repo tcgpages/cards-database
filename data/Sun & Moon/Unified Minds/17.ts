@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Da es einen köstlich süßen Duft verströmt, wird es oft von Vogel-Pokémon angegriffen. Das stört es jedoch nicht, weil es nicht sehr helle ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194933 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194933 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387917,
 		tcgplayer: 194933

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es galt als ausgestorben. Der Name Relicanth ist eine Abwandlung des Namens seines Entdeckers."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195064 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195064 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388357,
 		tcgplayer: 195064

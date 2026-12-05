@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Gerüchten zufolge wird man ins Jenseits mitgenommen, wenn man sich an einem Drifzepeli festhält, das im Abendwind driftet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195011 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195011 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388212,
 		tcgplayer: 195011

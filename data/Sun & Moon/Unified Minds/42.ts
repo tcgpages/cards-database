@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es bedeckt weite Gebiete mit Schnee, indem es Blizzards auslöst. Man nennt es „Das Eismonster“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194963 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194963 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388037,
 		tcgplayer: 194963

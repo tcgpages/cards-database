@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Lege 1 Pokémon-Ausrüstung an 1 deiner Pokémon an, an das noch keine Pokémon-Ausrüstung angelegt ist. Wenn diese Karte an 1 deiner Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel. Wenn das Pokémon, an das diese Karte angelegt ist, dein Aktives Pokémon ist und ihm durch eine Attacke deines Gegners 180 oder mehr Schadenspunkte zugefügt werden (auch wenn dieses Pokémon dadurch kampfunfähig wird), lege 10 Schadensmarken auf das Angreifende Pokémon. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195315 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389047,
 		tcgplayer: 195315

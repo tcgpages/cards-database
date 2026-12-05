@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Da sein Körper aus Gas besteht, kann es schon von einem leichten Luftzug weggeweht werden. Aber das scheint ihm nichts auszumachen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195040 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195040 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388307,
 		tcgplayer: 195040

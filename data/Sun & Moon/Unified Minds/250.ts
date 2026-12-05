@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Durchsuche dein Deck nach 1 Pokémon-GX, zeige es deinem Gegner und nimm es auf deine Hand. Mische anschließend dein Deck. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195314 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389042,
 		tcgplayer: 195314

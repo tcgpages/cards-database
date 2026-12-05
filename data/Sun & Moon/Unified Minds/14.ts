@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Um Beute anzulocken, bietet es seinen Hut feil, der einem Pokéball ähnelt. Doch kaum ein Pokémon fällt darauf herein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194930 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194930 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387902,
 		tcgplayer: 194930

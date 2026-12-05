@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es greift mit elektrischer Ladung aus den Dornen seiner Rute an und bombardiert Einall aus der Luft mit Blitzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194994 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194994 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388162,
 		tcgplayer: 194994

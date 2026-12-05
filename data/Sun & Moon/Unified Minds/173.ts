@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Unter seinem langen Fell versteckt es Nahrung. Aber es vergisst, dass es sie dort versteckt hat und regt sich dann über den Gestank auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195173 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195173 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388652,
 		tcgplayer: 195173

@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Es hat Nerven wie Drahtseile, nichts kann es erschüttern. Es ist agiler und aktiver, als es scheint."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195171 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195171 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388642,
 		tcgplayer: 195171

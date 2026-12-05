@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Es liebt Obst. Als Feinschmecker sortiert es jedoch unreife Früchte mit Ultraschallwellen aus und verleibt sich nur reifes Obst ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195156 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195156 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388582,
 		tcgplayer: 195156

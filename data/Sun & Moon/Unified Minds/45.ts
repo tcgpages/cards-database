@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein Kiefer wurde wegen dessen großer Kraft gefürchtet. Sogar Amoroso und Amonitas konnte es trotz ihrer Schalen problemlos verschlingen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194966 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194966 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388052,
 		tcgplayer: 194966

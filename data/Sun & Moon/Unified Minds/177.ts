@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Über die Fühler an seinen Ohren kann es ertasten, wie es einer Person geht oder wann ein Pokémon aus seinem Ei schlüpft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195179 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195179 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388672,
 		tcgplayer: 195179

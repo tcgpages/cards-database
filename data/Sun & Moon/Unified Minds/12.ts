@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Ein mysteriöses Pokémon, das sich entwickelt, wenn es zusammen mit Schnuthelm einen Stromschlag abbekommt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194928 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194928 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387892,
 		tcgplayer: 194928

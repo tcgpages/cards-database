@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Diese Kreatur stammt wohl aus einer anderen Welt. Sie wirkt gequält, wenn sie auf der Suche nach Licht, seiner Energiequelle, herumwütet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195041 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195041 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388312,
 		tcgplayer: 195041

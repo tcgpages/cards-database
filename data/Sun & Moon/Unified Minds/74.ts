@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Gegen Feinde setzt es Psycho-Kräfte ein. Seine drei Köpfe greifen unabhängig voneinander an, wodurch sich der Gesamtangriff verdreifacht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195002 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195002 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388182,
 		tcgplayer: 195002

@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Einmal während des Zuges jedes Spielers kann der Spieler 1 Karte aus seiner Hand auf seinen Ablagestapel legen. Wenn er das macht, durchsucht jener Spieler sein Deck nach 1 Basis-Energiekarte, zeigt sie seinem Gegner und nimmt sie auf seine Hand. Anschließend mischt jener Spieler sein Deck. Diese Karte bleibt im Spiel, wenn du sie spielst. Lege diese Karte ab, sobald eine weitere Stadionkarte ins Spiel kommt. Wenn eine andere Karte mit dem gleichen Namen im Spiel ist, kannst du diese Karte nicht spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195330 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389072,
 		tcgplayer: 195330

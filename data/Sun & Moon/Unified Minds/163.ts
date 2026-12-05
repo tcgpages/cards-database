@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Sein Junges beschützt es in seinem Beutel. Wer dieses verwundet, den erwarten Kangamas Groll und eine rücksichtslose Tracht Prügel."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195163 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195163 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388602,
 		tcgplayer: 195163

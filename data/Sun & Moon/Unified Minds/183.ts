@@ -82,6 +82,19 @@ const card: Card = {
 		de: "Dieses für einen bestimmten Zweck als Waffe kreierte Pokémon geriet bei einem Experiment außer Kontrolle und wurde deshalb stillgelegt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195194 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195194 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388702,
 		tcgplayer: 195194

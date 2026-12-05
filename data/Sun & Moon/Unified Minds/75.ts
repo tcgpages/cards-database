@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Die vielfältige Flora der Alola-Region ist ein gefährliches Terrain für Knogga. Alola-Knogga kämpfen deshalb mit Feuer, um zu überleben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195003 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195003 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388187,
 		tcgplayer: 195003

@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Bei seiner Entwicklung hat es sich in zwei Schwerter geteilt. Es begegnet seinen Gegnern mit Attacken, die es mittels Telepathie koordiniert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195026 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195026 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388277,
 		tcgplayer: 195026

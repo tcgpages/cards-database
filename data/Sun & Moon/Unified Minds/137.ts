@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Zurrokey trotten in Gruppen von einigen Exemplaren durch die Gegend. Wer mit ihnen Augenkontakt herstellt, erhält Kopfnüsse."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195111 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195111 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388482,
 		tcgplayer: 195111

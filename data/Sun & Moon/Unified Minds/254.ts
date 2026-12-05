@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Verschiebe bis zu 2 Energien von 1 deiner TAG TEAM Pokémon auf 1 anderes deiner Pokémon. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195320 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389062,
 		tcgplayer: 195320

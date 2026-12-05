@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es lebt in einer Zerrwelt, die auf der Kehrseite der unseren liegt und die sich aller Logik entzieht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195016 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195016 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388237,
 		tcgplayer: 195016

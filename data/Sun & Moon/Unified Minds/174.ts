@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Wartet oft vergeblich auf Anweisungen, obwohl es bereits einen Befehl erhalten hat. Ein sehr zerstreutes Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195174 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195174 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388657,
 		tcgplayer: 195174

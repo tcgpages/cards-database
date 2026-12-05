@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Begegnet es einem jungen Pokémon, näht es ihm mit den klebrigen Fäden aus seinem Mund ein Kleid aus Blättern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194925 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194925 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387877,
 		tcgplayer: 194925

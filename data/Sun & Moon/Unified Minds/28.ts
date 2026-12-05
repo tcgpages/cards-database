@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es entzündet ein Licht und gibt vor, dem Gegner den Weg zu weisen, doch eigentlich saugt es ihm seine Lebensenergie ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194946 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194946 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387967,
 		tcgplayer: 194946

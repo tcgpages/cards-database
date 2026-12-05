@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Der harte Panzer auf seinem Rücken steht Diamanten in Sachen Härte in nichts nach. Um zu gewinnen, sind ihm alle Mittel recht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194974 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194974 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388082,
 		tcgplayer: 194974

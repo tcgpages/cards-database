@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Diese Ultrabestie wird in der Welt, aus der sie kommt, so gemocht, dass sie oft als Partner für Reisen gewählt wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195042 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195042 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388317,
 		tcgplayer: 195042

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es erscheint vor schlafenden Menschen und Pokémon und frisst ihre Alpträume."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195020 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195020 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388247,
 		tcgplayer: 195020
