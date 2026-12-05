@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es hält Trauerfeiern für verstorbene Knogga ab. Findet sich ein Haufen Erde am Straßenrand, so handelt es sich um das Grab eines Knogga."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183842 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183842 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368994,
 		tcgplayer: 183842

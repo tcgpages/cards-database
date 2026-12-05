@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Wer es nervt, wird auf ewig verfolgt. Selbst nachdem es seinen Gegner zu Boden gebracht hat, kann es ihm noch nicht verzeihen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183850 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183850 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369002,
 		tcgplayer: 183850

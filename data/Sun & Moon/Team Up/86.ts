@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es hat ein hartnäckiges Wesen. Sein präziser Geruchssinn ermöglicht ihm, seiner Beute nachzujagen, ohne die Fährte zu verlieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183864 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183864 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369016,
 		tcgplayer: 183864

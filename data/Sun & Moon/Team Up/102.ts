@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Hakt sich an der Decke von Höhlen fest und saugt die Mineralien aus dem Gestein. Bei Gefahr feuert es Dornen ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183884 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183884 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369031,
 		tcgplayer: 183884

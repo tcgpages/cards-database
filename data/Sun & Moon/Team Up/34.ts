@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Verwechselt man es mit einem Felsbrocken und tritt darauf, erwarten einen eine schmerzhafte Kopfnuss gepaart mit einem Stromschlag."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183807 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183807 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368965,
 		tcgplayer: 183807

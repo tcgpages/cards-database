@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Die Beine ziehen und strecken sich unabhängig voneinander. Mit seinen dehnbaren Beinen kann es einen entfernten Gegner treffen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183851 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183851 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369003,
 		tcgplayer: 183851

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es kann sich unerwartet zahm verhalten, aber wenn man ihm lange keinen Müll zu fressen gibt, zerstört und verschlingt es die Möbel im Haus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183862 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183862 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369014,
 		tcgplayer: 183862

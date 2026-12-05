@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es ist explosiv wie ein Blitz. Galoppiert es mit voller Geschwindigkeit drauflos, kann man Donnerhall vernehmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183820 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183820 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368976,
 		tcgplayer: 183820

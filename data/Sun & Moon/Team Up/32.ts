@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Ein Legendäres Vogel-Pokémon. Es kann Blizzards verursachen, indem es Feuchtigkeit gefriert."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183803 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183803 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368964,
 		tcgplayer: 183803

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Ein grausames Pokémon, das vielen das Leben schwer gemacht hat. Es wurde aus Genmaterial reproduziert, das in Bernstein enthalten war."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183919 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183919 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369057,
 		tcgplayer: 183919

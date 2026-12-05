@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Die Schläge, die es austeilt, können Beton pulverisieren. Es muss sich im Kampf alle drei Minuten ausruhen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183852 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183852 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369004,
 		tcgplayer: 183852

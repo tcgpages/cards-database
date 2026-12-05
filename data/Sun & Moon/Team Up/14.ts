@@ -97,6 +97,32 @@ const card: Card = {
 		de: "Wenn dieses Pokémon einen Strahl glühenden Feuers speit, leuchtet seine Schwanzspitze auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183785 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183785 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 247414 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			thirdParty: { tcgplayer: 695469 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368294,
 		tcgplayer: 183785

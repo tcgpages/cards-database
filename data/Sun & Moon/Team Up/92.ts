@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist noch sehr verspielt. Seine Flügel sind noch zu klein zum Fliegen, es kann sich also nur hüpfend fortbewegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183870 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183870 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369022,
 		tcgplayer: 183870

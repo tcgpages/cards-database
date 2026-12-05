@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Einer weitverbreiteten Volkssage zufolge ist Sterndu aus Sternennebel entstanden, der ins Meer gefallen war."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183799 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183799 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368960,
 		tcgplayer: 183799

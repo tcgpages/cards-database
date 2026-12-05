@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es begräbt seine Gegner mit seinem enormen Körpergewicht. Wenn es in einer aussichtslosen Lage steckt, zieht es sich in seinen Panzer zurück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183796 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183796 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368957,
 		tcgplayer: 183796

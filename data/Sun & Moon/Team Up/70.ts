@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Unter seiner harten Schale häuft sich unaufhörlich etwas in seinem schwarzen Kern an. Es soll aus einer anderen Welt stammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183848 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183848 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369000,
 		tcgplayer: 183848

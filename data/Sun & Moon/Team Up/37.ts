@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Ein dickköpfiges und mürrisches Pokémon. Wenn man es verärgert, stößt es aus seinem Körper Strom aus und heult mit donnernder Stimme auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183810 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183810 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368968,
 		tcgplayer: 183810

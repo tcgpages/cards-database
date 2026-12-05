@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist sehr rachsüchtig. Wer seinen Groll provoziert, den verfolgt bis in seine Nachkommenschaft ein tausendjähriger Fluch."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183787 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183787 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368948,
 		tcgplayer: 183787

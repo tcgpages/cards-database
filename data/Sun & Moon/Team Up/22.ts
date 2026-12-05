@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es zieht sich in seinen Panzer zurück und greift dann mit Wasserstrahlen seine Gegner an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183793 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183793 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368954,
 		tcgplayer: 183793

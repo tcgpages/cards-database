@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Sie leben in Herden. Ihr Anführer ist das Tauros mit den kräftigsten und längsten Hörnern sowie den meisten Kampfspuren darauf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183918 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183918 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369056,
 		tcgplayer: 183918

@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Vor langer Zeit nannte man es „Kind der Sterne“. Es soll aus einer anderen Welt stammen, doch niemand weiß Genaueres darüber."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183847 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183847 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368999,
 		tcgplayer: 183847

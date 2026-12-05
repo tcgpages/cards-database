@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es heißt, Absol sei ein Unheilsbote, doch in Wahrheit hat es ein sanftes Wesen. Es warnt die Menschen vor drohenden Katastrophen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183866 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183866 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369018,
 		tcgplayer: 183866

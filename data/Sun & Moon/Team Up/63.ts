@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Aufgrund von Futtermangel sieht man es immer seltener. Um es vom Aussterben zu bewahren, werden nun künstliche Schlammteiche angelegt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183841 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183841 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368993,
 		tcgplayer: 183841

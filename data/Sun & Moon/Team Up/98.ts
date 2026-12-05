@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Sein stählerner Körper ist robust, aber anfällig für Rost. Regnerische Tage verbringt es daher geduldig in seinem Nest."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183880 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183880 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369027,
 		tcgplayer: 183880

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein Können als Pantomime ist verblüffend. Vor lauter Bewunderung merkt man gar nicht, wie plötzlich eine echte Wand vor einem erscheint."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183844 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183844 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368996,
 		tcgplayer: 183844

@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Wird es angegriffen, spuckt es mit vielen elektrisch geladenen Fäden um sich und baut sich eine Elektrobarriere."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183823 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183823 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368979,
 		tcgplayer: 183823

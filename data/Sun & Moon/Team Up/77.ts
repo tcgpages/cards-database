@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Kabuto erlebte seine Blütezeit vor 300 Millionen Jahren. Doch in einer bestimmten Region gibt es angeblich noch einige lebende Exemplare."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183855 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183855 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369007,
 		tcgplayer: 183855

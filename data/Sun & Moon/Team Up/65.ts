@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Sein leuchtender Kern, das „Juwel des Meeres“, ist so wertvoll, dass manche ihn zu Schmuck verarbeiten und unter der Hand verkaufen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183843 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183843 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368995,
 		tcgplayer: 183843

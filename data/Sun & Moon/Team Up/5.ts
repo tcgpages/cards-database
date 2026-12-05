@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Dieses Pokémon verfügt über drei Giftstachel. Es kann seine Gegner damit wiederholt stechen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183776 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183776 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368938,
 		tcgplayer: 183776

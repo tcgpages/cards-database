@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Hat es sich mit Elektrizität aufgeladen, leuchtet sein Schweif und es feuert Haare ab, die sich entladen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183815 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183815 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368973,
 		tcgplayer: 183815

@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Da es liebend gerne beim Schwimmen Menschen auf seinem Rücken trägt, gilt es in Alola als bedeutendes Transportmittel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183802 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183802 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368963,
 		tcgplayer: 183802

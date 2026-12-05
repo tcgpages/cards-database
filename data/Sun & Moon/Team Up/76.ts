@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Diesem prähistorischen Pokémon wurde wohl das Gewicht seines Gehäuses zum Verhängnis. Es ist ein ferner Vorfahre von Octillery."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183854 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183854 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369006,
 		tcgplayer: 183854

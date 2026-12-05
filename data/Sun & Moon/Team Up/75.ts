@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es lebte im urzeitlichen Meer. Bissspuren auf seinen Fossilien deuten darauf hin, dass es damals von Aeropteryx gejagt wurde."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183853 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183853 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369005,
 		tcgplayer: 183853

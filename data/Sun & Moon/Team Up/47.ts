@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es pflanzt sich an großen Pokémon fest und zapft ihnen elektrische Energie ab. Diese hortet es in seinen Ladetaschen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183822 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183822 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368978,
 		tcgplayer: 183822

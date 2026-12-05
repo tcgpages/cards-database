@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Die Flamme auf seiner Schweifspitze zeigt die Lebensenergie an. Ist es gesund, leuchtet sie hell."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183782 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183782 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368944,
 		tcgplayer: 183782

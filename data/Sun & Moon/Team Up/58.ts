@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es überwacht mit seinen riesigen Ohren die Umgebung. Registriert es eine Bewegung, greift es an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183836 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183836 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368988,
 		tcgplayer: 183836
