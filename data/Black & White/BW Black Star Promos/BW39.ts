@@ -19,6 +19,13 @@ const card: Card = {
 		fr: "Une seule fois pendant le tour de chaque joueur, ce joueur peut lancer une pièce. Si c’est face, ce joueur pioche une carte.",
 	},
 	trainerType: "Stadium",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 83739 }
+		}
+	]
 
 }
 

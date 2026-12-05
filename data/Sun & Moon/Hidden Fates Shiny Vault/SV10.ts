@@ -78,6 +78,13 @@ const card: Card = {
 		en: "This carefree Pokémon has an easygoing nature. While swimming, it always bumps into boat hulls.",
 		de: "Dieses genügsame Pokémon ist sehr umgänglich. Beim Schwimmen stößt es immer wieder gegen Schiffe."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197764 }
+		}
+	]
 }
 
 export default card

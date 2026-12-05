@@ -27,6 +27,13 @@ const card: Card = {
 		de: "Durchsuche dein Deck nach bis zu 3 Pokémon mit 60 KP oder weniger, zeige sie deinem Gegner und nimm sie auf deine Hand. Mische anschließend dein Deck. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 179024 }
+		}
+	]
 
 }
 

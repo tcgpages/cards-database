@@ -90,9 +90,22 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 90151 },
+			languages: ["en"],
 			type: "holo"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo"
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 90151 },
+			type: "reverse",
+			stamp: ["set-logo"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["set-logo"]
 		}

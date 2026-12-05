@@ -90,6 +90,13 @@ const card: Card = {
 			value: "×2"
 		},
 	],
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197832 }
+		}
+	]
 
 
 
