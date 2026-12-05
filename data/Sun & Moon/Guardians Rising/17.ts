@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Sein Rückenpanzer ist explosiv, man sollte ihm also niemals auf den Rücken klopfen. Das Loch in seinem Bauch ist seine Schwachstelle."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130763 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130763 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297481,
 		tcgplayer: 130763

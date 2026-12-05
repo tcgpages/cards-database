@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Durch Verbrennung von Körperflüssigkeit erzeugt es ein Gas, das Feinde schwindelig und so zu leichten Zielen macht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130761 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130761 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297479,
 		tcgplayer: 130761

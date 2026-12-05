@@ -98,6 +98,19 @@ const card: Card = {
 		de: "In klaren Mondnächten versammeln sie sich und singen im Chor. Ihr Gesang ist zwar nicht schön und klingt eher wie Geschrei, aber er hat Stil."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130925 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130925 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297690,
 		tcgplayer: 130925

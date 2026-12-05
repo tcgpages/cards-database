@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Seine Liebe zu Edelsteinen treibt es dazu, Rocara nachzustellen. Knarksel kommt ihm allerdings immer zuvor."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130992 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130992 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297538,
 		tcgplayer: 130992

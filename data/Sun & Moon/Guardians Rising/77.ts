@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es ernährt sich von Partikeln in der Atmosphäre. Die Farbe seines Kerns ist abhängig von der Zusammensetzung der Partikeln, die es frisst."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130989 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130989 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297692,
 		tcgplayer: 130989

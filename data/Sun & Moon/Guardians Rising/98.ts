@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es übermittelt seine Gefühle durch das Rasseln seiner Schuppen, wodurch im Hochgebirge, in dem es lebt, ein metallisches Geräusch erhallt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131014 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131014 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297552,
 		tcgplayer: 131014

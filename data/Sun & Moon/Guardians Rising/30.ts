@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Wailord jagt seine Beute in der Gruppe. Mit seinem enormen Maul kann es ganze Schwärme von Lusardin auf einmal verschlingen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130930 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130930 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297492,
 		tcgplayer: 130930

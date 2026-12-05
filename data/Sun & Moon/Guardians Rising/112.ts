@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Es sieht sehr süß aus, aber wehe, es wird wütend. Mit seinen Armen wirbelnd haut es selbst den stärksten Wrestler um."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131030 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131030 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297564,
 		tcgplayer: 131030

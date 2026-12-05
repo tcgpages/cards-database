@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Durch seinen starken Magnetismus macht es Elektrogeräte in seiner Nähe kaputt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131000 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131000 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297542,
 		tcgplayer: 131000

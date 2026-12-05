@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es nährt seine Flamme mit den Seelen seiner Opfer. Heutzutage irrt es auf der Suche nach Seelen durch Krankenhäuser."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130758 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130758 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297476,
 		tcgplayer: 130758

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Dieses nachtaktive Pokémon kann mit einem einzigen Ruf über 100 seiner untergebenen Kramurx versammeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130991 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130991 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297537,
 		tcgplayer: 130991

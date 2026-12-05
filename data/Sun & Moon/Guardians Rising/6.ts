@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es ist die Seele eines im Wald gestorbenen Kindes, die von einem Baumstumpf Besitz ergriffen hat. Sein Ruf gleicht einem Schluchzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130691 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130691 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297470,
 		tcgplayer: 130691

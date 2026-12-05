@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es hat sich durch unerbittliches Training unglaubliche Kräfte angeeignet, mit denen es die Menschen bei der Arbeit unterstützt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130974 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130974 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297525,
 		tcgplayer: 130974

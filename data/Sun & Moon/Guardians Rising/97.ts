@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es hat ein freundliches Wesen, aber wenn es zur Weißglut gebracht wird, zerstört es mit einem heftigen Hauch die gesamte Umgebung."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131013 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131013 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297551,
 		tcgplayer: 131013

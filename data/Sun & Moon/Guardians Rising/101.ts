@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Die Eier, die es legt, sind ausgesprochen nahrhaft. Sie sind die Leibspeise vieler Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131019 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131019 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297554,
 		tcgplayer: 131019

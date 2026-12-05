@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Seine Zellen sind magnetisch geladen. Es kommuniziert mit anderen, indem es magnetische Impulse aussendet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130995 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130995 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297540,
 		tcgplayer: 130995

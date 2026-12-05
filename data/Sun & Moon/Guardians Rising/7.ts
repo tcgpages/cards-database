@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Menschen, die dem Wald Schaden zufügen, soll es angeblich auffressen. Es ist nett zu allen Lebewesen, die im Wald leben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130692 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130692 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297471,
 		tcgplayer: 130692

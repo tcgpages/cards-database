@@ -109,6 +109,25 @@ const card: Card = {
 		de: "Es feuert elektrisch geladene Felsen ab. Selbst eine Schramme genügt, um seine Gegner damit bewusstlos zu machen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130944 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130944 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173100 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 297504,
 		tcgplayer: 130944

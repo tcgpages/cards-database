@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es betrachtet oft mit leerem Blick das Meer. Das Gift, das Muschas in seinen Körper injiziert, erhöht seine Begriffsstutzigkeit noch weiter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130955 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130955 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297511,
 		tcgplayer: 130955

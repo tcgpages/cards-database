@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Seine Rute bricht sehr leicht ab. Dies kümmert es jedoch wenig, da es dabei keine Schmerzen spürt und sie sofort wieder nachwächst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130954 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130954 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297510,
 		tcgplayer: 130954

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Zieht seine Energie aus dem Sternenlicht. Bei Nacht bringt es Steine zum Schweben und bildet damit Sternzeichen nach."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130959 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130959 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297515,
 		tcgplayer: 130959

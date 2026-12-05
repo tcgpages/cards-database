@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Der ganze Schlamm an seinen Füßen sorgt für die nötige Bodenhaftung, die es für seinen kraftvollen Lauf braucht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130987 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130987 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297535,
 		tcgplayer: 130987

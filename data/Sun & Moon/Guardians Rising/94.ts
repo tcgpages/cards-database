@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Das schwächste aller Drachen-Pokémon. Wenn seine Haut austrocknet, erstickt es. Daher hält es sich bevorzugt im Schatten auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131010 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131010 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297548,
 		tcgplayer: 131010

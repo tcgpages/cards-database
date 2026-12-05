@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es jagt mit 120 km/h seine Beute und erlegt sie mithilfe seiner Zähne, die selbst Eisen durchdringen. Sein Spitzname ist „Tyrann des Meeres“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130928 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130928 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297490,
 		tcgplayer: 130928

@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Durch seine mächtigen Psycho-Kräfte krümmt sich der Raum und Bilder eines Lichtjahre entfernten Ortes erscheinen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130960 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130960 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297516,
 		tcgplayer: 130960

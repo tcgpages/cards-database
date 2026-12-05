@@ -27,6 +27,14 @@ const card: Card = {
 		de: ""
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131065 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297616,
 		tcgplayer: 131065

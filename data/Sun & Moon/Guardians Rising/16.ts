@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Bisher wurden nur Weibchen entdeckt. Sie werden von männlichen Molunk verehrt und leben mit einer Gruppe von ihnen zusammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130762 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130762 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297480,
 		tcgplayer: 130762

@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Ein Choreogel, das purpurnen Nektar geschlürft hat. Mit seinem anmutigen Tanz entführt es seine Gegner buchstäblich in eine andere Welt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130962 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130962 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297478,
 		tcgplayer: 130962

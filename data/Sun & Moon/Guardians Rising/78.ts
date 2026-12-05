@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es wacht bei Dämmerung auf und fliegt durch die Nacht. Daher das Sprichwort: „Flugs nach Haus, mein Kind, wenn Kramurx am Himmel sind!“"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130990 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130990 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297536,
 		tcgplayer: 130990

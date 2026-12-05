@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Seine mächtigen Arme sind sehr imposant. Wer als Pandagro-Trainer Karriere machen will, muss wohl die Fäuste sprechen lassen!"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130994 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130994 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297539,
 		tcgplayer: 130994

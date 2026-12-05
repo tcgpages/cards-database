@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Man sagt, Firnontor sei aus dem Unmut verunglückter Bergsteiger geboren, der von einem Felsen Besitz ergriff."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130932 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130932 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297494,
 		tcgplayer: 130932

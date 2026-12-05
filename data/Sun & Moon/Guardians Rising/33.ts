@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist aus einem Eiszapfen entstanden. Mit seinem kalten Odem erzeugt es Eiskristalle und lässt es schneien."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130933 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130933 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297495,
 		tcgplayer: 130933

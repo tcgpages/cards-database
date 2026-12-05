@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Auf seinem Speiseplan stehen bevorzugt Wingull und Peppeck. Es schaltet seine Beute mit einem kräftigen Tritt aus, um sie sich dann zu krallen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131029 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131029 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297563,
 		tcgplayer: 131029

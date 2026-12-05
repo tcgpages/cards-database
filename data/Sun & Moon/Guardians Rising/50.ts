@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es liebt schmutzige Orte. In Alola sieht man oft, wie es von Sleima verfolgt wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130956 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130956 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297512,
 		tcgplayer: 130956

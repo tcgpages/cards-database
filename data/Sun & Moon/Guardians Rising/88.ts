@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Dank seiner verspielten Art und seines süßen Aussehens ist es bei Jung und Alt sehr beliebt. Dieses Pokémon ist jedoch selten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131002 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131002 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297544,
 		tcgplayer: 131002

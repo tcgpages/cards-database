@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es frisst einfach alles, was ihm vor die Kiemen kommt. Normalerweise verharrt es im Schlamm und wartet auf Beute."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130981 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130981 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297532,
 		tcgplayer: 130981

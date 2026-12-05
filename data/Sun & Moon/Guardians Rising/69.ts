@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Seine magnetische Nase ist unbeirrbar und erweist sich daher als ganz hervorragender Partner für Pokémon-Trainer auf Reisen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130979 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130979 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297530,
 		tcgplayer: 130979

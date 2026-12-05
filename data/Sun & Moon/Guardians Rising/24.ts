@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es hat für gewöhnlich 80 giftige Tentakel. Mit dem Alter verliert es diese jedoch nach und nach."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130924 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130924 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297487,
 		tcgplayer: 130924

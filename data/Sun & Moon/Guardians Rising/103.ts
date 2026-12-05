@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es ist sehr mutig und stellt sich auch starken Gegnern. Es sucht ständig nach warmen Regionen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131021 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131021 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297555,
 		tcgplayer: 131021
