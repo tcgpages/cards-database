@@ -117,6 +117,12 @@ const card: Card = {
 		en: "It dives at a steep angle as soon as it spots its prey. It catches its prey with sharp claws.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 131317 } },
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282739,
 		tcgplayer: 98108

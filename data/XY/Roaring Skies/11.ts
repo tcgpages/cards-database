@@ -91,6 +91,11 @@ const card: Card = {
 		en: "A most peculiar Pokémon that somehow appears in a Poké Ball when a Nincada evolves.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282679,
 		tcgplayer: 98047

@@ -115,6 +115,11 @@ const card: Card = {
 		en: "It violently flutters its wings to scatter toxic dust when attacked. It becomes active after sunset.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282675,
 		tcgplayer: 98044

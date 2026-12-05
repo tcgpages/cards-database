@@ -127,6 +127,13 @@ const card: Card = {
 		en: "It's uncontrollable if enraged. It flies around spouting flames and scorching fields and mountains.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 131316 } },
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 224858 } },
+	],
+
 	thirdParty: {
 		cardmarket: 282725,
 		tcgplayer: 98093

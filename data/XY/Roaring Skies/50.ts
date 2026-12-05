@@ -100,6 +100,11 @@ const card: Card = {
 		en: "A mystical Pokémon that exudes a gentle aura. It is said to have the ability to change the weather.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282718,
 		tcgplayer: 98086

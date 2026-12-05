@@ -83,6 +83,11 @@ const card: Card = {
 		en: "Even though it appears to be eggs of some sort, it was discovered to be a life-form more like plant seeds.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282669,
 		tcgplayer: 98037

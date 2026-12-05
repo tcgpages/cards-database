@@ -99,6 +99,11 @@ const card: Card = {
 		en: "They say that it stays still and quiet because it is seeing both the past and future at the same time.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282697,
 		tcgplayer: 98065

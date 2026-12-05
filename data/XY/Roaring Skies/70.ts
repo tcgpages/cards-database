@@ -74,6 +74,11 @@ const card: Card = {
 		en: "It dislikes cold seasons. They migrate to other lands in search of warmth, flying over 180 miles a day.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282738,
 		tcgplayer: 98106

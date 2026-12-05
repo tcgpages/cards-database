@@ -98,6 +98,11 @@ const card: Card = {
 		en: "It never forgets any attack it endured while in the cocoon. After evolution, it seeks payback.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282674,
 		tcgplayer: 98042

@@ -92,6 +92,11 @@ const card: Card = {
 		en: "A legendary Pokémon that is said to live in thunderclouds. It freely controls lightning bolts.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282691,
 		tcgplayer: 98059

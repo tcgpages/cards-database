@@ -66,6 +66,11 @@ const card: Card = {
 		en: "It flies straight at its target's face then clamps down on the startled victim to inject poison.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282704,
 		tcgplayer: 98072

@@ -108,6 +108,11 @@ const card: Card = {
 		en: "It stores an overflowing amount of electric energy inside its body. Even a small shock makes it explode.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282690,
 		tcgplayer: 98058

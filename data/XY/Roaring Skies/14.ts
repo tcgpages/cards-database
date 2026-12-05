@@ -76,6 +76,11 @@ const card: Card = {
 		en: "The hotter the flame sac on its belly, the faster it can fly, but it takes some time to get the fire going.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282682,
 		tcgplayer: 98050

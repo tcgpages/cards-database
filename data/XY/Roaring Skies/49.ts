@@ -84,6 +84,11 @@ const card: Card = {
 		en: "This Pokémon is full of life energy. It continually sheds its skin and grows steadily larger.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282717,
 		tcgplayer: 98085

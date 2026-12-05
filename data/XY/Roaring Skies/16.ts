@@ -92,6 +92,11 @@ const card: Card = {
 		en: "A legendary bird Pokémon that is said to appear to doomed people who are lost in icy mountains.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282684,
 		tcgplayer: 98052

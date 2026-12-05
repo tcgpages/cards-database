@@ -73,6 +73,11 @@ const card: Card = {
 		en: "It loves vengeful emotions and hangs in rows under the eaves of houses where vengeful people live.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282698,
 		tcgplayer: 98066

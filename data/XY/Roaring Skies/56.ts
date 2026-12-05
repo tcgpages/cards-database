@@ -93,6 +93,11 @@ const card: Card = {
 		en: "Its armored body makes all attacks bounce off. The armor is too tough, however, making it heavy and somewhat sluggish.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282724,
 		tcgplayer: 98092

@@ -84,6 +84,11 @@ const card: Card = {
 		en: "Two Binacle live together on one rock. When they fight, one of them will move to a different rock.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282706,
 		tcgplayer: 98074

@@ -110,6 +110,11 @@ const card: Card = {
 		en: "It is a messenger of the skies, carrying small Pokémon and eggs to safety in its bill.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282687,
 		tcgplayer: 98055

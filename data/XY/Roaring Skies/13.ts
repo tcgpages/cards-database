@@ -90,6 +90,11 @@ const card: Card = {
 		en: "When it shares the infinite energy it creates, that being's entire body will be overflowing with power.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282681,
 		tcgplayer: 98049

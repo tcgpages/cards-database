@@ -97,6 +97,11 @@ const card: Card = {
 		en: "Despite being clad entirely in iron-hard armor, it flies at speed of over 180 mph.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282737,
 		tcgplayer: 98105

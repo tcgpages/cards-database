@@ -86,6 +86,11 @@ const card: Card = {
 		en: "Concealing itself in lightning clouds, it flies throughout the Unova region. It creates electricity in its tail.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282732,
 		tcgplayer: 98100

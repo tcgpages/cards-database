@@ -91,6 +91,11 @@ const card: Card = {
 		en: "It raises its tail to check its surroundings. The tail is sometimes struck by lightning in this pose.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282688,
 		tcgplayer: 98056

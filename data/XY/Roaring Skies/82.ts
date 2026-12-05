@@ -74,6 +74,11 @@ const card: Card = {
 		en: "Despite the beauty of its lilting voice, it's merciless to intruders that enter its territory.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282750,
 		tcgplayer: 98118

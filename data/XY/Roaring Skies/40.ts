@@ -97,6 +97,11 @@ const card: Card = {
 		en: "It appears when it senses an impending natural disaster. As a result, it was mistaken as a doom bringer.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282708,
 		tcgplayer: 98076

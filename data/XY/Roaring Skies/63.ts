@@ -92,6 +92,11 @@ const card: Card = {
 		en: "When Reshiram's tail flares, the heat energy moves the atmosphere and changes the world's weather.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282731,
 		tcgplayer: 98099

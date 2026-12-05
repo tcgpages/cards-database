@@ -97,6 +97,11 @@ const card: Card = {
 		en: "These key collectors threaten any attackers by fiercely jingling their keys at them.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282716,
 		tcgplayer: 98084

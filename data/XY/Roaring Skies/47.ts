@@ -98,6 +98,11 @@ const card: Card = {
 		en: "Born from temperatures and pressures deep underground, it fires beams from the stone in its head.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282715,
 		tcgplayer: 98083

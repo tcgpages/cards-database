@@ -99,6 +99,11 @@ const card: Card = {
 		en: "Because it moves so quickly, it sometimes becomes unseeable. It congregates around tree sap.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282678,
 		tcgplayer: 98046

@@ -67,6 +67,11 @@ const card: Card = {
 		en: "It stores static electricity in its fur for discharging. It gives off sparks if a storm approaches.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282692,
 		tcgplayer: 98060

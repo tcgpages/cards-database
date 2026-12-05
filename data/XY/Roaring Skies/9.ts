@@ -67,6 +67,11 @@ const card: Card = {
 		en: "It can sometimes live underground for more than 10 years. It absorbs nutrients from the roots of trees.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282677,
 		tcgplayer: 98045

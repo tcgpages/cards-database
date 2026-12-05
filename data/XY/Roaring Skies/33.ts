@@ -90,6 +90,11 @@ const card: Card = {
 		en: "DNA from a space virus mutated and became a Pokémon. It appears where auroras are seen.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282701,
 		tcgplayer: 98069

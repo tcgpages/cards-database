@@ -93,6 +93,11 @@ const card: Card = {
 		en: "Its flight is soundless. It uses its lengthy tail to carry off its prey… Then its elongated fangs do the rest.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282705,
 		tcgplayer: 98073

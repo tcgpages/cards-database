@@ -83,6 +83,11 @@ const card: Card = {
 		en: "It lives among the tall grass and in forests. It repels attacks by raising up the spikes on its rear.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282671,
 		tcgplayer: 98039

@@ -90,6 +90,11 @@ const card: Card = {
 		en: "Dreaming of one day flying, it practices by leaping off cliffs every day.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282722,
 		tcgplayer: 98091

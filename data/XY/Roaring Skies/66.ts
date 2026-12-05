@@ -102,6 +102,11 @@ const card: Card = {
 		en: "It has the stamina to fly all day on its broad wings. It fights by using its sharp beak.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282734,
 		tcgplayer: 98102
