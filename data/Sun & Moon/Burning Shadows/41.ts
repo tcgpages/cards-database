@@ -109,10 +109,16 @@ const card: Card = {
 	variants: [
 		{
 			type: 'normal',
+			languages: ["fr", "es", "it", "pt", "de"],
 			thirdParty: {
 				cardmarket: 299445,
 				tcgplayer: 138523
 			}
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { cardmarket: 299445, tcgplayer: 138523 }
 		},
 		{
 			type: 'holo',
