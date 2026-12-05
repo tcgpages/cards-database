@@ -105,6 +105,11 @@ const card: Card = {
 		de: "Man munkelt, sein Schöpfer habe ihm aufgetragen, schützend über Pokémon und Menschen zu wachen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281707,
 		tcgplayer: 92220

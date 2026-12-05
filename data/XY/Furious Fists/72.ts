@@ -109,6 +109,11 @@ const card: Card = {
 		de: "Seinen bandförmigen Fühlern lässt es beruhigende Wellen entströmen, die das Ende von Kämpfen herbeiführen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281736,
 		tcgplayer: 92250

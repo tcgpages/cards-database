@@ -95,6 +95,11 @@ const card: Card = {
 		de: "Sein Puls ist konstant so hoch, dass sein Blut immer in Wallung ist und es keine Sekunde stillhalten kann."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281746,
 		tcgplayer: 92262

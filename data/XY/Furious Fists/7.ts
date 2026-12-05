@@ -102,6 +102,11 @@ const card: Card = {
 		de: "An klaren Tagen erzeugt Folipurba saubere Luft, indem es Photosynthese betreibt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281671,
 		tcgplayer: 92176

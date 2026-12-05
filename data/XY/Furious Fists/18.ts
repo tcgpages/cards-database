@@ -94,6 +94,11 @@ const card: Card = {
 		de: "Sind drei oder mehr von ihnen zusammen, lassen sie einen schallenden Ruf erklingen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281682,
 		tcgplayer: 92193

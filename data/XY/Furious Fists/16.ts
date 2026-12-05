@@ -95,6 +95,11 @@ const card: Card = {
 		de: "Dieses Pokémon kann im Wasser und auch an Land leben. An Land schwitzt es sich den Körper nass."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281680,
 		tcgplayer: 92190

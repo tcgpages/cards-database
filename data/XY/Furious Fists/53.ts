@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Es lebt in trockenen Wüstengebieten, wo es eine Trichterfalle baut und seelenruhig darauf wartet, dass Beute hinabrutscht."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281717,
 		tcgplayer: 92230

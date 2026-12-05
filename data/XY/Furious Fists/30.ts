@@ -110,6 +110,11 @@ const card: Card = {
 		de: "Bei voller Ladung zucken feurige, blassweiße Funken zwischen seinen zwei Hörnern hin und her."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281694,
 		tcgplayer: 92205

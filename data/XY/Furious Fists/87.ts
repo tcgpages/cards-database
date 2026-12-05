@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Es lebt im Inneren pechschwarzer Höhlen. Seine riesen Ohren setzen Ultraschallwellen von 200 000 Hz frei."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281751,
 		tcgplayer: 92267

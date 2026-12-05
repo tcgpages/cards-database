@@ -80,6 +80,11 @@ const card: Card = {
 		de: "Indem es wieder und wieder Bäume rammt, erhält es einen zähen Körper und einen stahlharten Willen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281715,
 		tcgplayer: 92228
