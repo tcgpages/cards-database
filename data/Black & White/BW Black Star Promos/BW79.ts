@@ -78,6 +78,13 @@ const card: Card = {
 	description: {
 		en: "From the forces of lightning and wind, it creates energy to give nutrients to the soil and make the land abundant.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86594 }
+		}
+	]
 }
 
 export default card

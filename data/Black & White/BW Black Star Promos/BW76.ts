@@ -74,6 +74,13 @@ const card: Card = {
 	description: {
 		en: "It is known to drift on winds if it is bloated to bursting with stored electricity.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85164 }
+		}
+	]
 }
 
 export default card
