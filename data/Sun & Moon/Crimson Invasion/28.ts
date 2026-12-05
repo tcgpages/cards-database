@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es heißt, es habe Jahrtausende lang im ewigen Eis geschlummert. Selbst Magma schmilzt es nicht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149050 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149050 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311878,
 		tcgplayer: 149050

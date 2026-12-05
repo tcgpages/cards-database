@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es ist als extrem schlaues Pokémon bekannt. Nicht so beliebt bei unerfahrenen Trainern, doch Veteranen wissen es zu schätzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149071 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149071 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311898,
 		tcgplayer: 149071

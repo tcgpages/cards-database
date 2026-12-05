@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Man sagt, es habe Pokémon aus einem Eisberg, Felsen und Magma nach seinem Abbild geschaffen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149109 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149109 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311931,
 		tcgplayer: 149109

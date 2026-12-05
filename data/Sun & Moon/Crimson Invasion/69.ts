@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Eine von einem Schnuthelm gestohlene Muschel dient ihm als Helm. Es greift Gegner mit seinen beiden Lanzen an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149093 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149093 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311917,
 		tcgplayer: 149093

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Denkt es an seine verstorbene Mutter, weint es laut. Hört dies ein Grypheldis, nutzt dieses die Gelegenheit, um es aus der Luft anzugreifen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149075 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149075 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311902,
 		tcgplayer: 149075

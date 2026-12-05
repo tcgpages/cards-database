@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es ist schwach und unzuverlässig, aber es vermehrt sich unglaublich schnell. Deshalb trifft man es auch öfter an, als einem lieb ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149038 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149038 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311867,
 		tcgplayer: 149038

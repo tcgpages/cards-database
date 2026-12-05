@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es lebt hauptsächlich in Küstengebieten. Seine Form und Farbe ändern sich je nach Lebensraum und Futter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149051 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149051 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311879,
 		tcgplayer: 149051

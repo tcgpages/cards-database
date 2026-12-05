@@ -105,6 +105,24 @@ const card: Card = {
 		de: "Es entwickelt sich nur in Alola zu dieser Form. Forscher behaupten, dass einer der Gründe dafür das dortige Futter sei."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149054 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149054 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 158322 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 311881,
 		tcgplayer: 149054

@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Offenbar sendet und empfängt sein leuchtender Kern mysteriöse Radiowellen. Kommt man ihm zu nahe, löst es eventuell Kopfschmerzen aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149037 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149037 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311866,
 		tcgplayer: 149037

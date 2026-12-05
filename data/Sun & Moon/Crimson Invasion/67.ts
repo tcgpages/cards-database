@@ -109,6 +109,19 @@ const card: Card = {
 		de: "Ihre Reviere erstrecken sich über ganze Gebirge. Stolloss, die mit Narben übersät sind, sollte man besser meiden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149091 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149091 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311915,
 		tcgplayer: 149091

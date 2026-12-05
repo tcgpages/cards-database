@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Ein nachtaktives Pokémon, das Beute sucht, die durch die Tageshitze der Wüste bereits erschöpft ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149027 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149027 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311856,
 		tcgplayer: 149027

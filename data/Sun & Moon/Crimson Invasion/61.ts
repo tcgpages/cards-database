@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Seine zwei Köpfe sind sich spinnefeind. Beide versuchen, über Fresswettbewerbe die Oberhand zu gewinnen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149084 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149084 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311910,
 		tcgplayer: 149084

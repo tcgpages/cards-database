@@ -77,6 +77,19 @@ const card: Card = {
 		de: "Dieser Grobian ergreift andere Pokémon mit seinen Scheren und wirft sie aus seinem Teich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149046 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149046 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311875,
 		tcgplayer: 149046

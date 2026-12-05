@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Georok ernährt sich vorzugsweise von Draviten. Die verzehrten Teilchen werden zu Kristallen, die an einer Körperstelle hervortreten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149056 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149056 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311883,
 		tcgplayer: 149056

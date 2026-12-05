@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus Stein. Bricht im Kampf etwas heraus, wird es durch Stein wieder ersetzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149076 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149076 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311903,
 		tcgplayer: 149076

@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Dieses Pokémon kann sich kaum bewegen. Bei drohender Gefahr verhärtet es seinen Panzer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149023 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149023 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311852,
 		tcgplayer: 149023

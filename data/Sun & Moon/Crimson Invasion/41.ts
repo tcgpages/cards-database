@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Es hüpft beständig umher, wobei es seinen Schweif als Feder verwendet. Nur so bleibt sein Herz aktiv."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149064 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149064 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311891,
 		tcgplayer: 149064

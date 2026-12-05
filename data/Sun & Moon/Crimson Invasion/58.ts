@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Im Morgengrauen schallt sein ominöses Geheule über das Gebiet, das es für sich beansprucht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149081 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149081 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311907,
 		tcgplayer: 149081

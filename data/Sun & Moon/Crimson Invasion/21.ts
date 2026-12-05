@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es existiert schon seit Urzeiten. Mamutel wurde sogar schon in 10 000 Jahre altem Eis gefunden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149042 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149042 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311871,
 		tcgplayer: 149042

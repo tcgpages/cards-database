@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Seine Milch ist kalorienreich und enthält viele Nährstoffe. Trinkt man zu viel davon, hat man allerdings selbst bald eine Figur wie Miltank."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149104 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149104 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311925,
 		tcgplayer: 149104

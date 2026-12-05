@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Sein Steinkörper ist von Magnetkraft erfüllt. An den Stellen, wo diese besonders stark wirkt, heften sich Schichten von Eisensand an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149055 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149055 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311882,
 		tcgplayer: 149055

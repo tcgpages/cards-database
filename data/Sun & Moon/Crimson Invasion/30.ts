@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Vor Kurzem wurden Pläne verkündet, mithilfe einer großen Anzahl an Pikachu ein ganzes Kraftwerk zu betreiben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149053 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149053 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311880,
 		tcgplayer: 149053

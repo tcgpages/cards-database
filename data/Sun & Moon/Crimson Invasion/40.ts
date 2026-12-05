@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Es erscheint aus dem Nichts, flüstert Beschwörungen, spricht Flüche aus und erzeugt furchteinflößende Trugbilder."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149063 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149063 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311890,
 		tcgplayer: 149063

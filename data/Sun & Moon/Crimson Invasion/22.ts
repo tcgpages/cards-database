@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Es ist äußerst präzise. Es kann mit seinem Wasserschuss Beute erlegen, die 100 m entfernt ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149043 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149043 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311872,
 		tcgplayer: 149043

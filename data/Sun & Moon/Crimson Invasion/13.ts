@@ -69,6 +69,19 @@ const card: Card = {
 		de: "In seinem Rücken speichert es sehr heißes Magma. Regnet es, kühlt das Magma ab und es wird langsamer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149034 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149034 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311863,
 		tcgplayer: 149034

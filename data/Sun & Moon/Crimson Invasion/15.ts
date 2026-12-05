@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Es taucht in großer Zahl an Ufern auf. Nachts erstrahlt der Kern in seiner Mitte in einem unheimlichen Rot."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149036 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149036 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311865,
 		tcgplayer: 149036

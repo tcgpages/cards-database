@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Dieses robuste Pokémon fühlt sich selbst in verschmutztem Wasser wohl. So schäbig und zerfetzt es ist, so unbeliebt ist es auch."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149047 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149047 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311876,
 		tcgplayer: 149047

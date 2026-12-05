@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Es schwebt gemächlich durch den Himmel. Sein wunderschönes Summen gibt einem das Gefühl zu träumen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149106 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149106 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311927,
 		tcgplayer: 149106

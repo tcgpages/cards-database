@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es gleitet mit seinen Fluglappen, die einem Cape ähneln, durch die Luft. Es entlädt ständig Strom, der Freund und Feind Stromschläge verpasst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149058 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149058 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311885,
 		tcgplayer: 149058

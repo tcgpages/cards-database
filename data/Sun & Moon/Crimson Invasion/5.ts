@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es wächst an trockenen Orten mit wenig Niederschlag. Nur einmal im Jahr bildet es eine gelbe Blüte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149026 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149026 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311855,
 		tcgplayer: 149026

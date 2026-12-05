@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Sein weißer Flaum fühlt sich wunderbar flauschig an und zieht weder Staub noch statische Elektrizität an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149111 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149111 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 311933,
 		tcgplayer: 149111
