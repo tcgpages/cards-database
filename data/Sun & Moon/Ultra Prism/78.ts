@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Seine goldenen Haare verfügen über sensorische Funktionen. Es streckt sie aus Löchern heraus, um die Umgebung zu erkunden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157695 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157695 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316005,
 		tcgplayer: 157695

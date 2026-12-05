@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Je nach Laune lässt es seinen Schweif anmutig wirbeln, ganz wie das Band eines Sportgymnasten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157725 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157725 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316034,
 		tcgplayer: 157725

@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Nach derzeitigem Forschungsstand kann es sich zu acht verschiedenen Pokémon entwickeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157721 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157721 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316030,
 		tcgplayer: 157721

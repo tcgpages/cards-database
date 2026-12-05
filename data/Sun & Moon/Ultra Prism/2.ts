@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Schlägt es schnell mit den Flügeln, erzeugt es Schockwellen, durch die sogar Fenster zerbersten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157619 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157619 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315934,
 		tcgplayer: 157619

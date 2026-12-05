@@ -84,6 +84,19 @@ const card: Card = {
 		de: "In den Erdschichten, in denen Fossilien von Koknodon entdeckt werden, finden sich auch Überreste abgebrochener Bäume."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157681 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157681 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315992,
 		tcgplayer: 157681

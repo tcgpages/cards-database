@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Die beiden Fortsätze an seinem Kopf haben die Funktion eines Sensors. Mit ihnen kann es auch weit entfernte Beute aufspüren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157716 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157716 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316025,
 		tcgplayer: 157716

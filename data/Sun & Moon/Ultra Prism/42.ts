@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es besitzt die wundersame Fähigkeit, das Herz eines jeden anderen Pokémon anzurühren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157659 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157659 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315972,
 		tcgplayer: 157659

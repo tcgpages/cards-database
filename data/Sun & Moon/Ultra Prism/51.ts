@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Wenn aus irgendeinem Grund sein Körper platzt, entweicht seine Seele mit einem Geräusch, das wie ein Schrei klingt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157668 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157668 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315981,
 		tcgplayer: 157668

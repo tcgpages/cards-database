@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es haust im Gebirge, wo ewiger Schnee liegt, und löst Blizzards aus, um sich zu verstecken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157655 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157655 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315969,
 		tcgplayer: 157655

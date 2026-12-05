@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Seine Stromstärke ist fast dreimal so hoch wie die eines Magnetilos. Es erscheint vermehrt, wenn Flecken auf der Sonne auftauchen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157699 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157699 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316009,
 		tcgplayer: 157699

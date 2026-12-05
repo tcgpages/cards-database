@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Eis bedeckt seine stählernen Stacheln. Ein Angriff mit diesen Stacheln führt neben tiefen Wunden auch zu Erfrierungen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157646 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157646 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315960,
 		tcgplayer: 157646

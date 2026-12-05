@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Man nimmt an, dass es dank seines gepanzerten Gesichts kaum Feinde hatte. Es lebte vor Urzeiten im Dschungel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157701 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157701 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316011,
 		tcgplayer: 157701

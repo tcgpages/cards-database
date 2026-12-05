@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Bemerkt man einen in der Dämmerung driftenden Schwarm von Drifzepeli, verschwindet dieser auch wieder sogleich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157669 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157669 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315982,
 		tcgplayer: 157669

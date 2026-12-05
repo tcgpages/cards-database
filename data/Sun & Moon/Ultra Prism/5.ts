@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Mit den Bewegungen eines Tänzers holt es aus und schlägt mit Ranken um sich, die giftige Dornen haben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157622 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157622 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315937,
 		tcgplayer: 157622

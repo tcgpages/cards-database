@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es setzt eine harte Beere im Kampf ein. Diese Technik wird vom Anführer der Gruppe von Generation zu Generation weitervererbt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157687 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157687 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315998,
 		tcgplayer: 157687

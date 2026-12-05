@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Um sich zu schützen, versprüht es eine Substanz aus seinem Hinterleib, die 24 Stunden stinkt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157692 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157692 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316003,
 		tcgplayer: 157692

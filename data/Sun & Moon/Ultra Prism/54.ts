@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es wartet im Sand versteckt auf Beute, die es sich mit seinem giftigen Schweif krallt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157671 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157671 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315984,
 		tcgplayer: 157671

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "An seinem Rücken verbrennt es die Gase aus seinem Bauch. Geht es ihm schlecht, leuchtet es weniger hell."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157638 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157638 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315951,
 		tcgplayer: 157638

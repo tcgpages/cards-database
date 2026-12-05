@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es ist als Unglücksbringer verschrien, aber wenn es sich mit seinem Trainer gut versteht, schenkt es ihm allerlei funkelnde und glitzernde Objekte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157688 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157688 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315999,
 		tcgplayer: 157688

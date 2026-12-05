@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es saugt Nährstoffe, die in seinem Bällchen enthalten sind, und nutzt die Energie für seine Entwicklung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157627 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157627 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315942,
 		tcgplayer: 157627

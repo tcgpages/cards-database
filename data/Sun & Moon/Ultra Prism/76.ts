@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es spritzt eine stinkende Substanz aus seinem Schweif. Hat sie lange gegärt, stinkt sie stärker."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157693 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157693 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316004,
 		tcgplayer: 157693

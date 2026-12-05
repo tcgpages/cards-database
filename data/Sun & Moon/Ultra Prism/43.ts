@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Die Menge an Elektrizität, die aus seinem Körper austritt, ist sehr viel größer als jene, die es über seine Nahrung zu sich nimmt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157660 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157660 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315973,
 		tcgplayer: 157660

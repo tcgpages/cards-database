@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Da es seit jeher Beute im Wasser jagt, entwickelte es einen Rettungsring."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157653 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157653 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315967,
 		tcgplayer: 157653

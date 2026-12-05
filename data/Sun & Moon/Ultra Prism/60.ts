@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus flüchtigem Gas. Es wächst durch das Sammeln von Staub aus der Luft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157677 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157677 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315990,
 		tcgplayer: 157677

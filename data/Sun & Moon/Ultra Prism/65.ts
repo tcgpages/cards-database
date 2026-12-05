@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist die Weiterentwicklung eines fossilen Pokémon. Einmal entkam ein Rameidon und zerstörte per Kopfstoß ein ganzes Hochhaus."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157682 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157682 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315993,
 		tcgplayer: 157682

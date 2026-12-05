@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Um gespeicherte Elektrizität zu teilen, reiben zwei von ihnen ihre Backentaschen aneinander."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157666 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157666 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315979,
 		tcgplayer: 157666

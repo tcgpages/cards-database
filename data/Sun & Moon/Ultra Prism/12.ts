@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Klammert sich an Bäume in Sümpfen. Lockt Beute mit seinem süßlichen Speichel an und schluckt sie dann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157629 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157629 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315944,
 		tcgplayer: 157629

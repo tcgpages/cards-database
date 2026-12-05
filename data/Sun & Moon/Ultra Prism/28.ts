@@ -66,6 +66,19 @@ const card: Card = {
 		de: "Bei einem der traditionellen Feste Alolas messen sich die Teilnehmer darin, ihre Sandan so weit wie möglich über Eisflächen gleiten zu lassen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157645 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157645 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315959,
 		tcgplayer: 157645

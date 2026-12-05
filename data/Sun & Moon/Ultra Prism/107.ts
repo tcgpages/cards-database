@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es hat sehr empfindliche Ohren. Fasst man sie zu rau an, wird es mit seinen grazilen Beinen zutreten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157724 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157724 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316033,
 		tcgplayer: 157724

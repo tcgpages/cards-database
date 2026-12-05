@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Ihr Speichel enthält eine ätzende Substanz, die bei Kontakt mit der Haut anhaltende Taubheit erzeugt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157720 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157720 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316029,
 		tcgplayer: 157720

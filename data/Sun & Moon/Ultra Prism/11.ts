@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Spürt es Sonnenlicht, öffnet es seine Blütenblätter und nimmt die Energie der Sonnenstrahlen auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157628 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157628 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315943,
 		tcgplayer: 157628

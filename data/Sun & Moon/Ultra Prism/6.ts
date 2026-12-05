@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Sein Körper lebt von der Photosynthese, die Sauerstoff freisetzt. Ist es durstig, welkt sein Blatt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157623 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157623 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315938,
 		tcgplayer: 157623

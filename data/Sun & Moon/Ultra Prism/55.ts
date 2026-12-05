@@ -77,6 +77,19 @@ const card: Card = {
 		de: "In seinen Armen steckt so viel Kraft, dass es mit seinen giftigen Krallen Autos zerquetschen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157672 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157672 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315985,
 		tcgplayer: 157672

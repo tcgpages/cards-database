@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Die sechs Eier kommunizieren telepathisch miteinander. Sie tragen das Erbgut von Pflanzen sowie Pokémon eines bestimmten Typs in sich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157618 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157618 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315933,
 		tcgplayer: 157618

@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Seine schwere Maske unterdrückt seine wahre Macht. In ihm schlummern nämlich besondere Kräfte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157732 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157732 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316041,
 		tcgplayer: 157732

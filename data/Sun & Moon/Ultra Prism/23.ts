@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es hält den Gegner mit flinken Bewegungen zum Narren. Im Kampf setzt es alle Gliedmaßen ein."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157640 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157640 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315826,
 		tcgplayer: 157640

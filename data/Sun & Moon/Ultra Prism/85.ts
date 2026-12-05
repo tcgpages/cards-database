@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es lebte in denselben Gebieten wie Rameidon. Manche Fossilienfunde legen nahe, dass sie sich erbitterte Kämpfe geliefert haben."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157702 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157702 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316012,
 		tcgplayer: 157702

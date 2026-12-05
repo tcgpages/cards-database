@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es weiß, wo es reinstes Quellwasser finden kann. Trägt andere Pokémon auf seinem Rücken dorthin."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157625 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157625 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315940,
 		tcgplayer: 157625

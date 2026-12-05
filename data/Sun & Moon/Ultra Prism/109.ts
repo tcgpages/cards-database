@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Damit es bedrohlicher und größer aussieht, umschlingt es seine Taille fest mit seinem Schwanz."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157726 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157726 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316035,
 		tcgplayer: 157726

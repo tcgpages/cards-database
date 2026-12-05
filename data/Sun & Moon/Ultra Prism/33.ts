@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Pliprin sind Einzelgänger. Ein Schlag ihrer kräftigen Flügel haut selbst große Bäume entzwei."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157650 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157650 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315964,
 		tcgplayer: 157650

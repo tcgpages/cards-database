@@ -96,6 +96,19 @@ const card: Card = {
 		de: "In Alola herrschen für Kokowei die besten Bedingungen. Die Einwohner behaupten voller Stolz, dass dies seine ursprüngliche Form sei."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157712 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157712 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316021,
 		tcgplayer: 157712

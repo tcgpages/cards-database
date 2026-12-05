@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es wirbelt im Körper gespeicherten Sand durch Öffnungen und generiert so einen Sandwirbelsturm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157686 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157686 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315997,
 		tcgplayer: 157686

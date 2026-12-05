@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es ist sehr freundlich und liebt Kinder. Häufig kommt es aus den Bergen herab in die Städte, um mit seinen kleinen Freunden zu spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157734 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157734 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316043,
 		tcgplayer: 157734

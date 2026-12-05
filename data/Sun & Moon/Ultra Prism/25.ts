@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Lebt in Vulkanen und trockenen Felsgebieten. Mit seinem süßlich duftenden Giftgas lockt es Käfer-Pokémon an, um sie anzugreifen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157642 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157642 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315956,
 		tcgplayer: 157642

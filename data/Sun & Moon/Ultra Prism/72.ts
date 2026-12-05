@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Untergebene Kramurx, die beim Beutefang versagen und Kramshef damit enttäuschen, jagt es bis ans Ende der Welt, um sie zu bestrafen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157689 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157689 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316000,
 		tcgplayer: 157689

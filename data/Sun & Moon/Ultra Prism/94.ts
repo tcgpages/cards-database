@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Der arglose, doch unbarmherzige Schutzpatron von Akala. Seine Energie zieht es aus dem lieblichen Duft von Blumen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157711 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157711 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316020,
 		tcgplayer: 157711
