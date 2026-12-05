@@ -54,6 +54,31 @@ const card: Card = {
 				tcgplayer: 645189
 			}
 		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["30th-anniversary"],
+			thirdParty: {
+				tcgplayer: 729905
+			}
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 704424
+			}
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 704425
+			}
+		},
 	],
 }
 

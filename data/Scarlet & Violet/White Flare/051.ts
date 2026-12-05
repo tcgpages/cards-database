@@ -107,6 +107,16 @@ const card: Card = {
 	},
 	{
 		type: "holo",
+		languages: ["de", "es", "fr", "it", "pt"],
+		stamp: ["fossil-museum"],
+		thirdParty: {
+			cardmarket: 889383,
+			tcgplayer: 695136
+		}
+	},
+	{
+		type: "normal",
+		languages: ["en"],
 		stamp: ["fossil-museum"],
 		thirdParty: {
 			cardmarket: 889383,
