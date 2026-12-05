@@ -23,6 +23,13 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 90054 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["worlds-2007"],
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["worlds-2007"],
 		},
@@ -39,6 +46,13 @@ const card: Card = {
 			stamp: ["worlds-2007","semi-finalist"],
 		},
 		{
+			thirdParty: { tcgplayer: 97810 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["worlds-2007","staff"],
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["worlds-2007","staff"],
 		},
