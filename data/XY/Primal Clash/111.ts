@@ -83,6 +83,11 @@ const card: Card = {
 		en: "A Pokémon with abundant curiosity. It shows an interest in everything, so it always zigzags.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273642,
 		tcgplayer: 96009

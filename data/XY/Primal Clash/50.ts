@@ -101,6 +101,11 @@ const card: Card = {
 		en: "It lives deep in the sea. With a tail shaped like a small fish, it attracts unsuspecting prey.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273581,
 		tcgplayer: 95948

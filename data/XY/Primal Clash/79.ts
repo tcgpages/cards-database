@@ -60,6 +60,11 @@ const card: Card = {
 		en: "It eats just one berry a day. By enduring hunger, its spirit is tempered and made sharper.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273610,
 		tcgplayer: 95977

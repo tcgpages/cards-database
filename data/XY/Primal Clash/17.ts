@@ -91,6 +91,11 @@ const card: Card = {
 		en: "It lives around clean ponds. At night, its rear lights up. It converses with others by flashing its light.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273548,
 		tcgplayer: 95901

@@ -26,6 +26,10 @@ const card: Card = {
 		de: "Das Pokémon, an das diese Karte angelegt ist, hat keine Schwäche."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273673,
 		tcgplayer: 96062

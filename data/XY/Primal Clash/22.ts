@@ -84,6 +84,11 @@ const card: Card = {
 		en: "Its body is made of magma. If it doesn't keep moving, its body will cool and harden.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273553,
 		tcgplayer: 95906

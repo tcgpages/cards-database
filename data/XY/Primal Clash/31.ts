@@ -93,6 +93,11 @@ const card: Card = {
 		en: "It is capable of swimming backwards by rapidly flapping its winglike pectoral fins and stout tail.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273562,
 		tcgplayer: 95923

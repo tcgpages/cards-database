@@ -121,6 +121,11 @@ const card: Card = {
 		en: "Through yoga training, it gained the psychic power to predict its foe's next move.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273611,
 		tcgplayer: 95979

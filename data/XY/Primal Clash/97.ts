@@ -129,6 +129,11 @@ const card: Card = {
 		en: "More than 300 feet below the surface, they build mazelike nests. Their activity can be destructive to subway tunnels.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273627,
 		tcgplayer: 95995

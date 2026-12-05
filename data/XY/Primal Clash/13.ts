@@ -60,6 +60,11 @@ const card: Card = {
 		en: "It appears as if it is skating on water. It draws prey with a sweet scent from the tip of its head.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273544,
 		tcgplayer: 95897

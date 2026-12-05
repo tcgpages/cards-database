@@ -100,6 +100,12 @@ const card: Card = {
 		en: "Known as \"The Desert Spirit,\" this Pokémon hides in the sandstorms it causes by beating its wings.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 173112 } },
+	],
+
 	thirdParty: {
 		cardmarket: 273641,
 		tcgplayer: 96008

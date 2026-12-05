@@ -86,6 +86,11 @@ const card: Card = {
 		en: "It has a mischievous spirit. If it spots an angler, it will tug on the fishing line to interfere.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273542,
 		tcgplayer: 95895

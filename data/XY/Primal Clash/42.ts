@@ -83,6 +83,11 @@ const card: Card = {
 		en: "Its hardy vitality enables it to adapt to any environment. Its pincers will never release prey.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273573,
 		tcgplayer: 95939

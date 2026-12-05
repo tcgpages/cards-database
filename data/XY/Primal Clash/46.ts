@@ -61,6 +61,11 @@ const card: Card = {
 		en: "They can't swim well yet, and they move much faster by rolling. When they're happy, they clap fins.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273576,
 		tcgplayer: 95944
