@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Es versteckt sich im Dunkeln von Höhlen. Seine Augen sind Edelsteine."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281405,
 		tcgplayer: 88857

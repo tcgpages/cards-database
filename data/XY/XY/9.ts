@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Sein süßer Duft leitet Volbeat an, über 200 verschiedene Lichtmuster an den Nachthimmel zu malen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281346,
 		tcgplayer: 86269

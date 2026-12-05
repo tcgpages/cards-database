@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Mit dem Alter wird der Körper dieses Pokémon immer länger. Es schläft um Äste gewickelt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281384,
 		tcgplayer: 85104
