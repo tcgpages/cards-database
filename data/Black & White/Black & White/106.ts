@@ -51,6 +51,7 @@ const card: Card = {
 		},
 		{
 			type: 'reverse',
+			languages: ["fr", "es", "it", "pt", "de"],
 			thirdParty: {
 				cardmarket: 279844,
 				tcgplayer: 85466
