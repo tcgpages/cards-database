@@ -1,0 +1,22 @@
+meta {
+  name: Japanese Gyarados TCGplayer products by foil pattern
+  type: http
+  seq: 32
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV2a-130
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV2a-130
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 566475
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 566672
+  res.body.variants_detailed[2].thirdParty.tcgplayer: eq 566825
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 719583
+  res.body.variants_detailed[1].thirdParty.cardmarket: eq 837484
+  res.body.variants_detailed[2].thirdParty.cardmarket: eq 837485
+}

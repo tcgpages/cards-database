@@ -59,6 +59,22 @@ jobs:
         cd server
         bun run --bun validate
 
+    - name: Verify compiled marketplace identities
+      if: runner.os == 'Linux'
+      working-directory: server
+      env:
+        TCGPLAYER_PR_HEAD: ${{ github.event.pull_request.head.sha }}
+      run: bun ../scripts/tcgplayer/report-compiled-coverage.ts "$RUNNER_TEMP/tcgplayer-scalar-ids.jsonl"
+
+    - name: Retain source-qualified product IDs
+      if: runner.os == 'Linux'
+      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+      with:
+        name: tcgplayer-source-identities-${{ github.sha }}
+        path: ${{ runner.temp }}/tcgplayer-scalar-ids.jsonl*
+        if-no-files-found: error
+        retention-days: 3
+
     - name: Validate some requests
       shell: bash
       env:

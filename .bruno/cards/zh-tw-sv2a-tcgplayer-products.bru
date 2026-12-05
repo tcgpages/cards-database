@@ -1,0 +1,24 @@
+meta {
+  name: Traditional Chinese Gyarados retains its own marketplace metadata
+  type: http
+  seq: 33
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SV2a-130
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV2a-130
+}
+
+tests {
+  test('Japanese TCGplayer products stay on the Japanese printings', function () {
+    const printings = res.getBody().variants_detailed;
+    expect(printings.map(p => p.thirdParty.cardmarket)).to.deep.equal([719583, 837484, 837485]);
+    expect(printings.every(p => p.thirdParty.tcgplayer == null)).to.equal(true);
+  });
+}
