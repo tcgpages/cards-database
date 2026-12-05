@@ -92,6 +92,11 @@ const card: Card = {
 		en: "Thanks to Mightyena's outstanding leadership, it's very good at combination attacks that can leave a foe helpless.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282529,
 		tcgplayer: 97064

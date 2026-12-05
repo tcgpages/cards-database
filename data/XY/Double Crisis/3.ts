@@ -55,6 +55,11 @@ const card: Card = {
 		en: "Spheal's Water Gun can put out any fire. Flames used by opponents have no effect!",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282514,
 		tcgplayer: 97049

@@ -81,6 +81,11 @@ const card: Card = {
 		en: "When Lairon uses Take Down, the impact from its solid body is enough to destroy concrete!",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282524,
 		tcgplayer: 97059

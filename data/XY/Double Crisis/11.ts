@@ -79,6 +79,11 @@ const card: Card = {
 		en: "Claydol's beam can seize opponents and keep them from moving. Long-range attacks are its specialty!",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282522,
 		tcgplayer: 97057

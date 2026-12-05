@@ -79,6 +79,11 @@ const card: Card = {
 		en: "Poochyena can easily detect invading foes with its acute sense of smell. It's an excellent lookout!",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282527,
 		tcgplayer: 97063
