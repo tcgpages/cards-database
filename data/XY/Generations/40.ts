@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Es hebt Georok hoch, um seinen Körper zu trainieren. Außerdem übt es sich in jeder Art von Kampfsport."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113698 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113698 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288478,
 		tcgplayer: 113698

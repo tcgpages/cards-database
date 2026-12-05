@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es beleckt seine Opfer mit seiner Zunge und stiehlt ihnen so Lebenskraft. Es lauert im Dunkeln auf sie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113692 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113692 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288472,
 		tcgplayer: 113692

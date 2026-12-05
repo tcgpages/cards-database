@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Austos, die im Meer mit starker Strömung leben, werden groß und entwickeln scharfe Stacheln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113678 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113678 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288460,
 		tcgplayer: 113678

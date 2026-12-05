@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Je größer der Pilz auf seinem Rücken wird, desto stärker werden auch die Sporen, die es verteilt"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113665 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113665 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288449,
 		tcgplayer: 113665

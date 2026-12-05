@@ -66,6 +66,19 @@ const card: Card = {
 		de: "Obwohl es keine Augen hat, kann es Hindernisse mithilfe von Ultraschallwellen wahrnehmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113688 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113688 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288468,
 		tcgplayer: 113688

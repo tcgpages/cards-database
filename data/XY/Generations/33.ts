@@ -66,6 +66,19 @@ const card: Card = {
 		de: "Eingehüllt in seinen gasförmigen, Gift enthaltenden Körper würde jeder in Ohnmacht fallen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113691 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113691 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288471,
 		tcgplayer: 113691

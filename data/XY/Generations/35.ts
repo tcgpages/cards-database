@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es versteckt sich im Schatten der Menschen und absorbiert deren Wärme, sodass die Menschen frieren."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113693 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113693 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288473,
 		tcgplayer: 113693

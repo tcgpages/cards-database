@@ -82,6 +82,14 @@ const card: Card = {
 		de: "Ein Legendäres Vogel-Pokémon, das angeblich in Gletschern verirrten Wanderern den Weg weist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113683 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288407,
 		tcgplayer: 113683

@@ -84,6 +84,31 @@ const card: Card = {
 		de: "Es streckt seinen Schweif nach oben, um seine Umgebung zu prüfen. Häufig fährt ein Blitz hinein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113684 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113684 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			thirdParty: { tcgplayer: 144670 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pikachu"],
+			thirdParty: { tcgplayer: 257770 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288464,
 		tcgplayer: 113684

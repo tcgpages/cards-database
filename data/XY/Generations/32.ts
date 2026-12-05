@@ -76,6 +76,31 @@ const card: Card = {
 		de: "Es ist stets in Gedanken versunken und niemand weiß, worüber es nachdenkt. Es kann mit seiner Rute gut angeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113690 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113690 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			thirdParty: { tcgplayer: 153283 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pikachu"],
+			thirdParty: { tcgplayer: 723260 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288470,
 		tcgplayer: 113690

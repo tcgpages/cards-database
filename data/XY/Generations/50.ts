@@ -80,6 +80,30 @@ const card: Card = {
 		de: "Eine Ansammlung von Piepi bei Vollmond tanzen zu sehen, soll Freude verheißen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113708 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113708 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			thirdParty: { tcgplayer: 136645 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pikachu"]
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288488,
 		tcgplayer: 113708

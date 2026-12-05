@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Es kämpft mit vollem Einsatz, nachdem es sich mit seinen drei Schweifen auspeitschte, um sich anzustacheln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113715 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113715 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288495,
 		tcgplayer: 113715

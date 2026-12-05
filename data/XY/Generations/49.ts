@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Aufgrund seiner kurzen Beine kann es sich nicht umdrehen. Es kann immer nur in eine Richtung laufen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113707 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113707 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288487,
 		tcgplayer: 113707

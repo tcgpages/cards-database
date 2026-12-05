@@ -71,6 +71,19 @@ const card: Card = {
 		de: "Wittert es Gefahr, hüllt es sich in Blasen aus seinem Maul, um größer zu erscheinen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113679 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113679 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288461,
 		tcgplayer: 113679

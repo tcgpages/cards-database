@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es kann eine Nadel hören, die in 1 km Entfernung zu Boden fällt. Es lebt in der Stille der Berge."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113709 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113709 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288489,
 		tcgplayer: 113709

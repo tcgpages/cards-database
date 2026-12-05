@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Wenn es sich auflädt, zucken seine Muskeln und es wird aggressiver und kampflustiger."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113685 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113685 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288465,
 		tcgplayer: 113685

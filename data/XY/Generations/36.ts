@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Der beschwingte Gang dieses Pokémon bezaubert Zuschauer und lässt sie im Takt dazu tanzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113694 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113694 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288474,
 		tcgplayer: 113694

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es ist geschickt darin, Menschen zu beeinflussen. Man sagt, es könne dünne Wände aus Luft nur durch Mimen entstehen lassen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113710 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113710 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288490,
 		tcgplayer: 113710
