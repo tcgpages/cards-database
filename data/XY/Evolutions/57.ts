@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Sein ganzer Körper besteht aus Muskeln. Auch wenn es nur so groß wie ein Menschenkind ist, kann es 100 Erwachsene jonglieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124070 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124070 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293411,
 		tcgplayer: 124070

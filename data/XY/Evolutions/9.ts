@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Von Geburt an brennt die Flamme auf seiner Schwanzspitze. Sobald sie erlischt, erlischt auch sein Lebenslicht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124022 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124022 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293366,
 		tcgplayer: 124022

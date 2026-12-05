@@ -101,6 +101,19 @@ const card: Card = {
 		de: "In seiner harten Schale ist ein weicher Körper. Einem brutalen Angriff hat es nichts entgegenzusetzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124017 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124017 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293361,
 		tcgplayer: 124017

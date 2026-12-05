@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Sein Körper ist mit reinem, weißem Fell überzogen. Je kälter es wird, desto aktiver wird dieses Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124042 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124042 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293386,
 		tcgplayer: 124042

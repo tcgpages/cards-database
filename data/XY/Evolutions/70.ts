@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es legt mehrere Eier am Tag. Sie sind sehr nahrhaft und außerordentlich schmackhaft."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124083 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124083 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293430,
 		tcgplayer: 124083

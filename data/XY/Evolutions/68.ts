@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es läuft stets mit einer Lauchstange umher. Damit baut es sein Nest."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124081 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124081 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293440,
 		tcgplayer: 124081

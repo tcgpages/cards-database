@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Seine markigen Arme können innerhalb von nur zwei Sekunden 1 000 Schläge verteilen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124072 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124072 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293413,
 		tcgplayer: 124072

@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Seine glatte, schwarze Haut ist dünn und feucht. Teilweise sind seine Innereien als spiralförmige Muster sichtbar."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124036 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124036 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293379,
 		tcgplayer: 124036

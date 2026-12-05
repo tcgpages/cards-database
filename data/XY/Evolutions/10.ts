@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es schlägt im Kampf mit seinem Schwanz nach seinen Gegnern. Anschließend zerfetzt es die Gegner mit seinen scharfen Klauen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124023 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124023 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293367,
 		tcgplayer: 124023

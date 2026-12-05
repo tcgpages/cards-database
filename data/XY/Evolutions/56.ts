@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Im Kampf gräbt es sich ein und attackiert den Gegner aus einer unvorhersehbaren Richtung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124069 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124069 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293410,
 		tcgplayer: 124069

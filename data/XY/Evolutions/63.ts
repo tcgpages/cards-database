@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein possierliches Aussehen macht es zu einem beliebten Haustier. Es ist jedoch sehr selten und schwer zu finden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124076 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124076 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293416,
 		tcgplayer: 124076

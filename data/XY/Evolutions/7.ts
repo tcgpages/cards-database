@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es kann in Schwärmen auftauchen. Während seines rasanten Fluges sticht es mit dem Giftstachel an seinem Hinterteil zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124020 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124020 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293364,
 		tcgplayer: 124020

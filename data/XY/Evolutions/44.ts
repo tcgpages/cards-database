@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Es kann leicht wütend werden. Durch kräftiges Drehen seines ausgeprägten Horns kann es sogar durch Diamanten bohren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124057 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124057 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293399,
 		tcgplayer: 124057

@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es hat kleine Backentaschen, die mit Elektrizität gefüllt sind. Bei Gefahr entlädt es sie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124048 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124048 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293392,
 		tcgplayer: 124048

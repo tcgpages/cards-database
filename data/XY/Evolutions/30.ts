@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es taucht in großer Anzahl an Ufern auf. Nachts leuchtet der Kern in seiner Mitte rot auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124043 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124043 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293387,
 		tcgplayer: 124043

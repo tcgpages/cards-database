@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Ein Pokémon, das in chinesischen Legenden beschrieben wird. Man sagt, es bewegt sich mit schier unglaublicher Geschwindigkeit."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124031 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124031 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293374,
 		tcgplayer: 124031

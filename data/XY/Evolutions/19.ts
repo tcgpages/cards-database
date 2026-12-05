@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Sein Körper ist leicht und seine Beine extrem kräftig. Es kommt mit einem Sprung über den Ayers Rock."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124032 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124032 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293375,
 		tcgplayer: 124032

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Unter Einsatz der neuesten Technologie ist es Forschern endlich gelungen, das erste künstliche POKéMON zu erschaffen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124084 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124084 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293431,
 		tcgplayer: 124084

@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Es hat neun lange Schweife und sein Fell glänzt gülden. Man sagt, es soll 1 000 Jahre alt werden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124028 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124028 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293371,
 		tcgplayer: 124028

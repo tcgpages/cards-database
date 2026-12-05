@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Ein Legendäres Vogel-Pokémon. Beim Fliegen macht es knackende und schnappende Geräusche."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124055 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124055 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293425,
 		tcgplayer: 124055
