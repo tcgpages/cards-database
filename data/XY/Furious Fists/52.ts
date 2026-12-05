@@ -94,6 +94,11 @@ const card: Card = {
 		de: "Es stampft auf den Boden, um Energie zu generieren. Ein einziger Armschlag reicht aus, um einen 10 t schweren LKW durch die Luft zu wirbeln."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281716,
 		tcgplayer: 92229

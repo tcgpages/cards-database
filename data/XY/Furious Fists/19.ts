@@ -102,6 +102,11 @@ const card: Card = {
 		de: "Erzeugt ein Diamantstaubgestöber durch das Einfrieren der Luft um sich herum."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281683,
 		tcgplayer: 92194

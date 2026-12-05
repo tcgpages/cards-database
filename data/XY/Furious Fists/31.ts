@@ -99,6 +99,11 @@ const card: Card = {
 		de: "Es feuert Freunde mit Pompons an, die aus Funken besteht. Es holt sich Energie aus Telegrafenmasten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281695,
 		tcgplayer: 92206

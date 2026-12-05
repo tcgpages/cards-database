@@ -102,6 +102,11 @@ const card: Card = {
 		de: "Es versteckt sich, indem es mit seinen Flügeln Wüstensand aufwirbelt. Rote Augenlider schützen es vor dem Sand."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281740,
 		tcgplayer: 92256

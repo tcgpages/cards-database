@@ -69,6 +69,11 @@ const card: Card = {
 		de: "In seinem Bauch ist ein Flammensack, der stets brennt. Umarmt man es, fühlt es sich warm an."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281676,
 		tcgplayer: 92184
