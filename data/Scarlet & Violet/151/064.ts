@@ -89,6 +89,14 @@ const card: Card = {
 				cardtrader: 261188
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 520725
+			}
+		},
 	],
 
 	illustrator: "Mitsuhiro Arita",
