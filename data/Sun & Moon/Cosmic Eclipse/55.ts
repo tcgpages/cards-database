@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Es lebt allein, entfernt von anderen. Jedes von ihnen denkt, es sei das Bedeutendste unter ihnen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201231 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201231 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407924,
 		tcgplayer: 201231

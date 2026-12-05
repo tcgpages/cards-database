@@ -74,6 +74,11 @@ const card: Card = {
 		de: "Natu kann noch nicht fliegen, aber hervorragend springen. So erreicht es selbst hoch liegende Äste, an deren Knospen es dann pickt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201253 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201253 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408034,
 		tcgplayer: 201253

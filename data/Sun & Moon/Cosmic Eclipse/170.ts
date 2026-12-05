@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Sie streiten sich mit Gruppen von Quartermak um die bequemsten Bäume. Etwa die Hälfte dieser Revierkämpfe gewinnen sie."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201292 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201292 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408474,
 		tcgplayer: 201292

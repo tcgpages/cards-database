@@ -92,6 +92,11 @@ const card: Card = {
 		de: "In der Vorzeit lebte es im warmen Meer. Es tarnte sich als Seegras, um Beute aufzulauern und sie dann zu verschlingen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201159 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201159 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407704,
 		tcgplayer: 201159

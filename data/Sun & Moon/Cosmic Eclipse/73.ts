@@ -96,6 +96,11 @@ const card: Card = {
 		de: "Es hat 14 lange stachelartige Strähnen auf dem Rücken, die sich unfreiwillig aufstellen, wenn es sich freut oder von etwas überrascht wird."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201247 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201247 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408014,
 		tcgplayer: 201247

@@ -99,6 +99,11 @@ const card: Card = {
 		de: "Es friert seine Beute ein und verschlingt sie im Ganzen. Am liebsten frisst es von vornherein gefrorene Pokémon wie Gelatini."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201224 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201224 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407889,
 		tcgplayer: 201224

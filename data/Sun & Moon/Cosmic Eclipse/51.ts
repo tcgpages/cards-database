@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Die Nerven in seiner Nase sind sehr empfindlich. Sieht es etwas Neues, berührt es es zuerst mit der Nase."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201227 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201227 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407904,
 		tcgplayer: 201227

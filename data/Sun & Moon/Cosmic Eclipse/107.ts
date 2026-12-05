@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Sein Kiefer kann sogar Felsen zermalmen, ist aber so schwer, dass es sich nicht aufrichten kann, wenn es hinfällt. Das nutzen Ganovil aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201136 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201136 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408179,
 		tcgplayer: 201136

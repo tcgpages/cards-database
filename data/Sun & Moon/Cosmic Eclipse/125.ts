@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Mit Speichel klebt es sich Blätter als Markierung auf die Schultern. Die Anordnung dieser Blätter zeigt, welcher Gruppe sie angehören."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201165 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201165 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408274,
 		tcgplayer: 201165

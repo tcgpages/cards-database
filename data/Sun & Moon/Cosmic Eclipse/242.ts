@@ -75,6 +75,10 @@ const card: Card = {
 		de: "Da Magnetilo Stromausfälle verursacht, werden in vielen Kraftwerken Radiowellen ausgesendet, die es nicht leiden kann, um es zu vertreiben."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201353 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398539,
 		tcgplayer: 201353

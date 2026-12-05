@@ -78,6 +78,11 @@ const card: Card = {
 		de: "Es ist noch kein guter Schwimmer und bewegt sich rollend schneller fort. Ist es froh, klatscht es mit seinen Flossen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201225 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201225 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407894,
 		tcgplayer: 201225

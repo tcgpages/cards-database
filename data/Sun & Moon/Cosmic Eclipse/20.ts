@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Es legt seine Federpfeile an, um sie auf Gegner zu schießen. Muss ein Schuss sitzen, zieht es zur Konzentration an einer seiner Kopfranken."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201926 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201926 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407754,
 		tcgplayer: 201926

@@ -90,6 +90,11 @@ const card: Card = {
 		de: "Die fröhliche Stimmung seines Trainers verleiht ihm Energie für psychokinetische Kraft. Wenn es glücklich ist, tanzt und dreht es sich."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201256 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201256 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408049,
 		tcgplayer: 201256

@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Dieses Wesen ist vermutlich eine Ultrabestie. Es nähert sich Menschen tänzelnd, nur um dann plötzlich seinen Kopf explodieren zu lassen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201279 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201279 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408164,
 		tcgplayer: 201279

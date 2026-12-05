@@ -67,6 +67,11 @@ const card: Card = {
 		de: "Es hält sich ständig bei Vulkanen auf und ist stets kriechend auf der Suche nach warmen Aufenthaltsorten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201198 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201198 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407779,
 		tcgplayer: 201198

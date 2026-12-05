@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Es lebte für gewöhnlich an seichten Stellen im Meer. Bei Ebbe kam es an Land, um nach Beute zu suchen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201160 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201160 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407709,
 		tcgplayer: 201160

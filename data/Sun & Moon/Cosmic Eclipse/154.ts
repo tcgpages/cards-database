@@ -104,6 +104,11 @@ const card: Card = {
 		de: "Es verfügt über einen feinen Geruchssinn, mit dem es selbst die schwächsten Gerüche erkennen kann. Es hilft deshalb oft in Konditoreien aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201202 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201202 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408414,
 		tcgplayer: 201202

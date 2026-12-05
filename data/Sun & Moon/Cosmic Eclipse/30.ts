@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Ein siegverheißendes Pokémon. Man sagt, Trainer, die ein Victini in ihrem Team haben, seien unschlagbar."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201207 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201207 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407799,
 		tcgplayer: 201207

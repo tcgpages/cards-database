@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Steckt mit dem Feuer um sein Kinn seine Fäuste in Brand und holt zu feurigen Fausthieben aus. Zeigt großen Teamgeist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201211 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201211 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407814,
 		tcgplayer: 201211

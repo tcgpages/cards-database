@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Der übermäßige Einsatz seines Schweifes hatte die Zurückbildung seiner Hände zur Folge. Es lebt in den Kronen hoher Bäume."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201291 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201291 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408469,
 		tcgplayer: 201291

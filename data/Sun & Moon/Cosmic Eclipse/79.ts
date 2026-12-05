@@ -103,6 +103,11 @@ const card: Card = {
 		de: "Dieses Pokémon kann zwar angeblich die Zukunft voraussehen, aber seine Kräfte reichen nicht aus, um diese auch zu ändern."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201254 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201254 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408039,
 		tcgplayer: 201254

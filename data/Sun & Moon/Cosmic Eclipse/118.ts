@@ -69,6 +69,11 @@ const card: Card = {
 		de: "Zurrt es seinen Gürtel fest, gewinnt es an Kraft. Wilde Exemplare flechten sich ihren Gürtel in Handarbeit aus Ranken."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201150 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201150 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408239,
 		tcgplayer: 201150

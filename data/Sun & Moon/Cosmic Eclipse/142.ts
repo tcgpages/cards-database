@@ -106,6 +106,11 @@ const card: Card = {
 		de: "Öffnet es eine Ultrapforte, ebnet es mitunter für fremde Energie und Lebewesen den Weg in unsere Welt."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201187 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201187 } },
+	],
+
 	thirdParty: {
 		cardmarket: 450388,
 		tcgplayer: 201187

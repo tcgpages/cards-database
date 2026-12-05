@@ -81,6 +81,11 @@ const card: Card = {
 		de: "Blickt man direkt in den Feuerball in seinem Inneren, wird einem die Seele ausgesaugt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201259 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201259 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408064,
 		tcgplayer: 201259

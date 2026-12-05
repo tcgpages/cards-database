@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Es schwimmt so schnell wie ein Rennboot. Seine Flügel haben scharfe Seiten und können Packeis schneiden."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201232 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201232 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407929,
 		tcgplayer: 201232

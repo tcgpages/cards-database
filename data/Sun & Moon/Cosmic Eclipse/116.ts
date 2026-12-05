@@ -74,6 +74,11 @@ const card: Card = {
 		de: "Wenn es die Beulen auf seinem Kopf zum Schwingen bringt, tobt je nach Umgebung entweder das Wasser oder die Erde bebt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201148 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201148 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408229,
 		tcgplayer: 201148

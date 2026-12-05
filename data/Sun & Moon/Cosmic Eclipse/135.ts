@@ -105,6 +105,11 @@ const card: Card = {
 		de: "Es heißt, dass ein Caesurio ungeachtet seiner Stärke seinen Rang als Anführer abtreten muss, wenn die Klinge an seinem Kopf schartig wird."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201179 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201179 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408324,
 		tcgplayer: 201179

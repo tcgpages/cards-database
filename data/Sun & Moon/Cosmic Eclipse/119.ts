@@ -61,6 +61,11 @@ const card: Card = {
 		de: "Es folgt treu seinem großen Vorbild, Pandagro. Begeht Pam-Pam einen schwerwiegenden Fehler, nimmt ihm Pandagro sein Blatt ab."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201151 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201151 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408244,
 		tcgplayer: 201151

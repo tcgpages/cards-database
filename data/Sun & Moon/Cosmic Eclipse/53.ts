@@ -93,6 +93,11 @@ const card: Card = {
 		de: "Der Legende nach erschuf sein Regen das Meer. Es und Groudon lieferten sich einen langen Kampf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201229 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201229 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407914,
 		tcgplayer: 201229

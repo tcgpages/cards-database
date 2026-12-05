@@ -86,6 +86,11 @@ const card: Card = {
 		de: "Wenn man es aus einem Fossil wiederherstellt und ins Meer entlässt, geht es ihm dort nicht gut, da die Wasserqualität sich verändert hat."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201143 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201143 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408204,
 		tcgplayer: 201143

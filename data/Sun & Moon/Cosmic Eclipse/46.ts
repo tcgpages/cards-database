@@ -89,6 +89,11 @@ const card: Card = {
 		de: "Sie verzehren Unmengen an Fisch-Pokémon, weshalb sie von Fischern vertrieben werden, wenn sie sich zu stark vermehren."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201222 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201222 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407879,
 		tcgplayer: 201222
