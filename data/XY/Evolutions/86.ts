@@ -28,6 +28,19 @@ const card: Card = {
 
 	trainerType: "Tool",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124099 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124099 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293448,
 		tcgplayer: 124099

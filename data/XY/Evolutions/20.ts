@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Es wurde in der Nähe eines Vulkans gefunden. Die Körpertemperatur dieses Feuerspuckers liegt bei fast 1200 Grad Celsius."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124033 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124033 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293376,
 		tcgplayer: 124033

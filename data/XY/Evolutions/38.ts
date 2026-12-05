@@ -110,6 +110,19 @@ const card: Card = {
 		de: "Schließen sich mehrere Magnetilo zusammen, entsteht dieses Pokémon. Es entlädt kräftige Hochspannungsmagnetwellen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124051 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124051 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293394,
 		tcgplayer: 124051

@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Ein formidabler Schwimmer. Es kann Brustschwimmen, Freistil und Schmetterling. Kein Mensch kann schneller schwimmen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124038 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124038 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293382,
 		tcgplayer: 124038

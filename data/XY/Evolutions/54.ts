@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es gräbt und lebt im Erdboden. Bei Gefahr rollt es sich zum Schutz zu einem Ball zusammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124067 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124067 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293408,
 		tcgplayer: 124067

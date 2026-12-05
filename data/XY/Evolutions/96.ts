@@ -16,6 +16,19 @@ const card: Card = {
 	set: Set,
 	energyType: "Normal",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124109 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124109 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293458,
 		tcgplayer: 124109

@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Es explodiert schon bei kleinsten Reizen. Sein Spitzname „Die Bombenkugel“ spiegelt die Furcht der Menschen wider."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124053 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124053 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293396,
 		tcgplayer: 124053

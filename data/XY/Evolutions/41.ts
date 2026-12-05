@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es konsumiert am liebsten Elektrizität. Gelegentlich sieht man es in der Nähe von Kraftwerken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124054 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124054 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293397,
 		tcgplayer: 124054

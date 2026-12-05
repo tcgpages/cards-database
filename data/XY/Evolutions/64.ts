@@ -95,6 +95,14 @@ const card: Card = {
 	retreat: 1,
 	stage: "Basic",
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124077 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293417,
 		tcgplayer: 124077

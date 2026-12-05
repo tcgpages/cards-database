@@ -69,6 +69,19 @@ const card: Card = {
 		de: "In seiner Jugend hat es sechs hinreißende Schweife. Während es wächst, kommen noch weitere neue Schweife hinzu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124027 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124027 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293370,
 		tcgplayer: 124027

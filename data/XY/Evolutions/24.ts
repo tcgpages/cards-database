@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Seine beiden Beine sind gut entwickelt. Auch wenn es an Land leben kann, bevorzugt es das Leben im Wasser."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124037 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124037 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293380,
 		tcgplayer: 124037

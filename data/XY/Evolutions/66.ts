@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Seine Reißzähne sind lang und scharf. Da sie ständig wachsen, nagt es immerzu an etwas, um sie abzuwetzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124079 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124079 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293419,
 		tcgplayer: 124079

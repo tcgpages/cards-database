@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Sein durchtrainierter Körper wird nie müde. Es hilft den Menschen, indem es schwere Sachen trägt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124071 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124071 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293412,
 		tcgplayer: 124071

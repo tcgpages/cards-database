@@ -100,6 +100,19 @@ const card: Card = {
 		de: "An seinen Hinterläufen hat es je drei Zehen. Da sie mit Häuten überzogen sind, kann es mühelos Flüsse durchqueren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124080 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124080 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293420,
 		tcgplayer: 124080

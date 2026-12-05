@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Ein Nachfahre des legendären Tieres Baku, das der Legende nach Träume fraß. Dieses Pokémon ist ein begnadeter Hypnotiseur."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124062 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124062 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293404,
 		tcgplayer: 124062

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Seine Haut ist grün. Beim Wachsen streift es sie ab und verpuppt sich in einen Seidenkokon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124016 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124016 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293360,
 		tcgplayer: 124016

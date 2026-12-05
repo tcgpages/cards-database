@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Falls du im Dunkeln das Gefühl hast, beobachtet zu werden und niemand ist zu sehen, ist es bestimmt Alpollo."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124060 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124060 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293403,
 		tcgplayer: 124060

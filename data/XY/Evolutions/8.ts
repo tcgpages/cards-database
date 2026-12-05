@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Blaue Lianen verdecken die wahre Identität dieses Pokémon. Es verheddert alles, was ihm zu nahe kommt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124021 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124021 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293365,
 		tcgplayer: 124021

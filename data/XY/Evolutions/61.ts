@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es lebt gewöhnlich unter der Erde. Während es sich mit 80 km/h durchs Erdreich bohrt, sucht es nach Nahrung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124074 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 124074 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 293414,
 		tcgplayer: 124074
