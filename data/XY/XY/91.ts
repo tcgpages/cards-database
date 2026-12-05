@@ -100,6 +100,11 @@ const card: Card = {
 		de: "Seine Fingerspitzen sondern etwas ab, das die Luft zu einer schützenden Wand werden lässt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281428,
 		tcgplayer: 87596
