@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es hat eine Schwäche für glitzernde Objekte. Hin und wieder schleicht es sich, in Erwartung schillernder Schätze, ins Nest von Knarksel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189206 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189206 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372398,
 		tcgplayer: 189206

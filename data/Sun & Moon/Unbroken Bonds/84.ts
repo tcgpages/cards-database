@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Seine Krallen und Stacheln brechen oft ab. Sie werden dann zu Werkzeugen für den Ackerbau verarbeitet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189183 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189183 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372375,
 		tcgplayer: 189183

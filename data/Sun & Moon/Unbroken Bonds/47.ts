@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Die Kraft seiner großen und harten Schere entspricht 10 000 PS. Durch die Größe ist sie aber auch äußerst unhandlich und sperrig."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189146 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189146 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372338,
 		tcgplayer: 189146

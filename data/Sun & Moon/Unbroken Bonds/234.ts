@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Diese Karte kann nur an Entwicklungs-Pokémon angelegt werden. Wenn diese Karte an 1 deiner Pokémon angelegt ist, lege sie am Ende des Zuges auf deinen Ablagestapel. Diese Karte liefert {C}{C}{C}-Energie, aber nur solang sie an ein Entwicklungs-Pokémon angelegt ist. Lege diese Karte auf deinen Ablagestapel, wenn sie an eine andere Karte als ein Entwicklungs-Pokémon angelegt ist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189300 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372734,
 		tcgplayer: 189300

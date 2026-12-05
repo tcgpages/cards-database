@@ -97,6 +97,32 @@ const card: Card = {
 		de: "Einst wurde es für seine Fähigkeit verehrt, Eisen erschaffen zu können. Nach 3 000 Jahren ist es aus einem unerfindlichen Grund wieder erwacht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189228 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189228 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 264434 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			stamp: ["set-logo"],
+			thirdParty: { tcgplayer: 276390 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 372418,
 		tcgplayer: 189228

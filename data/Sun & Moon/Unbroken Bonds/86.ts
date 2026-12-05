@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Digdri sind Drillinge und normalerweise ein Herz und eine Seele. Nur ganz selten streiten sie sich, welcher Kopf zuerst ans Futter darf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189185 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189185 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372377,
 		tcgplayer: 189185

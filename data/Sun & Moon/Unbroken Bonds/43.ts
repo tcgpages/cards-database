@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Ein von Grund auf begriffsstutziges Pokémon. Verliert es seine Rute mitsamt Muschas, entwickelt es sich zu Flegmon zurück."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189142 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189142 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372334,
 		tcgplayer: 189142

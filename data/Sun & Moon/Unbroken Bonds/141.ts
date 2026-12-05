@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Der von ihm verströmte Duft verzückt jeden, der ihn riecht. Je nachdem, was es frisst, ändert sich sein Duft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189241 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189241 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372427,
 		tcgplayer: 189241

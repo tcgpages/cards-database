@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Eigentlich ein sehr braves Pokémon, das aber fürchterlich weint und tobt, wenn man den runden, weißen Stein aus seinem Beutel nimmt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189263 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189263 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372449,
 		tcgplayer: 189263

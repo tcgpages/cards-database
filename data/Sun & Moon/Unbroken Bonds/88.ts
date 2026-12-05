@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Es klettert Berghänge bis zum Gipfel empor. Einmal oben angekommen, rollt es über den Bergpfad sogleich wieder hinunter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189187 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189187 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372379,
 		tcgplayer: 189187

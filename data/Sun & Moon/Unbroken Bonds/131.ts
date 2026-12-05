@@ -58,6 +58,19 @@ const card: Card = {
 		de: "In Nächten mit vielen Sternschnuppen bilden Pii einen Kreis und tanzen. Der Anblick dieses Spektakels soll Glück bringen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189229 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189229 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372211,
 		tcgplayer: 189229

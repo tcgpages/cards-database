@@ -80,6 +80,19 @@ const card: Card = {
 		de: "In mondlosen Nächten sucht es nach Opfern, die es mit einem Fluch belegen kann. Zu Hause ist man daher am sichersten aufgehoben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189169 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189169 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372357,
 		tcgplayer: 189169

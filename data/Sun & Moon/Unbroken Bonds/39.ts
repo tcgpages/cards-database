@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Selbst unter den Wasser-Pokémon gilt es als hervorragender Schwimmer. Dennoch hält es sich vorwiegend an Land auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189114 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189114 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372330,
 		tcgplayer: 189114

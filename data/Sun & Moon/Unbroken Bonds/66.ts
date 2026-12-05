@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Iksbat hat sehr scharfe Zähne, sodass seine Beute oft nichts davon merkt, wenn es in der Dunkelheit zubeißt und ihr Blut aussaugt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189166 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189166 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372354,
 		tcgplayer: 189166

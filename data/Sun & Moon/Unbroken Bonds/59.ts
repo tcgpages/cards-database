@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es erzeugt mit einem Organ in seinem Bauch Elektrizität. In seinem großen Kiefer speichert es Strom für enorm starke Elektrosalven."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189160 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189160 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372349,
 		tcgplayer: 189160

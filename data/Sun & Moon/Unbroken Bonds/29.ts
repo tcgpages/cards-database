@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es ist wild und egoistisch, aber Schwächere anzugreifen findet es langweilig und abstoßend. Nur gegen Stärkere kommt es richtig in Fahrt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189078 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189078 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372321,
 		tcgplayer: 189078

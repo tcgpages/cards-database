@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Der Körper dieser Ultrabestie ist dünn wie Papier und so scharfkantig wie eine geschliffene Klinge."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189061 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189061 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372312,
 		tcgplayer: 189061

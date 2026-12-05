@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Diese Kreatur kam durch eine Ultrapforte. Sie besteht anscheinend aus mehreren aufeinandergestapelten Wesen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189205 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189205 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372397,
 		tcgplayer: 189205

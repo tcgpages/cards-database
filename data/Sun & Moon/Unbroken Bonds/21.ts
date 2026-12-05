@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Hat es sich erst einmal an Menschen gewöhnt, wird es sehr zutraulich. In der Wildnis liefert es sich jedoch heftige Revierkämpfe mit Wuffels."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189062 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189062 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372313,
 		tcgplayer: 189062

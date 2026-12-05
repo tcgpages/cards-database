@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Nimmt es in einem heißen Kampf Schaden, wird es hart wie Stein und fällt in eine Trance, um seinen Verstand zu schärfen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189068 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189068 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372316,
 		tcgplayer: 189068

@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Auf der Flucht vor seinen Feinden nutzt es die Schwimmhäute an seinen Hinterläufen, um von Insel zu Insel zu schwimmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189244 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189244 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372430,
 		tcgplayer: 189244

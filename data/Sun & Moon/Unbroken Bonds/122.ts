@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Da seine metallischen Haare schwer sind, ist es nicht besonders flink. Im Gegenzug kann es sich aber durch harte Felsschichten graben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189221 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189221 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372411,
 		tcgplayer: 189221

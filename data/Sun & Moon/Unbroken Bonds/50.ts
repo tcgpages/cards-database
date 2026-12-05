@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Ein Legendäres Eis-Pokémon, das auf den Helden wartet, der seinen verstümmelten Körper mit Wunsch und Wirklichkeit heilt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189149 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189149 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372341,
 		tcgplayer: 189149

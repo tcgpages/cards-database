@@ -102,6 +102,25 @@ const card: Card = {
 		de: "Der Legende nach soll es vor langer Zeit an der Seite eines Kriegshelden gekämpft und so an der Eroberung eines Landes mitgewirkt haben."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189063 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189063 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 243855 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 372314,
 		tcgplayer: 189063

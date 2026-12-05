@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es vergräbt sich unter Blättern, wo es nahezu regungslos verharrt und Humus frisst. Tritt man versehentlich auf es, verteilt es Stromschläge."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189159 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189159 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372348,
 		tcgplayer: 189159

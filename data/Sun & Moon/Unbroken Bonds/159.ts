@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es schlägt mit Krallen zu oder schnurrt, je nachdem, ob es gerade wütend oder zutraulich ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189261 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189261 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372447,
 		tcgplayer: 189261

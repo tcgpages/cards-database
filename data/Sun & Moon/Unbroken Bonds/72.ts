@@ -98,6 +98,19 @@ const card: Card = {
 		de: "In Alola hat es Hypno hauptsächlich auf Koalelu abgesehen. Menschen schadet es kaum."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189172 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189172 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372360,
 		tcgplayer: 189172

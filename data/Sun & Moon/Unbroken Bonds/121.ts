@@ -66,6 +66,19 @@ const card: Card = {
 		de: "Es ist so kräftig, dass es sich mühelos durch Schichten von Lavagestein graben kann. An der Oberfläche zeigt es sich nur selten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189220 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189220 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372410,
 		tcgplayer: 189220

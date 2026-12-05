@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es umwickelt Beute, indem es seine Arme, die aus Ranken bestehen, verlängert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189059 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189059 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372310,
 		tcgplayer: 189059

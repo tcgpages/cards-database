@@ -77,6 +77,19 @@ const card: Card = {
 		de: "Das ganzjährig warme Klima der Alola-Region bietet ihm günstige Lebensbedingungen. Ab und an trifft man es sogar außerhalb von Wüsten an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189214 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189214 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372403,
 		tcgplayer: 189214

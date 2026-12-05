@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Ein Pokémon, das aus 108 Geistern besteht. Es ist an einen Spalt in einem mysteriösen Stein gebunden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189212 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189212 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372402,
 		tcgplayer: 189212

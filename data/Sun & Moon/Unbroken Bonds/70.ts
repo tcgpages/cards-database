@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Unartige Kinder holt sich Gengar. So heißt es weltweit in mündlichen Überlieferungen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189170 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189170 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372358,
 		tcgplayer: 189170

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es wird für seine Flüche und Beschwörungen gefürchtet. Wenn ihm danach ist, spricht es auch mal Bannsprüche, die Menschen helfen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189178 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189178 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372366,
 		tcgplayer: 189178

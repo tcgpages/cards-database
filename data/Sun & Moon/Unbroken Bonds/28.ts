@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Zutrauliche Miezunder schmiegen sich sogar an ihren Trainer an. Sie sind so stark, dass dieser dabei am ganzen Körper Kratzwunden erleidet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189075 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189075 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372320,
 		tcgplayer: 189075

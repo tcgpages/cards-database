@@ -98,6 +98,19 @@ const card: Card = {
 		de: "In Gefahrensituationen hebt es seine Ohren an und setzt Psycho-Kräfte frei, die einen 10 t schweren LKW zu Schrott verarbeiten können."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189180 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189180 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372372,
 		tcgplayer: 189180

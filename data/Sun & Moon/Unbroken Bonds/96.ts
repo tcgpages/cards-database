@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Dieses Pokémon lebt in Eiswasser. Wird es an Land kalt, verlässt es das Wasser und sucht nach Futter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189195 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189195 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372387,
 		tcgplayer: 189195

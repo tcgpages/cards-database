@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Je mehr es sich elektrisch auflädt, desto aggressiver wird es. Man vermutet, dass die Elektrizität den Stress verursache."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189154 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189154 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372346,
 		tcgplayer: 189154

@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Nimm 3 {R}-Energiekarten aus deinem Ablagestapel auf deine Hand. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189275 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372731,
 		tcgplayer: 189275

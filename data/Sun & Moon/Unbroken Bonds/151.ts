@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Lässt ein Feind auch nur einen der drei Köpfe für nur eine Sekunde aus den Augen, wird er sofort gepickt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189253 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189253 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372437,
 		tcgplayer: 189253

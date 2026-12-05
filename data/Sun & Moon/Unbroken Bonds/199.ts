@@ -92,6 +92,14 @@ const card: Card = {
 		cost: ["Fighting", "Fighting", "Colorless"]
 	}],
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189308 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372373,
 		tcgplayer: 189308

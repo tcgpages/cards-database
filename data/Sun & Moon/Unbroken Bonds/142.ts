@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Es produziert verschiedene Düfte. Im Kampf verschafft es sich einen Vorteil, indem es einen Duft verströmt, der dem Gegner zuwider ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189242 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189242 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372428,
 		tcgplayer: 189242

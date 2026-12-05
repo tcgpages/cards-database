@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Da es keine Augäpfel hat, ist es blind. Mithilfe von Ultraschallwellen, die es aus dem Mund aussendet, erkundet es seine Umgebung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189164 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189164 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372352,
 		tcgplayer: 189164
