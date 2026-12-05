@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Erst schlitzt es seine Beute auf, dann schärft es seine Klingen an den Felsen eines Flussbetts. Jedes Gladiantri besitzt einen Lieblingsfelsen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201178 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201178 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408319,
 		tcgplayer: 201178

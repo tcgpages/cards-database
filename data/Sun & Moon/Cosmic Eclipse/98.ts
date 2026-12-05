@@ -99,6 +99,11 @@ const card: Card = {
 		de: "Es wickelt grünes Seegras um seine Beute und saugt ihr die Energie aus. Auf seinem Speiseplan stehen nur große Pokémon wie Wailord."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201273 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201273 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408134,
 		tcgplayer: 201273

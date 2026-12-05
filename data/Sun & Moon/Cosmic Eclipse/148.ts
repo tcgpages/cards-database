@@ -104,6 +104,11 @@ const card: Card = {
 		de: "Ein Störenfried, der heimlich in Wohnhäuser eindringt und dann wichtige Dinge versteckt sowie in allen Zimmern Watte verstreut."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201192 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201192 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408384,
 		tcgplayer: 201192

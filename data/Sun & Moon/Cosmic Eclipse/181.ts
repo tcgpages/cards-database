@@ -69,6 +69,11 @@ const card: Card = {
 		de: "Es ist stark genug, um große Baumstämme zu zerbrechen. Über Düfte aus dem Organ am Hinterteil kommuniziert es mit Artgenossen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201303 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201303 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408529,
 		tcgplayer: 201303

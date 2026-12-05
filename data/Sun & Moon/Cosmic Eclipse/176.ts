@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Dank seines langen, warmen Fells kann ihm die Kälte nichts anhaben. In Alola hat es daher leider mit dem schwülen Klima zu kämpfen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201298 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201298 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398519,
 		tcgplayer: 201298

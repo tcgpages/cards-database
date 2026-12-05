@@ -102,6 +102,11 @@ const card: Card = {
 		de: "Jedes einzelne seiner Körner verfügt über einen eigenen Willen. Kleine Pokémon verschluckt es lebendig und saugt ihnen die Lebensenergie aus."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201168 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201168 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408284,
 		tcgplayer: 201168

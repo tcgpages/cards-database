@@ -106,6 +106,11 @@ const card: Card = {
 		de: "Kommt es zum Kampf, stürzt es sich furchtlos ins Gefecht, selbst wenn sein Gegner ein vielfach größeres Drachen-Pokémon ist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201203 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201203 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408419,
 		tcgplayer: 201203

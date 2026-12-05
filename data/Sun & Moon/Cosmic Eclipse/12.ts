@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Die Früchte, die am Hals der in Alola lebenden Tropius hängen, sind die besten, denn sie sind süßer als die in anderen Regionen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201162 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201162 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407714,
 		tcgplayer: 201162

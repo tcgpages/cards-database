@@ -68,6 +68,11 @@ const card: Card = {
 		de: "Erzeugt mit seinen Wangen für Menschen unhörbare Schallwellen, um Artgenossen vor Gefahr zu warnen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201234 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201234 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407939,
 		tcgplayer: 201234

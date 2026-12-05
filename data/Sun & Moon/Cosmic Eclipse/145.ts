@@ -79,6 +79,11 @@ const card: Card = {
 		de: "Menschen, die sich im verschneiten Gebirge verlaufen haben, weist es den Weg nach unten, weil es sie so schnell wie möglich loswerden will."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201965 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201965 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408369,
 		tcgplayer: 201965

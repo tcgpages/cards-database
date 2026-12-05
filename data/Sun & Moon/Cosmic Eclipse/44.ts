@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Zieht es einem Sandan die Beine weg, gibt ein weiteres Snibunna der nun rücklings liegenden Beute mit seinen Krallen den Gnadenstoß."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201220 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201220 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398529,
 		tcgplayer: 201220

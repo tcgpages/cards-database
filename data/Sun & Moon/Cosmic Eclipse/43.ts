@@ -68,6 +68,11 @@ const card: Card = {
 		de: "Sie bilden ein Team, um gemeinsam Eier aus den Nestern von Vogel-Pokémon zu klauen. Dann streiten sie sich darüber, wer sie fressen darf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201219 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201219 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407864,
 		tcgplayer: 201219

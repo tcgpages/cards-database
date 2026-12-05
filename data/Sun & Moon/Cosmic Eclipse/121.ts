@@ -78,6 +78,11 @@ const card: Card = {
 		de: "Seine harten Scheren eignen sich sowohl für offensive als auch defensive Techniken. Kämpfe zwischen zwei Krabbox ähneln Boxkämpfen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201154 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201154 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408254,
 		tcgplayer: 201154

@@ -99,6 +99,11 @@ const card: Card = {
 		de: "Es liegt in seiner Natur, konstant Elektrizität zu speichern. Die Wälder, in denen Pikachu leben, bergen stets die Gefahr eines Blitzgewitters."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201241 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201241 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398534,
 		tcgplayer: 201241

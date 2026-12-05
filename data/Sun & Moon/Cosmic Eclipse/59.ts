@@ -76,6 +76,11 @@ const card: Card = {
 		de: "Gerät es in Gefahr, versprüht es Wasser aus seinem Federkleid und nutzt den Sprühregen, um Reißaus zu nehmen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201235 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201235 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407944,
 		tcgplayer: 201235

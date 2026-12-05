@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Es stößt weiße Fäden aus, die so süß und klebrig wie Zuckerwatte sind. Mit ihnen umwickelt es den Gegner und hindert ihn daran, sich zu bewegen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201200 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201200 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408409,
 		tcgplayer: 201200

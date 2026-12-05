@@ -90,6 +90,11 @@ const card: Card = {
 		de: "Durch die Vibration seiner Flügel erzeugt es Ultraschallwellen. Es vergräbt bewusstlose Beute im Sand, um sie zu konservieren."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201138 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201138 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408194,
 		tcgplayer: 201138

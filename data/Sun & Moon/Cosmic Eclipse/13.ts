@@ -83,6 +83,11 @@ const card: Card = {
 		de: "Diese Pokémon unterhalten sich, indem sie ihre Antennen aneinanderschlagen. Der Ton ist ihr Kennzeichen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201163 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201163 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407719,
 		tcgplayer: 201163

@@ -104,6 +104,11 @@ const card: Card = {
 		de: "Sie wirken zerbrechlich, aber ihre starken Schwingen tragen sie in einem Stück bis zu 1 000 km weit."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201236 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201236 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407949,
 		tcgplayer: 201236

@@ -94,6 +94,11 @@ const card: Card = {
 		de: "Es bewegt sich nur 1 cm pro Jahr, aber in Notlagen bohrt es sich mit seinem Körper blitzschnell in den Boden."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201135 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201135 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408174,
 		tcgplayer: 201135

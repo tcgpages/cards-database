@@ -90,6 +90,11 @@ const card: Card = {
 		de: "Es lässt seine Schuppen erklingen, indem es sie aneinanderschlägt. Wenn der Rhythmus seinen Höhepunkt erreicht, geht es zum Angriff über."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201283 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201283 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408439,
 		tcgplayer: 201283

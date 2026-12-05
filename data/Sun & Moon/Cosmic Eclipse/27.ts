@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Aus seinem porösen Schneckengehäuse sprudeln Feuerfontänen, die seinen Körper durchfluten."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201199 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201199 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407784,
 		tcgplayer: 201199

@@ -61,6 +61,11 @@ const card: Card = {
 		de: "Unabhängig von der Jahreszeit ändert sich seine Farbe auch bei wechselnder Temperatur oder Luftfeuchtigkeit leicht."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201167 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201167 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407729,
 		tcgplayer: 201167

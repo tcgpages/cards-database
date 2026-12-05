@@ -68,6 +68,11 @@ const card: Card = {
 		de: "Manchmal fällt es plötzlich vom Himmel. Wird es von Habitak angegriffen, schüttelt es seine Blätter."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201153 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201153 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407689,
 		tcgplayer: 201153

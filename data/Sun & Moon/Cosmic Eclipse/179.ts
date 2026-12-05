@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Es ist in der Wüste zu Hause und wandelt die Energie der Sonne in Körperkraft um, wodurch es auch ohne Nahrung auskommt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201301 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201301 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408519,
 		tcgplayer: 201301

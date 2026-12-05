@@ -100,6 +100,11 @@ const card: Card = {
 		de: "Mit seinen Stoßzähnen bricht es durch Eis. Eine Speckschicht schützt es vor Kälte und Angriffen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201228 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201228 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407909,
 		tcgplayer: 201228

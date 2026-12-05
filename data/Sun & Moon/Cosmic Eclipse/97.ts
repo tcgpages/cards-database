@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Eigentlich ist es friedlich und sehnt sich nur nach Gesellschaft, doch versucht man, unter seinen Lumpen zu linsen, wehrt es sich heftig."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201272 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201272 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408124,
 		tcgplayer: 201272

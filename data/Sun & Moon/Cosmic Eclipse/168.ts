@@ -57,6 +57,11 @@ const card: Card = {
 		de: "Um seine Gesangskünste zu verbessern, übt es pausenlos. Selbst wenn es schon schläft, singt es in seinen Träumen weiter."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201290 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201290 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408464,
 		tcgplayer: 201290

@@ -73,6 +73,11 @@ const card: Card = {
 		de: "Ein vor Urzeiten über Alola herrschender König nannte es „Sternenkokon“ und erbaute ihm zu Ehren ein Podium."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201276 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201276 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408149,
 		tcgplayer: 201276

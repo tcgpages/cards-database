@@ -102,6 +102,11 @@ const card: Card = {
 		de: "Beim Abfeuern seiner Ultraschallwellen, mit denen es selbst Beton zertrümmern kann, wedelt es eifrig mit dem Schweif."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201262 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201262 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408084,
 		tcgplayer: 201262

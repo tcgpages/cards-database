@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Mit zunehmendem Alter wird sein dunkles Fell immer widerstandsfähiger, sodass selbst Klauen und Fangzähne es kaum durchdringen können."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201297 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201297 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408499,
 		tcgplayer: 201297

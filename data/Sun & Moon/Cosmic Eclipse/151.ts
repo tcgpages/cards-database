@@ -98,6 +98,11 @@ const card: Card = {
 		de: "Es kämpft mit einer Blume, die es selbst gezüchtet hat. Je schöner ihre Blüte, desto stärker die Macht, die sie birgt."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201196 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201196 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408399,
 		tcgplayer: 201196

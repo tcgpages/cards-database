@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Sein Feuer erschuf einst das Land. Es und Kyogre lieferten sich einen langen Kampf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201145 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201145 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408214,
 		tcgplayer: 201145

@@ -96,6 +96,11 @@ const card: Card = {
 		de: "Verbissen verfolgt es seine Beute überallhin. Doch sobald die Sonne aufgeht, ist die Jagd vorbei."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201258 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201258 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408059,
 		tcgplayer: 201258

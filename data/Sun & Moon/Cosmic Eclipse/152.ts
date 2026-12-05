@@ -104,6 +104,11 @@ const card: Card = {
 		de: "Es kontrolliert selbst gezüchtete Blumen. Die Blütenwirbel, die es erzeugt, sind überwältigend schön und stark."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201646 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201646 } },
+	],
+
 	thirdParty: {
 		cardmarket: 408404,
 		tcgplayer: 201646

@@ -97,6 +97,11 @@ const card: Card = {
 		de: "Da es selbst die leisesten Gedanken seines Gegners lesen kann, kann es immer zuerst angreifen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 201257 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201257 } },
+	],
+
 	thirdParty: {
 		cardmarket: 398549,
 		tcgplayer: 201257

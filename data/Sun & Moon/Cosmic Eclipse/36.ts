@@ -78,6 +78,11 @@ const card: Card = {
 		de: "Bis es seine Beute selbst fangen kann, bewegt es sich in Rudeln. Danach wird es verstoßen und muss auf eigenen Pfoten stehen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201213 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201213 } },
+	],
+
 	thirdParty: {
 		cardmarket: 407829,
 		tcgplayer: 201213
