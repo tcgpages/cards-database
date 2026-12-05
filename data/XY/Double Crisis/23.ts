@@ -36,6 +36,11 @@ const card: Card = {
 		cost: ["Water"]
 	}],
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282534,
 		tcgplayer: 97069

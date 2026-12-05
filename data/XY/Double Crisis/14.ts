@@ -86,6 +86,11 @@ const card: Card = {
 		en: "Aggron's metal horns can smash through any defenses, no matter how strong!",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282525,
 		tcgplayer: 97060

@@ -60,6 +60,11 @@ const card: Card = {
 		en: "No matter how heavy the cargo, we can transport it to our destination with ease, thanks to Numel.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282512,
 		tcgplayer: 97047

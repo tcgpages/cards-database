@@ -59,6 +59,11 @@ const card: Card = {
 		en: "You can't keep up with its movements underwater, can you? If you get caught in this whirlpool, there'll be no escape.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282531,
 		tcgplayer: 97066

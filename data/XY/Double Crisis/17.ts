@@ -79,6 +79,11 @@ const card: Card = {
 		en: "Poochyena's nose can identify any scent. It's very useful for reconnaissance.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282528,
 		tcgplayer: 97062

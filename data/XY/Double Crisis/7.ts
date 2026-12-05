@@ -70,6 +70,11 @@ const card: Card = {
 		en: "Its flexible body, which allows it to squeeze into any cracks, comes in handy when invading enemy hideouts.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282518,
 		tcgplayer: 97053

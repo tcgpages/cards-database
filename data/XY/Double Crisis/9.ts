@@ -78,6 +78,11 @@ const card: Card = {
 		en: "Seviper's tail is a sharp blade. It can even poison you!",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282520,
 		tcgplayer: 97055
