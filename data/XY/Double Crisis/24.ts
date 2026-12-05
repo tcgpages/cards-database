@@ -36,6 +36,11 @@ const card: Card = {
 		cost: ["Fighting"]
 	}],
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282535,
 		tcgplayer: 97070

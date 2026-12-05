@@ -83,6 +83,11 @@ const card: Card = {
 		en: "Camerupt, with its strength against fire, played a big role in rescuing team members.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282513,
 		tcgplayer: 97048

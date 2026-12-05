@@ -55,6 +55,11 @@ const card: Card = {
 		en: "Aron, which even devour metal, can eat and destroy enemy ships in an instant.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282523,
 		tcgplayer: 97058
