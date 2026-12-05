@@ -63,6 +63,13 @@ const card: Card = {
 		en: "If its horns capture the warm feelings of people or Pokémon, its body warms up slightly.",
 		de: "Es erfasst warme Gefühle von Menschen und Pokémon mit seinen Hörnern und wärmt sich daran auf."
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 197799 }
+		}
+	]
 }
 
 export default card

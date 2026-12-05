@@ -29,6 +29,13 @@ const card: Card = {
 	trainerType: "Item",
 
 	hp: 30,
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201632 }
+		}
+	]
 }
 
 export default card

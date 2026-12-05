@@ -70,7 +70,19 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "holo"
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 731799 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pokemon-center"],
+			thirdParty: { tcgplayer: 732872 }
+		},
+		{
+			type: "holo",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	],
 }

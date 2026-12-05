@@ -63,6 +63,13 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 90013 },
+			languages: ["en"],
+			type: "holo",
+			foil: "cosmos"
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			foil: "cosmos"
 		},

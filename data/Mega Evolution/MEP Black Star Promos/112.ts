@@ -81,7 +81,20 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "holo"
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release"],
+			thirdParty: { tcgplayer: 730453 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pre-release", "staff"],
+			thirdParty: { tcgplayer: 730454 }
+		},
+		{
+			type: "holo",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	],
 }

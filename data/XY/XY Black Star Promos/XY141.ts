@@ -77,7 +77,14 @@ const card: Card = {
 
 	thirdParty: {
 		cardmarket: 289722
-	}
+	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 134922 }
+		}
+	]
 }
 
 export default card

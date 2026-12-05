@@ -74,6 +74,13 @@ const card: Card = {
 	description: {
 		en: "It was banished for its violence. It silently gazed upon the old world from the Distortion World.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85739 }
+		}
+	]
 }
 
 export default card

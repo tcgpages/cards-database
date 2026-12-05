@@ -74,6 +74,13 @@ const card: Card = {
 	description: {
 		en: "If agitated, it uses electricity to straighten out its fur and launch it in small bunches.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86348 }
+		}
+	]
 }
 
 export default card

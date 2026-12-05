@@ -104,6 +104,13 @@ const card: Card = {
 			stamp: ["set-logo"]
 		},
 		{
+			thirdParty: { tcgplayer: 479668 },
+			languages: ["en"],
+			type: "normal",
+			stamp: ["jun-hasebe"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jun-hasebe"]
 		}
