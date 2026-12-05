@@ -68,6 +68,19 @@ const card: Card = {
 		de: "In seinem Fell speichert es statische Elektrizität für spätere Entladungen. Braut sich ein Sturm zusammen, entlädt es Funken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170870 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170870 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361297,
 		tcgplayer: 170870

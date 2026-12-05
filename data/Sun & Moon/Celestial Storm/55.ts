@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es reibt seine Federn aneinander, um sich elektrisch aufzuladen. Danach tanzt es zum Gegner und verpasst ihm einen Elektrohieb."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170874 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170874 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361277,
 		tcgplayer: 170874

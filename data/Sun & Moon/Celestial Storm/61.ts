@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Wurde erstmals vor 40 Jahren bei einem Meteoritenkrater entdeckt. Sein Blick wirkt einschläfernd."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170882 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170882 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361306,
 		tcgplayer: 170882

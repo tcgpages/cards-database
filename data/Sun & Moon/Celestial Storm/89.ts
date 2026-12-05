@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es beißt sich mit seinen Kiefern seinen Weg durch Felsen. Es kann auch im Dunkeln sehen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170911 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170911 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361333,
 		tcgplayer: 170911

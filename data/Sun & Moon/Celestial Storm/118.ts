@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Die Schockwellen, die durch sein Rufen entstehen, können einen LKW umkippen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170976 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170976 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361357,
 		tcgplayer: 170976

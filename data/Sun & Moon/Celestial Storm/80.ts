@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Die Steine, aus denen sein Körper besteht, stammen aus den unterschiedlichsten Ecken der Welt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170902 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170902 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361325,
 		tcgplayer: 170902

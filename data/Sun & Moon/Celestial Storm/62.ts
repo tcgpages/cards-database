@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Tagsüber absorbiert es Sonnenlicht. Ohne je seinen Ausdruck zu verändern, kann es die Gedanken des Gegners lesen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170883 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170883 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361307,
 		tcgplayer: 170883

@@ -90,6 +90,24 @@ const card: Card = {
 		de: "Dieses Pokémon ist bei weiblichen Trainern aufgrund seines Fells beliebt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170980 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170980 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173064 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 361360,
 		tcgplayer: 170980

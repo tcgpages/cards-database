@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Ein Choreogel, das roten Nektar geschlürft hat. Mit seinen hitzigen Tanzschritten versengt es Körper und Geist eines jeden Gegners."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170845 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170845 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361277,
 		tcgplayer: 170845

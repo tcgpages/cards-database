@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es verschluckt, was in sein Maul passt, und verdaut es mit seiner alles zersetzenden Magensäure."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170879 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170879 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361303,
 		tcgplayer: 170879

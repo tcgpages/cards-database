@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Sein süßer Duft leitet Volbeat an, Zeichen aus Licht an den Nachthimmel zu malen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170828 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170828 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361265,
 		tcgplayer: 170828

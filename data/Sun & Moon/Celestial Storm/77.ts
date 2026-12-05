@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Mit Yoga-Training hat es seine Psycho-Kräfte geschärft und ahnt so die Attacken seiner Gegner voraus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170899 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170899 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361322,
 		tcgplayer: 170899

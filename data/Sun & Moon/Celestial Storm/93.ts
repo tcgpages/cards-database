@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Es sendet magnetische Impulse aus, um Gegner zu sich heranzuziehen und sie dann mit den Krallen an seinem Hinterteil aufzuschlitzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170918 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170918 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361336,
 		tcgplayer: 170918

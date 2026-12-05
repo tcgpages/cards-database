@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Diese Ultrabestie wurde dabei gesichtet, wie sie mithilfe des Gases, das aus ihren beiden Armen strömt, große Waldflächen niederbrannte."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170925 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170925 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361342,
 		tcgplayer: 170925

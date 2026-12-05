@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Heftige Stöße lassen seine Schale abblättern. Eine Mutation von Nanopartikeln brachte dieses Pokémon hervor."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170905 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170905 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361328,
 		tcgplayer: 170905

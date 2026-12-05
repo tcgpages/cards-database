@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Erlöschen die Flammen in seinem Panzer, stirbt es. Will man es bei sich zu Hause halten, braucht man daher stets brennbares Material."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170844 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170844 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361276,
 		tcgplayer: 170844

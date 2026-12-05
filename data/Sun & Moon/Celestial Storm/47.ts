@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dieses Pokémon wird oftmals mit einem Pokéball verwechselt. Es lebt vorwiegend in Kraftwerken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170864 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170864 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361294,
 		tcgplayer: 170864

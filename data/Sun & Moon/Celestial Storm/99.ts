@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es heißt, es komme aus einer anderen Welt. Sein ganzer Körper leuchtet strahlend hell und macht die finsterste Nacht zum Tage."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170924 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170924 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361341,
 		tcgplayer: 170924

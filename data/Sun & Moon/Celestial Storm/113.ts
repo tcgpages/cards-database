@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Solange es täglich drei Blätter zu essen bekommt, ist es zufrieden. Abgesehen davon schläft es 20 Stunden am Tag."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170942 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170942 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361352,
 		tcgplayer: 170942

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es heißt, es sei die weibliche Endstufe der Entwicklungsreihe von Cosmog. Ist sein drittes Auge aktiviert, zieht es in eine andere Welt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170892 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170892 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361315,
 		tcgplayer: 170892

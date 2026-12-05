@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Gruppen von Noktuska folgen müden Wüstenreisenden und warten, bis diese bewegungsunfähig werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170830 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170830 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361267,
 		tcgplayer: 170830

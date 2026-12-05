@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es gräbt sich mit seinem Schweif in die Erde und baut ein labyrinthartiges Nest. Es kann kaum fliegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170939 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170939 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361349,
 		tcgplayer: 170939

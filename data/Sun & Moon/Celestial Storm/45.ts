@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus Eis aus der Eiszeit. Es kontrolliert gefrorene Luft, die -200 °C kalt ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170862 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170862 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361292,
 		tcgplayer: 170862

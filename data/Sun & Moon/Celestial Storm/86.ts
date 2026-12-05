@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es rammt seine Krallen in Eier und schlürft ihren Inhalt aus. Pokémon-Züchter können es aus diesem Grund nicht ausstehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170908 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170908 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361330,
 		tcgplayer: 170908

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Man sagt, es habe die Meere vergrößert, indem es es regnen ließ. Es schlief in einem Meeresgraben."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170863 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170863 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361293,
 		tcgplayer: 170863

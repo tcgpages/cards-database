@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Es liebt Mineralien, die Magnetfelder erzeugen. Kein Wunder, dass es Nasgnet mit 100 km/h hinterherjagt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170919 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170919 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361338,
 		tcgplayer: 170919

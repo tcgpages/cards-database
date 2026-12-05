@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein Körper ist heißer als Lava und wogt stets. Manchmal schießen Flammen aus seinem Haus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170837 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170837 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361271,
 		tcgplayer: 170837

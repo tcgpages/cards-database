@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Es sieht aus wie eine Eichel, die am Baum hängt. Es liebt es, andere Pokémon zu erschrecken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170820 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170820 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361258,
 		tcgplayer: 170820

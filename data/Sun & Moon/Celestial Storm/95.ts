@@ -103,6 +103,24 @@ const card: Card = {
 		de: "Es ging aus der Verschmelzung zweier Metang hervor. Dank vier Gehirnen und paralleler Datenverarbeitung sind Berechnungen im Nu gelöst."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170920 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170920 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173255 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 360408,
 		tcgplayer: 170920

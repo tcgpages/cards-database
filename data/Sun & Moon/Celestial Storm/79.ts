@@ -99,6 +99,19 @@ const card: Card = {
 		de: "In die Puppe, die Menschen vor 20 000 Jahren aus Lehm formten, ist anscheinend Leben eingefahren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170901 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170901 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361324,
 		tcgplayer: 170901

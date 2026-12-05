@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es liebt Rachegefühle. Diese Pokémon hängen sich an Dachrinnen von Häusern, in denen Rachsüchtige leben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170884 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170884 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361308,
 		tcgplayer: 170884

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Auf seinem Kopf befindet sich ein riesiger Kiefer, der aus Hörnern besteht. Er kann Eisen zermalmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170916 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170916 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361335,
 		tcgplayer: 170916

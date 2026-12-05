@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es ist die Wiedergeburt der Seelen von im Meer treibendem Seetang. Es schützt seinen Körper, indem es Meeresmüll an Seetang bindet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170832 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170832 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361269,
 		tcgplayer: 170832

@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Im Kampf lodert sein inneres Feuer hoch auf. Wo seine mächtigen Tritte landen, wächst kein Gras mehr."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170840 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170840 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361274,
 		tcgplayer: 170840

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Der Rhythmus von Partymusik bringt das Blut von Kappalores in Wallung und es wird dadurch stärker."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170855 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170855 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361285,
 		tcgplayer: 170855

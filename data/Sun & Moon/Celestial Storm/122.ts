@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Beim Beutefang passt es seine Farbe der Umgebung an. Nur das Muster auf seinem Bauch bleibt gleich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170983 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170983 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361361,
 		tcgplayer: 170983

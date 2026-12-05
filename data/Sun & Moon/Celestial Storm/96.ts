@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Sein Körper ist härter als jedes andere Metall. Untersuchungen zufolge ist es innen hohl."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170921 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170921 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361339,
 		tcgplayer: 170921

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist das faulste Pokémon der Welt. Doch kann es überaus kräftige Angriffe fahren, wenn es die komplette angestaute Energie auf einmal einsetzt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170944 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170944 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361354,
 		tcgplayer: 170944

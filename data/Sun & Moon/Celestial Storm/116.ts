@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Sein Schrei ist so laut wie ein Düsenflugzeug. Bei Gefahr vertreibt es damit seine Feinde."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170974 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170974 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361355,
 		tcgplayer: 170974

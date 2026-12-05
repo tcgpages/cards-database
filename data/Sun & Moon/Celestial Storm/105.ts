@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es hält sich in den Tiefen einer Höhle versteckt, wo es weder trinkt noch isst. Niemand weiß so recht, wie es eigentlich überleben kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170932 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170932 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361346,
 		tcgplayer: 170932

@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es ist durch einen harten Panzer geschützt. Einmal im Leben stellt es eine bezaubernde Perle her."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170858 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170858 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361288,
 		tcgplayer: 170858

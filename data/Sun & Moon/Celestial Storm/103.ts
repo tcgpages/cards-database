@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es verteilt oft Kopfstöße mit seinem stahlharten Schädel. Grund ist offenbar der Frust darüber, dass es nicht fliegen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170930 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170930 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361344,
 		tcgplayer: 170930

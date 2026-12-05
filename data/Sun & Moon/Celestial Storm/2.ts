@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Dieses Pokémon lähmt den Gegner mit Giftpuder, bevor es ihn mit Säure erledigt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170807 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170807 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361249,
 		tcgplayer: 170807

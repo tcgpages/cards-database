@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es gibt nichts, das sein Magen nicht verdauen könnte. Während des Verdauungsvorgangs werden eklige, penetrante Gase freigesetzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170878 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170878 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361302,
 		tcgplayer: 170878

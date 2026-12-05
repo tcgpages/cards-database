@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Aus seiner Mähne entlädt es Elektrizität. Es generiert eine Gewitterwolke, aus der es Blitze entlädt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170871 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170871 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361298,
 		tcgplayer: 170871
