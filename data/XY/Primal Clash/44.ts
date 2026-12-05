@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It is the world's most beautiful Pokémon. There are many works of art featuring Milotic.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273575,
 		tcgplayer: 95941

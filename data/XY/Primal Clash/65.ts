@@ -108,6 +108,11 @@ const card: Card = {
 		en: "They crawl out of the ocean using their arms. They will attack prey on shore and immediately drag it into the ocean.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273596,
 		tcgplayer: 95963

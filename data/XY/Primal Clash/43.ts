@@ -67,6 +67,11 @@ const card: Card = {
 		en: "It is the shabbiest Pokémon of all. It forms in schools and lives at the bottom of rivers.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273574,
 		tcgplayer: 95940

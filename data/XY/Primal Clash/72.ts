@@ -99,6 +99,11 @@ const card: Card = {
 		en: "It has 80 tentacles that move about freely. They can sting, causing poisoning and sharp, stabbing pain.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273603,
 		tcgplayer: 95970

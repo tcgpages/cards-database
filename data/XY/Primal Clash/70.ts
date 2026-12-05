@@ -67,6 +67,11 @@ const card: Card = {
 		en: "Drifts in shallow seas. Anglers who hook them by accident are often punished by their stingers.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273601,
 		tcgplayer: 95968

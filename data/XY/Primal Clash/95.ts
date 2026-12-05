@@ -108,6 +108,11 @@ const card: Card = {
 		en: "It freely controls three small units called Mini-Noses using magnetic force.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273626,
 		tcgplayer: 95993

@@ -109,6 +109,11 @@ const card: Card = {
 		en: "It discharges electricity from its mane. It creates a thundercloud overhead to drop lightning bolts.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273592,
 		tcgplayer: 95959

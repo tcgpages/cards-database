@@ -100,6 +100,11 @@ const card: Card = {
 		en: "Very smart and very vengeful. Grabbing one of its many tails could result in a 1,000-year curse.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273552,
 		tcgplayer: 95905

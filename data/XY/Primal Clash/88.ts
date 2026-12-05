@@ -104,6 +104,11 @@ const card: Card = {
 		en: "It blasts internally stored sand from ports on its body to create a towering twister for attack.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273619,
 		tcgplayer: 95986

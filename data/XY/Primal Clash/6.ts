@@ -67,6 +67,11 @@ const card: Card = {
 		en: "Small hooks on the bottom of its feet catch on walls and ceilings. That is how it can hang from above.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273537,
 		tcgplayer: 95890

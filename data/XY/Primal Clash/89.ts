@@ -67,6 +67,11 @@ const card: Card = {
 		en: "By spinning its body, it can dig straight through the ground at a speed of 30 mph.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273620,
 		tcgplayer: 95987

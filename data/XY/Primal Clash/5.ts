@@ -104,6 +104,11 @@ const card: Card = {
 		en: "Its vines grow so profusely that, in the warm season, you can't even see its eyes.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273536,
 		tcgplayer: 95889

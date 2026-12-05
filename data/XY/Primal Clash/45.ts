@@ -68,6 +68,11 @@ const card: Card = {
 		en: "Its body is covered in fluffy fur. The fur keeps it from feeling cold while it is rolling on ice.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273576,
 		tcgplayer: 95942

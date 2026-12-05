@@ -79,6 +79,11 @@ const card: Card = {
 		en: "It enshrouds itself with sand to protect itself from germs. It does not enjoy getting wet.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273618,
 		tcgplayer: 95985

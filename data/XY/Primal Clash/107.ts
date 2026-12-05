@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It stores energy by sleeping at underwater depths at which no other life forms can survive.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273638,
 		tcgplayer: 96005

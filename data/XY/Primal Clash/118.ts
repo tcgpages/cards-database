@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It makes its nest by damming streams with bark and mud. It is known as an industrious worker.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273649,
 		tcgplayer: 96016

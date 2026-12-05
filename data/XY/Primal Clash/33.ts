@@ -77,6 +77,11 @@ const card: Card = {
 		en: "To alert it, the fin on its head senses the flow of water. It has the strength to heft boulders.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273564,
 		tcgplayer: 95925

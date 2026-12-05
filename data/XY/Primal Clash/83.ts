@@ -90,6 +90,11 @@ const card: Card = {
 		en: "It absorbs solar energy during the day. Always expressionless, it can sense what its foe is thinking.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273614,
 		tcgplayer: 95981

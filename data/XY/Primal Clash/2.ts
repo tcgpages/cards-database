@@ -69,6 +69,11 @@ const card: Card = {
 		en: "While awaiting evolution, it hides from predators under leaves and in nooks of branches.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273533,
 		tcgplayer: 95886

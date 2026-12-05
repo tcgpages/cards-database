@@ -76,6 +76,11 @@ const card: Card = {
 		en: "At the center of its body is a red core, which sends mysterious radio signals into the night sky.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273604,
 		tcgplayer: 95971

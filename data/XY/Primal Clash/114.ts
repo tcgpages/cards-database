@@ -99,6 +99,11 @@ const card: Card = {
 		en: "It is highly popular among female Trainers for its sublime fur. It does not keep a nest.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273645,
 		tcgplayer: 96012
