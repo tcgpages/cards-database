@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Auch heute gibt es noch einige Fabriken, in denen die Flammen von Magbrant zur Verarbeitung von Metall verwendet werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194938 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194938 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387942,
 		tcgplayer: 194938

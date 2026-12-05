@@ -83,6 +83,19 @@ const card: Card = {
 		de: "„Das fühlende Wesen“. Es lehrt die Menschen die Ideale von Trauer, Schmerz und Freude."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195014 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195014 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388222,
 		tcgplayer: 195014

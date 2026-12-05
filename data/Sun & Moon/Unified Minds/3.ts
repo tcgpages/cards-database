@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Seine bevorzugte Strategie besteht darin, seine Gegner aus dem Flug blitzartig zur Strecke zu bringen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194919 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194919 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387847,
 		tcgplayer: 194919

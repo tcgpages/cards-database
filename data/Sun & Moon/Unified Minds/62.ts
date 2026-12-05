@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Lässt seine Beute in elektrisch geladene Fäden tappen. Solang diese durch den Schock gelähmt ist, labt es sich an ihr."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194988 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194988 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388132,
 		tcgplayer: 194988

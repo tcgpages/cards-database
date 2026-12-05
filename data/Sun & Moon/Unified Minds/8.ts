@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es wandelt herabgefallenes Laub in Nährstoffe um. In Wäldern, wo es Folikon gibt, fühlen sich Pflanzen pudelwohl."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194924 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194924 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387872,
 		tcgplayer: 194924

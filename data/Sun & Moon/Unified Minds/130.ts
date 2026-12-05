@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Für Untergebene, die versagen oder es verraten, hat es keine Gnade übrig. Das ist nötig, um die Disziplin in der Gruppe aufrechtzuerhalten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195100 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195100 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388447,
 		tcgplayer: 195100

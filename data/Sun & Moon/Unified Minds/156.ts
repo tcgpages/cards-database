@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Hat eine eher sanfte Natur, doch bei Eindringlingen kennt es keine Gnade. Seine Stoßzähne durchbohren sogar Eisen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195154 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195154 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388572,
 		tcgplayer: 195154

@@ -28,6 +28,19 @@ const card: Card = {
 	},
 	trainerType: "Supporter",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195216 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195216 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388717,
 		tcgplayer: 195216

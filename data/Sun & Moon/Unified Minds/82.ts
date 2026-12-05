@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Es greift seine Beute mit den Krallen an seinem Schweif und vergiftet sie. Dann wartet es ab..."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195012 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195012 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388217,
 		tcgplayer: 195012

@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es besitzt die Macht, Pokémon, die sich in seiner Nähe aufhalten, mit seinen Melodien froh oder traurig zu stimmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195080 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195080 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388417,
 		tcgplayer: 195080

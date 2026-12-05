@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Dieses Pokémon lebte ursprünglich nicht in Alola und wurde vor langer Zeit eingeführt, als es eine Überpopulation von Rattfratz in der Region gab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195185 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195185 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388692,
 		tcgplayer: 195185

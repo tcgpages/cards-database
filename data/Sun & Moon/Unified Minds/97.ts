@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es feuert hochgiftige Dornen auf seine Gegner ab. Kommen sie ihm zu nahe, mäht es sie mit den Krallen an seinen Beinen nieder."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195030 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195030 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388292,
 		tcgplayer: 195030

@@ -111,6 +111,14 @@ const card: Card = {
 
 	retreat: 3,
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194916 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388857,
 		tcgplayer: 194916

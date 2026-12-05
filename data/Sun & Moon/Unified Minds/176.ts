@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Männchen schrecken Gegner ab, indem sie ihren Kopfschmuck schütteln. Weibchen verfügen über bessere Flugfertigkeiten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195176 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195176 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388667,
 		tcgplayer: 195176

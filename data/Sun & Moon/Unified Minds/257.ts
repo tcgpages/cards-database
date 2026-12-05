@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Diese Karte liefert Colorless-Energie.\n\nWenn diese Karte aus dem Spiel genommen wird und auf deinen Ablagestapel gelegt würde, nimm sie stattdessen auf deine Hand."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195332 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389077,
 		tcgplayer: 195332

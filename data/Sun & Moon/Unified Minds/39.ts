@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Seine rosafarbene Musterung leuchtet in der Nacht. Wegen seiner Popularität unter Tauchern ist es ein gern gesehener Gast in Feriengebieten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194960 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194960 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388022,
 		tcgplayer: 194960

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es fängt seine Beute mit Ketten, die sich aus Eiskristallen zusammensetzen. Entstanden ist es aus einer Schneewolke."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194967 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194967 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388057,
 		tcgplayer: 194967

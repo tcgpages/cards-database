@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Ein wildes und brutales Pokémon. Rot gestreifte und blau gestreifte Barschuft tragen ständig Kämpfe um ihr Territorium aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194964 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194964 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388042,
 		tcgplayer: 194964

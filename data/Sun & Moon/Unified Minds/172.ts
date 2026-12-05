@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Emsig durchbeißt es mit seinen scharfen Vorderzähnen Wurzeln und Äste und baut daraus sein Nest."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195172 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195172 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388647,
 		tcgplayer: 195172

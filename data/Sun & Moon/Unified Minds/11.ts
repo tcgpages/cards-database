@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist hart genug im Nehmen, um mitsamt seines schweren Felsens mehrere Tage durch trockene Gebiete zu wandern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194927 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194927 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387887,
 		tcgplayer: 194927

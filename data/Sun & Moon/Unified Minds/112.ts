@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Wenn sich etwas in seiner Nähe bewegt, stürzt es sich darauf und beißt fest zu, auch wenn es sich dabei selbst verletzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195065 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195065 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388362,
 		tcgplayer: 195065

@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Dank seiner dicken Haut hält es selbst das Gewicht eines Sumoringers aus. Wenn es Stromschläge verteilt, grinst es."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194993 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194993 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388157,
 		tcgplayer: 194993

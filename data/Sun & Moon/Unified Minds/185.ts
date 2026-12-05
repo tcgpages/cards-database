@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Vom Augenblick seiner Geburt an verbringt es sein ganzes Leben schlafend. Wenn es extrem tief schläft, wird es völlig regungslos."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195215 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195215 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388712,
 		tcgplayer: 195215

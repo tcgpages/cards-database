@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Seine Angriffskraft genügt, um selbst mächtige Wälle niederzureißen. Ein Held zahlreicher Legenden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195078 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195078 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388412,
 		tcgplayer: 195078

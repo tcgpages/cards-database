@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Dieses tief in Höhlen lebende Pokémon hält sich männliche Molunk, die es sich mit Pheromonen hörig gemacht hat, als Diener."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195033 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195033 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388002,
 		tcgplayer: 195033

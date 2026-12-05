@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Scheint die Sonne, streckt es seine vier Blätter von sich und badet im Licht. Von seiner Kopfspitze geht ein angenehmer Duft aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194931 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194931 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387907,
 		tcgplayer: 194931

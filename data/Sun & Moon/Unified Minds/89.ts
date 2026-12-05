@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Der Dunst, der aus seiner Stirn tritt, enthält die Träume unzähliger Menschen und Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195021 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195021 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388252,
 		tcgplayer: 195021

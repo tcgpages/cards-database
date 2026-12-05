@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Mit seinen Fängen kriegt es sogar Felsen klein. Gegen Artgenossen, die sein Revier passieren, geht es besonders hart vor."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195153 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195153 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388567,
 		tcgplayer: 195153

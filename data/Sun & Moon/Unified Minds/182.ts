@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es verbringt die meiste Zeit in Meditation auf Baumwipfeln. Manchmal wirft es Pokébälle auf Pokémon und erteilt ihnen Befehle."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195192 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195192 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388697,
 		tcgplayer: 195192

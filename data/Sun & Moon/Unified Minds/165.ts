@@ -77,6 +77,19 @@ const card: Card = {
 		de: "Es neigt seinen Kopf tagein, tagaus in einem festgelegten Rhythmus. Früher verwendete man es als Uhr."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195165 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195165 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388612,
 		tcgplayer: 195165

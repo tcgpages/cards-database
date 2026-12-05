@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es weicht Attacken elegant tänzerisch aus, um anschließend eine verheerende Attacke aus derselben Bewegung heraus zu lancieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195063 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195063 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388352,
 		tcgplayer: 195063

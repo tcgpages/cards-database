@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Sein anmutiges Auftreten verdankt es den Muskeln, die es entwickelt hat. Es prescht lautlos durch die Nacht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195110 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195110 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388477,
 		tcgplayer: 195110

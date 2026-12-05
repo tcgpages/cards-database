@@ -85,6 +85,19 @@ const card: Card = {
 		de: "„Das wissende Wesen“. Es soll die Erinnerungen derer löschen, die ihm in die Augen sehen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195013 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195013 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388227,
 		tcgplayer: 195013

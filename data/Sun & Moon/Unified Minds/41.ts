@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Im Winter steigt es bis zum Fuß der Berge herab. Im Frühjahr kehrt es auf den Gipfel zurück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194962 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194962 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388032,
 		tcgplayer: 194962

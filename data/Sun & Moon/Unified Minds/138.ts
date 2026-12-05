@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Diesem ungestümen Pokémon liegen Freunde, Familie und Revier sehr am Herzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195113 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195113 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388487,
 		tcgplayer: 195113

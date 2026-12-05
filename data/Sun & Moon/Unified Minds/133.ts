@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Mit seinen scharfen Krallen gräbt es nach Edelsteinen, die es mit seinen dicken Fängen zerbeißt. Besonders gern frisst es Rocara."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195104 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195104 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388462,
 		tcgplayer: 195104
