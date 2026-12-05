@@ -78,6 +78,11 @@ const card: Card = {
 		en: "Can you handle the formation attack of the fearless Zangoose?",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282533,
 		tcgplayer: 97068

@@ -59,6 +59,11 @@ const card: Card = {
 		en: "They all cry out at once to let us know when they spot an enemy. It really helps out!",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282521,
 		tcgplayer: 97056

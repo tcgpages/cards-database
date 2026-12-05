@@ -84,6 +84,11 @@ const card: Card = {
 		en: "It provides support by making paths of ice. It can win any battle as long as it's on ice.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282515,
 		tcgplayer: 97050

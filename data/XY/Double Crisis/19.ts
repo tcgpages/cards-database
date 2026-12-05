@@ -88,6 +88,11 @@ const card: Card = {
 		en: "This Pokémon is loyal to its master. It will protect its partner to the end, no matter what.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282530,
 		tcgplayer: 97065

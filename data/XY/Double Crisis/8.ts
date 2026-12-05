@@ -84,6 +84,11 @@ const card: Card = {
 		en: "It immobilizes its opponents by wrapping them in its huge, poisonous body. It'll smoosh you, too!",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282519,
 		tcgplayer: 97054
