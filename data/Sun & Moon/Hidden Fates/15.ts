@@ -55,6 +55,11 @@ const card: Card = {
 		de: "Vor langer, langer Zeit war es anscheinend ziemlich stark, doch es wurde zusehends schwächer und schwächer."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197659 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197659 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394732,
 		tcgplayer: 197659

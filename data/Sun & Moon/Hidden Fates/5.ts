@@ -69,6 +69,11 @@ const card: Card = {
 		de: "Seine scharfen Sicheln sind nicht nur Waffen. Vor einer Mahlzeit filetiert es damit auch geschickt seine Beute."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197647 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197647 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394672,
 		tcgplayer: 197647

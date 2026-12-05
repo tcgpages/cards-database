@@ -55,6 +55,11 @@ const card: Card = {
 		de: "Wenn es seine Psycho-Kräfte einsetzt, bekommt es Kopfschmerzen. Deshalb steht es lieber untätig und geistesabwesend herum."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197653 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197653 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394772,
 		tcgplayer: 197653

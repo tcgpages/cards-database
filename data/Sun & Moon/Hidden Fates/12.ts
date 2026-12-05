@@ -58,6 +58,11 @@ const card: Card = {
 		de: "In Alola bereiten viele Familien Flegmon-Ruten zu, indem sie diese zuerst trocknen und dann in Salzwasser kochen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197654 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197654 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394662,
 		tcgplayer: 197654

@@ -55,6 +55,11 @@ const card: Card = {
 		de: "Mit dem Alter verliert es zunehmend seine Kantigkeit, bis es vollkommen rund und auch charakterlich immer ausgeglichener wird."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197677 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197677 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394647,
 		tcgplayer: 197677

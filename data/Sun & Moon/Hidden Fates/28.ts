@@ -55,6 +55,11 @@ const card: Card = {
 		de: "Sein dünner, ballonartiger Körper ist mit schrecklichem Giftgas gefüllt. Es verbreitet einen heftigen Gestank, wenn es in der Nähe ist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197672 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197672 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394762,
 		tcgplayer: 197672

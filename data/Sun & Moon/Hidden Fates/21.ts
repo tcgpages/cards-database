@@ -62,6 +62,11 @@ const card: Card = {
 		de: "Es wurde entdeckt, als man Pokébälle einführte. Es scheint, als gäbe es da einen Zusammenhang."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197665 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197665 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394642,
 		tcgplayer: 197665

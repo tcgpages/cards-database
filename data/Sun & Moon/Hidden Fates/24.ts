@@ -81,6 +81,11 @@ const card: Card = {
 		de: "Ein Legendäres Vogel-Pokémon, das im Sturzflug aus den Wolken bricht und Blitze schleudert."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 197668 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197668 } },
+	],
+
 	thirdParty: {
 		cardmarket: 394747,
 		tcgplayer: 197668

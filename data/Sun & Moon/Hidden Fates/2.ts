@@ -63,6 +63,11 @@ const card: Card = {
 		de: "Sein Panzer birgt ein dickflüssiges Inneres. In Vorbereitung auf seine Entwicklung wird seine Zellstruktur vollständig umgestaltet."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 197644 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 197644 } },
+	],
+
 	thirdParty: {
 		cardmarket: 396592,
 		tcgplayer: 197644
