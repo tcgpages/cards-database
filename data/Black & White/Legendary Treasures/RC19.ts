@@ -79,13 +79,6 @@ const card: Card = {
 				tcgplayer: 84320
 			}
 		},
-		{
-			type: 'reverse',
-			thirdParty: {
-				cardmarket: 281127,
-				tcgplayer: 84320
-			}
-		},
 	],
 }
 
