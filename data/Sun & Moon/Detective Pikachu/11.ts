@@ -2,6 +2,7 @@ import { Card } from '../../../interfaces'
 import Set from '../Detective Pikachu'
 
 const card: Card = {
+	variants: [{ type: 'holo', languages: ['en'] }],
 	name: {
 		en: "Mr. Mime",
 		fr: "M. Mime",
