@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Allein bei Bummelz’ Anblick werden Gegner von Trägheit gepackt und schlummern alsbald ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195167 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195167 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388622,
 		tcgplayer: 195167

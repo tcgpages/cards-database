@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Trotz seiner Rolle als Schutzpatron kommt es vor, dass es wild wird und andere Pokémon oder Menschen angreift, die ihm die Laune verderben."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194995 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194995 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388167,
 		tcgplayer: 194995

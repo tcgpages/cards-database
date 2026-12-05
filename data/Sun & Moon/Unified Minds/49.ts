@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es verlässt das Wasser nur sehr selten. Wenn es satt ist, bewahrt es erledigte Beute in der Wasserblase auf seinem Kopf auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194972 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194972 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388072,
 		tcgplayer: 194972

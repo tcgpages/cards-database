@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es versprüht Funken im hohen Gras und fängt die dadurch aufgescheuchten Käfer-Pokémon ab, indem es sie mit dem Schnabel aufpickt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194949 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194949 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387987,
 		tcgplayer: 194949

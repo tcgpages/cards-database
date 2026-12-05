@@ -67,6 +67,19 @@ const card: Card = {
 		de: "„Das starke Wesen“. Es schläft auf dem Grund eines Sees und hält so die Welt in Balance."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195015 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195015 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388232,
 		tcgplayer: 195015

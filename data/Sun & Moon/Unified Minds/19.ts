@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Seine Kicktechniken sind äußerst grazil. Selbst Kickbox-Champions kann es mit einem einzigen Tritt auf die Bretter befördern."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194935 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194935 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387927,
 		tcgplayer: 194935

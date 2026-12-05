@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es schleicht sich in Häuser und zapft an den Steckdosen Strom ab. Fällt die Stromrechnung mal unerwartet hoch aus, ist Dedenne schuld."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195132 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195132 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388522,
 		tcgplayer: 195132

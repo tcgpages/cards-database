@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Seine Vulkanhöcker brechen nur alle zehn Jahre aus oder wenn es richtig wütend ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194940 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194940 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387952,
 		tcgplayer: 194940

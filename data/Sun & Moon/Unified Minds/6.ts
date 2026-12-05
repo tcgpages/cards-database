@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Schneidert sich ein Kleid, indem es sich Blätter zurechtbeißt und sie mit Klebefäden aus seinem Mund zusammennäht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194922 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194922 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387862,
 		tcgplayer: 194922

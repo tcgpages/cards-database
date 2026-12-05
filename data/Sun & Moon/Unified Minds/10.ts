@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Höhlt sich einen brauchbaren Stein aus, um darin zu wohnen. Geht er zu Bruch, ruht es nicht, bis es einen neuen findet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194926 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194926 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387882,
 		tcgplayer: 194926

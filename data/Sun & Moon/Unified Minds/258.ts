@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Diese Karte liefert {C}-Energie. Das Pokémon, an das diese Karte angelegt ist, hat keine Schwäche."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195333 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389082,
 		tcgplayer: 195333

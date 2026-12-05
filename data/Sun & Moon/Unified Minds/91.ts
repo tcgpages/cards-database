@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Mithilfe seiner Psycho-Kräfte gestaltet es die Erinnerungen anderer um. Man weiß nie, ob es einen selbst bereits erwischt hat."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195023 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195023 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388267,
 		tcgplayer: 195023

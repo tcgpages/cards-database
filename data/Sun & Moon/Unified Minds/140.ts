@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Mittels seiner Ringe, die Raumkrümmungen verursachen, verfrachtet dieser Unruhestifter alles und jeden an die entlegensten Orte."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195119 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195119 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388497,
 		tcgplayer: 195119

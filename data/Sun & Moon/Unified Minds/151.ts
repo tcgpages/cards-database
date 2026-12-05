@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es fliegt ohne Bedenken selbst über tosende Meere. Ein Schiffskapitän nannte es nach diesem Anblick die „Inkarnation des Meeres“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195146 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195146 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388547,
 		tcgplayer: 195146

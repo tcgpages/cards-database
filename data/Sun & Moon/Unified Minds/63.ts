@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Allein erzeugt es nur wenig Strom, doch tritt es geschlossen im Schwarm auf, gleicht seine Kraft der eines Blitzes."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194989 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194989 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388137,
 		tcgplayer: 194989

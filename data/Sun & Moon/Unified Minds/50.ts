@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es hebt alles auf, was es finden kann. Manchmal befinden sich darunter auch Münzen, weshalb es oft von Kramurx und Mauzi gejagt wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194973 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194973 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388077,
 		tcgplayer: 194973

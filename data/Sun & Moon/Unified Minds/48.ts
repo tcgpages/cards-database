@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Stehen sich zwei Araqua im Weg, vergleichen sie die Wasserblasen auf ihrem Kopf. Das mit der kleineren Blase macht dann dem anderen Platz."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194971 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194971 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388067,
 		tcgplayer: 194971

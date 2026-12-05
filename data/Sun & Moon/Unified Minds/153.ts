@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Es kommuniziert durch Telepathie. Sein Daunenkleid bricht das Licht, sodass es unsichtbar wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195151 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195151 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388557,
 		tcgplayer: 195151

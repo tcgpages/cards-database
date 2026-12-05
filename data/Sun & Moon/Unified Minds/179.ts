@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es ist eigentlich sehr zutraulich. Berührt man es aber gegen seinen Willen, erhitzt es blitzartig seinen Körper, was zu Verbrennungen führt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195181 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195181 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388682,
 		tcgplayer: 195181

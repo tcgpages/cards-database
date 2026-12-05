@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Es bringt seine Gegner mit starkem Gift zur Strecke, obwohl es weiß, dass es stark genug ist, um sie zu zerfetzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195105 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195105 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388467,
 		tcgplayer: 195105

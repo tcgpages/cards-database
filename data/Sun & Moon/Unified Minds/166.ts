@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dank seines perfekten Sehvermögens entgeht ihm selbst in der Dunkelheit keine Beute. Man nennt es auch den „Herrscher der Nacht“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195166 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195166 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388617,
 		tcgplayer: 195166

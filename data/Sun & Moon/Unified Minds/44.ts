@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es wurde aus einem urzeitlichen Fossil wieder zum Leben erweckt. Zwar lebte es im Meer, zur Futtersuche ging es jedoch auch an Land."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194965 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194965 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388047,
 		tcgplayer: 194965

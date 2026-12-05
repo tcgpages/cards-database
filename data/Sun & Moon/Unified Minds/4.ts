@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Dieses Pokémon reist durch Zeit und Raum. Bäume und Wiesen wuchern, wenn es in der Nähe ist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194920 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194920 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387852,
 		tcgplayer: 194920

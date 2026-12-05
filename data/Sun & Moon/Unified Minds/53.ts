@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Als Schutzpatron von Poni kontrolliert es das Wasser und lauert im dichten Nebel. Es wird gleichermaßen gefürchtet wie respektiert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194976 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194976 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388092,
 		tcgplayer: 194976

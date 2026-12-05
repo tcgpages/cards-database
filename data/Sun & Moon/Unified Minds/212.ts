@@ -27,6 +27,19 @@ const card: Card = {
 
 	energyType: "Special",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195279 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195279 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388847,
 		tcgplayer: 195279

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Trainiert tief in den Bergen. Erhöht es seine spirituelle Kraft durch Meditation, kann es schweben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195062 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195062 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388347,
 		tcgplayer: 195062

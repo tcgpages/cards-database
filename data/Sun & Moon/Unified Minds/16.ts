@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Es tarnt sich zu seinem eigenen Schutz als Käfer-Pokémon. Die Blütenblätter an seinen beiden Armen sind scharfkantig."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194932 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194932 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387912,
 		tcgplayer: 194932

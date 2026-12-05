@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es besitzt unfassbare Psycho-Kräfte. Etliche Meldungen über Sichtungen von Außerirdischen entpuppten sich als Verwechslungen mit ihm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195022 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195022 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388257,
 		tcgplayer: 195022

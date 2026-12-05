@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Viele Leute glauben, dass es tief in seinem heimatlichen Wald ein Land der Harmonie gibt, wo man keine Kriege kennt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195175 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195175 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388662,
 		tcgplayer: 195175

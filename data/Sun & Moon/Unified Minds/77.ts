@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Es zieht normalerweise im Rudel umher. Zum Schlafen drängen sie sich ganz eng in einer Höhle zusammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195005 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195005 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388197,
 		tcgplayer: 195005

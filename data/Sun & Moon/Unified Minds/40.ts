@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Auf dem tiefen Meeresboden gibt es nur wenig Beute, weshalb es sich mit Lanturn heftige Kämpfe um das wertvolle Futter liefert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194961 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194961 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388027,
 		tcgplayer: 194961
