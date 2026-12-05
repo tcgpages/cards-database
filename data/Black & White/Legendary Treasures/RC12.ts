@@ -73,14 +73,7 @@ const card: Card = {
 
 	variants: [
 		{
-			type: 'normal',
-			thirdParty: {
-				cardmarket: 281136,
-				tcgplayer: 89582
-			}
-		},
-		{
-			type: 'reverse',
+			type: 'holo',
 			thirdParty: {
 				cardmarket: 281136,
 				tcgplayer: 89582

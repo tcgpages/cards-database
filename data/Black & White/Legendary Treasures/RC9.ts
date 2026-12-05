@@ -72,7 +72,16 @@ const card: Card = {
 
 	variants: [
 		{
+			type: 'holo',
+			languages: ['en'],
+			thirdParty: {
+				cardmarket: 281144,
+				tcgplayer: 86471
+			}
+		},
+		{
 			type: 'normal',
+			languages: ['de'],
 			thirdParty: {
 				cardmarket: 281144,
 				tcgplayer: 86471
@@ -80,6 +89,7 @@ const card: Card = {
 		},
 		{
 			type: 'reverse',
+			languages: ['de'],
 			thirdParty: {
 				cardmarket: 281144,
 				tcgplayer: 86471
