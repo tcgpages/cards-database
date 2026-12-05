@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es weint oft, da es immer unter Kopfschmerzen leidet und seine Psycho-Kräfte von Zeit zu Zeit gegen seinen Willen ausgelöst werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126899 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126899 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295338,
 		tcgplayer: 126899

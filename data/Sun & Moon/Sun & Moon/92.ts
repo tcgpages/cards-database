@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es ernährt sich von Blütenstaub und Honig. Da es die Aura von Lebewesen wahrnehmen kann, spürt es, wenn eine Blume bald blühen wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126964 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126964 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295403,
 		tcgplayer: 126964

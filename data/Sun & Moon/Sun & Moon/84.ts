@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es bildet mit mehreren Artgenossen ein Rudel. Meistens führen Weibchen die Gruppe an und Männchen müssen Nahrung beschaffen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126956 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126956 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295395,
 		tcgplayer: 126956

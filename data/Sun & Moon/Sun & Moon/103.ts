@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es jault nicht, weswegen es bei Trainern, die in Apartmenthäusern wohnen, sehr beliebt ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126975 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126975 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295415,
 		tcgplayer: 126975

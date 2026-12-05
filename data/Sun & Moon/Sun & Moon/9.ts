@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Ein wachsames und nachtaktives Pokémon. Tagsüber sammelt es per Photosynthese Kräfte, um fit für die Nacht zu sein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126880 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126880 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 294120,
 		tcgplayer: 126880

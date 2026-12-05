@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Dieses Pokémon kann die Federn seiner Flügel wie Pfeile verschießen. Dabei ist es so präzise, dass es einen Kiesel auf 100 m durchbohrt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126882 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126882 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295317,
 		tcgplayer: 126882

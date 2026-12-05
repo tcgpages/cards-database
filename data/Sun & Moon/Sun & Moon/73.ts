@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es gründet Gruppen von etwa 20 Exemplaren. Der Zusammenhalt der Gruppe ist extrem stark, kein Kamerad wird jemals im Stich gelassen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126945 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126945 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295384,
 		tcgplayer: 126945

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Dieser begnadete Tänzer erzeugt beim Tanzen eine Wasserblase nach der anderen und greift damit seine Feinde an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126911 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126911 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295350,
 		tcgplayer: 126911

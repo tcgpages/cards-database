@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Seinen Blütenkelch hat es zum Selbstschutz ausgebildet. Er ist so hart, dass selbst das Picken von Vogel-Pokémon es nicht stört."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126890 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126890 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295327,
 		tcgplayer: 126890

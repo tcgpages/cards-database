@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Es ist völlig reglos, als wäre es tot. Berührt man es, fühlt es sich jedoch leicht warm an. Vor langer Zeit wurde es „Sternenkokon“ genannt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126936 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126936 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295376,
 		tcgplayer: 126936

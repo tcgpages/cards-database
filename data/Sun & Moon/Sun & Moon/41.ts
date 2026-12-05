@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es kontrolliert mit seinem Gesang Wasserblasen. Die Melodie, die über Generationen im Rudel überliefert wird, lernt es von seinen Kameraden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126912 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126912 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295351,
 		tcgplayer: 126912

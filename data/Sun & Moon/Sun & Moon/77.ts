@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Ein Gourmet, dem Geschmack und Frische seines Futters wichtig sind. Restaurants gelten als angesehen, wenn sich ein Rattikarl einnistet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126949 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126949 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295388,
 		tcgplayer: 126949

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein dunkles Fell ist sehr widerstandsfähig und wächst schnell. Dadurch sind die Kosten für das Trimmen sehr hoch."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126976 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126976 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295416,
 		tcgplayer: 126976

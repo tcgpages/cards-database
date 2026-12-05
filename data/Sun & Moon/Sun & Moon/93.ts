@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Dieses Pokémon rollt Blütenstaub zu Kugeln. Manche dieser Pollenknödel dienen als Nahrung, andere setzt es aber auch im Kampf ein."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126965 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126965 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295404,
 		tcgplayer: 126965

@@ -94,6 +94,24 @@ const card: Card = {
 		de: "Die Mutterliebe des ausgewachsenen Kangama ist tief. Es wäre sogar bereit, sein eigenes Leben zu opfern, um sein Junges zu beschützen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126971 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126971 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131301 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 295410,
 		tcgplayer: 126971

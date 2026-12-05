@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Um nicht von Vogel-Pokémon angegriffen zu werden, zieht es Orte vor, an denen Elektro-Pokémon leben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126884 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126884 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295320,
 		tcgplayer: 126884

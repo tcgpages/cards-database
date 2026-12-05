@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Mit seinem Giftstachel am Kopf attackiert es Beute. Ist diese geschwächt, umschlingt es sie mit seinen zehn Tentakeln und gibt ihr den Rest."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126933 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126933 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295373,
 		tcgplayer: 126933

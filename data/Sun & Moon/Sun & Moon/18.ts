@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Sein Körper verströmt einen köstlichen Duft, der leider seinen Fressfeind Tukanon anlockt. Dem kommt ein aromatischer Snack höchst gelegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126889 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126889 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295326,
 		tcgplayer: 126889

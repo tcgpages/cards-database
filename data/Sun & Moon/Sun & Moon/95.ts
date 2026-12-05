@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Bauern verehren es schon seit Urzeiten, da es die Fähigkeit besitzt, das Wetter zu beeinflussen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126967 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126967 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295406,
 		tcgplayer: 126967

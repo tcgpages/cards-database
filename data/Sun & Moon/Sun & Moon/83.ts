@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es bewegt sich verborgen im Sand mithilfe von Schwimmbewegungen fort. So versteckt es sich vor Gegnern und bleibt immer schön warm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126955 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126955 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295394,
 		tcgplayer: 126955

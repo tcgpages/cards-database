@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es lebt in den Tiefen des Meeres, zu denen kein Licht durchdringt. Es kommuniziert mit anderen Lampi, indem es seine Antennen aufblitzen lässt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126920 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126920 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295360,
 		tcgplayer: 126920

@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Besitzt man den roten Fortsatz seiner Stirn, erhält man angeblich telekinetische Kräfte. Einst war es sehr selten, da es maßlos gejagt wurde."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126900 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126900 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295339,
 		tcgplayer: 126900

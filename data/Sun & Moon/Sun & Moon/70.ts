@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es sucht in Höhlen nach Grundwasser. Da es Wasser nicht gut verträgt, leckt es dieses ganz behutsam auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126941 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126941 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295381,
 		tcgplayer: 126941

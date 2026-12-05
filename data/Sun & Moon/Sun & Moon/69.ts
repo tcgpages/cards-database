@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Die sechseckige Aushöhlung dient ihm als Ohr. Es bewegt sich immer auf Geräusche zu, fällt jedoch ratlos um, sobald diese verstummen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126940 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126940 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295380,
 		tcgplayer: 126940

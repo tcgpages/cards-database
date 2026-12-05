@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es geht an Land, um sich auf die Suche nach Käfer-Pokémon zu machen. Diese nimmt es als Beute mit ins Wasser, wo es sie verzehrt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126902 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126902 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295341,
 		tcgplayer: 126902

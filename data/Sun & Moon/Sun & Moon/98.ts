@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Wie kürzlich bekannt wurde, existieren uralte Wandmalereien, auf denen Pokémon abgebildet sind, die Ähnlichkeiten mit Ibitak aufweisen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126970 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126970 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295409,
 		tcgplayer: 126970

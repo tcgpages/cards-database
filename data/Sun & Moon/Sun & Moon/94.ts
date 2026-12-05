@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Seine Existenz konnte endlich nachgewiesen werden, nachdem es einem Angler gelang, es nach einem zehnstündigen Kampf zu fangen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126966 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126966 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295405,
 		tcgplayer: 126966

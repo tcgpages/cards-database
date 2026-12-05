@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Seine dicken Reißzähne sind im Inneren hohl wie Strohhalme und zerbrechlich. Sie sind das Produkt seiner Entwicklung zum Blutsauger."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126926 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126926 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295366,
 		tcgplayer: 126926

@@ -101,6 +101,25 @@ const card: Card = {
 		de: "Sein rundes Gesicht und sein Fell, das weicher ist als erstklassiger Samt, machen es in Alola zu einem sehr beliebten Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126951 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126951 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173102 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 295390,
 		tcgplayer: 126951

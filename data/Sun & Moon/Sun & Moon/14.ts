@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Dieses Pokémon duftet frisch und lieblich. Im hohen Gras, wo sich Imantis gern versteckt, halten sich oft auch viele Wommel auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126885 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126885 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295321,
 		tcgplayer: 126885

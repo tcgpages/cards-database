@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Gerät es in Not, tränen seine Augen. Ihr Glänzen lockt Artgenossen an, mit denen es dann im Verbund den Feind angreift."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126915 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126915 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295355,
 		tcgplayer: 126915

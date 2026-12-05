@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Ein Stoß mit seinen Hörnern reicht, um große Bäume zu zersplittern. In Alola ist Donarion sein größter Rivale."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126877 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126877 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295311,
 		tcgplayer: 126877

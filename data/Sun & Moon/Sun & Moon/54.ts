@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Tagsüber schläft es in Höhlen. Da es keine Augen hat, erschließt es sich seine Umgebung im Flug durch das Aussenden von Schallwellen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126925 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126925 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295365,
 		tcgplayer: 126925

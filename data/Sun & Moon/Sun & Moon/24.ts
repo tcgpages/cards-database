@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Es verbrennt Haare, die es bei der Körperpflege verschluckt hat, indem es Feuer speit. Die Flammen variieren je nach Art des Speiens."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126895 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126895 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 294121,
 		tcgplayer: 126895

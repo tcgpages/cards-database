@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Lässt körpereigene Gase in seinem Schnabel explodieren, um Samen zu verschießen. Selbst große Felsen kann es damit zerstören."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126980 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126980 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295420,
 		tcgplayer: 126980

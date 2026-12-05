@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist für seine Willensstärke bekannt. Bläst es Körperflüssigkeit durch die Nase, entsteht eine Blase, die als Waffe fungiert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126910 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126910 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 294122,
 		tcgplayer: 126910

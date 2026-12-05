@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Die im Zuge seines Wachstums abgefallenen Federn sind sehr scharf. Krieger verwendeten sie früher als Schwerter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126960 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126960 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295399,
 		tcgplayer: 126960

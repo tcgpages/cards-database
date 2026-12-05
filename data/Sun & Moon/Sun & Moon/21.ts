@@ -70,6 +70,19 @@ const card: Card = {
 		de: "Es ist klug und loyal. Sein Revier verteidigt es jedoch mit lautem Bellen gegen Fremde und Eindringlinge."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126892 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126892 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295329,
 		tcgplayer: 126892

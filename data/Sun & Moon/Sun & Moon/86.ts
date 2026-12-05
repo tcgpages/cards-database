@@ -88,6 +88,19 @@ const card: Card = {
 		de: "Die metallischen Fortsätze auf seinem Kopf waren ursprünglich Haare. Es kommuniziert durch Schwanken mit anderen Digda."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126958 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126958 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295397,
 		tcgplayer: 126958

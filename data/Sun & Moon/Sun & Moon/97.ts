@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Bauern, deren Felder von Käfer-Pokémon befallen sind, schätzen Habitak wegen seines unstillbaren Appetits ganz besonders."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126969 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126969 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295408,
 		tcgplayer: 126969

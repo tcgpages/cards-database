@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Schlägt erst einmal wahllos zu. Kommt es hart auf hart, stößt es seine Scheren ab und verschießt sie wie Raketen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126914 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126914 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295354,
 		tcgplayer: 126914

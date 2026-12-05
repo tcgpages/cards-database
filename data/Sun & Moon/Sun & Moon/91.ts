@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es ist noch schüchterner als Snubbull. Der Kontrast zwischen seinem Äußeren und seinem Wesen macht es bei jungen Leuten so beliebt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126963 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126963 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295402,
 		tcgplayer: 126963

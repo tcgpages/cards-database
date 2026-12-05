@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Egal, wie viel Nahrung es auch zu sich nimmt, die Pilze, die auf seinem Rücken wachsen, entziehen ihm so gut wie alle Nährstoffe."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126875 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126875 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295309,
 		tcgplayer: 126875

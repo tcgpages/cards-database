@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Sein Körperfettanteil geht gegen null. Es ist sehr schwer, besteht aber fast nur aus Muskeln. So konnte es seine Schwimmfähigkeiten ausbauen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126903 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126903 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295342,
 		tcgplayer: 126903

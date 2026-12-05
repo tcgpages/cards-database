@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Seine Augen sind so außergewöhnlich, dass es sogar in einem Sandsturm kleinste Beute aus 50 km Entfernung entdecken kann."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126957 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126957 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295396,
 		tcgplayer: 126957

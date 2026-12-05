@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Drohen die Arme auf seinem Kopf von einem Garstella verschlungen zu werden, wirft es diese ab und sucht das Weite."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126907 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126907 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295346,
 		tcgplayer: 126907

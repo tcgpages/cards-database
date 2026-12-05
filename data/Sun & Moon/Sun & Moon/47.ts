@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es lebt an Stränden oder in flachen Gewässern. Im Kampf und zum Schnappen von Beute lässt es seine Organe hervorschnellen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126918 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126918 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295358,
 		tcgplayer: 126918

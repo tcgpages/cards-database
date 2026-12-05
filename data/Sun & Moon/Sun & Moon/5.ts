@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Parasek wird von dem Pilz auf seinen Rücken kontrolliert. Es ist oft mit Lamellux in Revierstreitigkeiten verstrickt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126876 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126876 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295310,
 		tcgplayer: 126876

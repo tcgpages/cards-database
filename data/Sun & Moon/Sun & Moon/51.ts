@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Beim Verdauen der Nahrung entsteht elektrische Energie, die es in seinem Strombeutel speichert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126922 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126922 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295362,
 		tcgplayer: 126922

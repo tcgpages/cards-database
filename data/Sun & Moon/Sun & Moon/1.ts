@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es versucht, angreifende Vogel-Pokémon mit dem Gestank aus seinen Antennen in die Flucht zu schlagen. Das gelingt ihm aber nicht immer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126872 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126872 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295306,
 		tcgplayer: 126872
