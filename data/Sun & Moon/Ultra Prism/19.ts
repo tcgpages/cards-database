@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Aus den Enden seiner Arme feuert es 2 000 °C heiße Feuerbälle ab. Dadurch verkohlen sie nach mehrmaligem Einsatz leicht."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157636 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157636 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315950,
 		tcgplayer: 157636

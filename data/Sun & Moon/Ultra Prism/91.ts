@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Dieses Pokémon wurde vor über 500 Jahren künstlich erschaffen. Es versteht die Sprache der Menschen, ohne sie selbst zu sprechen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157708 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157708 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316017,
 		tcgplayer: 157708

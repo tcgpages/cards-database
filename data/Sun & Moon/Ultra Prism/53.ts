@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es wurde in einen Spalt eines Steins gebannt, als Sühne für Untaten, die es vor 500 Jahren begangen hatte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157670 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157670 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315983,
 		tcgplayer: 157670

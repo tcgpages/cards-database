@@ -90,6 +90,19 @@ const card: Card = {
 		de: "In Gefahr blendet es seinen Gegner mit seinem Fell und flieht, während der Gegner einen Moment blind ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157662 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157662 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315975,
 		tcgplayer: 157662

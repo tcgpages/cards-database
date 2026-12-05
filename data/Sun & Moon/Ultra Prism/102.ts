@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Seine Zunge ist doppelt so lang wie sein Körper. Es kann sie wie einen Arm bewegen, um damit Nahrung zu greifen oder zu attackieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157719 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157719 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316028,
 		tcgplayer: 157719

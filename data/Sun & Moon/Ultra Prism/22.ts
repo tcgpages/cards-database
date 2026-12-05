@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es stürzt sich von Decken und Wänden auf Beute. Sein feuriger Schweif ist nur eine seiner Waffen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157639 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157639 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315953,
 		tcgplayer: 157639

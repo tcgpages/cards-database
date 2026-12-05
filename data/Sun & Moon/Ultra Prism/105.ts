@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Sein instabiles Erbmaterial ermöglicht es ihm, sich zu verschiedenen Pokémon zu entwickeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157722 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157722 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316030,
 		tcgplayer: 157722

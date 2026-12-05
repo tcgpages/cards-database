@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Es greift mit Feuer und Giftgas aus den Nasenlöchern an. Sein Kot ist explosiv und vielseitig einsetzbar."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157644 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157644 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315958,
 		tcgplayer: 157644

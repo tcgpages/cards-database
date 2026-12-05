@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Sie leben in kalten Gebieten und ernähren sich in Alola hauptsächlich von Vulpix und Sandan. Ihre Beute teilen sie gerecht untereinander auf."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157691 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157691 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316002,
 		tcgplayer: 157691

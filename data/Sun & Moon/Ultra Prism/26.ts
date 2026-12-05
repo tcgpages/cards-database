@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Ihr Giftgas enthält viele Pheromone. Verdünnt man es, lässt sich daraus ein sinnliches Parfüm herstellen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157643 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157643 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315957,
 		tcgplayer: 157643

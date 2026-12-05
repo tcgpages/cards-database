@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Rattfratz und Rattikarl sind seine Leibspeise, aber leider nachtaktiv und daher selten auf dem Speiseplan. Ein sehr geduldiges Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157730 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157730 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316039,
 		tcgplayer: 157730

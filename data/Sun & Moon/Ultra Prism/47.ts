@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Durch die Spitzen seiner scharfen Krallen strömt Elektrizität. Selbst kleine Kratzer verursachen Ohnmacht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157664 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157664 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315977,
 		tcgplayer: 157664

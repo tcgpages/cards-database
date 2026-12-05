@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Die Futtersuche treibt es unaufhörlich umher, doch sobald die Sonne untergeht, wird es von Müdigkeit überfallen und schläft sofort ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157729 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157729 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316038,
 		tcgplayer: 157729

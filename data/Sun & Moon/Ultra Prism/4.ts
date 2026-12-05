@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Gibt man ihm besonders nahrhaftes Quellwasser zu trinken, entwickelt es Blüten in seltenen Farben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157621 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157621 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315936,
 		tcgplayer: 157621

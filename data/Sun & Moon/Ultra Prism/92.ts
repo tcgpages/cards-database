@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es streut blinkende Sporen aus. Jeder der dieses Licht sieht, schläft fest ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157709 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157709 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316018,
 		tcgplayer: 157709

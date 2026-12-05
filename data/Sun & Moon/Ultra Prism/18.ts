@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Ist es wütend, stößt es glühend heiße Flammen aus. Es hört damit erst auf, wenn von seinem Gegner nur noch Asche übrig ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157635 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157635 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315949,
 		tcgplayer: 157635

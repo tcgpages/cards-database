@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Im Frühjahr wachsen Beeren, die wie gefrorene Süßigkeiten aussehen, um seinen Bauch herum."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157654 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157654 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315968,
 		tcgplayer: 157654

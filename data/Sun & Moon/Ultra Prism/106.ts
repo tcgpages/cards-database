@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Nimmt es Gefahr wahr, richtet es seine Ohren auf. In kalten Nächten vergräbt es den Kopf in seinem Fell."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157723 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157723 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316032,
 		tcgplayer: 157723

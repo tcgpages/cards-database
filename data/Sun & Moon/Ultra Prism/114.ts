@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Lebt auf Baumwipfeln im tiefsten Dschungel. Ab und an erscheint es am Strand, um sich epische Quiz-Duelle mit Laschoking zu liefern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157731 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157731 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316040,
 		tcgplayer: 157731

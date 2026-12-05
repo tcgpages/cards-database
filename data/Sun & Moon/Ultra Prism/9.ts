@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Kleine Pokémon fangen manchmal an, auf dem bewegungslosen Rücken Nester zu bauen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157626 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157626 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315941,
 		tcgplayer: 157626

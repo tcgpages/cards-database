@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Hält man eine seiner Federn, träumt man süß. Manche glauben, es sei die Verkörperung der Mondsichel."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157676 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157676 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315989,
 		tcgplayer: 157676

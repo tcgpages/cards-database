@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Es füllt den Schwimmreifen um seinen Hals mit Luft, um den Kopf über dem Wasser zu halten und die Umgebung zu überblicken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157652 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157652 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315966,
 		tcgplayer: 157652

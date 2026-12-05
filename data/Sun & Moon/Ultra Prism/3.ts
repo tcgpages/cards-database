@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es kann mühelos einen Erwachsenen umhertragen. Die Federn an seinem Hinterteil stabilisieren seinen Flug."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157620 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157620 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315935,
 		tcgplayer: 157620

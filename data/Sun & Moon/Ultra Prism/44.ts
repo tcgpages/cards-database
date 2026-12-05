@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Wenn es sich aufregt, schlägt es sich kräftig auf die Brust. Bei jedem Schlag sprühen Funken und es ertönt ein Donnern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157661 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157661 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315974,
 		tcgplayer: 157661

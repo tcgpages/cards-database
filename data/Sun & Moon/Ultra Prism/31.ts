@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es ist sehr stolz und nimmt daher kein Futter von anderen an. Seine dicken Daunen schützen vor Kälte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157648 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157648 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315962,
 		tcgplayer: 157648

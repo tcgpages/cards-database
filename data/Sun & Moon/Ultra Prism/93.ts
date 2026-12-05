@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Nachts sollte man Wälder meiden, in denen Lamellux lebt. Ihr unheimliches Licht raubt jedem die Orientierung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157710 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157710 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 316019,
 		tcgplayer: 157710

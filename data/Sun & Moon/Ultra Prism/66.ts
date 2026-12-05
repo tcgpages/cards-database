@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Dieses junge Pokémon ist bereits so robust und willensstark, dass es die ganze Nacht hindurch rennen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157683 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157683 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315994,
 		tcgplayer: 157683

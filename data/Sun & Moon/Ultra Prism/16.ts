@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Die Futtersuche treibt es an Land. Eine Wasserblase versorgt es mit Atemluft und schützt zugleich seinen weichen Kopf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157633 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157633 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315947,
 		tcgplayer: 157633

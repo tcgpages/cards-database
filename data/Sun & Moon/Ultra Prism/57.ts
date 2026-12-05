@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Die Gelenke an seinen Klauen geben ein so starkes Gift ab, dass selbst ein kleiner Kratzer fatal ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157674 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157674 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315987,
 		tcgplayer: 157674

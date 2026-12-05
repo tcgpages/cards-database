@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus Plasma. Mit ihm kann es in elektrische Geräte eindringen und für Chaos sorgen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157658 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157658 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315971,
 		tcgplayer: 157658

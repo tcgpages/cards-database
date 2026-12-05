@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Sein eisiger Atem beträgt -50 °C. Einige der älteren Einwohner von Alola nennen es bei seinem früheren Namen „Ke’oke’o“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157647 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157647 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315961,
 		tcgplayer: 157647

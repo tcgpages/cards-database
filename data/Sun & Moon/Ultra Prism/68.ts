@@ -70,6 +70,19 @@ const card: Card = {
 		de: "Es bedeckt sich mit Sand, um sich vor Keimen zu schützen. Es mag es gar nicht, wenn es nass wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157685 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157685 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315996,
 		tcgplayer: 157685

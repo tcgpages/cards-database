@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Beim Aufspüren von Gefahren sind Luxtras hellseherische Fähigkeiten äußerst hilfreich."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157665 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157665 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315978,
 		tcgplayer: 157665

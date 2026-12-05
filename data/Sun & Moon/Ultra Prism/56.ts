@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Bläst es seine Giftbeutel auf, ertönt ein unheimliches Geräusch, das Gegner zurückschrecken lässt und vergiftet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157673 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 157673 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 315986,
 		tcgplayer: 157673
