@@ -87,6 +87,11 @@ const card: Card = {
 		de: "Während es schläft, hält sein Schweif Wache. Dieser benötigt keinen Schlaf."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281888,
 		tcgplayer: 94650

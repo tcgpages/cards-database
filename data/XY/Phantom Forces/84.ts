@@ -96,6 +96,11 @@ const card: Card = {
 		de: "Es atmet tief ein und nutzt seine Bauchmuskeln, um die Luft in einem gewaltigen Schrei auszustoßen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281890,
 		tcgplayer: 94652

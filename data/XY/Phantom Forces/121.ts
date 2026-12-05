@@ -81,6 +81,10 @@ const card: Card = {
 	suffix: "EX",
 	retreat: 1,
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281928,
 		tcgplayer: 94688
