@@ -84,9 +84,22 @@ const card: Card = {
 
 	variants: [
 		{
+			thirdParty: { tcgplayer: 83572 },
+			languages: ["en"],
 			type: "normal"
 		},
 		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal"
+		},
+		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 83572 },
+			type: "reverse",
+			stamp: ["set-logo"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		}

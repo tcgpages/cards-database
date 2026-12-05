@@ -55,6 +55,13 @@ const card: Card = {
 	description: {
 		en: "It fights using the scalchop on its stomach. In response to an attack, it retaliates immediately by slashing.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87892 }
+		}
+	]
 }
 
 export default card

@@ -74,6 +74,13 @@ const card: Card = {
 	description: {
 		en: "If anyone were to hurt its pride, it would slash them with wings that can cleave through an ice floe.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85202 }
+		}
+	]
 }
 
 export default card

@@ -80,9 +80,21 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87718 }
 		},
 		{
 			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87718 }
+		},
+		{
+			type: "normal",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
+		},
+		{
+			type: "reverse",
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"]
 		}
 	]
 }

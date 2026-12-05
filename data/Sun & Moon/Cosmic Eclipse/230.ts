@@ -35,6 +35,13 @@ const card: Card = {
 		de: "Ziehe 4 Karten. Wenn du am Ende dieses Zuges 3 oder mehr Karten auf deiner Hand hast, mische so lang Karten aus deiner Hand in dein Deck, bis du 2 Karten auf deiner Hand hast. Du kannst während deines Zuges (bevor du angreifst) nur 1 Unterstützerkarte spielen."
 	},
 	trainerType: "Supporter",
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 201344 }
+		}
+	]
 
 }
 

@@ -26,12 +26,31 @@ const card: Card = {
 
 	variants: [
 		{
+			languages: ["en"],
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 88244,
+				cardmarket: 276592
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			thirdParty: {
 				cardmarket: 276592
 			},
 		},
 		{
+			languages: ["en"],
+			type: "reverse",
+			stamp: ["set-logo"],
+			thirdParty: {
+				tcgplayer: 88244,
+				cardmarket: 276592
+			},
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "reverse",
 			stamp: ["set-logo"],
 			thirdParty: {
