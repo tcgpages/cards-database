@@ -35,6 +35,18 @@ const card: Card = {
 		de: "Verhindere allen Schaden, der dem Fairy-Pokémon, an das diese Karte angelegt ist, durch Attacken von Psychic-Pokémon-GX und Psychic-Pokémon-EX deines Gegners zugefügt wird."
 	},
 	trainerType: "Tool",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 179004 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 179004 }
+		}
+	]
 
 }
 

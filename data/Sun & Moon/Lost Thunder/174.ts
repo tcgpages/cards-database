@@ -35,6 +35,18 @@ const card: Card = {
 		de: "Verhindere allen Schaden, der dem Fairy-Pokémon, an das diese Karte angelegt ist, durch Attacken von Grass-Pokémon-GX und Grass-Pokémon-EX deines Gegners zugefügt wird."
 	},
 	trainerType: "Tool",
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 179003 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 179003 }
+		}
+	]
 
 }
 

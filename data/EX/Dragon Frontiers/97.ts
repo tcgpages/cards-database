@@ -96,6 +96,13 @@ const card: Card = {
 			type: "holo"
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479726 },
+			type: "normal",
+			stamp: ["tom-roos"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["tom-roos"]
 		},

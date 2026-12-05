@@ -97,10 +97,23 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86657 },
+			type: "reverse",
+			stamp: ["set-logo"]
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
+			languages: ["en"],
+			thirdParty: { tcgplayer: 97087 },
+			type: "holo"
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo"
 		},
 	]

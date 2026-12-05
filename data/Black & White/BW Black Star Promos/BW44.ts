@@ -71,6 +71,13 @@ const card: Card = {
 	description: {
 		en: "It generates powerful, freezing energy inside itself, but its body became frozen when the energy leaked out.",
 	},
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86562 }
+		}
+	]
 }
 
 export default card
