@@ -27,6 +27,19 @@ const card: Card = {
 
 	trainerType: "Item",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126991 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126991 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295432,
 		tcgplayer: 126991

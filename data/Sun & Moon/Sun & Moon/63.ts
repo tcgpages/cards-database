@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Kriecht mit seinen zwölf Beinen über den Meeresboden. Es hinterlässt oft etliche Überreste von Corasonn."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126934 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126934 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295374,
 		tcgplayer: 126934

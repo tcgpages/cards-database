@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Ein anmutiges Pokémon, das Kraft und Stolz ausstrahlt. Bereits in alten Legenden aus dem weit entfernten Osten wurde von ihm berichtet."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126893 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126893 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295330,
 		tcgplayer: 126893

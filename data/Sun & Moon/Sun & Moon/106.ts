@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Dieses Pokémon ernährt sich von Beeren. Die Samen verschießt es später als Munition aus seinem Schnabel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126978 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126978 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295418,
 		tcgplayer: 126978

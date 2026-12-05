@@ -66,6 +66,19 @@ const card: Card = {
 		de: "Es wird bei Sonnenuntergang aktiv. Für seinen Rudelführer Rattikarl durchstreift es die Stadt auf der Suche nach gutem Futter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126948 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126948 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295387,
 		tcgplayer: 126948

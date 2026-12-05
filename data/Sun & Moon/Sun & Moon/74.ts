@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es kann jeden kontrollieren, der seine Hand in sein Maul steckt, und bringt sie dann dazu, seinen Körper immer weiter zu vergrößern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126946 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126946 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295385,
 		tcgplayer: 126946

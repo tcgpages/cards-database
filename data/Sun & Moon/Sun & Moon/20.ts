@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist für seine heftigen Tritte bekannt. Oft tritt es auch noch nach und lacht, um seinen Sieg an die große Glocke zu hängen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126891 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126891 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295328,
 		tcgplayer: 126891

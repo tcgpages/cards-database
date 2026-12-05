@@ -106,6 +106,19 @@ const card: Card = {
 		de: "In seinem Bauch hat es ein elektrisches Organ, welches Strom erzeugt. Mit seinem Elektrostrahl kann es auch Vogel-Pokémon überwältigen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126923 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126923 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295363,
 		tcgplayer: 126923

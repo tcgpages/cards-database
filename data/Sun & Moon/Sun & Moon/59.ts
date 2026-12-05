@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Lustige Träume schmecken ihm am besten. Ist man nett zu ihm, zeigt es einem ab und an Träume, die ihm besonders gemundet haben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126930 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126930 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295370,
 		tcgplayer: 126930

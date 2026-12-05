@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Indem es seinen Schnabel verformt, kann es eine große Bandbreite an Lauten ausstoßen. Der Alptraum eines jeden Nachbarn."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126979 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126979 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295419,
 		tcgplayer: 126979

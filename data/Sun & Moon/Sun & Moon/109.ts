@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Mit seinen scharfen Zähnen schnappt es nach allem. Es lebte ursprünglich nicht in Alola und wurde aus einer anderen Region eingeführt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126981 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126981 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295421,
 		tcgplayer: 126981

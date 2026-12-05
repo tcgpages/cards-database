@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Wittert es auch nur einen Hauch von Blut, greift es im Schwarm seine Beute an. Alleine ist es hingegen ziemlich furchtsam."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126953 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126953 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295392,
 		tcgplayer: 126953

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Kohle ist die Quelle seiner Energie. Ein Glück, dass in den von Qurtel bewohnten Bergen große Kohlevorkommen schlummern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126894 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126894 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295331,
 		tcgplayer: 126894

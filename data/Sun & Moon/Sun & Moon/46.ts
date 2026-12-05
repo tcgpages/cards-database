@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es verteilt mit seiner Wasserblase Kopfstöße. Kleine Pokémon werden dabei hineingezogen und ertrinken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126917 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126917 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295357,
 		tcgplayer: 126917

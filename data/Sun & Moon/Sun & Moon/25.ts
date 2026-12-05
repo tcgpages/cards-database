@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es trägt ein feuriges Glöckchen um den Hals. Immer, wenn es Flammen ausstößt, ertönt ein helles Läuten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126896 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126896 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295334,
 		tcgplayer: 126896

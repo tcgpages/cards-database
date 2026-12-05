@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Es ist ein kluges, sanftmütiges und tapferes Pokémon. Für Mitglieder von Rettungstruppen stellt es einen zuverlässigen Partner dar."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126977 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126977 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295417,
 		tcgplayer: 126977

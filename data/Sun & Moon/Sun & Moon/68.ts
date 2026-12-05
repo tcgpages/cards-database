@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Es ist für seine unglaubliche Stärke bekannt, lässt das Kämpfen mit dem Alter aber sein und trainiert stattdessen Makuhita."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126939 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126939 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295379,
 		tcgplayer: 126939

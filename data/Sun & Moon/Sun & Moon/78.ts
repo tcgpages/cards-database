@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Ursprünglich existierte es in Alola nicht. Durch Menschenhand wurde es verbreitet und ausgewildert. Es ist listig und sehr stolz."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126950 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126950 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295389,
 		tcgplayer: 126950

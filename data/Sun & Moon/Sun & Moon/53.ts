@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Sein langer Stachel fungiert als Blitzableiter. Damit zieht es Blitze auf sich, die es dann in seinen Elektrotaschen speichert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126924 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126924 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295364,
 		tcgplayer: 126924

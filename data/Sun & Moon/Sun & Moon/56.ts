@@ -99,6 +99,30 @@ const card: Card = {
 		de: "Es kann sich nur schwer am Boden fortbewegen, da aus seinen zwei Beinen Flügel geworden sind. Daher ist es nur zu Kriechbewegungen fähig."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126927 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126927 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 149300 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173101 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 295367,
 		tcgplayer: 126927

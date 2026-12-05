@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Ihre Schalen sind härter als Diamanten. Vor langer Zeit sammelte man die Schalen von Muschas und machte Schilde daraus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126904 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126904 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295343,
 		tcgplayer: 126904

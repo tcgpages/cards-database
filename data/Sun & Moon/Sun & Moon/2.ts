@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein harter Panzer birgt ein weiches Inneres. Um zu vermeiden, dass dieses versehentlich ausläuft, bewegt es sich kaum."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126873 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126873 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295307,
 		tcgplayer: 126873

@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Es verliert oft seine Scheren im Kampf, aber sie wachsen schnell nach. Obwohl diese nur wenig Fleisch enthalten, gelten sie als Delikatesse."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126943 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126943 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295383,
 		tcgplayer: 126943

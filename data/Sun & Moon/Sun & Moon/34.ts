@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Seine Schale ist so hart, dass nicht einmal eine Bombe sie zerschmettern kann. Bis heute weiß niemand, wie das Innere seiner Schale aussieht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126905 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126905 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295344,
 		tcgplayer: 126905

@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Unter seiner Sandburg liegen zahlreiche Knochen qualvoll Verstorbener, denen die Lebenskraft ausgesaugt wurde."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126947 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126947 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295386,
 		tcgplayer: 126947

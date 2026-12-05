@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Obwohl sie ursprünglich aus einer anderen Region kommen, sind Alola-Makuhita heute bekannter als ihre übrigen Artgenossen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126938 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126938 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295378,
 		tcgplayer: 126938

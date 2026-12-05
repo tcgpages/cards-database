@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Ein raues und selbstsüchtiges Pokémon. Wenn es keine Lust hat, ignoriert es auch schon mal die Befehle seines Trainers."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126897 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126897 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295335,
 		tcgplayer: 126897

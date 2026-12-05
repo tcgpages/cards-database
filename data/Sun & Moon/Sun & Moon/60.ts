@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es versetzt jeden, dem es begegnet, sofort in Schlaf und kostet seine Träume. Schmeckt ihm ein Traum, nimmt es die Person mit."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126931 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126931 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295371,
 		tcgplayer: 126931

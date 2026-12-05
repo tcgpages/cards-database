@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Bei genauerer Betrachtung zeigt sich, dass seine zwei großen Augen jeweils aus einer Vielzahl an kleineren Augen bestehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126874 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126874 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295308,
 		tcgplayer: 126874

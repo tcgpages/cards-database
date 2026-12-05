@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Pandir hat einen unsicheren, schwankenden Gang, obwohl es sich große Mühe gibt, geradeaus zu gehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126974 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126974 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295414,
 		tcgplayer: 126974

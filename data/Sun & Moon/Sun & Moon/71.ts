@@ -101,6 +101,25 @@ const card: Card = {
 		de: "Es verfügt über gewaltige Stärke und ist deshalb bei Bauarbeitern sehr beliebt. Diese wählen es oft als Partner-Pokémon."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126942 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126942 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173103 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 295382,
 		tcgplayer: 126942

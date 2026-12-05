@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Es kann noch nicht gut laufen. Sein Trainer sollte daher jeden Tag Laufübungen mit ihm durchführen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126901 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126901 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295340,
 		tcgplayer: 126901

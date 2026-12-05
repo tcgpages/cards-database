@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Eigentlich ist es ein äußerst sanftmütiges Pokémon, aber wenn man es verärgert, schlägt es alles um sich herum kurz und klein."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126968 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126968 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 295407,
 		tcgplayer: 126968

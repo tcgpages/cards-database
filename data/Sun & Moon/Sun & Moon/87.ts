@@ -104,6 +104,25 @@ const card: Card = {
 		de: "Mit seinen golden leuchtenden Haaren schützt es sich. Es soll Unglück bringen, seine ausgefallenen Haare mitzunehmen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126959 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 126959 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 173106 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 295398,
 		tcgplayer: 126959
