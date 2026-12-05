@@ -103,6 +103,11 @@ const card: Card = {
 		de: "Lähmt seine Beute,indem es sie mit den Zacken an seinem Hals aufspießt. Mit einer Ladung Gift gibt es ihr den Rest."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281390,
 		tcgplayer: 88971

@@ -91,6 +91,11 @@ const card: Card = {
 		de: "Sein Körper ist mit Klingen übersät, die es an Felsen eines Fussbettes schärft, wenn sie im Kampf schartig werden."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281418,
 		tcgplayer: 87972
