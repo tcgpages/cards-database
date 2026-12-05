@@ -24,8 +24,18 @@ const card: Card = {
 			}
 		},
 		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: {
+				cardmarket: 735370,
+				tcgplayer: 517181
+			}
+		},
+		{
 			type: "reverse",
 			foil: "cosmos",
+			languages: ["fr", "es", "it", "pt", "de"],
 			thirdParty: {
 				cardmarket: 735370,
 				tcgplayer: 517181
