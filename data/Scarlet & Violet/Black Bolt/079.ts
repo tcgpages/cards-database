@@ -94,6 +94,14 @@ const card: Card = {
 				tcgplayer: 690510
 			}
 		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["30th-anniversary"],
+			thirdParty: {
+				tcgplayer: 729927
+			}
+		},
 	]
 }
 
