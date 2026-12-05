@@ -77,6 +77,11 @@ const card: Card = {
 		en: "It makes an inescapable conical pit and lies in wait at the bottom for prey to come tumbling down.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273613,
 		tcgplayer: 95980

@@ -68,6 +68,11 @@ const card: Card = {
 		en: "It is inept at turning because of its four short legs. It can only charge and run in one direction.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273605,
 		tcgplayer: 95972

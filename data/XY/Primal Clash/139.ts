@@ -27,6 +27,11 @@ const card: Card = {
 
 	trainerType: "Stadium",
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273670,
 		tcgplayer: 96037

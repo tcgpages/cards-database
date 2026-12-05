@@ -95,6 +95,11 @@ const card: Card = {
 		en: "Be it Spheal or a Poké Ball, it will spin any round object on its nose with the greatest of ease.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273578,
 		tcgplayer: 95945

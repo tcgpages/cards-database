@@ -67,6 +67,11 @@ const card: Card = {
 		en: "It appears in large numbers by seashores. At night, its central core flashes with a red light.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273563,
 		tcgplayer: 95924

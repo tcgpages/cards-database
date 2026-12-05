@@ -66,6 +66,11 @@ const card: Card = {
 		en: "Its poison stinger is very powerful. Its bright-colored body is intended to warn off its enemies.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273532,
 		tcgplayer: 95885

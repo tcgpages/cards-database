@@ -123,6 +123,11 @@ const card: Card = {
 		en: "The body is covered by stiff, needle-like scales. If it becomes excited, the needles bristle outwards.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273599,
 		tcgplayer: 95967

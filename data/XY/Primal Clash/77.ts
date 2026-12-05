@@ -102,6 +102,11 @@ const card: Card = {
 		en: "It puts rocks in holes in its palms and uses its muscles to shoot them. Geodude are shot at rare times.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273607,
 		tcgplayer: 95975

@@ -68,6 +68,11 @@ const card: Card = {
 		en: "It has ears like shovels. Digging holes strengthens its ears so much that they can sever thick roots effortlessly.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273651,
 		tcgplayer: 96018

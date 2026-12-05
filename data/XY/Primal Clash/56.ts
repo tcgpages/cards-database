@@ -88,6 +88,11 @@ const card: Card = {
 		en: "It starts its life with a wondrous power that permits it to bond with any kind of Pokémon.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273587,
 		tcgplayer: 95954

@@ -93,6 +93,11 @@ const card: Card = {
 		en: "During a battle, the hot flame in its body increases. Its kicks have outstanding destructive power.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273558,
 		tcgplayer: 95919

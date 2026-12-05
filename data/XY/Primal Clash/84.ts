@@ -94,6 +94,11 @@ const card: Card = {
 		en: "This legendary Pokémon is said to represent the land. It went to sleep after dueling Kyogre.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273615,
 		tcgplayer: 95982

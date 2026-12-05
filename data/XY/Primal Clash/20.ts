@@ -82,6 +82,11 @@ const card: Card = {
 		en: "While young, it has six gorgeous tails. When it grows, several new tails are sprouted.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273551,
 		tcgplayer: 95904

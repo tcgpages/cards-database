@@ -101,6 +101,11 @@ const card: Card = {
 		en: "The complex attack patterns of its two swords are unstoppable, even for an opponent greatly accomplished at swordplay.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273630,
 		tcgplayer: 95997

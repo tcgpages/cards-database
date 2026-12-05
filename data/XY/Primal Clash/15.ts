@@ -66,6 +66,11 @@ const card: Card = {
 		en: "It spouts poison spores from the top of its head. These spores cause pain all over if inhaled.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273546,
 		tcgplayer: 95899

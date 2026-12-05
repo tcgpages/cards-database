@@ -66,6 +66,11 @@ const card: Card = {
 		en: "It makes its nest in the shade of corals. If it senses danger, it spits murky ink and flees.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273561,
 		tcgplayer: 95922

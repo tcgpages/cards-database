@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It can swim while towing a large ship. It bashes down foes with a swing of its thick arms.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273566,
 		tcgplayer: 95928

@@ -107,6 +107,11 @@ const card: Card = {
 		en: "Apparently, it can detect the innate qualities of leadership. According to legend, whoever it recognizes is destined to become king.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273631,
 		tcgplayer: 95998

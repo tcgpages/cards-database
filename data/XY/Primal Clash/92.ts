@@ -100,6 +100,11 @@ const card: Card = {
 		en: "Loving to battle, this Pokémon pinches all Pokémon that enter its territory with its pincers and throws them out.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273623,
 		tcgplayer: 95990

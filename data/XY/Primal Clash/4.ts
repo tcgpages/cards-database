@@ -86,6 +86,11 @@ const card: Card = {
 		en: "It tangles any moving thing with its vines. Their subtle shaking is ticklish if you get ensnared.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273535,
 		tcgplayer: 95888

@@ -85,6 +85,11 @@ const card: Card = {
 		en: "Its magnetic nose consistently faces north. Travelers check Nosepass to get their bearings.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273609,
 		tcgplayer: 95976

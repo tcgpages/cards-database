@@ -109,6 +109,11 @@ const card: Card = {
 		en: "The bubble-like pattern on its stomach helps it camouflage itself when it's in the water.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273634,
 		tcgplayer: 96001
