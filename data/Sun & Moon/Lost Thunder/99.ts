@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Seine Maske ist ein Abbild des Gesichts, das es als Mensch hatte. Manchmal weint es, wenn man ihm in die Augen sieht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178912 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178912 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365736,
 		tcgplayer: 178912

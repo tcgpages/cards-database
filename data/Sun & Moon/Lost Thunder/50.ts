@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sie verlassen ihr Rudel schon sehr früh, um stärker zu werden und auf eigenen Pfoten zu stehen. Sie sind sehr hitzköpfig und streitlustig."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178855 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178855 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365690,
 		tcgplayer: 178855

@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Man hält es für die Verkörperung der Göttinnen des Landes. In der Alola-Region wird es daher außerordentlich geschätzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178938 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178938 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365760,
 		tcgplayer: 178938

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein mechanischer Körper ist nur ein Gefäß. Das eigentliche Pokémon ist eine künstlich erschaffene Seele namens „Seelenherz“."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178948 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178948 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365768,
 		tcgplayer: 178948

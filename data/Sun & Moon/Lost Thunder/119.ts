@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Bis auf sich selbst hält es alles und jeden für wertlos. Es bevorzugt fiese Angriffe aus dem Hinterhalt oder der Dunkelheit."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178932 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178932 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365756,
 		tcgplayer: 178932

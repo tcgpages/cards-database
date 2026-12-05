@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Sie bedrohen ihre Gegner, indem sie 6 000 °C heiße Atemluft ausstoßen. Die Weibchen beschützen die Jungen des Rudels."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178856 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178856 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365691,
 		tcgplayer: 178856

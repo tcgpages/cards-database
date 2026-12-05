@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es öffnet seine Blüte, um Sonnenlicht aufzunehmen. Es schwebt in der Luft, um der Sonne näher zu sein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178810 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178810 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365580,
 		tcgplayer: 178810

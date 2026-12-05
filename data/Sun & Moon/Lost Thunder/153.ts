@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein flauschiges Fell ist wie ein Sensor, mit dem es die Gefühle von Pokémon und Menschen wahrnehmen kann."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178974 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178974 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365790,
 		tcgplayer: 178974

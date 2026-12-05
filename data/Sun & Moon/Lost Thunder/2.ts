@@ -95,6 +95,19 @@ const card: Card = {
 		de: "In warmen Jahreszeiten wuchern seine Ranken so dicht, dass man nicht einmal mehr seine Augen erkennt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178799 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178799 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365605,
 		tcgplayer: 178799

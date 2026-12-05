@@ -73,6 +73,19 @@ const card: Card = {
 		de: "Verletzt man seinen großen Stolz oder macht die Münze an seiner Stirn schmutzig, so verfällt es in eine wahnsinnige Hysterie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178931 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178931 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365755,
 		tcgplayer: 178931

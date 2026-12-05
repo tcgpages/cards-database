@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Fühlt es sich wohl, wird der Schleim, der aus seiner Nase trieft, klebrig und die Stärke seiner Eis-Attacken nimmt zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178870 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178870 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365699,
 		tcgplayer: 178870

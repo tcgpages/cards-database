@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Hinterlässt allerlei Markierungen, um sein Revier zu kennzeichnen. Wände in Städten mit vielen Farbeagle sind daher ziemlich vollgeschmiert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178978 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178978 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365794,
 		tcgplayer: 178978

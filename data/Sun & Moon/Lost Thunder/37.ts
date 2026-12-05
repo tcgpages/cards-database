@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Der träge Schutzpatron von Ula-Ula. Es stoppt seine Gegner mithilfe von Pflanzen und spießt sie dann mit seinen Hörnern auf."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178840 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178840 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365677,
 		tcgplayer: 178840

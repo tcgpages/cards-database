@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Erschrickt sich dieses scheue Pokémon, lodern die Flammen auf seinem Rücken kräftiger."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178842 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178842 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365679,
 		tcgplayer: 178842

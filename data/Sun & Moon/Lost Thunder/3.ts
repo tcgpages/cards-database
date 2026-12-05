@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Junge Sichlor wohnen in Gruppen tief in den Bergen. Dort trainieren sie ihre Schnelligkeit und üben den Kampf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178800 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178800 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365571,
 		tcgplayer: 178800

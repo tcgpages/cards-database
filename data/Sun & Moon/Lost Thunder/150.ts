@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Beim Umherflattern verstreut es geheimnisvoll leuchtenden Flügelstaub. Es heißt, wer diesen abbekomme, sei sofort wieder voller Energie."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178971 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178971 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365787,
 		tcgplayer: 178971

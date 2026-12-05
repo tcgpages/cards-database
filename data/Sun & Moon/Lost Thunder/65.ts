@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es kontrolliert Wasserblasen. Um eine große Blase zu erschaffen, muss es unermüdlich üben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178874 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178874 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365702,
 		tcgplayer: 178874

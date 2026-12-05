@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein gebogenes Geweih generiert via Luftänderung einen Raum, in dem die Wirklichkeit verzerrt wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178977 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178977 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365793,
 		tcgplayer: 178977

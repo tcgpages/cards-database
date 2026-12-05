@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es sammelt Honig und bringt ihn in seine Kolonie. Nachts bilden sie einen Bienenstock und schlafen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178832 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178832 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365671,
 		tcgplayer: 178832

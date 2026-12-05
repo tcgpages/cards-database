@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Dreht es dir im Kampf den Rücken zu, wird es dich mit den Flammen seines Rückens angreifen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178844 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178844 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365681,
 		tcgplayer: 178844

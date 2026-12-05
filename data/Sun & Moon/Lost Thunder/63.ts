@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Sein Körper erzeugt in seinem Inneren gewaltige Mengen an Kälteenergie. Tritt diese jedoch aus, gefriert sein Körper."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178872 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178872 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365701,
 		tcgplayer: 178872

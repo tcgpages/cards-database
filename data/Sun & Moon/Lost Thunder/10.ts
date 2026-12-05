@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es kann mit dem Hinterleib und dem Mund Fäden spinnen. Mit diesen fesselt es seine Beute und entzieht ihr gemächlich alle Flüssigkeit."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178807 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178807 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365606,
 		tcgplayer: 178807

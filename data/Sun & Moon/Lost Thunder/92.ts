@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Seine Form sieht aus wie antike Schrift. Was war zuerst da? Die Sprache oder Icognito?"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178903 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178903 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365727,
 		tcgplayer: 178903

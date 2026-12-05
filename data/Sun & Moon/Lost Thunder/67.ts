@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es kämpft unter vollem Einsatz seiner Gesangsstimme. Zu den Aufgaben seines Trainers zählen somit Pflege und Schonung der Stimmbänder."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178876 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178876 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365705,
 		tcgplayer: 178876

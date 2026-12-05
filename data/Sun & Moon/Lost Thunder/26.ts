@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Es besitzt ein aggressives Wesen. Es sticht seinen Rüssel in seine Beute und saugt sie aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178827 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178827 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365665,
 		tcgplayer: 178827

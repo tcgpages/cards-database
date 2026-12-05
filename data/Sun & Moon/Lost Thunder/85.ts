@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Mit atemberaubendem Tempo bringt es Gegner aus dem Konzept. Es ist aufbrausend, vergisst aber sofort, warum es so wütend geworden ist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178894 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178894 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365723,
 		tcgplayer: 178894

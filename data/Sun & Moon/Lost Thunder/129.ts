@@ -101,6 +101,19 @@ const card: Card = {
 		de: "Sein Körper und Herz sind aus Stahl. Gemeinsam mit seinen Gefährten bestrafte es alle Menschen, die Pokémon verletzen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178944 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178944 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365766,
 		tcgplayer: 178944

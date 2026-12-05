@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Seine Schweifspitze ist mit Öl gefüllt, das leichter als Wasser ist, sodass es nicht untergeht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178954 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178954 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365772,
 		tcgplayer: 178954

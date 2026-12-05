@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Es besitzt die Macht, die Zeit zu kontrollieren. In den Mythen von Sinnoh erscheint es als Gottheit."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178942 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178942 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365764,
 		tcgplayer: 178942

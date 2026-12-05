@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein Stimmumfang übersteigt zwölf Oktaven. Wie gut ein Pummeluff singen kann, hängt jedoch davon ab, wie fleißig es übt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178952 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178952 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365770,
 		tcgplayer: 178952

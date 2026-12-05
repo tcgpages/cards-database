@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Auch im stärksten Wind kann es kontrollieren, wo seine Saat auf dem Erdball niedergehen soll."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178811 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178811 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365607,
 		tcgplayer: 178811

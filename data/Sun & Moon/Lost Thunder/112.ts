@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Je größer und länger die Stoßzähne, desto höher ist ihr Rang in der Herde, doch das dauert lange."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178925 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178925 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365749,
 		tcgplayer: 178925

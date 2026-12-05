@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es reitet auf dem Wind. Man sagt, wenn sich Hoppspross versammeln, kommt der Frühling bald."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178808 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178808 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365578,
 		tcgplayer: 178808

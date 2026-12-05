@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es verfügt über eine verheerende Geheimattacke. Es reibt sein Fell, um Explosionen zu erzeugen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178845 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178845 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365682,
 		tcgplayer: 178845

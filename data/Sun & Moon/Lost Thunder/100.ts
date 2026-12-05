@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Grabräuber, die es mit einem echten Sarg verwechseln und ihm zu nahe kommen, hält es im Inneren seines Körpers gefangen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178913 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178913 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365737,
 		tcgplayer: 178913

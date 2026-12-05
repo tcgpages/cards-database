@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es speichert viel Luft in seinem weichen Pelz. Dadurch ist es im Sommer kalt und im Winter warm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178884 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178884 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365713,
 		tcgplayer: 178884

@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Fühlt sich anderen sehr verbunden. Wenn sein Trainer schlechte Laune hat, muntert es ihn mit einem Tänzchen auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178875 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178875 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365704,
 		tcgplayer: 178875

@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Man sagt, wenn es brüllt, bricht irgendwo in der Welt ein Vulkan aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178852 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178852 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365687,
 		tcgplayer: 178852

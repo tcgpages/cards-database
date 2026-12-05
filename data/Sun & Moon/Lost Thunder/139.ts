@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es nimmt die Gefühle der Menschen und Pokémon mit großer Sorgfalt wahr. Spürt es Feindseligkeit, versteckt es sich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178958 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178958 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365776,
 		tcgplayer: 178958

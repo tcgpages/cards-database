@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Eine Ultrabestie, die gelegentlich das Verhalten eines jungen Mädchens an den Tag legt. Es ist nicht bekannt, ob sie dies bewusst tut."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178919 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178919 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365743,
 		tcgplayer: 178919

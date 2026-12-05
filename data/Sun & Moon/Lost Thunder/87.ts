@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Gewöhnlich sucht es am Boden nach Futter, aber manchmal springt es auch auf Äste, um dort zu suchen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178898 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178898 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365724,
 		tcgplayer: 178898

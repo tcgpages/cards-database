@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es ist vor allem bei alten Leuten beliebt. Je größer sein Grünanteil, desto mehr wird es in Fankreisen geschätzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178923 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178923 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365747,
 		tcgplayer: 178923

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es haust in Wäldern und auf Wiesen. Bei Angriffen wehrt es sich mit den Giftstacheln auf seinem Hinterteil."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178825 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178825 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365663,
 		tcgplayer: 178825

@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Wird es angegriffen, flattert es mit den Flügeln und verteilt giftigen Puder. Es ist nachtaktiv."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178829 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178829 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365667,
 		tcgplayer: 178829

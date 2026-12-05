@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Es wird sich dem Trainer offenbaren, der reinen Herzens ist, und ihm seine bunten Schwingen zeigen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178983 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178983 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365796,
 		tcgplayer: 178983
