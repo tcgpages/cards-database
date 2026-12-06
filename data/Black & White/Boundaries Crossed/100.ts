@@ -98,6 +98,14 @@ const card: Card = {
 				tcgplayer: 83851
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cracked-ice',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 123459
+			}
+		},
 	],
 }
 
