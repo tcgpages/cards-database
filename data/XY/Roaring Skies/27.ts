@@ -60,6 +60,11 @@ const card: Card = {
 		en: "It usually forages for food on the ground but may, on rare occasions, hop onto branches to peck at shoots.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282695,
 		tcgplayer: 98063

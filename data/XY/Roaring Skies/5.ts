@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It has an aggressive nature. It stabs prey with its long, narrow mouth to drain the prey's fluids.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282673,
 		tcgplayer: 98041

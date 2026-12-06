@@ -82,6 +82,11 @@ const card: Card = {
 		en: "It digs into the ground with its tail and makes a mazelike nest. It can fly just a little.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282736,
 		tcgplayer: 98104

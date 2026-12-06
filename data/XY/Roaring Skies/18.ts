@@ -67,6 +67,11 @@ const card: Card = {
 		en: "It makes its nest on steep sea cliffs. Riding updrafts, it soars to great heights.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282686,
 		tcgplayer: 98054

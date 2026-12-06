@@ -92,6 +92,11 @@ const card: Card = {
 		en: "Adores round objects. It wanders the streets on a nightly basis to look for dropped loose change.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282735,
 		tcgplayer: 98103

@@ -107,6 +107,11 @@ const card: Card = {
 		en: "Males have plumage on their heads. They will never let themselves fell close to anyone other than their Trainers.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282748,
 		tcgplayer: 98116

@@ -101,6 +101,11 @@ const card: Card = {
 		en: "It shares many blessings with people who respect one another's rights and avoid needless strife.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282713,
 		tcgplayer: 98082

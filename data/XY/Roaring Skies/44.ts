@@ -100,6 +100,11 @@ const card: Card = {
 		en: "They say that it will appear before kindhearted, caring people and shower them with happiness.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282712,
 		tcgplayer: 98080

@@ -88,6 +88,11 @@ const card: Card = {
 		en: "The bunch of fruit around its neck ripens twice a year and is delicious. It's a highly favored tropical snack.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282680,
 		tcgplayer: 98048

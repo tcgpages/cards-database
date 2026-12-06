@@ -90,6 +90,11 @@ const card: Card = {
 		en: "These Pokémon live in cities. They are accustomed to people. Flocks often gather in parks and plazas.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282746,
 		tcgplayer: 98114

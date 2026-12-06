@@ -76,6 +76,11 @@ const card: Card = {
 		en: "It drinks dew that collects on its silk and waits for evolution. Its hard cocoon repels attacks.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282672,
 		tcgplayer: 98040

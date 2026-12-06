@@ -74,6 +74,11 @@ const card: Card = {
 		en: "A proverb claims that happiness will come to anyone who can make a sleeping Togepi stand up.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282711,
 		tcgplayer: 98079

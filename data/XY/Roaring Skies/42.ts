@@ -96,6 +96,11 @@ const card: Card = {
 		en: "It is said to have the ability to grant any wish for just one week every thousand years.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282710,
 		tcgplayer: 98078

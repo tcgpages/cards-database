@@ -97,6 +97,11 @@ const card: Card = {
 		en: "Usually found in power plants. Easily mistaken for a Poké Ball, it has zapped many people.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282689,
 		tcgplayer: 98057

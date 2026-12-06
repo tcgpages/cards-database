@@ -84,6 +84,11 @@ const card: Card = {
 		en: "No matter where in the world it goes, it knows where its nest is, so it never gets separated from its Trainer.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282747,
 		tcgplayer: 98115

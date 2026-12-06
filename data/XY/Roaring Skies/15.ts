@@ -99,6 +99,11 @@ const card: Card = {
 		en: "When attacking prey, it can reach speeds of up to 310 mph. It finishes its prey off with a colossal kick.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282683,
 		tcgplayer: 98051

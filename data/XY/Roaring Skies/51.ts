@@ -100,6 +100,11 @@ const card: Card = {
 		en: "It is said to make its home somewhere in the sea. It guides crews of shipwrecks to shore.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 282719,
 		tcgplayer: 98087
