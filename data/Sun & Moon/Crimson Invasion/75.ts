@@ -88,7 +88,9 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 149101 }
-		}
+		},
+		{ type: "holo", foil: "cosmos", languages: ["en"], stamp: ["toys-r-us"], thirdParty: { tcgplayer: 162459 } },
+		{ type: "holo", foil: "cosmos", languages: ["en"], stamp: ["eb-games"], thirdParty: { tcgplayer: 224673 } },
 	],
 
 	thirdParty: {
