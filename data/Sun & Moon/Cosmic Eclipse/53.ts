@@ -96,6 +96,14 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 201229 } },
 		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 201229 } },
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 202331
+			}
+		},
 	],
 
 	thirdParty: {
