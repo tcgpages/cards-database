@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Sein mächtiges Horn ist sein ganzer Stolz. Es streitet sich ständig mit Donarion, seinem größten Rivalen in Alola."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195059 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195059 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388337,
 		tcgplayer: 195059

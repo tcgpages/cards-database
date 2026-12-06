@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist von Natur aus brutal. Gibt man ihm jedoch seine Leibspeise, reifes Obst, ist es plötzlich wie ausgewechselt und wird zahm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195157 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195157 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388587,
 		tcgplayer: 195157

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es sammelt Psycho-Kräfte in seinem Schweif und bewegt sich wie ein Surfer auf diesem fort. Man nennt es daher auch den „Geländesurfer“."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194983 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194983 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388107,
 		tcgplayer: 194983

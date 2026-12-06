@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Mit seinen Augen hat es einen Blickwinkel von 360 Grad. Es sieht sogar Beute, die sich hinter ihm befindet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194918 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194918 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387842,
 		tcgplayer: 194918

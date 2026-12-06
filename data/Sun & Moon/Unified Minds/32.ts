@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein Gefieder ist robust und feuerfest. Früher fertigte man Feuerwehranzüge deshalb aus Fiaro-Federn."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194950 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194950 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387992,
 		tcgplayer: 194950

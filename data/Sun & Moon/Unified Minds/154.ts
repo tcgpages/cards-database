@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es knackt mit seinen Hauern Nüsse. Brechen seine Fangzähne ab, wächst an ihrer Stelle ein stärkeres Ersatzpaar."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195152 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195152 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388562,
 		tcgplayer: 195152

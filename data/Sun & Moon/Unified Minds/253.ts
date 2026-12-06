@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Dein Gegner mischt seine Handkarten in sein Deck und zieht 1 Karte für jede seiner verbleibenden Preiskarten. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195317 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 389057,
 		tcgplayer: 195317

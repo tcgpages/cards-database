@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Das faulste Pokémon der Welt. Es bewegt sich nur, wenn alles Essbare in Reichweite verputzt ist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195170 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195170 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388637,
 		tcgplayer: 195170

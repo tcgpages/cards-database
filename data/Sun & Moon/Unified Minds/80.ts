@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Sein runder Körper ist mit vielen Seelen gefüllt. Jedes Mal, wenn es jemanden entführt, wird es größer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195010 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195010 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388207,
 		tcgplayer: 195010

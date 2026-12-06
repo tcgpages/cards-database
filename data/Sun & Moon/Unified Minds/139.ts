@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Wenn Schwingen und Schwanzgefieder dieses Legendären Pokémon rot leuchten, entzieht es Lebewesen deren Energie."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195118 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195118 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388492,
 		tcgplayer: 195118

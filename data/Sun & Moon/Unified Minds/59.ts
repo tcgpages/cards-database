@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es erzeugt seltsame Radiowellen, die Störungen an Präzisionsinstrumenten in seiner Umgebung verursachen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194985 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194985 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388117,
 		tcgplayer: 194985

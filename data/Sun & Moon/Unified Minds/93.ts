@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Dieses Pokémon wird geboren, wenn die Seele eines Verstorbenen sich in einem Schwert festsetzt. Es heftet sich an Menschen und saugt deren Lebenskraft aus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195025 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195025 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388262,
 		tcgplayer: 195025

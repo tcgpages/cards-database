@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Generationen von Königen hatten dieses Pokémon an ihrer Seite. Mit seiner mysteriösen Kraft kann es Menschen und Pokémon gleichermaßen kontrollieren."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195027 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195027 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388282,
 		tcgplayer: 195027

@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Sein Unterkörper ist in eine wolkenartige Energieschicht gehüllt. Es jagt mit bis zu 300 km/h durch die Lüfte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195180 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195180 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388677,
 		tcgplayer: 195180

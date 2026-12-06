@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Dratini ist noch schwach und lebt daher ruhig und verborgen in tiefen Gewässern. Es ernährt sich von allem, was über ihm versinkt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195142 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195142 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388527,
 		tcgplayer: 195142

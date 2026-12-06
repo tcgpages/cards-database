@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Unter starker Konzentration kann es rätselhafte Wellen von sich geben, die man Aura nennt. Damit kann es sogar große Felsen pulverisieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195072 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195072 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388387,
 		tcgplayer: 195072

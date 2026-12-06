@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Durch Wellen, die Aura genannt werden, kann es die Gefühle von Menschen und Pokémon lesen. Von bedrohlichen Gegnern hält es sich fern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195069 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195069 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388372,
 		tcgplayer: 195069

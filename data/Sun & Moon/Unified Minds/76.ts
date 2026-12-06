@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es bewegt seine Hüften in einem eigentümlichen Rhythmus. Rossana in Alola beherrschen einen besonders anmutigen Hüftschwung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195004 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195004 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388192,
 		tcgplayer: 195004

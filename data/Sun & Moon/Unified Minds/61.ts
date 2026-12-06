@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Da es selbst keinen Strom erzeugen kann, klettert es auf andere Pokémon, um ihnen elektrostatische Energie abzusaugen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194987 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194987 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388127,
 		tcgplayer: 194987

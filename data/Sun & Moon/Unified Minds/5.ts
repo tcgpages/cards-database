@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es bevorzugt feuchte Orte. Am Tag sitzt es regungslos im Schatten des Waldes. Von seinem Kopf sondert es einen giftigen Puder ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194921 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194921 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387857,
 		tcgplayer: 194921

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es kann bedenkenlos mit Vogel-Pokémon spielen, da sein fester Blütenkelch es schützt. Das pausenlose Gepicke ist ihm einerlei."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194934 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 194934 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 387922,
 		tcgplayer: 194934

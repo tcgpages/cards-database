@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Seine rote Kopfhaut ist fester als Stein. Es jagt seine Gegner durch enge Höhlengänge und stürmt mit dem Kopf voran auf sie zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195155 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195155 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388577,
 		tcgplayer: 195155

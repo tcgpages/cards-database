@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es schützt sich, indem es Watte verstreut. Wird es Regen ausgesetzt, saugt es sich voll und wird zu schwer, um sich zu bewegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195128 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195128 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388512,
 		tcgplayer: 195128

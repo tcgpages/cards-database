@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Mit seiner langen Zunge leckt es an allem, um es zu prüfen. Lässt man eine abgeleckte Stelle unbehandelt, entwickelt sich ein Ausschlag."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195161 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195161 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388592,
 		tcgplayer: 195161

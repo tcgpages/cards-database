@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Sein Magen füllt beinahe das gesamte Innere seines länglichen Körpers aus. Die bei diesem Vielfraß anfallenden Futterkosten sind enorm."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195183 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195183 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388687,
 		tcgplayer: 195183

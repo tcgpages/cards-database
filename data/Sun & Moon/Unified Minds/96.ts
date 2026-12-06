@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Die Arme von Corasonn sind seine Leibspeise. Handwerker, die natürlich abgefallene Arme von Corasonn verarbeiten, mögen sie deshalb nicht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195029 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 195029 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 388287,
 		tcgplayer: 195029
