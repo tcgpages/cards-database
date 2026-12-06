@@ -39,7 +39,14 @@ const card: Card = {
 
 	description: { en: "Possessing an unbalanced and unstable genetic makeup, it conceals many possible evolutions." },
 
-	variants: [{ type: "holo" }],
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 179380 }
+		}
+	],
 	thirdParty: { tcgplayer: 179380 }
 }
 
