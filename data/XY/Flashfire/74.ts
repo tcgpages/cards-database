@@ -101,6 +101,11 @@ const card: Card = {
 		de: "Dieses äußerst freundliche Drachen-Pokémon neigt dazu, seinen geliebten Trainer zu umarmen und so mit einer dicken Schleimschicht zu umhüllen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281557,
 		tcgplayer: 91211

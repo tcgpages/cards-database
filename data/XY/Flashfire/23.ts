@@ -94,6 +94,12 @@ const card: Card = {
 		de: "Milotic ist atemberaubend schön. Man sagt, dass diejenigen, die es sehen, vergessen zu kämpfen."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 131326 } },
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281506,
 		tcgplayer: 91156

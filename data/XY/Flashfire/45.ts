@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Wanderer stolpern in den Bergen häufig über dieses Pokémon, da es wie ein Stein aussieht."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281528,
 		tcgplayer: 91178
