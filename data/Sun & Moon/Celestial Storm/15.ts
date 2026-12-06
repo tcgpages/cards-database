@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Wittert es Gefahr, scheidet es eine süßliche Flüssigkeit aus seinem Kopf aus. Vogel-Pokémon behagt dieser Geschmack überhaupt nicht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170825 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170825 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361262,
 		tcgplayer: 170825

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Der zähe Morast seiner Heimat hat seine Beine gestählt und ihnen gewaltige Kraft verliehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170851 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170851 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361281,
 		tcgplayer: 170851

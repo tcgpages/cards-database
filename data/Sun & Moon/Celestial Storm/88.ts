@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es ist gefürchtet, da man sagt, es stehle die Seelen der Menschen, wenn seine Edelsteinaugen furchterregend funkeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170910 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170910 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361332,
 		tcgplayer: 170910

@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es lebt tief im Meer. Sein Schweif ist wie ein kleiner Fisch geformt. Mit ihm lockt es Beute an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170859 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170859 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361289,
 		tcgplayer: 170859

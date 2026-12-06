@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Seine Knospe ähnelt einem Menschengesicht. Man sagt, dass es mit der legendären Mandragora verwandt ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170806 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170806 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361248,
 		tcgplayer: 170806

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Seine Flügel und Fühler sind empfindlich gegen Feuchtigkeit. Nachdem es geregnet hat, streckt es sie gen Sonne, um sie zu trocknen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170826 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170826 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361263,
 		tcgplayer: 170826

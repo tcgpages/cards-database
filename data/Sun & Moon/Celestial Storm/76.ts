@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es isst gerade mal eine Beere am Tag. Durch Hunger wird sein Geist ruhiger und schärfer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170898 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170898 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361321,
 		tcgplayer: 170898

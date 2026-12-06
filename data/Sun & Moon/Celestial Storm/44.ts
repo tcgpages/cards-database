@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Da Liebiskus besonders bei Pärchen beliebt sind, findet man sie oft in Swimmingpools von Hotels für Frischvermählte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170861 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170861 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361291,
 		tcgplayer: 170861

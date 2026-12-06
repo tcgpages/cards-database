@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es sucht nach reinem Wasser. Wenn es für längere Zeit kein Wasser trinkt, verwelkt das Blatt auf seinem Kopf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170853 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170853 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361283,
 		tcgplayer: 170853

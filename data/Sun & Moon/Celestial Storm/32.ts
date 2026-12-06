@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Die Flosse auf seinem Kopf prüft die Strömung des Wassers. Dieses Pokémon kann Felsen heben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170849 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170849 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361279,
 		tcgplayer: 170849

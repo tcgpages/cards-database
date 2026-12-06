@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Deoxys ist ein außerirdisches Virus, das zu einem Pokémon mutierte. Es erscheint in der Nähe von Auroras."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170890 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170890 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361312,
 		tcgplayer: 170890

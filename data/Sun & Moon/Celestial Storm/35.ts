@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es kann im Schwimmen ein großes Schiff ziehen. Seine Gegner schlägt es mit Schlägen seiner Arme zurück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170852 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170852 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361282,
 		tcgplayer: 170852

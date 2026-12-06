@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es bevorzugt lebenswidrige Gebiete wie Wüsten. Der Wasserspeicher in seinem Körper reicht für bis zu 30 Tage."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170829 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170829 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361266,
 		tcgplayer: 170829

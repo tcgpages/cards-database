@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Nun, da ihm Flügel gewachsen sind, zieht es seine Kreise am Himmel. Vor Freude spuckt es Flammen und hinterlässt eine Brandwüste."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170933 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170933 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361347,
 		tcgplayer: 170933

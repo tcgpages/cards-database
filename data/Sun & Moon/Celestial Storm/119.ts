@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Sein Grollen, das es während des Kampfs ausstößt, erschüttert den Boden ganz wie bei einem Erdbeben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170977 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170977 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361358,
 		tcgplayer: 170977

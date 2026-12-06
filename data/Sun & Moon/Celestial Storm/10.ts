@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Flink zischt es durch den Dschungel. Mit den Blattklingen an seinen Armen schlägt es seine Beute."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170818 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170818 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361257,
 		tcgplayer: 170818

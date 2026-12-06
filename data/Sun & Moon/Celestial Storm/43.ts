@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es schwimmt äußerst elegant. Mit seinem dünnen Maul ernährt es sich von Seetang, der zwischen Felsen wächst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170860 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170860 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361290,
 		tcgplayer: 170860

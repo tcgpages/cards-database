@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Die jungen Männchen beschaffen die Nahrung. Sie sammeln die Beute in ihrem großen Schnabel und bringen sie zurück ins Nest zu den anderen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170941 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170941 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361351,
 		tcgplayer: 170941

@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es hat ein spitzbübisches Wesen. Sieht es einen Angler, zieht es an der Angelschnur, um ihn zu ärgern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170854 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170854 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361284,
 		tcgplayer: 170854

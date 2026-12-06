@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Dieses Legendäre Pokémon soll das Land verkörpern. Es ist in einen Schlaf gefallen, nachdem es mit Kyogre gekämpft hat."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170903 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170903 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361326,
 		tcgplayer: 170903

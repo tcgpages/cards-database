@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es holt sich Energie aus Telegrafenmasten. Wenn es diese entlädt, hört man ein lautes Prasseln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170872 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170872 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361299,
 		tcgplayer: 170872

@@ -41,7 +41,14 @@ const card: Card = {
 
 	description: { en: "It agilely leaps about the jungle and uses the sharp leaves on its arms to strike its prey." },
 
-	variants: [{ type: "holo" }],
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 189786 }
+		}
+	],
 	thirdParty: { tcgplayer: 189786 }
 }
 

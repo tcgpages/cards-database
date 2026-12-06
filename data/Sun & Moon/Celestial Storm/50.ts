@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es blendet seine Beute mit einem starken Blitz. Sieht es eine Chance zuzuschlagen, greift es sie mit Elektrizität an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170869 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170869 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361296,
 		tcgplayer: 170869

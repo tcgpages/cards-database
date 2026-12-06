@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Selbst die härtesten Objekte werden zersetzt, wenn der Körper sie erst aufgenommen hat."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170808 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170808 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361250,
 		tcgplayer: 170808

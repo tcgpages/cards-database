@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Lebt tief im Wald. Es baut sich eine Flöte aus den Blättern seines Kopfes. Ihr Ton verbreitet Schrecken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170821 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170821 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361260,
 		tcgplayer: 170821

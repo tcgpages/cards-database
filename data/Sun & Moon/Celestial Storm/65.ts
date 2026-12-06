@@ -103,6 +103,19 @@ const card: Card = {
 		de: "Starke Gefühle des Hasses machten aus einer Puppe ein Pokémon. Öffnet es seinen Mund, kann die ganze verfluchte Energie hinaus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170886 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170886 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361310,
 		tcgplayer: 170886

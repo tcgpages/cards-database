@@ -70,6 +70,19 @@ const card: Card = {
 		de: "Es prustet Meerwasser aus den über seinen Augen liegenden Nasenlöchern hinaus. Außerdem frisst es täglich eine Tonne Lusardin."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170856 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170856 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361286,
 		tcgplayer: 170856

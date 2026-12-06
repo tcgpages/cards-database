@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es lebt in der Nähe von reinen Teichen. Nachts leuchtet sein Hinterteil und es kommuniziert durch dessen Blinken mit Artgenossen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170827 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170827 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361264,
 		tcgplayer: 170827

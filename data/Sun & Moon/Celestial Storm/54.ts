@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es feuert Freunde an. Sind diese im Begriff zu verlieren, gibt sein Körper immer mehr Funken ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170873 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170873 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361300,
 		tcgplayer: 170873

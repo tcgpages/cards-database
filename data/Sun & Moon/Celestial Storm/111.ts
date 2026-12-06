@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Fischer halten gerne Ausschau nach Wingull, denn wo diese ihre Kreise ziehen, scharen sich unter Wasser Schwärme von Fisch-Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170940 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170940 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361350,
 		tcgplayer: 170940

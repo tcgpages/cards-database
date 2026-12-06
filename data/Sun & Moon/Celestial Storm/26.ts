@@ -78,6 +78,19 @@ const card: Card = {
 		de: "In seinem Inneren lodert ein Feuer. Es schleudert 1 000 °C heiße Feuerbälle."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170839 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170839 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361273,
 		tcgplayer: 170839

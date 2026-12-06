@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Würde es sich nicht bewegen, würde sein Stress unerträglich und es ginge ihm augenblicklich schlechter."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170943 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170943 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361353,
 		tcgplayer: 170943

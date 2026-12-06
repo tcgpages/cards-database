@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Mit schwarzen Perlen verstärkt es seine Psycho-Kräfte. Mit einem Tanz kontrolliert es seine Gegner."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170881 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170881 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361305,
 		tcgplayer: 170881

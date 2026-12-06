@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Einige Fischer knüpfen sich aus seinem robusten Faden Netze, mit denen sie dann Fisch-Pokémon fangen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170811 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170811 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361252,
 		tcgplayer: 170811

@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Sein Hals trägt zweimal im Jahr süße Früchte. Kinder in den südlichen Tropen naschen oft davon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170831 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170831 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361268,
 		tcgplayer: 170831

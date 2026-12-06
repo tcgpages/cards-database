@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Diese Ultrabestie wurde dabei beobachtet, wie sie einen riesigen stählernen Turm mit nur einem Hieb ihrer Klingen zerteilte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170926 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170926 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361343,
 		tcgplayer: 170926

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Seine Hüpfbewegungen bringen sein Herz zum Schlagen. Es trägt eine Perle von Perlu auf dem Kopf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170880 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170880 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361304,
 		tcgplayer: 170880

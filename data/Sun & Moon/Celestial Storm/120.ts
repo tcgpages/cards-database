@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es zeigt gerne seine niedliche Seite, indem es seinen eigenen Schweif jagt, bis ihm schwindlig wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170978 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170978 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361359,
 		tcgplayer: 170978

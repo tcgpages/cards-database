@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Es bewegt sich, indem es sich auf seinem Fuß dreht. Ein seltenes Pokémon, das in alten Ruinen lebte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170900 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 170900 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 361323,
 		tcgplayer: 170900
