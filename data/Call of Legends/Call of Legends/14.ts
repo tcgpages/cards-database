@@ -97,6 +97,21 @@ const card: Card = {
 				cardmarket: 279657
 			},
 		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 91655
+			}
+		},
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 125059
+			}
+		},
 	],
 
 }

@@ -74,6 +74,13 @@ const card: Card = {
 				cardmarket: 279643
 			},
 		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 125060
+			}
+		},
 	],
 
 }

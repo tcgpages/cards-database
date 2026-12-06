@@ -92,6 +92,13 @@ const card: Card = {
 				cardmarket: 279660
 			},
 		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 125062
+			}
+		},
 	],
 
 }
