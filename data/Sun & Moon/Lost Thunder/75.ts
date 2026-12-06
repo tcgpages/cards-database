@@ -101,7 +101,13 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 178884 }
-		}
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["set-logo"],
+			thirdParty: { tcgplayer: 228853 }
+		},
 	],
 
 	thirdParty: {
