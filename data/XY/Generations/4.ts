@@ -82,6 +82,19 @@ const card: Card = {
 		de: "Der stahlharte Panzer schützt seinen zarten Körper. Es wartet geduldig auf seine Entwicklung."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113662 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113662 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288446,
 		tcgplayer: 113662

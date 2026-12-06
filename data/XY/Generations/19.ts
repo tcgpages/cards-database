@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Eine harte Schale schützt dieses Pokémon. Nur wenn es diese öffnet, wird es verwundbar."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113677 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113677 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288459,
 		tcgplayer: 113677

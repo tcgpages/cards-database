@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Beim Angriff verdreht es sein Geweih. In Kälteperioden versteckt es sich tief im Wald."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113667 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113667 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288451,
 		tcgplayer: 113667

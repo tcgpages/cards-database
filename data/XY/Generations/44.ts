@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es ist ihm völlig gleichgültig, wenn Stücke aus ihm herausbrechen, während es Berge hinabrollt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113702 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113702 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288482,
 		tcgplayer: 113702

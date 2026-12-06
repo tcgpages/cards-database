@@ -15,6 +15,19 @@ const card: Card = {
 	stage: "Basic",
 	energyType: "Normal",
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113738 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113738 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288417,
 		tcgplayer: 113738

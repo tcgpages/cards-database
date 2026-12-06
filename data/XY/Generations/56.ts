@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Ein seltsames Exemplar, das nur selten gefunden wird. Die drei Köpfe repräsentieren Freude, Trauer und Wut."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113714 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113714 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288494,
 		tcgplayer: 113714

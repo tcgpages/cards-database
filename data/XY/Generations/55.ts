@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Die Gehirne der beiden Köpfe kommunizieren ihre Gefühle über Telepathie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113713 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113713 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288493,
 		tcgplayer: 113713

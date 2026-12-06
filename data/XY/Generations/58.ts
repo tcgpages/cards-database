@@ -79,6 +79,19 @@ const card: Card = {
 		de: "Es ist erst satt, wenn es über 400 kg Nahrung am Tag gefressen hat. Ist es mit dem Essen fertig, schläft es sofort ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113716 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113716 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288496,
 		tcgplayer: 113716

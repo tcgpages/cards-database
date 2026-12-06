@@ -60,6 +60,30 @@ const card: Card = {
 		de: "Die urzeitlichen Vorfahren dieses Pokémon waren sehr viel stärker, als ihre heutigen Nachkommen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113680 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113680 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			thirdParty: { tcgplayer: 144669 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pikachu"]
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288462,
 		tcgplayer: 113680

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Aufgrund seiner geschmeidigen Muskeln kann es sich lautlos bewegen. Es greift ohne Vorwarnung an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113712 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113712 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288492,
 		tcgplayer: 113712

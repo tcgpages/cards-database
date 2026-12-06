@@ -88,6 +88,19 @@ const card: Card = {
 		de: "Ein gigantisches, sehr kraftvolles Pokémon. Es ist fähig, ganze Städte zu zerstören."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113681 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113681 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288463,
 		tcgplayer: 113681

@@ -59,6 +59,31 @@ const card: Card = {
 		de: "Dieses Pokémon bewundert runde Objekte. Es sucht nachts auf den Straßen nach verlorenen Münzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113711 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113711 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			thirdParty: { tcgplayer: 136646 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["pikachu"],
+			thirdParty: { tcgplayer: 681598 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288491,
 		tcgplayer: 113711

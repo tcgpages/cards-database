@@ -88,6 +88,19 @@ const card: Card = {
 		de: "Dieses Pokémon saugt dem Gegner selbst dann noch Energie ab, wenn es zu schwer zum Fliegen wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113689 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113689 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288469,
 		tcgplayer: 113689

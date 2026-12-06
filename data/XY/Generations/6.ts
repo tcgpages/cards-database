@@ -60,6 +60,19 @@ const card: Card = {
 		de: "Dieses Pokémon gräbt sich in den Boden und frisst Wurzeln. Die Pilze auf seinem Rücken sind Parasiten."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113664 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113664 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288448,
 		tcgplayer: 113664

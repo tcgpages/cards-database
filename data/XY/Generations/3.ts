@@ -72,6 +72,19 @@ const card: Card = {
 		de: "Als Schutz vor Feinden sondert es einen übel riechenden Gestank mit seinen Antennen ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113661 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113661 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288445,
 		tcgplayer: 113661

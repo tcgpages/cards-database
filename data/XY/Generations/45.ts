@@ -88,6 +88,19 @@ const card: Card = {
 		de: "Sie rollen Berge hinunter und hinterlassen Spurrillen. Halte dich von diesen Rillen fern."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113703 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113703 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288483,
 		tcgplayer: 113703

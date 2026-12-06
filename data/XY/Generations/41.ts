@@ -63,6 +63,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist superstark. Es kann sich nur mit einem Kraft regulierenden Gürtel bewegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113699 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 113699 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 288479,
 		tcgplayer: 113699
