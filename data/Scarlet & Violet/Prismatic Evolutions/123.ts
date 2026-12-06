@@ -52,6 +52,15 @@ const card: Card = {
 				tcgplayer: 610631
 			}
 		},
+		{
+			type: "reverse",
+			foil: "pokeball",
+			languages: ["en"],
+			stamp: ["professor-program"],
+			thirdParty: {
+				tcgplayer: 722818
+			}
+		},
 	],
 }
 
