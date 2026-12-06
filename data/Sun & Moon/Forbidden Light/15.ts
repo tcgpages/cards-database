@@ -88,7 +88,14 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 165662 }
-		}
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["set-logo"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 558745 }
+		},
 	],
 
 	thirdParty: {
