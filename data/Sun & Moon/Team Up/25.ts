@@ -108,6 +108,12 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 183796 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cracked-ice",
+			thirdParty: { tcgplayer: 184218 }
 		}
 	],
 

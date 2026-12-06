@@ -120,6 +120,12 @@ const card: Card = {
 			foil: "cosmos",
 			stamp: ["player-rewards-program"],
 			thirdParty: { tcgplayer: 695469 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cracked-ice",
+			thirdParty: { tcgplayer: 184217 }
 		}
 	],
 
