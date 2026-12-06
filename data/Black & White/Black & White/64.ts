@@ -112,6 +112,11 @@ const card: Card = {
 				tcgplayer: 86536
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cracked-ice',
+			languages: ['en'],
+		},
 	],
 }
 

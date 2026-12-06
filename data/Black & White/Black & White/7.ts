@@ -95,6 +95,12 @@ const card: Card = {
 				tcgplayer: 87932
 			}
 		},
+		{
+			type: 'reverse',
+			foil: 'energy',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 262506 }
+		},
 	],
 }
 
