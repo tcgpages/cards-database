@@ -103,6 +103,11 @@ const card: Card = {
 				tcgplayer: 83911
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+		},
 	],
 }
 
