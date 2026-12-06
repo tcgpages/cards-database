@@ -122,6 +122,13 @@ const card: Card = {
 				tcgplayer: 703852
 			}
 		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 725080
+			}
+		},
 	],
 }
 
