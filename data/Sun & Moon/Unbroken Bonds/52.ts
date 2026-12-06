@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es kann kleine in Blasen gehüllte Steine mit solcher Präzision werfen, dass es selbst 30 m entfernte Dosen problemlos trifft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189151 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189151 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372343,
 		tcgplayer: 189151

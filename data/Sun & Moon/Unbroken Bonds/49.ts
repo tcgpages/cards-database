@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Sein Horn rotiert wie ein Bohrer und höhlt selbst die härtesten Felsen aus. Männliche Golking erstrahlen in besonders prächtigen Farben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189148 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189148 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372340,
 		tcgplayer: 189148

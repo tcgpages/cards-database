@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Wer den Bau eines Mabula findet, sollte nicht die Hand hineinstecken. Das mag es nämlich gar nicht und schnappt dann gnadenlos zu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189060 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189060 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372311,
 		tcgplayer: 189060

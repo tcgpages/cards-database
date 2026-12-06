@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es wirft seinen Knochen nach Grypheldis, um es vom Himmel zu holen. Man nimmt an, dass es sich für seine Mutter an ihm rächen will."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189190 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189190 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372382,
 		tcgplayer: 189190

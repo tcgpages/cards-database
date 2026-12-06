@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Das Juwel auf seiner Stirn hat eine andere Farbe als jenes von Snobilikat aus Alola, doch die Zusammensetzung ist großteils gleich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189248 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189248 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372434,
 		tcgplayer: 189248

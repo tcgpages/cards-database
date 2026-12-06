@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es ist für seine schöne Schwanzflosse bekannt. Miteinander wetteifern sie aber darum, wer das dickste und spitzeste Horn auf dem Kopf hat."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189147 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189147 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372339,
 		tcgplayer: 189147

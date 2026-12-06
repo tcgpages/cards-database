@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Jüngsten Forschungsergebnissen zufolge gibt es mehr als 20 verschiedene Musterungen, die Arboks Bauch aufweisen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189163 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189163 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372351,
 		tcgplayer: 189163

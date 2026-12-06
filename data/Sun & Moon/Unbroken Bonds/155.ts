@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Dieses Pokémon wurde vor etwa 20 Jahren künstlich erschaffen. Ein Großteil der damals verwendeten Technik ist heute längst überholt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189257 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189257 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372442,
 		tcgplayer: 189257

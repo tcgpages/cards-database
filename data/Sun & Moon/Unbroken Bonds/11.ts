@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Wer die von ihm verstreuten Schuppen berührt, wird gelähmt und muss sich setzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189049 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189049 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372304,
 		tcgplayer: 189049

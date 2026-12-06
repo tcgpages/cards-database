@@ -92,6 +92,25 @@ const card: Card = {
 		de: "Dieses Pokémon ist das Resultat eines jahrelangen und skrupellosen Experimentes."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189175 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189175 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 247411 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372363,
 		tcgplayer: 189175

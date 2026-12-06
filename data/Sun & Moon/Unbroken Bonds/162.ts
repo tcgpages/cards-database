@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es versucht Attacken zu entgehen, indem es den Ruf des Gegners nachahmt und einen Artgenossen mimt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189264 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189264 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372450,
 		tcgplayer: 189264

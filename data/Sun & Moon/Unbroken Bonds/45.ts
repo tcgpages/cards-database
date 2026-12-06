@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es schwimmt mit bis zu acht Knoten im Meer und sucht nach Beute. Für Lusardin hat es eine besondere Vorliebe."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189144 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189144 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372336,
 		tcgplayer: 189144

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Seine großen Augen bestehen aus vielen kleinen Augen. Nachts wird es von Licht angezogen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189047 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189047 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372302,
 		tcgplayer: 189047

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Wenn es nicht gerade frisst, dann schläft es. Macht es aber einmal Ernst, ist Schluss mit lustig."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189260 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189260 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372446,
 		tcgplayer: 189260

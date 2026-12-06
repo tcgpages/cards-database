@@ -76,6 +76,19 @@ const card: Card = {
 		de: "In der Bettenabteilung von Kaufhäusern erhält man auch CDs mit Pummeluffs wundersam einlullendem Gesang."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189232 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189232 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372421,
 		tcgplayer: 189232

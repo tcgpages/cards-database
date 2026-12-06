@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es heißt, Togekiss erscheine in friedlichen Zeiten und verteile alle möglichen Wohltaten."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189236 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189236 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372425,
 		tcgplayer: 189236

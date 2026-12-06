@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Mit Ultraschallwellen aus seinen roten Kugeln schwächt es zunächst seine Beute, um sie dann mit seinen 80 Tentakeln fest zu umwickeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189120 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189120 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372332,
 		tcgplayer: 189120

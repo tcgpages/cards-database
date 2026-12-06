@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Das nimmersatte Raupy verschlingt 100 Blätter am Tag. Vermutlich strebt es so ein schnelleres Wachstum an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189040 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189040 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372295,
 		tcgplayer: 189040

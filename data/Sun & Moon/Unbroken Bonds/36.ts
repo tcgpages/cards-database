@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Trotz der Gefahren kommt es gerne an Land. Taucht ein Feind auf, flitzt es hastig auf seinen noch wackligen Beinen zurück ins Wasser."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189109 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189109 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372327,
 		tcgplayer: 189109

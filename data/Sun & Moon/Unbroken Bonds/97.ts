@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Ein träges Pokémon, das auf dem Grund des Flusses liegt und wartet, dass ihm Beute in Maul schwimmt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189196 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189196 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372388,
 		tcgplayer: 189196

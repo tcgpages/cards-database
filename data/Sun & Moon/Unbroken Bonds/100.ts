@@ -57,6 +57,19 @@ const card: Card = {
 		de: "Es strotzt vor Energie. Um noch stärker zu werden, kämpft es weiter, auch wenn es verloren hat."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189199 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189199 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372391,
 		tcgplayer: 189199

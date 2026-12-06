@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Es hört eine fallende Nadel aus 1 km Entfernung und lebt daher tief in den Bergen, weit weg vom Lärm der Menschen und anderer Pokémon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189231 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189231 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372420,
 		tcgplayer: 189231

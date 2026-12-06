@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Lege 1 Pokémon-Ausrüstung an 1 deiner Pokémon an, an das noch keine Pokémon-Ausrüstung angelegt ist. Wenn du genau 6 verbleibende Preiskarten hast und wenn das Aktive Pokémon-GX oder Pokémon-EX deines Gegners durch eine Attacke der Ultrabestie, an die diese Karte angelegt ist, kampfunfähig wird, nimm 1 Preiskarte mehr. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189324 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372729,
 		tcgplayer: 189324

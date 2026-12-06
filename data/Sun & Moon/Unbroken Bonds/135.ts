@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Dank seines elastischen Körpers und feinen Fells ist es sehr beliebt. Es fühlt sich herrlich an, mit Knuddeluff in den Armen einzuschlafen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189233 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189233 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372422,
 		tcgplayer: 189233

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Einer Legende zufolge soll Flegmons Gähnen Regen herbeiführen. In manchen Regionen wird ihm deswegen gehuldigt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189122 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189122 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372333,
 		tcgplayer: 189122

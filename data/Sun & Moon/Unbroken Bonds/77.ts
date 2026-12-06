@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Andere zu erschrecken ist sein Lebenssinn. Wenn man das Ohr auf die roten Kugeln an seinem Hals legt, kann man Hilfeschreie hören."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189177 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189177 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372365,
 		tcgplayer: 189177

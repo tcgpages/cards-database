@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Stark, aber nicht allzu klug, kann dieses Pokémon sogar Hochhäuser mit seinem Tackle-Angriff zum Einsturz bringen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189191 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189191 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372383,
 		tcgplayer: 189191

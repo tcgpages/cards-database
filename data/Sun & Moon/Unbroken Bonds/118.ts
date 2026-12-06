@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Mit den blinkenden Punkten auf seinem Körper lockt es Beute an, um sie dann mit seinen langen Tentakeln bewegungsunfähig zu machen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189218 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189218 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372408,
 		tcgplayer: 189218

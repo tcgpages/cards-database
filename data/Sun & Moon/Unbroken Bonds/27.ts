@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Gegenüber Menschen, die zu aufdringlich sind, verschließt es sich. Übermäßiger Körperkontakt ist für Flamiau selbst bei guten Freunden tabu."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189073 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189073 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372318,
 		tcgplayer: 189073

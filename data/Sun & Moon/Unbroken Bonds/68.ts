@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es heißt, dieses Pokémon sei aus einem tiefen Groll entstanden, der Gasen innewohnte, die auf Friedhöfen ausgeströmt waren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189168 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189168 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372355,
 		tcgplayer: 189168

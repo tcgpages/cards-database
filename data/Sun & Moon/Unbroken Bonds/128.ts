@@ -72,6 +72,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus geschmolzenem Stahl. Es bringt Eisen und andere Metalle im Boden zum Schmelzen, um sie dann zu absorbieren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189227 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189227 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372417,
 		tcgplayer: 189227

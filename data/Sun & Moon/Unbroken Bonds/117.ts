@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es stellt Wurfsterne aus komprimiertem Wasser her, die durch ihre hohe Drehgeschwindigkeit beim Werfen sogar Metall durchtrennen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189217 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189217 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372407,
 		tcgplayer: 189217

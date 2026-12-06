@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es hängt meist an Klippen. Erspäht es Beute, spreizt es seine Flügel und greift diese sofort an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189197 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189197 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372389,
 		tcgplayer: 189197

@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es lebt in trockenen Gebieten mit wenig Regen. Bei Gefahr rollt es sich zu einem Ball zusammen und schützt so seine weiche Bauchgegend."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189182 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189182 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372374,
 		tcgplayer: 189182

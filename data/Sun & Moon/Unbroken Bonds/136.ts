@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Seine Schale ist voll von Freude. Es teilt sein Glück, wenn man es freundlich und gut behandelt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189234 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189234 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372423,
 		tcgplayer: 189234

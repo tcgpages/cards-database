@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Es gibt Wettbewerbe dazu, welches Schlurplek seine Zunge am weitesten herausstrecken kann. Der Rekord liegt bei 25 m."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189255 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189255 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372441,
 		tcgplayer: 189255

@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Es wird entmutigt, wenn es unter unfreundlichen Menschen ist. Es kann ohne Flügel niedrig schweben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189235 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189235 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372424,
 		tcgplayer: 189235

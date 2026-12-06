@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Traumato hat es auf die lustigen Träume von Kindern abgesehen. Man sieht es daher oft in der Nähe von Freizeiteinrichtungen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189171 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189171 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372359,
 		tcgplayer: 189171

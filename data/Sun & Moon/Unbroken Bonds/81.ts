@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Schlüpft es in den Schatten seines Gegners, um dessen Bewegungen und Kräfte zu imitieren, kann es sogar stärker als das Original werden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189181 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189181 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 370787,
 		tcgplayer: 189181

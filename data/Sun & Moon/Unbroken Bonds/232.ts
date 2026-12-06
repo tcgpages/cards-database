@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Lege 1 Pokémon-Ausrüstung an 1 deiner Pokémon an, an das noch keine Pokémon-Ausrüstung angelegt ist. Wenn diese Karte an 1 deiner Pokémon angelegt ist, lege sie am Ende des Zuges deines Gegners auf deinen Ablagestapel Dem {M}-Pokémon, an das diese Karte angelegt ist, werden durch Attacken deines Gegners 70 Schadenspunkte weniger zugefügt (nachdem Schwäche und Resistenz verrechnet wurden). Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189286 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372732,
 		tcgplayer: 189286

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Je größer die Blütenblätter, desto mehr giftige Pollen sind in der Blüte enthalten."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189046 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189046 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372301,
 		tcgplayer: 189046

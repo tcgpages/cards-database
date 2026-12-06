@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Ein von Team Plasma modifiziertes Käfer-Pokémon aus dem Altertum. Die Kanone auf seinem Rücken ist nun noch stärker."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189226 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189226 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372416,
 		tcgplayer: 189226

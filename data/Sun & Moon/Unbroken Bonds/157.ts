@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sein seltsames Verhalten verdankt es offenbar der Unfähigkeit des Wissenschaftlers, der seine Software aktualisiert hat."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189259 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189259 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372445,
 		tcgplayer: 189259

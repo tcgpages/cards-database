@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Rokkaiman verträgt es nicht gut, wenn sein Körper auskühlt. Deshalb vergräbt es sich an besonders kalten Abenden tief im Wüstensand."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189215 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189215 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372405,
 		tcgplayer: 189215

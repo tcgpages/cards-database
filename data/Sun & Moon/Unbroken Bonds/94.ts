@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Durch seine panzerähnliche Körperhülle kann es in bis zu 2 000 °C heißer Lava leben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189193 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189193 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372385,
 		tcgplayer: 189193

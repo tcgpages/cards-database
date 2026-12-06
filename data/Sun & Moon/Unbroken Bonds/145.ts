@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Wenn es um die Verteidigung seines Reviers geht, schreckt das draufgängerische Habitak selbst vor großen Pokémon nicht zurück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189245 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189245 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372431,
 		tcgplayer: 189245

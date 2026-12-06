@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Da an Orten, wo es sich blicken lässt, mit reicher Ernte zu rechnen ist, nennt man es auch den „Herrn des Ackerbaus“."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189202 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189202 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372394,
 		tcgplayer: 189202

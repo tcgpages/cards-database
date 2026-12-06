@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es gräbt unterirdische Tunnel und bewegt sich darin fort. Da es Licht verabscheut, taucht es erst nachts wieder an der Oberfläche auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189184 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189184 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372376,
 		tcgplayer: 189184

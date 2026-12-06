@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Man glaubt, dass die ausgefallenen Zähne von Tohaido vor Unfällen auf dem Meer schützen. Deswegen werden sie zu Schmuck verarbeitet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189211 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189211 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372401,
 		tcgplayer: 189211

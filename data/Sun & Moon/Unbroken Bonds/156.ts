@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es ist mit künstlicher Intelligenz ausgestattet und kann selbstständig verschiedene Dinge lernen. Darunter ist jedoch auch viel Unnützes."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189258 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189258 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372444,
 		tcgplayer: 189258

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Behagt ihm die Behausung eines anderen Pokémon, bleibt Shnurgarst einfach da und nistet sich dort ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189262 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189262 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372448,
 		tcgplayer: 189262

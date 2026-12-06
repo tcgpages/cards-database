@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es stößt aus Brust und Rücken elastische Blasen aus, mit denen es gegnerische Angriffe abfängt und so den erlittenen Schaden verringert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189150 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189150 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372342,
 		tcgplayer: 189150

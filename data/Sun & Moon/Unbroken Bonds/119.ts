@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Dieses Pokémon kann starke hypnotische Kräfte einsetzen, die ständig von Halunken für üble Machenschaften missbraucht werden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189219 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189219 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372409,
 		tcgplayer: 189219

@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Um seinen Hunger zu stillen, versucht es mitunter auch, in Stahl-Pokémon zu beißen, und bricht sich dabei die Reißzähne ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189165 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189165 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372353,
 		tcgplayer: 189165

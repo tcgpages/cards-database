@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Das Männchen ist dem Weibchen hörig. Da es diesem fast seine gesamte Beute gibt, leidet es an Unterernährung und entwickelt sich nicht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189079 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189079 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372322,
 		tcgplayer: 189079

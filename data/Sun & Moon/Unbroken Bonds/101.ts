@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es kämpft, während es sich wie ein Kreisel dreht. Die Zentrifugalkraft verzehnfacht seine Kampfkraft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189200 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189200 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372392,
 		tcgplayer: 189200

@@ -82,6 +82,19 @@ const card: Card = {
 		de: "Wer Essbares dabeihat, sollte sich nicht in Ibitaks Revier begeben, da sonst ein Überfall aus heiterem Himmel droht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189246 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189246 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372432,
 		tcgplayer: 189246

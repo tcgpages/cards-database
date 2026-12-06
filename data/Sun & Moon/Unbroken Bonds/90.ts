@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Nachts weint es laut, weil es seine verstorbene Mutter vermisst. Dadurch wird jedoch sein natürlicher Feind Grypheldis auf es aufmerksam."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189189 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189189 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372381,
 		tcgplayer: 189189

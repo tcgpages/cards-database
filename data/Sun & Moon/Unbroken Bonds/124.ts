@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Ist verrückt nach Eisenerz. Bei Revierkämpfen stoßen Stollrak einander mit ihren Stahlkörpern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189223 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189223 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372413,
 		tcgplayer: 189223

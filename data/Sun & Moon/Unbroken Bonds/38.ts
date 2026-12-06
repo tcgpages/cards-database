@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es hat zwar gelernt, auch an Land zu überleben, hält sich aber trotzdem vorwiegend im Wasser auf, wo es nach Fisch-Pokémon jagen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189112 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189112 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372329,
 		tcgplayer: 189112

@@ -109,6 +109,19 @@ const card: Card = {
 		de: "Entdeckt es Beute in bis zu 50 km Entfernung, bewegt es sich schwimmend durch die Wüste, bis es hervorspringt und nach ihr schnappt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189216 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189216 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372406,
 		tcgplayer: 189216

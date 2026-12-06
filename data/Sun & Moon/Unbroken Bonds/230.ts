@@ -26,6 +26,14 @@ const card: Card = {
 		de: "Du kannst diese Karte nur spielen, wenn du 2 andere Karten aus deiner Hand auf deinen Ablagestapel legst. Durchsuche dein Deck nach einer beliebigen Kombination aus bis zu 2 {L}-Pokémon-GX und {L}-Pokémon-EX, zeige sie deinem Gegner und nimm sie auf deine Hand. Mische anschließend dein Deck. Du kannst während deines Zuges (bevor du angreifst) beliebig viele Itemkarten spielen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189270 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372730,
 		tcgplayer: 189270

@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Seine Nagezähne wachsen sein ganzes Leben über. Werden sie allzu lang, kann es damit nicht mehr fressen und verhungert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189243 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189243 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372429,
 		tcgplayer: 189243

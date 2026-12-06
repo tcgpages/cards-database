@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es treibt in Küstennähe im Wasser und sucht nach Beute. Seine giftigen Tentakel fallen ab und zu ab, wachsen aber mit der Zeit wieder nach."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189116 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189116 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372331,
 		tcgplayer: 189116

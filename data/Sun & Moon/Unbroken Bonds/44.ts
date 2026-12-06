@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Bisher wurde vermutet, dass es ausschließlich in kalten Gewässern lebe. Warum es auch in Alola auftaucht, ist noch ein Rätsel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189143 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189143 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372335,
 		tcgplayer: 189143

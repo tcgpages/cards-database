@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es speichert kalte Luft in seinen Scheren. Wenn es mit diesen um sich schlägt, kann es selbst dicke Eiswände zerbröckeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189204 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 189204 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 372396,
 		tcgplayer: 189204
