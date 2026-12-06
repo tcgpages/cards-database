@@ -94,6 +94,12 @@ const card: Card = {
 				cardmarket: 371571
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 153068 }
+		},
 	],
 }
 
