@@ -107,6 +107,11 @@ const card: Card = {
 			languages: ['en'],
 			thirdParty: { tcgplayer: 155561 }
 		},
+		{
+			type: 'normal',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 155560 }
+		},
 	],
 }
 
