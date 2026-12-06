@@ -92,7 +92,14 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 130919 }
-		}
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["toys-r-us"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 131861 }
+		},
 	],
 
 	thirdParty: {
