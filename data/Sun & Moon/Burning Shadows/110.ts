@@ -95,8 +95,19 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['toys-r-us'],
+			languages: ['fr', 'es', 'it', 'pt', 'de'],
 			thirdParty: {
 				cardmarket: 359285
+			}
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['toys-r-us'],
+			languages: ['en'],
+			thirdParty: {
+				cardmarket: 359285,
+				tcgplayer: 162449
 			}
 		},
 		{
