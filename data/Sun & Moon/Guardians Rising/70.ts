@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Seine zwei Barthaare dienen als empfindliches Radarsystem. Selbst in schlammigem Wasser kennt es so die Position seiner Beute."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130980 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130980 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297531,
 		tcgplayer: 130980

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Dieses sehr zutrauliche Pokémon wird oft frischgebackenen Trainern empfohlen. Mit dem Alter wird es jedoch immer wilder."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130983 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130983 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297534,
 		tcgplayer: 130983

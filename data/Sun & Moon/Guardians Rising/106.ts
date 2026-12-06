@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Es lebt in der Ozonschicht hoch über den Wolken und kann vom Boden aus nicht gesehen werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131024 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131024 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297558,
 		tcgplayer: 131024

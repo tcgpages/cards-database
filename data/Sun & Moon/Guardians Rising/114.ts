@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es wird schlafend geboren und stirbt schlafend. Sein ganzes Leben ist ein Traum, seine einzige körperliche Aktivität das Umdrehen im Schlaf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131032 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131032 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297566,
 		tcgplayer: 131032

@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Es liebt Muskelaufbautraining und verfolgt jeden Tag das Wachstum seiner Muskeln. Dies spornt es zu noch intensiverem Training an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130972 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130972 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297523,
 		tcgplayer: 130972

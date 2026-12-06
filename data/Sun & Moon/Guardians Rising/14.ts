@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Schlägt es mit den Flügeln, gibt es Zunder! Mit eleganten Ausfallschritten lässt es dann Feuer auf seine Gegner herabregnen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130760 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130760 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297478,
 		tcgplayer: 130760

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Die schleifenförmigen Fühler erhöhen seine Psycho-Kräfte. Es scheint stets irgendetwas anzustarren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130958 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130958 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297514,
 		tcgplayer: 130958

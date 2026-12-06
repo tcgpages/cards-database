@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Die Blätter auf seinem Kopf sind furchtbar bitter, helfen aber bei Erschöpfung. Als Tee zubereitet, sind sie noch wirksamer."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130689 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130689 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297468,
 		tcgplayer: 130689

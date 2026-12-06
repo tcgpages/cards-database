@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es tarnt sich als Baum, um Angriffen aus dem Weg zu gehen. Es hasst jedoch Wasser und ergreift die Flucht, wenn man es nass macht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130976 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130976 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297527,
 		tcgplayer: 130976

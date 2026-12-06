@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Schwärme von Kanivanha schützen ihr Revier, indem sie sich mit gefletschten Zähnen gnadenlos auf Eindringlinge stürzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130927 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130927 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297489,
 		tcgplayer: 130927

@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Es umarmt verletzte Pokémon und bedeckt ihre Wunden mit einem speziellen Schleim. Niemand weiß, warum es das tut."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130936 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130936 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297498,
 		tcgplayer: 130936

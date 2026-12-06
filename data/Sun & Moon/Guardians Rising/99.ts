@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Mit einem Kampfschrei stürzt es sich auf seine Beute und reißt sie mithilfe seiner Schuppen in kleine Stücke."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131015 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131015 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297553,
 		tcgplayer: 131015

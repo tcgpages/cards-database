@@ -74,6 +74,19 @@ const card: Card = {
 		de: "An heißen Tagen schmilzt sein Körper. Friert man es ein, nimmt es seine alte Gestalt wieder an, aber sein Körper ist leicht verbogen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130934 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130934 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297496,
 		tcgplayer: 130934

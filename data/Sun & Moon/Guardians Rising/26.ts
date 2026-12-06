@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Sie bevorzugen eigentlich kühle Gegenden, aber die Botogel Alolas können bis zu einem gewissen Grad auch heißes Klima ertragen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130926 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130926 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297488,
 		tcgplayer: 130926

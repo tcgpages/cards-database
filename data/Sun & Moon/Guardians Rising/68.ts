@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es hängt kopfüber von einem Ast und beobachtet seine Beute. Bei Gelegenheit stürzt es sich auf sie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130978 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130978 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297529,
 		tcgplayer: 130978

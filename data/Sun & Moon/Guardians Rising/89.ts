@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es zeigt sich Menschen nur ungern und führt zusammen mit anderen Artgenossen ein abgeschiedenes Leben tief in den Bergen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131003 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131003 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297545,
 		tcgplayer: 131003

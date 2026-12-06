@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Seine zwei Köpfe haben je ein eigenes Gehirn. Sind sich beide einig, greifen sie den Gegner an, indem sie heftige Eisböen ausstoßen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130935 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130935 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297497,
 		tcgplayer: 130935

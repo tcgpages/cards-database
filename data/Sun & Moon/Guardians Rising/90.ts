@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Begegnen sie Freunden, hängen sie eng aufeinander. Wenn sich zu viele versammeln, sehen sie aus wie eine Gewitterwolke."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131004 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131004 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297546,
 		tcgplayer: 131004

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Mithilfe seiner riesigen, glitzernden Klauen zerteilt es selbst Luft und Salzwasser mit einem Hieb."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130694 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130694 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297473,
 		tcgplayer: 130694

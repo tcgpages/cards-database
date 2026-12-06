@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Aus Aberglauben war Absol einst als Unheilsbote verhasst und wurde in die tiefsten Berge vertrieben."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130993 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130993 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297693,
 		tcgplayer: 130993

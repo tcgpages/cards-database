@@ -62,6 +62,19 @@ const card: Card = {
 		de: "Obwohl sein Körper sehr schmal ist, schnappt es blitzschnell nach Beute."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130686 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130686 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297465,
 		tcgplayer: 130686

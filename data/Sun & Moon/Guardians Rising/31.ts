@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Schneppke hat sich rasant in Alola verbreitet. Es heißt, das Haus, in dem es lebt, werde über viele Generationen blühen und gedeihen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130931 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130931 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297493,
 		tcgplayer: 130931

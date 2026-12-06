@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Die Blätter werden eingesetzt, um Gegner aufzuschlitzen. Dieses Pokémon spuckt eine Flüssigkeit, die alles auflöst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130687 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130687 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297466,
 		tcgplayer: 130687

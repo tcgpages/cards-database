@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es kann mit einer körpereigenen Substanz seine Augen und seinen Torso aufleuchten lassen, um Gegner zu erschrecken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131026 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131026 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297560,
 		tcgplayer: 131026

@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dieses Pokémon sieht aus, als hätte man Blüten an einer nahrhaften Ranke angebracht. Diese blühen auf und sind äußerst wohlriechend."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131009 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131009 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297694,
 		tcgplayer: 131009

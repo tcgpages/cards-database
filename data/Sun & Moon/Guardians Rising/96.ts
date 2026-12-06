@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dieses äußerst freundliche Pokémon benötigt sehr viel Aufmerksamkeit, sonst fühlt es sich einsam und weint schleimige Tränen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131012 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131012 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297550,
 		tcgplayer: 131012

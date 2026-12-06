@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es speit Funken aus seinem Schnabel und schreckt so die Beute auf. Einmal gefangen, wird sie geröstet und dann verspeist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131028 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131028 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297562,
 		tcgplayer: 131028

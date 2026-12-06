@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Pandagro ist sein großes Vorbild, das es stets nachahmt. Dabei ist es so eifrig, dass es daran wächst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130982 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130982 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297533,
 		tcgplayer: 130982

@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Dieses Pokémon soll in großen Kolonien tief im Dschungel leben, doch niemand kann dies bestätigen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130688 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130688 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297467,
 		tcgplayer: 130688

@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es ist so feige, dass es wild mit seinen vielen Füßen herumschlägt und verzweifelt davonläuft. Nach seiner Flucht glänzt der Boden herrlich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130693 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130693 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297472,
 		tcgplayer: 130693

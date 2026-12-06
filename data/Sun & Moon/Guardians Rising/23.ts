@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Am Strand kann man oft stark ausgetrocknete Exemplare finden, die aber noch leben. Taucht man sie in Wasser, werden sie wieder topfit."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130923 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130923 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297486,
 		tcgplayer: 130923

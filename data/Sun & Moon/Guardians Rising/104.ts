@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Wenn seine beiden Schwanzfedern aufrecht stehen, zeigt das, dass es bei bester Gesundheit ist. Es fliegt elegant in den Himmel empor."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131022 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131022 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297556,
 		tcgplayer: 131022

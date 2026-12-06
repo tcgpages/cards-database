@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es ändert seine Erscheinung je nach Wetter. Seine Zellen reagieren anscheinend auf Temperatur- und Feuchtigkeitsschwankungen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131023 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131023 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297557,
 		tcgplayer: 131023

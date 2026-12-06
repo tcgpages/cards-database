@@ -81,6 +81,19 @@ const card: Card = {
 		de: "Wailmer liebt es, Menschen zu erschrecken. Es trinkt so viel Meerwasser, dass es sich in einen Ball verwandeln und herumhüpfen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130929 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130929 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297491,
 		tcgplayer: 130929

@@ -35,7 +35,7 @@ const card: Card = {
 
 	description: { en: "It lives on snowy mountains. Its steel shell is very hard—so much so, it can't roll its body up into a ball." },
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", foil: "cosmos", languages: ["en"], thirdParty: { tcgplayer: 197853 } }],
 	thirdParty: { tcgplayer: 197853 }
 }
 

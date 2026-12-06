@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Ein sehr zutrauliches und pflegeleichtes Pokémon, das im Kampf jedoch erstaunlich wild und ungestüm agiert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131027 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131027 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297561,
 		tcgplayer: 131027

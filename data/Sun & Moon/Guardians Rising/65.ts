@@ -100,6 +100,25 @@ const card: Card = {
 		de: "Gegner, die sich ihm in den Weg stellen, werden mit einem Faustschlag, dessen Wucht 1 Million Tonnen übersteigt, gen Horizont geschleudert."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130975 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130975 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 238635 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 297526,
 		tcgplayer: 130975

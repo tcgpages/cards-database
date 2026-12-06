@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Ein Bissen von seinem Glücks-Ei, das voller Fröhlichkeit steckt, lässt selbst das wildeste Pokémon ganz sanft und ruhig werden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131020 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131020 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297695,
 		tcgplayer: 131020

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Hortet in seinen Backentaschen Futter, um tagelang Wache stehen zu können, und gibt Kameraden über seine Rute Signale."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131025 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131025 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297559,
 		tcgplayer: 131025

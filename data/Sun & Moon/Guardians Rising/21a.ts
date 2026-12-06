@@ -35,7 +35,7 @@ const card: Card = {
 
 	description: { en: "It exhales air colder than -58 degrees Fahrenheit. Elderly people in Alola call this Pokémon by an older name—Keokeo." },
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", foil: "cosmos", languages: ["en"], thirdParty: { tcgplayer: 174488 } }],
 	thirdParty: { tcgplayer: 174488 }
 }
 

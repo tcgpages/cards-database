@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Über Luftzüge dringt es in Häuser ein, verstreut in allen Zimmern Watte und macht sich dann lächelnd davon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131005 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131005 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297547,
 		tcgplayer: 131005

@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Die Grenze zwischen Freund und Fressen ist bei diesem Pokémon fließend. Als Freund geschätzt, zu Suppe zersetzt!"
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131011 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 131011 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297549,
 		tcgplayer: 131011

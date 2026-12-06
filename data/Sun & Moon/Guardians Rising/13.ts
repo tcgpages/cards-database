@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Es saugt die Seele eines jeden auf, der in seinen Feuerkranz gerät, bis nur noch eine leere Hülle von ihm übrig ist."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130759 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130759 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297477,
 		tcgplayer: 130759

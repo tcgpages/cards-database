@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Egal, wie viel Mühe und Geld investiert wird, sein Blumenschmuck ist wild gewachsen immer schöner als von Menschenhand gezüchtet."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130690 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130690 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297469,
 		tcgplayer: 130690

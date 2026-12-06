@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Es lebt auf verschneiten Bergen. Sein Panzer ist zwar robust, aber so hart, dass es seinen Körper nicht vollständig zusammenrollen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130767 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130767 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297483,
 		tcgplayer: 130767

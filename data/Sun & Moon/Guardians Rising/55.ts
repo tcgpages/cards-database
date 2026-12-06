@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es entspannt sich durch sanft kreisende Bewegungen. Dies verstärkt seine Psycho-Kräfte, welche es auf den Gegner abfeuert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130961 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130961 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297478,
 		tcgplayer: 130961

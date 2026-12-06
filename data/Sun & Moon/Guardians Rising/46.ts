@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Ein Choreogel, das gelben Nektar geschlürft hat. Mit seinem heiteren Tanz kann es selbst die Herzen seiner Gegner mit Wonne erfüllen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130950 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130950 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297478,
 		tcgplayer: 130950

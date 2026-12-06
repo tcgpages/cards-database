@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Zwei Tanhel haben sich vereinigt und so ihre Psycho-Kräfte verdoppelt. Ihre Denkfähigkeit bleibt dabei aber unverändert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130996 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130996 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297541,
 		tcgplayer: 130996

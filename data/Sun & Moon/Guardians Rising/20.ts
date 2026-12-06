@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Auf der Flucht vor Vulkanausbrüchen hat es sich auf verschneiten Bergen angesiedelt. Rast es durch den Schnee, wirbelt es Flocken auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130918 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130918 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297484,
 		tcgplayer: 130918

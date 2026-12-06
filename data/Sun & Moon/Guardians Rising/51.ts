@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Vorsicht vor dem Gift, das es aus seinem rechten Arm sprüht! Kleinste Mengen genügen, um einen unbekannten Giftstoff zu übertragen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130957 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 130957 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 297513,
 		tcgplayer: 130957
