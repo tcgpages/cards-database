@@ -118,6 +118,13 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 124049 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 131309
+			}
 		}
 	],
 
