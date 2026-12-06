@@ -105,6 +105,14 @@ const card: Card = {
 				cardmarket: 810427,
 			}
 		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["player-rewards-program"],
+			thirdParty: {
+				tcgplayer: 648636
+			}
+		},
 	],
 }
 
