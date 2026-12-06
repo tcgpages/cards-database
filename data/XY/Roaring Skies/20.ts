@@ -94,6 +94,7 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "normal", languages: ["en"], stamp: ["build-a-bear"], thirdParty: { tcgplayer: 155086 } }
 	],
 
 	thirdParty: {
