@@ -109,6 +109,12 @@ const card: Card = {
 		de: "Kann auf einen Schlag große Massen von Menschen täuschen. Es kreiert Illusionen, um sein Revier zu schützen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 153310 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281410,
 		tcgplayer: 90756

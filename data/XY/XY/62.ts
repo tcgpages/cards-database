@@ -103,6 +103,12 @@ const card: Card = {
 		de: "Es feuert Kleinstein aus seinen Handflächen. Durch seinen Schützer erträgt es sogar Vulkanausbrüche."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 173115 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281399,
 		tcgplayer: 88747

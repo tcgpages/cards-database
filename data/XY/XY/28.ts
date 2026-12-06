@@ -107,6 +107,12 @@ const card: Card = {
 		de: "Die Aufregung eines harten Kampfes veranlasst es dazu, im Flug Funken aus den Zwischenräumen seines Gefieders zu sprühen."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 173116 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281365,
 		tcgplayer: 89739
