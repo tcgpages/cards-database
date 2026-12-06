@@ -28,6 +28,15 @@ const card: Card = {
 				cardmarket: 279733
 			},
 		},
+		{
+			type: "holo",
+			foil: "player-reward",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: {
+				tcgplayer: 149476
+			},
+		},
 	],
 
 }
