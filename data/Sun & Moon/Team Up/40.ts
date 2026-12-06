@@ -75,6 +75,24 @@ const card: Card = {
 		de: "Ein Legendäres Vogel-Pokémon, das in Gewitterwolken leben soll. Es kontrolliert Blitze."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183813 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183813 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 200378 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 368971,
 		tcgplayer: 183813

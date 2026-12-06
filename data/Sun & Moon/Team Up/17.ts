@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Neugeboren kann es kaum stehen. Durch das Galoppieren werden seine Beine aber schneller und kräftiger."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183788 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183788 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368949,
 		tcgplayer: 183788

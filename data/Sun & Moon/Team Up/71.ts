@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Selbst Kleinigkeiten regen es sofort auf. Da es Stress aber nicht in sich hineinfrisst, erfreut es sich eines langen Lebens."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183849 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183849 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369001,
 		tcgplayer: 183849

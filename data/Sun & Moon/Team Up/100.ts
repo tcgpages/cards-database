@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Sein Körper sieht aus, als seien Teile davon in alten Gräbern gefunden worden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183882 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183882 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369029,
 		tcgplayer: 183882

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Dieses Pokémon besteht aus sechs Individuen. Geht eines verloren, sind es am nächsten Morgen trotzdem auf jeden Fall wieder sechs."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183779 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183779 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368941,
 		tcgplayer: 183779

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Dank seiner hübschen Schweife erfreut es sich großer Beliebtheit. Wird es aber nicht regelmäßig gebürstet, ist es sofort voller Fellknäuel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183786 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183786 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368947,
 		tcgplayer: 183786

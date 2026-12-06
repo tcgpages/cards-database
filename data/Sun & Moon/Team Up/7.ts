@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Der Pilz auf seinem Rücken ist sein wichtigstes Körperteil. Der Rest ist quasi leblos und kann sich ohne den Pilz nicht bewegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183778 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183778 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368940,
 		tcgplayer: 183778

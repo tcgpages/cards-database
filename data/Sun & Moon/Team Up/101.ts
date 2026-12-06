@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Früher verehrten die Menschen die Bronzong, weil sie sich davon Regen oder gute Ernten erhofften."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183883 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183883 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369030,
 		tcgplayer: 183883

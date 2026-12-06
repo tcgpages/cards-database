@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es zeigt nie seine Gefühle und ist am liebsten allein. Sein Zutrauen zu gewinnen, kann einige Zeit in Anspruch nehmen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183791 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183791 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368952,
 		tcgplayer: 183791

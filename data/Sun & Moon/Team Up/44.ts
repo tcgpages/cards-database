@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Um mit Artgenossen zu kommunizieren, nutzt es das Aufblitzen seiner Mähne beim Entladen von Strom als Morsecode."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183819 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183819 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368975,
 		tcgplayer: 183819

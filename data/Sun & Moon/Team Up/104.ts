@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Selbst wenn sie verletzt sind, greifen sie ihren Gegner unbeirrt in der Gruppe an, indem sie ihre Klingen in ihn hineinrammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183886 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183886 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369033,
 		tcgplayer: 183886

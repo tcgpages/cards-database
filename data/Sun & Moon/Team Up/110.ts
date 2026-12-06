@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Seinen Fortsatz steckt es gerne in metallene Zwischenräume, um Metall-Ionen abzusaugen. Sammelt aus unerfindlichen Gründen Schlüssel."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183894 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183894 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369039,
 		tcgplayer: 183894

@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Alola-Kokowei ist der ganze Stolz der Einwohner Alolas. Deshalb ziert sein Abbild auch sehr viele geschichtsträchtige Gemälde und Gebäude."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183902 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183902 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369042,
 		tcgplayer: 183902

@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Es setzt sich an der Decke von Höhlen fest und wirft seine dornengespickten Schlingen auf vorbeigehende Beute ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183885 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183885 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369032,
 		tcgplayer: 183885

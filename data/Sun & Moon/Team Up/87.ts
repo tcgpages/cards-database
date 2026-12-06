@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es jagt in Rudeln von ungefähr zehn Magnayen. Beim Einkreisen der Beute arbeiten sie perfekt zusammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183865 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183865 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369017,
 		tcgplayer: 183865

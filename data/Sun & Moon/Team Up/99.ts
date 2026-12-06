@@ -91,6 +91,24 @@ const card: Card = {
 		de: "Man sagt, es kann alle 1 000 Jahre für eine Woche jeden Wunsch erfüllen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183881 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183881 }
+		},
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 200377 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 369028,
 		tcgplayer: 183881

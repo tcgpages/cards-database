@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Neigt sich seine Lebensspanne dem Ende zu, entzieht es anderen Lebewesen deren Energie und verwandelt sich zurück in einen Kokon."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183873 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183873 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369025,
 		tcgplayer: 183873

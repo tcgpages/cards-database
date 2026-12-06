@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Ein vorwiegend in Wäldern lebendes Pokémon, das zur Verteidigung mit den Flügeln Sand aufwirbelt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183910 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183910 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369048,
 		tcgplayer: 183910

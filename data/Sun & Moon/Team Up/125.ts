@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Auf Müllhalden wird man oft Zeuge davon, wie es sich einen heftigen Streit mit Kramurx um glänzende Gegenstände liefert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183914 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183914 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369052,
 		tcgplayer: 183914

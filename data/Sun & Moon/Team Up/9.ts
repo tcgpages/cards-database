@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es liefert sich Revierkämpfe mit Donarion. Aus noch unbekannten Gründen versteht es sich in Alola ausgesprochen gut mit Skaraborn."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183780 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183780 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368942,
 		tcgplayer: 183780

@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Streiten sie sich untereinander, erzeugen sie ein lautes Knallen und grelles Leuchten, das von Einheimischen „Felsenfeuerwerk“ genannt wird."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183809 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183809 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368967,
 		tcgplayer: 183809

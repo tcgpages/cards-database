@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Niemand weiß, wie es wirklich aussieht. Ein Forscher, der unter seinen Lumpen blickte, soll sich buchstäblich zu Tode erschreckt haben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183896 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183896 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369041,
 		tcgplayer: 183896

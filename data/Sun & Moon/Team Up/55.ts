@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Das Weibchen ist ausgeglichener. Es stößt Schreie im Ultraschallwellenbereich aus, die den Gegner verwirren können."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183833 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183833 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368985,
 		tcgplayer: 183833

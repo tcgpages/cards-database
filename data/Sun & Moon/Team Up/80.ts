@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es ist sehr stark und sein Panzer ist steinhart. Setzt es Fuchtler ein, kann es einen Berg umstürzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183858 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183858 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369010,
 		tcgplayer: 183858

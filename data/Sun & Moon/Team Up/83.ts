@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Seine Kristalle bestehen aus verklumpten Toxinen. Fallen sie von seinem Körper ab, entweichen die tödlichen Giftstoffe."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183861 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183861 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369013,
 		tcgplayer: 183861

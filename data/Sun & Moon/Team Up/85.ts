@@ -108,6 +108,19 @@ const card: Card = {
 		de: "Bei einem Tobsuchtsanfall zerstört es ganze Gebirge und legt Flüsse trocken."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183863 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183863 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369015,
 		tcgplayer: 183863

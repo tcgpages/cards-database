@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es greift seine Feinde mittels Eiskristallen an, die es mit seinem Fell erzeugt. Wer es wütend macht, wird in Sekundenschnelle tiefgefroren."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183895 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183895 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369040,
 		tcgplayer: 183895

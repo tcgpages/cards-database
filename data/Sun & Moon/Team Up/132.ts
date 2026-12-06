@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Vipitis’ Geruch lässt ihm alle Haare zu Berge stehen. Mit seinen scharfen Klauen kratzt es seine Feinde."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183921 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183921 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369059,
 		tcgplayer: 183921

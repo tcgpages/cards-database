@@ -94,6 +94,19 @@ const card: Card = {
 		de: "Man berichtet, es sei der Wächter der Meere und man habe es im Herzen eines tosenden Sturmes gesehen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183920 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183920 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369058,
 		tcgplayer: 183920

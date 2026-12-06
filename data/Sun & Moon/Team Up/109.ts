@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Angeblich erkennt es jene Menschen, die Potenzial zum Herrscher haben. Es heißt, von ihm anerkannte Personen seien bald darauf Könige geworden."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183893 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183893 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369038,
 		tcgplayer: 183893

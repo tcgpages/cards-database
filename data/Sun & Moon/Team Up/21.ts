@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Dieses Pokémon ist sehr stolz auf seine starken Vorderbeine. Außerdem kann es mit nur einem Schlag eine Eisenstange verbiegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183792 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183792 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368953,
 		tcgplayer: 183792

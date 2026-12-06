@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es tarnt sich als Mensch oder als andere Pokémon. Es schützt sich vor Gefahren, indem es seine wahre Gestalt geheim hält."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183868 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183868 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369020,
 		tcgplayer: 183868

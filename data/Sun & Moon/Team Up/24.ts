@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Bei Gefahr zieht dieses Pokémon seinen Kopf ein. Die Schwanzspitze ragt jedoch aus dem Panzer heraus."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183795 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183795 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368956,
 		tcgplayer: 183795

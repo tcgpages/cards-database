@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Sie schlüpfen tief unter der Erde und fressen sich durch das Erdreich bis zur Oberfläche durch, wo sie sich verpuppen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183857 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183857 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369009,
 		tcgplayer: 183857

@@ -100,6 +100,26 @@ const card: Card = {
 		de: "Dieses Pokémon ist der Legendäre Feuervogel. Sein Flügelschlag entfacht ein helles Feuermeer."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183790 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183790 }
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			thirdParty: { tcgplayer: 276393 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368951,
 		tcgplayer: 183790

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es überblickt das Areal aus der Luft und stürzt sich auf geschwächte Pokémon. Tragosso ist seine bevorzugte Beute."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183871 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183871 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369023,
 		tcgplayer: 183871

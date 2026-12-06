@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es wickelt ein blaues Tuch um den Arm von Menschen, die seinen Schwertgriff ergreifen, und absorbiert deren Lebensenergie, bis sie zusammenbrechen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183891 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183891 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369036,
 		tcgplayer: 183891

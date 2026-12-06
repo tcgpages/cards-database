@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Sleima ist aus dem Schlamm am Meeresgrund entstanden. An sterilen Orten kann es seine Bakterien nicht kultivieren und stirbt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183840 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183840 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368992,
 		tcgplayer: 183840

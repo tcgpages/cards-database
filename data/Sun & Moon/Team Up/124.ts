@@ -106,6 +106,19 @@ const card: Card = {
 		de: "Dieses Pokémon schnellt bei der Jagd blitzschnell unter Wasser, um seine ahnungslose Beute zu fangen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183913 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183913 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369051,
 		tcgplayer: 183913

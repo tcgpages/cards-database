@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es benutzt seinen schuppigen Körper, um den Höhleneingang als Schutz für seine Jungen zu sperren."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183834 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183834 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368986,
 		tcgplayer: 183834

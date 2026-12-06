@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Die Krallen an seinen Füßen sind sehr ausgeprägt. Es kann sogar ein Owei zu seinem Nest in 100 km Entfernung tragen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183912 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183912 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369050,
 		tcgplayer: 183912

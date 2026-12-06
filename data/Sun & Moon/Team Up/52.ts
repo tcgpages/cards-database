@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Mit seinen elektrisierten Krallen reißt es Gegner in Stücke. Selbst wenn sie ausweichen, werden sie von elektrisch geladenen Funken getroffen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183827 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183827 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368983,
 		tcgplayer: 183827

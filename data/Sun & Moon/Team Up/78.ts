@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Dieses Pokémon hatte begonnen, sich an das Leben an Land anzupassen, starb aber aus, bevor es den Wandel vollziehen konnte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183856 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183856 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369008,
 		tcgplayer: 183856

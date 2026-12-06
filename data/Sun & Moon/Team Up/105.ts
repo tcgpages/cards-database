@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es rückt seinen Opfern mit einer Schar von Gladiantri im Gefolge auf den Pelz. Den letzten Hieb übernimmt es selbst."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183887 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183887 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369034,
 		tcgplayer: 183887

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Seit jeher beschützt es das Rudel, indem es die Gestalt des Feindes annimmt. Es ist sehr loyal zu seinen Artgenossen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183869 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183869 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 369021,
 		tcgplayer: 183869

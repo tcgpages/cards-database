@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Mit seinem Hyperstrahl legt es die Umgebung in Schutt und Asche. Manchmal wird es auch als „Gottheit der Zerstörung“ bezeichnet."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183801 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183801 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 368962,
 		tcgplayer: 183801
