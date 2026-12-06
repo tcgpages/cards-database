@@ -75,6 +75,20 @@ const card: Card = {
 				cardtrader: 261156
 			}
 		},
+		{
+			type: 'reverse',
+			languages: ['en'],
+			stamp: ['professor-program'],
+			thirdParty: {
+				tcgplayer: 617018
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'cosmos',
+			languages: ['en'],
+			stamp: ['professor-program'],
+		},
 	],
 
 	illustrator: "nagimiso",
