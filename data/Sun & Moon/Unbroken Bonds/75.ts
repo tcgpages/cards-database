@@ -108,7 +108,13 @@ const card: Card = {
 			foil: "cosmos",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 247411 }
-		}
+		},
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cracked-ice",
+			thirdParty: { tcgplayer: 190828 }
+		},
 	],
 
 	thirdParty: {
