@@ -7,6 +7,7 @@ import translate from './translationUtil'
 import { DB_PATH, cardIsLegal, fetchRemoteFile, getDataFolder, getLastEdit, resolveText, smartGlob } from './util'
 import { objectMap, objectPick } from '@dzeio/object-util'
 import { formatVariant, variantToIdentifier, variantsForLanguage } from "./variantUtil.ts";
+import { addTcgplayerProduct, tcgplayerProductsForCard } from "./tcgplayerProducts.ts";
 
 export async function getCardPictures(cardId: string, card: Card, lang: SupportedLanguages): Promise<string | undefined> {
 
@@ -51,14 +52,18 @@ function variantsDetailedToVariants(variants_detailed: Array<variant_detailed>):
 	}
 }
 
-function variantsToVariantsDetailed(variants: CardSingle['variants'],lang: SupportedLanguages): Array<ApiVariantDetailed> {
+function variantsToVariantsDetailed(variants: CardSingle['variants'], lang: SupportedLanguages, products?: Record<string, number>): Array<ApiVariantDetailed> {
 	const result: Array<ApiVariantDetailed> = [];
-	const addVariant = (type: string, stamps: string[] = []) => {
+	const addVariant = (type: 'normal' | 'holo' | 'reverse', stamps: string[] = []) => {
+		// The compiler also synthesizes a normal finish when the source provides none.
+		const thirdParty = variants?.[type] === true
+			? addTcgplayerProduct(products, { type, stamp: stamps as VariantStamps[] }) : undefined
 		result.push({
 			type: type as VariantType,
 			size: translate('variantSize', "standard", lang) as any,
 			stamp: stamps.length > 0 ? stamps as Array<VariantStamps> : undefined,
-			variantId: "generated"
+			variantId: "generated",
+			...(thirdParty ? { thirdParty } : {})
 		});
 	};
 
@@ -88,6 +93,12 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 	}
 
 	const variants = variantsForLanguage(card.variants, lang)
+	const name = resolveText(card.name, lang) as string
+	const products = tcgplayerProductsForCard(lang, card.set.id, localId, name, {
+		variants: Array.isArray(variants) ? variants : undefined,
+		officialCount: card.set.cardCount?.official,
+		rootProductId: card.thirdParty?.tcgplayer,
+	})
 
 	return {
 		category: translate('category', card.category, lang) as any,
@@ -95,7 +106,7 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		illustrator: card.illustrator,
 		image,
 		localId,
-		name: resolveText(card.name, lang) as string,
+		name,
 
 		rarity: translate('rarity', card.rarity, lang) as any,
 		set: await setToSetSimple(card.set, lang),
@@ -112,14 +123,16 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		variants_detailed: Array.isArray(variants)
 			? await Promise.all(variants.map(async (variant, index) => {
 				const variantId = variantToIdentifier(variant);
-				let formattedVariant = formatVariant(variant,lang)
+				const formattedVariant = formatVariant(variant, lang)
+				const thirdParty = addTcgplayerProduct(products, variant, variant.thirdParty)
 
 				return {
 					...formattedVariant,
+					thirdParty,
 					variantId
 				} as ApiVariantDetailed
 			}))
-			: variantsToVariantsDetailed(variants, lang),
+			: variantsToVariantsDetailed(variants, lang, products),
 
 		dexId: card.dexId,
 		cameoDexIds: card.cameoDexIds,
