@@ -87,6 +87,11 @@ const card: Card = {
 		en: "When feeding its young, it first chews the food into a paste, then spits it out for the offspring.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273598,
 		tcgplayer: 95965

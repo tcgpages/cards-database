@@ -93,6 +93,11 @@ const card: Card = {
 		en: "It agilely leaps about the jungle and uses the sharp leaves on its arms to strike its prey.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273539,
 		tcgplayer: 95892

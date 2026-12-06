@@ -61,6 +61,11 @@ const card: Card = {
 		en: "Its whiskers make a superb radar. They are used to locate prey, even in the murkiest of water.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273570,
 		tcgplayer: 95931

@@ -68,6 +68,11 @@ const card: Card = {
 		en: "It shoots positive and negative electricity between the tips of its two antennae and zaps its enemies.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273588,
 		tcgplayer: 95955

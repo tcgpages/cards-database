@@ -89,6 +89,11 @@ const card: Card = {
 		en: "With its sweet aroma, it guides Volbeat to draw signs with light in the night sky.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273549,
 		tcgplayer: 95902

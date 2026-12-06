@@ -103,6 +103,11 @@ const card: Card = {
 		en: "It shatters drift ice with its strong tusks. Its thick layer of blubber repels enemy attacks.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273579,
 		tcgplayer: 95946

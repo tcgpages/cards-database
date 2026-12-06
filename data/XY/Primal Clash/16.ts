@@ -95,6 +95,11 @@ const card: Card = {
 		en: "It scatters poisonous spores and throws powerful punches while its foe is hampered by inhaled spores.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273547,
 		tcgplayer: 95900

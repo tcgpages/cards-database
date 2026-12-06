@@ -88,6 +88,11 @@ const card: Card = {
 		en: "The chances of two Spinda having identical spot patterns is less than one in four billion.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273646,
 		tcgplayer: 96013

@@ -99,6 +99,11 @@ const card: Card = {
 		en: "When facing a tough foe, it looses flames from its wrists. Its powerful legs let it jump clear over buildings.",
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273559,
 		tcgplayer: 95920

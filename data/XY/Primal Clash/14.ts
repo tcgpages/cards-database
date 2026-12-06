@@ -99,6 +99,11 @@ const card: Card = {
 		en: "It flaps its four wings to hover and fly freely in any direction–to and fro and sideways.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273545,
 		tcgplayer: 95898

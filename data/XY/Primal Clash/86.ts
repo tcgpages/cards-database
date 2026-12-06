@@ -93,6 +93,10 @@ const card: Card = {
 
 	suffix: "EX",
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273617,
 		tcgplayer: 95984

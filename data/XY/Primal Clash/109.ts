@@ -94,6 +94,11 @@ const card: Card = {
 		en: "It generates ultrasonic waves by violently flapping its wings. After making its prey faint, it melts the prey with acid.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273640,
 		tcgplayer: 96007

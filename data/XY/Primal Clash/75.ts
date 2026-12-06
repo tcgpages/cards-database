@@ -97,6 +97,11 @@ const card: Card = {
 		en: "It begins walking on its hind legs after evolution. It can punch holes through boulders with its horn.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273606,
 		tcgplayer: 95973

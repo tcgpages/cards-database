@@ -83,6 +83,11 @@ const card: Card = {
 		en: "It shows its cute side by chasing its own tail until it gets dizzy.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273644,
 		tcgplayer: 96011

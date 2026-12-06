@@ -101,6 +101,11 @@ const card: Card = {
 		en: "It charges prey at speeds over 60 mph. However, because it can only run straight, it often fails.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273643,
 		tcgplayer: 96010

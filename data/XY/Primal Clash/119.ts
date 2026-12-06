@@ -91,6 +91,11 @@ const card: Card = {
 		en: "Their fluffy fur absorbs damage, even if they strike foes with a fierce headbutt.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273650,
 		tcgplayer: 96017

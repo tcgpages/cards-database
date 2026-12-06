@@ -95,6 +95,11 @@ const card: Card = {
 		en: "Living on muddy ground that provides poor footing has made its legs sturdy.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273565,
 		tcgplayer: 95926

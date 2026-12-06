@@ -74,6 +74,11 @@ const card: Card = {
 		en: "One alone can emit only a trickle of electricity, so a group of them gathers to unleash a powerful electric shock.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273593,
 		tcgplayer: 95960

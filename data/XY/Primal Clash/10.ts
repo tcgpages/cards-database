@@ -61,6 +61,11 @@ const card: Card = {
 		en: "It searches about for clean water. If it does not drink water for too long, the leaf on its head wilts.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273541,
 		tcgplayer: 95894

@@ -94,6 +94,11 @@ const card: Card = {
 		en: "It lives in dense jungles. While closing in on its prey, it leaps from branch to branch.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273538,
 		tcgplayer: 95891

@@ -123,6 +123,11 @@ const card: Card = {
 		en: "The rhythm of bright, festive music activates Ludicolo's cells, making it more powerful.",
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 273543,
 		tcgplayer: 95929
