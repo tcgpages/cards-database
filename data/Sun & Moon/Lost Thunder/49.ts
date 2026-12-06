@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Jeder, dem Victini seine grenzenlose Energie zuteilwerden lässt, strotzt nur so vor Kraft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178854 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178854 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365689,
 		tcgplayer: 178854

@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Es lebt in der Dunkelheit, um seinen schwarzen Schweif zu verstecken. Es greift nie zuerst an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178904 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178904 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365730,
 		tcgplayer: 178904

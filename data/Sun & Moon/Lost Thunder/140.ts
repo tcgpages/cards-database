@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Seine Psycho-Kräfte erlauben es ihm, den Raum um sich zu verformen und so in die Zukunft zu sehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178959 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178959 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365777,
 		tcgplayer: 178959

@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es ist äußerst selten und kann zudem sehr schnell davonlaufen. Schafft man es trotzdem, eins zu fangen, bringt es angeblich Glück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178973 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178973 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365789,
 		tcgplayer: 178973

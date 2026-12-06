@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Es kann sich größer machen, indem es Luft einatmet. Mit Artgenossen wetteifert es, wer sich am meisten aufblasen kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178953 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178953 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365771,
 		tcgplayer: 178953

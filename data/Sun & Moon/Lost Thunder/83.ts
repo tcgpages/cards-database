@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es vergräbt sich im Morast am Meeresboden. Wird es von seiner Beute gestreift, lähmt es sie mit Strom."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178892 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178892 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365721,
 		tcgplayer: 178892

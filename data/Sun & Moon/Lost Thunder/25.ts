@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es trinkt den Tau, der sich in der Seide fängt, und wartet auf seine Entwicklung. Sein Kokon schützt es."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178826 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178826 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365664,
 		tcgplayer: 178826

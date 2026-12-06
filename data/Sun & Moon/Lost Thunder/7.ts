@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Die Knospen an seinem Hals geben ein würziges Aroma ab, das andere aufheitert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178804 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178804 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365575,
 		tcgplayer: 178804

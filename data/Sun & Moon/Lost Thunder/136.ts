@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Das blasenähnliche Muster auf seinem Bauch hilft ihm, sich perfekt zu tarnen, wenn es im Wasser ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178955 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178955 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365773,
 		tcgplayer: 178955

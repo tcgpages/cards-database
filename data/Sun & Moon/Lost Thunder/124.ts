@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es bleibt stets bei seinem Baum. Es verstreut Teile seiner Schale, um so seine Feinde zu verjagen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178939 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178939 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365761,
 		tcgplayer: 178939

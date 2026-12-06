@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Man sagt, es sei die Wiedergeburt des Nordwindes. Es kann verschmutztes Wasser im Nu reinigen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178866 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178866 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 364940,
 		tcgplayer: 178866

@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Es kann die Zukunft vorhersagen. Beschützt es seinen Trainer, erreicht seine Kraft den Höhepunkt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178960 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178960 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365778,
 		tcgplayer: 178960

@@ -89,6 +89,19 @@ const card: Card = {
 		de: "Es sammelt Beeren in seiner Schale. Um sich vor Attacken zu schützen, versteckt es sich unter Steinen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178813 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178813 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365609,
 		tcgplayer: 178813

@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Manches Nincada lebt bis zu zehn Jahre unter der Erde und saugt Nährstoffe aus Baumwurzeln."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178830 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178830 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365668,
 		tcgplayer: 178830

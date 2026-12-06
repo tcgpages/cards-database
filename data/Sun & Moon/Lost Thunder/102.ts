@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Es erscheint im Augenblick des Todes und verschlingt die Seele des Verblichenen, sofort nachdem sie den Körper verlassen hat."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178915 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178915 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365739,
 		tcgplayer: 178915

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Wenn ihm heiß wird, erzeugt es mit seinen sechs Schweifen Kiesel aus Eis. Diese verteilt es in der Nähe, um seinen Körper abzukühlen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178860 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178860 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365692,
 		tcgplayer: 178860

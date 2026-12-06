@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Der Edelstein, der in seinem Körper steckt, ist zwar recht gewöhnlich, aber da er schön funkelt, ist das Pokémon trotzdem sehr beliebt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178930 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178930 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365754,
 		tcgplayer: 178930

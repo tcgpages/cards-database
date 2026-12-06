@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Tagsüber saugt es im Schlaf Nährstoffe aus den Wurzeln der Bäume. Nachts wacht es auf und macht sich auf die Suche nach frischen Bäumen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178966 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178966 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365784,
 		tcgplayer: 178966

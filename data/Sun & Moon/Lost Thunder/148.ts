@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Speit blinkende Sporen, die eine einschläfernde Wirkung haben. Schläft die Beute ein, wird ihr die Lebenskraft ausgesaugt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178967 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178967 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365785,
 		tcgplayer: 178967

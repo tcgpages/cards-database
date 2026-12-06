@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es wäre einst durch übermäßiges Fischen fast ausgestorben. Durch ein strenges Abkommen zum Artenschutz gibt es nun fast zu viele."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178863 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178863 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365695,
 		tcgplayer: 178863

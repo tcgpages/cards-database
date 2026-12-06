@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Es bewegt sich so schnell, dass es manchmal unsichtbar zu sein scheint. Es liebt Baumsaft."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178831 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178831 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365669,
 		tcgplayer: 178831

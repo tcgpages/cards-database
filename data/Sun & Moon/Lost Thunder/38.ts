@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Eines der Legendären Vogel-Pokémon. Es wird als Bote des Frühlings angesehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178841 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178841 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365678,
 		tcgplayer: 178841

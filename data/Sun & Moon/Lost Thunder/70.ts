@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es lähmt seine Beute mit Psycho-Kräften und zerkaut sie mit seinen kräftigen Zähnen. Auch die Schale von Muschas knackt es problemlos."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178879 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178879 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365708,
 		tcgplayer: 178879

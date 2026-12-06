@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Sie treiben ihre Beute in die Enge und orientieren sich dabei anhand ihres Bellens, das nur sie verstehen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178850 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178850 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365685,
 		tcgplayer: 178850

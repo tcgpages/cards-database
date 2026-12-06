@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Mit seinem Schwanz zapft es Kraftwerke sowie Steckdosen in Häusern an, um Strom zu tanken, den es über seine Schnurrhaare wieder entlädt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178961 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178961 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365722,
 		tcgplayer: 178961

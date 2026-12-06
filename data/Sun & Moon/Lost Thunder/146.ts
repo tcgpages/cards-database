@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Unter den Pollenknödeln eines Bandelby finden sich so nahrhafte Varianten, dass sie als Nahrungsergänzungsmittel verkauft werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178965 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178965 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365783,
 		tcgplayer: 178965

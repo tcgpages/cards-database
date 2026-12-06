@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Es ist so berühmt für seine Intelligenz, dass sich vielerorts das Sprichwort „Nicht verzagen, Laschoking fragen!“ durchgesetzt hat."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178862 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178862 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365694,
 		tcgplayer: 178862

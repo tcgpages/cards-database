@@ -69,6 +69,19 @@ const card: Card = {
 		de: "Trotz seiner geringen Größe ist es stark. Es kann einen Erwachsenen mühelos auf dem Rücken tragen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178924 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178924 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365748,
 		tcgplayer: 178924

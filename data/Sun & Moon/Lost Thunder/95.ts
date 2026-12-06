@@ -88,6 +88,19 @@ const card: Card = {
 		de: "Ein sehr spezielles Pokémon, das irgendwie in einem Pokéball auftaucht, wenn Nincada sich entwickelt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178906 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178906 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365732,
 		tcgplayer: 178906

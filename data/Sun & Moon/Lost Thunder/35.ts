@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Solange es Wasser und Sonnenlicht hat, kann es mit den Blättern auf seinem Rücken Energie erzeugen. Deswegen kommt es auch ohne Futter zurecht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178838 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178838 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365675,
 		tcgplayer: 178838

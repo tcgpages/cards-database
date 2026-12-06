@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Zieht elegant durch die Meere und ignoriert dabei Remoraid, die an seinen Flossen haften."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178865 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178865 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365697,
 		tcgplayer: 178865

@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Es berührt alles, was sich bewegt, mit seinen Ranken. Diese Berührungen kitzeln sehr."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178798 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178798 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365570,
 		tcgplayer: 178798

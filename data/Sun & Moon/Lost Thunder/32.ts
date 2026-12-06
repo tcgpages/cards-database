@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Sein Bauch ist die Wabe für die Larven. Es füttert seine Larven mit dem Honig, den Wadribie sammelt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178833 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178833 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365672,
 		tcgplayer: 178833

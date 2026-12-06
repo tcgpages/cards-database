@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Lässt du dich von seinen eleganten, anmutigen und tanzartigen Tritten betören, wirst du vermöbelt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178926 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178926 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365750,
 		tcgplayer: 178926

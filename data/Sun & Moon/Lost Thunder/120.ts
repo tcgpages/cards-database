@@ -98,6 +98,25 @@ const card: Card = {
 		de: "Sein schwarzes Fell verschmilzt mit der Nacht. Es lauert seiner Beute geduldig auf und beißt ihr bei erster Gelegenheit die Kehle durch."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178933 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178933 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 229578 }
+		},
+	],
+
 	thirdParty: {
 		cardmarket: 365757,
 		tcgplayer: 178933

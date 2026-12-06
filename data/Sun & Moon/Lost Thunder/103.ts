@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Seelen, die das Feuer seiner schaurigen Flammen gekostet haben, irren bis ans Ende der Tage ziellos durch diese Welt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178916 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178916 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365740,
 		tcgplayer: 178916

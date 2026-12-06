@@ -100,6 +100,19 @@ const card: Card = {
 		de: "Der Schutzpatron von Poni. Dieses Pokémon kontrolliert das Wasser. Man sagt, es könne schmutziges in klares Wasser verwandeln."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178972 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178972 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365788,
 		tcgplayer: 178972

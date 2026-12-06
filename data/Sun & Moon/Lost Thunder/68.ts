@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Kriecht auf dem Meeresgrund oder am Strand herum. Die Korallen, die auf den Köpfen von Corasonn wachsen, sind seine Leibspeise."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178877 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178877 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365706,
 		tcgplayer: 178877

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Dank seiner mit winzigen Stacheln besetzten Sohlen haftet es sogar kopfüber an Wänden und Decken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178819 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178819 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365613,
 		tcgplayer: 178819

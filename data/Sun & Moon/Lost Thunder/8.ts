@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Meganie kann mit seinem Atem abgestorbene Gräser und Pflanzen reanimieren. Sie sind dann gesund."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178805 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178805 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365576,
 		tcgplayer: 178805

@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es heißt, wenn die Gracidea blühen, drückt es seine Dankbarkeit aus, indem es hoch in die Lüfte fliegt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178834 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178834 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365673,
 		tcgplayer: 178834

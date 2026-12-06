@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Mit dem Blatt auf seinem Kopf bestimmt es die Temperatur und Feuchtigkeit. Es liebt Sonnenbäder."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178803 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178803 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365573,
 		tcgplayer: 178803

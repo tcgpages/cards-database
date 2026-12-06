@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Sein Schweif hat ein eigenes Gehirn. Achtung! Kommst du ihm zu nahe, kann es dich riechen und beißt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178905 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178905 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365731,
 		tcgplayer: 178905

@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Über den Köpfen von Menschen, deren Auren denen von Blumen gleichen, finden sich zahlreich Wommel ein."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178964 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178964 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365782,
 		tcgplayer: 178964

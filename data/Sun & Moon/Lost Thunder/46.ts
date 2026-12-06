@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Ist es wütend, spuckt es giftige Flammen. Die Schmerzen der Verbrennungen dauern ewig an."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178851 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178851 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365686,
 		tcgplayer: 178851

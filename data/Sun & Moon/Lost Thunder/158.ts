@@ -70,6 +70,19 @@ const card: Card = {
 		de: "Den meisten Menschen dient Miltank in erster Linie als Milchlieferant, doch es ist stark genug, um auch im Kampf eine gute Figur abzugeben."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178979 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178979 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365795,
 		tcgplayer: 178979

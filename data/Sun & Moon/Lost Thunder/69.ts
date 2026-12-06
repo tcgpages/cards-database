@@ -97,6 +97,19 @@ const card: Card = {
 		de: "Wer das Gift von Aggrostella abbekommt, durchleidet drei schlimme Tage und Nächte. Überlebende tragen bleibende Schäden davon."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178878 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178878 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365707,
 		tcgplayer: 178878

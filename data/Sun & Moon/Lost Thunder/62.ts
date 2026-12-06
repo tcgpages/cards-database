@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Kämpft mit Reißzähnen aus Eis, die es aus gefrorenem Atem herstellt. Es lebt im Norden, wo es kalt ist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178871 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178871 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365700,
 		tcgplayer: 178871

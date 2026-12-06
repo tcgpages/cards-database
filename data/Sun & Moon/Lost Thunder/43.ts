@@ -87,6 +87,19 @@ const card: Card = {
 		de: "Sein Körper besteht aus Magma. Bleibt es nicht ständig in Bewegung, kühlt es aus und verhärtet sich."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178846 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178846 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365683,
 		tcgplayer: 178846

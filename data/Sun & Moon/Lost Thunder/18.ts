@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Mit seiner herkulischen Kraft kann es Objekte, die hundertmal sein Körpergewicht haben, mühelos umwerfen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178817 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178817 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365611,
 		tcgplayer: 178817

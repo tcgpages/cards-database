@@ -96,6 +96,19 @@ const card: Card = {
 		de: "Das Blut, das durch seinen Körper fließt, brodelt heiß wie Magma. Es lebt in vulkanischen Höhlen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178853 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178853 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365688,
 		tcgplayer: 178853

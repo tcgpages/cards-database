@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es hat die Angewohnheit, seine eigene Nahrung mit Menschen und Pokémon zu teilen, und ist deshalb stets unterwegs auf Futtersuche."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178864 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178864 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365696,
 		tcgplayer: 178864

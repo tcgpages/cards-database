@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es lebt im dichten Dschungel. Es springt von Ast zu Ast, wenn es sich einer Beute nähert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178820 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178820 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365614,
 		tcgplayer: 178820

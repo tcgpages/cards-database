@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Wer die Melodie hört, die es in einer speziellen Stimmlage von sich gibt, steht voll in seinem Bann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178917 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178917 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365741,
 		tcgplayer: 178917

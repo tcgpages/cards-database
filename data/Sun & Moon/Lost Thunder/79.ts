@@ -76,6 +76,19 @@ const card: Card = {
 		de: "Dieses aggressive Pokémon speichert Energie in seinem Körper und entlädt sie, wenn es über das Land streift."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178888 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178888 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365717,
 		tcgplayer: 178888

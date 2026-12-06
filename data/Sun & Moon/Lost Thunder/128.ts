@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Ein eiserner Panzer umgibt seinen Leib. Angriffe von Furnifraß, seinem Feind, schlägt es in der Gruppe zurück."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178943 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178943 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365765,
 		tcgplayer: 178943

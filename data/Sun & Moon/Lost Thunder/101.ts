@@ -74,6 +74,19 @@ const card: Card = {
 		de: "Es entfacht eine Flamme, die von der Lebensenergie eines Menschen oder eines Pokémon zehrt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178914 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178914 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365738,
 		tcgplayer: 178914

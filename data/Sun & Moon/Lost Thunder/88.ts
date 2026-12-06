@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Man sagt, es sei so still und in sich gekehrt, weil es die Zukunft und die Vergangenheit parallel sieht."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178899 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178899 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365725,
 		tcgplayer: 178899

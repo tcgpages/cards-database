@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es vergisst keinen Angriff, den es im Kokon erdulden musste. Nach der Entwicklung sinnt es auf Rache."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178828 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178828 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365666,
 		tcgplayer: 178828

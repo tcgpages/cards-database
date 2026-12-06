@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Es sieht aus wie ein Tannenzapfen. Seine Schale schützt es vor Vogel-Pokémon, die an ihm picken wollen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178812 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178812 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365608,
 		tcgplayer: 178812

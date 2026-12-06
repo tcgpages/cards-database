@@ -75,6 +75,19 @@ const card: Card = {
 		de: "Es brüllt, um seine Feinde zu verunsichern. Normalerweise geht es die Dinge gemütlich an und schläft den halben Tag."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178956 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178956 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365774,
 		tcgplayer: 178956

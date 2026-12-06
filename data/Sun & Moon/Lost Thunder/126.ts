@@ -104,6 +104,19 @@ const card: Card = {
 		de: "Sobald es einen Gegner bemerkt, schlägt es ihn mit seinen stahlharten Scheren erbarmungslos nieder."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178941 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 178941 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 365763,
 		tcgplayer: 178941
