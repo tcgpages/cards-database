@@ -43,7 +43,7 @@ const card: Card = {
 
 	description: { en: "The cheerful spirit of its Trainer gives it energy for its psychokinetic power. It spins and dances when happy." },
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", foil: "cosmos", languages: ["en"], thirdParty: { tcgplayer: 171033 } }],
 	thirdParty: { tcgplayer: 171033 }
 }
 

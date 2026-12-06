@@ -41,7 +41,7 @@ const card: Card = {
 
 	description: { en: "In order to create a more advanced Pokémon, an additional program was installed, but apparently it contained a defect that makes it move oddly." },
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", foil: "cosmos", languages: ["en"], thirdParty: { tcgplayer: 161362 } }],
 	thirdParty: { tcgplayer: 161362 }
 }
 
