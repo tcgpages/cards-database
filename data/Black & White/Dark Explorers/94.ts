@@ -36,9 +36,20 @@ const card: Card = {
 		},
 		{
 			type: 'holo',
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru', 'ja', 'ko', 'zh-tw', 'id', 'th', 'zh-cn'],
 			stamp: ['poke-ball-league'],
 			thirdParty: {
 				cardmarket: 371594
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'mirror',
+			languages: ['en'],
+			stamp: ['poke-ball-league'],
+			thirdParty: {
+				cardmarket: 371594,
+				tcgplayer: 126177
 			}
 		},
 		{
