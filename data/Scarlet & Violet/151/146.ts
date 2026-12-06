@@ -101,6 +101,13 @@ const card: Card = {
 				cardtrader: 261236
 			}
 		},
+		{
+			type: 'normal',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 598050
+			}
+		},
 	],
 
 	illustrator: "KEIICHIRO ITO",

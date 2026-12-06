@@ -89,6 +89,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: 'normal',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 591109
+			}
+		},
+		{
 			type: 'holo',
 			foil: 'cosmos',
 			stamp: ['player-rewards-program'],
