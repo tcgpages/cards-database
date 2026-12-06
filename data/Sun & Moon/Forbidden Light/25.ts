@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Durch die Explosion körpereigener Gase feuert es wie eine Pistole Wassersalven ab, die aus kurzer Distanz selbst Felsen zerschmettern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165676 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165676 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355544,
 		tcgplayer: 165676

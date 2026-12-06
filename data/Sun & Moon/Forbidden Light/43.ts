@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Man glaubt, dass Selfe, Vesprit und Tobutz alle aus demselben Ei kamen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165694 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165694 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355562,
 		tcgplayer: 165694

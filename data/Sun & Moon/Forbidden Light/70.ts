@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Es nutzt seine Flügel, um sich am Himmel in Position zu halten. Gegen seine Angriffe aus der Luft kann man sich nur schwer zur Wehr setzen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165722 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165722 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355588,
 		tcgplayer: 165722

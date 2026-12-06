@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Das Kauen auf einem Blatt ist sein Markenzeichen. Dieses sehr ungezogene Pokémon dürfte frischgebackene Trainer überfordern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165717 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165717 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355583,
 		tcgplayer: 165717

@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Es verbirgt sich in kleinen Höhlen, aus denen es herausspringt und vorbeilaufende Gegner beißt. Manchmal bricht dabei ein Zahn ab."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165712 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165712 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355578,
 		tcgplayer: 165712

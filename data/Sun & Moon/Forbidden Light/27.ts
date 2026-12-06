@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Dieses eher ruhige Pokémon lebte in einem kalten Land, in dem es keine brutalen Gegner wie Monargoras zu fürchten hatte."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165678 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165678 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355546,
 		tcgplayer: 165678

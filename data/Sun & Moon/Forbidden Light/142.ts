@@ -27,6 +27,14 @@ const card: Card = {
 
 	trainerType: "Item",
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165784 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355653,
 		tcgplayer: 165784

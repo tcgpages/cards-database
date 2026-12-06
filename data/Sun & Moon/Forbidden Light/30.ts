@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Mit den zahlreichen Arktip auf seinem Rücken sieht es aus wie ein Flugzeugträger aus Eis."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165681 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165681 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355549,
 		tcgplayer: 165681

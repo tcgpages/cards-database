@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Diese besondere Entwicklung vollzog es durch ein Bad in der Abendsonne. Es wirkt zwar ruhig, aber in ihm schlummert ein großer Kampfgeist."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165730 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165730 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355591,
 		tcgplayer: 165730

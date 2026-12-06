@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Vor langer Zeit wurde dieses Pokémon in der Kalos-Region als Leibgarde des Königs eingesetzt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165761 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165761 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355612,
 		tcgplayer: 165761

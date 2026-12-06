@@ -102,6 +102,19 @@ const card: Card = {
 		de: "Mit Ohren so mächtig wie ein Bagger kann es selbst das härteste Gestein zertrümmern. Ist es fertig mit Graben, lümmelt es herum."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165760 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165760 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355611,
 		tcgplayer: 165760

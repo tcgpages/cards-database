@@ -86,6 +86,19 @@ const card: Card = {
 		de: "Diese Ultrabestie scheint diese Welt für unrein zu halten und zieht es daher vor, mit nichts und niemandem in Berührung zu kommen."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165658 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165658 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 320583,
 		tcgplayer: 165658

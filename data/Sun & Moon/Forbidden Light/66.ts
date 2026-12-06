@@ -68,6 +68,19 @@ const card: Card = {
 		de: "Sie bewegen sich fort, indem sie durch Strecken beider Extremitäten ihren Felsen anheben. Sie ernähren sich von Seetang, der an die Küste gespült wurde."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165718 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165718 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355584,
 		tcgplayer: 165718

@@ -92,6 +92,19 @@ const card: Card = {
 		de: "Sein Zweig entzündet sich durch die Reibung, die beim Herausziehen aus seinem Schweif entsteht. Mit der Flamme sendet es Signale an Kameraden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165663 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165663 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355536,
 		tcgplayer: 165663

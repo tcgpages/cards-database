@@ -84,6 +84,19 @@ const card: Card = {
 		de: "Es besitzt schaufelähnliche Ohren, die durch ständiges Graben so kräftig werden, dass sie auch dicke Wurzeln durchtrennen können."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165759 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165759 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355610,
 		tcgplayer: 165759

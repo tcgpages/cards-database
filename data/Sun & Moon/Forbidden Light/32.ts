@@ -83,6 +83,19 @@ const card: Card = {
 		de: "Wenn es Beute oder Feinde erspäht hat, lässt es die Wasserblase auf seinem Kopf platzen und bespritzt sein Gegenüber mit Wasser."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165683 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165683 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355551,
 		tcgplayer: 165683

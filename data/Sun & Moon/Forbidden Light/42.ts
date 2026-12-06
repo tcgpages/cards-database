@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Es schläft auf dem Grund eines Sees. Man sagt, sein Geist verlasse den Körper und fliege über den See."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165693 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165693 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355561,
 		tcgplayer: 165693

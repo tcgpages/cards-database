@@ -107,6 +107,19 @@ const card: Card = {
 		de: "Die drei Hörner, die aus dem Schnabel wachsen, stehen für Kraft. Ein Anführer hat die größten Hörner."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165737 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165737 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355595,
 		tcgplayer: 165737

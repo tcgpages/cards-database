@@ -78,6 +78,19 @@ const card: Card = {
 		de: "Anstelle eines Snacks kaut es unterwegs auf einem Zweig herum. Es schreckt Gegner ab, indem es über seine Ohren heiße Luft ausstößt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165662 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165662 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355534,
 		tcgplayer: 165662

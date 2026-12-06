@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Eine rätselhafte Ultrabestie, die angeblich mit einem einzigen Schlag einen beladenen Laster pulverisieren kann."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165731 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165731 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355592,
 		tcgplayer: 165731

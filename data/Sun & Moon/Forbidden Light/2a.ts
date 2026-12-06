@@ -33,7 +33,14 @@ const card: Card = {
 
 	description: { en: "As it grew taller and taller, it outgrew its reliance on psychic powers, while within it awakened the power of the sleeping dragon." },
 
-	variants: [{ type: "holo" }],
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			thirdParty: { tcgplayer: 180514 }
+		}
+	],
 	thirdParty: { tcgplayer: 180514 }
 }
 

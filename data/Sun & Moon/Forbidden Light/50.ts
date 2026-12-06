@@ -67,6 +67,19 @@ const card: Card = {
 		de: "Mit den blinkenden Punkten auf seinem Körper raubt es Gegnern den Kampfeswillen. Es nutzt diese Gelegenheit, um sich zu verstecken."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 166464 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 166464 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355569,
 		tcgplayer: 166464

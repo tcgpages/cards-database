@@ -105,6 +105,19 @@ const card: Card = {
 		de: "Die Schlossherren vergangener Zeiten haben Florges eingeladen, damit diese Blumengärten für sie anlegen, um so ihre Anwesen zu verschönern."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165744 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165744 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355600,
 		tcgplayer: 165744

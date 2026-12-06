@@ -85,6 +85,19 @@ const card: Card = {
 		de: "Die Zellen der Hautlappen, die sich beidseitig an seinem Kopf befinden, erzeugen Strom, wenn sie von Sonnenstrahlen beschienen werden."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165688 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165688 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355556,
 		tcgplayer: 165688

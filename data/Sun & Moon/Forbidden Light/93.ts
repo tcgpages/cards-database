@@ -93,6 +93,19 @@ const card: Card = {
 		de: "Da es keine Zähne hat, sondert es einen alles zersetzenden Schleim auf seine Beute ab. Danach schlürft es diese genüsslich auf."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165753 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165753 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355607,
 		tcgplayer: 165753

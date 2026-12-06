@@ -99,6 +99,19 @@ const card: Card = {
 		de: "Es stimuliert seine Beinmuskulatur mit Strom, wodurch es ihm gelingt, 100 m in fünf Sekunden zurückzulegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165689 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165689 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355557,
 		tcgplayer: 165689

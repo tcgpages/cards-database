@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Sie leben im Gebirge. Der Herdenanführer wird durch ein Kräftemessen gewählt, bei dem die Anwärter ihre Hörner gegeneinander rammen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165657 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165657 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355531,
 		tcgplayer: 165657

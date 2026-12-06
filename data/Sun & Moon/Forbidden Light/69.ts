@@ -98,6 +98,19 @@ const card: Card = {
 		de: "Vor 100 Millionen Jahren gab es niemanden, der sich mit ihm hätte messen können, weshalb sich dieses Pokémon wie ein König verhielt."
 	},
 
+	variants: [
+		{
+			type: "holo",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165721 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165721 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355587,
 		tcgplayer: 165721

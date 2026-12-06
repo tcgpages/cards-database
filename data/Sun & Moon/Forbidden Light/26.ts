@@ -95,6 +95,19 @@ const card: Card = {
 		de: "Indem es über die Düsen am hinteren Ende seiner Scheren Wasser absondert, kann es sich mit einer Geschwindigkeit von 60 Knoten fortbewegen."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165677 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165677 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355545,
 		tcgplayer: 165677

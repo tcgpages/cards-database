@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Mithilfe seiner Ringe hortet es Dinge, die ihm gefallen, an einem geheimen Ort. Es teleportiert diese, indem es sie durch seine Ringe bewegt."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165704 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165704 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355573,
 		tcgplayer: 165704

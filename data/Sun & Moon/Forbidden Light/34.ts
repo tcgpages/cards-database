@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Es sendet elektromagnetische Wellen aus und segelt durch die Luft. Berührt man es, während es Strom saugt, bekommt man einen Schlag."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165685 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165685 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355553,
 		tcgplayer: 165685

@@ -91,6 +91,19 @@ const card: Card = {
 		de: "Selbst ein gestandener Ringer geht bei den 200 000 Hz hohen Ultraschallwellen dieses Pokémon unweigerlich in die Knie."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165762 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165762 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355613,
 		tcgplayer: 165762

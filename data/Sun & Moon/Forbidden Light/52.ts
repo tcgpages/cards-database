@@ -61,6 +61,19 @@ const card: Card = {
 		de: "Mit seinem an verfaulten Seetang erinnernden Aussehen führt es den Gegner in die Irre, während es selbst Energie zur Weiterentwicklung speichert."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165702 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165702 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355571,
 		tcgplayer: 165702

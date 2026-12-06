@@ -80,6 +80,19 @@ const card: Card = {
 		de: "Wenn die Blumen auf einem liebevoll gepflegten Blumenbeet blühen, erscheint es und feiert den Anblick mit einem eleganten Tanz."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165743 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165743 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 355599,
 		tcgplayer: 165743

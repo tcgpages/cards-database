@@ -90,6 +90,19 @@ const card: Card = {
 		de: "Diese Form besteht aus Zellen von Zygarde, die 10 % seiner maximalen Masse darstellen. An Land erreicht es bis zu 100 km/h."
 	},
 
+	variants: [
+		{
+			type: "normal",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165723 }
+		},
+		{
+			type: "reverse",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 165723 }
+		}
+	],
+
 	thirdParty: {
 		cardmarket: 327207,
 		tcgplayer: 165723
