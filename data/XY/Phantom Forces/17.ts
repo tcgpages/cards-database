@@ -105,6 +105,13 @@ const card: Card = {
 		de: "Eigentlich bewegt es sich langsam, doch seine Beute greift es blitzschnell an."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 94747 } },
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 141247 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281820,
 		tcgplayer: 94150

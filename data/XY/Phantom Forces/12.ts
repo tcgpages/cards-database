@@ -102,6 +102,13 @@ const card: Card = {
 		de: "Das Männchen mit der prächtigsten Feuermähne führt das Rudel an."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"], thirdParty: { tcgplayer: 94750 } },
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 153309 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281814,
 		tcgplayer: 94145

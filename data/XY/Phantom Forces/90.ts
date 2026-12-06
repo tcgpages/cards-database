@@ -87,6 +87,11 @@ const card: Card = {
 		de: "Schneidet man sein Fell zurecht, wird es nicht nur schöner, sondern auch beweglicher."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281896,
 		tcgplayer: 94658

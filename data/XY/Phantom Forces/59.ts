@@ -94,6 +94,11 @@ const card: Card = {
 		de: "Die dornigen Zweige seines Nests bewirken, dass die Flügel seiner Jungen fest und hart werden."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281865,
 		tcgplayer: 94627

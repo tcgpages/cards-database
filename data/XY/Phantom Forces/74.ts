@@ -102,6 +102,12 @@ const card: Card = {
 		de: "Die Köpfe an seinen beiden Armen haben kein eigenes Gehirn. Seine drei Mäuler kauen alles radikal kurz und klein."
 	},
 
+	variants: [
+		{ type: "holo", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 173113 } },
+	],
+
 	thirdParty: {
 		cardmarket: 281880,
 		tcgplayer: 94642

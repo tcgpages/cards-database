@@ -85,6 +85,11 @@ const card: Card = {
 		de: "Sein Körper besteht fast nur aus Magen. Herz und Hirn sind winzig. Sein Magensaft verdaut alles."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281843,
 		tcgplayer: 94235

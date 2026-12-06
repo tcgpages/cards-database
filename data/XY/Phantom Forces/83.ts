@@ -67,6 +67,11 @@ const card: Card = {
 		de: "Normalerweise murmelt es, aber bei Gefahr beginnt es laut zu schreien. Es hört auf zu schreien, wenn seine Ohrmuscheln bedeckt werden."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281889,
 		tcgplayer: 94651

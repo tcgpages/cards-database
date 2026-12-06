@@ -92,6 +92,11 @@ const card: Card = {
 		de: "Ein beharrliches Pokémon, das seine Beute jagt, bis diese erschöpft ist."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281859,
 		tcgplayer: 94511

@@ -75,6 +75,11 @@ const card: Card = {
 		de: "Es beschützt sein Gebiet stets vor Eindringlingen. Daher fliegt es ständig wild umher."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281884,
 		tcgplayer: 94646

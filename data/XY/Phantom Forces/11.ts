@@ -84,6 +84,11 @@ const card: Card = {
 		de: "Je stärker sein Gegner ist, desto heißer wird seine Mähne und umso kraftvoller wird es."
 	},
 
+	variants: [
+		{ type: "normal", languages: ["en"] },
+		{ type: "reverse", languages: ["en"] },
+	],
+
 	thirdParty: {
 		cardmarket: 281813,
 		tcgplayer: 94144
