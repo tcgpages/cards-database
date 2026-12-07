@@ -42,6 +42,20 @@ const card: Card = {
 			type: "reverse",
 			languages: ["en"],
 			thirdParty: { tcgplayer: 117521 }
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			stamp: ["national-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 233829 }
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			stamp: ["national-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 233830 }
 		}
 	]
 }
