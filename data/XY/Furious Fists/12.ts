@@ -72,6 +72,8 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "reverse", foil: "league", stamp: ["city-championships"], languages: ["en"], thirdParty: { tcgplayer: 163855 } },
+		{ type: "reverse", foil: "league", stamp: ["city-championships", "staff"], languages: ["en"], thirdParty: { tcgplayer: 163856 } },
 	],
 
 	thirdParty: {

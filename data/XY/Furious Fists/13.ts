@@ -99,6 +99,8 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "reverse", foil: "league", stamp: ["state-championships"], languages: ["en"], thirdParty: { tcgplayer: 209543 } },
+		{ type: "reverse", foil: "league", stamp: ["state-championships", "staff"], languages: ["en"], thirdParty: { tcgplayer: 707095 } },
 	],
 
 	thirdParty: {
