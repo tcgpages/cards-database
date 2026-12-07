@@ -113,6 +113,12 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{
+			type: "holo",
+			foil: "cracked-ice",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 92246 }
+		}
 	],
 
 	thirdParty: {
