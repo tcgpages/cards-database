@@ -30,6 +30,7 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "reverse", foil: "league", stamp: ["poke-ball-league"], languages: ["en"], thirdParty: { tcgplayer: 200602 } },
 	],
 
 	thirdParty: {
