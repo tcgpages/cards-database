@@ -31,6 +31,7 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "holo", languages: ["en"], thirdParty: { tcgplayer: 187218 } },
 	],
 
 	thirdParty: {

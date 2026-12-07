@@ -97,6 +97,7 @@ const card: Card = {
 
 	variants: [
 		{ type: "holo", languages: ["en"] },
+		{ type: "holo", size: "jumbo", languages: ["en"], thirdParty: { tcgplayer: 169940 } },
 	],
 
 	thirdParty: {
