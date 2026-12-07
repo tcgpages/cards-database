@@ -100,6 +100,7 @@ const card: Card = {
 	variants: [
 		{ type: "holo", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+			{ type: 'holo', foil: 'cosmos', languages: ['en'], thirdParty: { tcgplayer: 141251 } },
 	],
 
 	thirdParty: {

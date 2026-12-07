@@ -91,6 +91,7 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "holo", foil: "cosmos", languages: ["en"], thirdParty: { tcgplayer: 210201 } },
 	],
 
 	thirdParty: {
