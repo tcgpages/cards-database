@@ -107,6 +107,8 @@ const card: Card = {
 	variants: [
 		{ type: "holo", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "reverse", foil: "league", stamp: ["national-championships"], languages: ["en"], thirdParty: { tcgplayer: 209542 } },
+		{ type: "reverse", foil: "league", stamp: ["national-championships", "staff"], languages: ["en"], thirdParty: { tcgplayer: 230533 } },
 	],
 
 	thirdParty: {

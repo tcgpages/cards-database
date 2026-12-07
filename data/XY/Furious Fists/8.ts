@@ -71,6 +71,10 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{ type: "reverse", foil: "league", stamp: ["1st-place", "poke-ball-league"], languages: ["en"], thirdParty: { tcgplayer: 126194 } },
+		{ type: "reverse", foil: "league", stamp: ["2nd-place", "poke-ball-league"], languages: ["en"], thirdParty: { tcgplayer: 126195 } },
+		{ type: "reverse", foil: "league", stamp: ["3rd-place", "poke-ball-league"], languages: ["en"], thirdParty: { tcgplayer: 126196 } },
+		{ type: "reverse", foil: "league", stamp: ["4th-place", "poke-ball-league"], languages: ["en"], thirdParty: { tcgplayer: 126197 } },
 	],
 
 	thirdParty: {
