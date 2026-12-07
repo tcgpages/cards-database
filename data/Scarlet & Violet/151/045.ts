@@ -96,6 +96,13 @@ const card: Card = {
 				cardtrader: 261623
 			}
 		},
+		{
+			type: 'normal',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 604897
+			}
+		},
 	],
 
 	illustrator: "Sekio",
