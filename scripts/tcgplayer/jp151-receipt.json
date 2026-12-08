@@ -1,0 +1,44 @@
+{
+  "sourceRepo": "https://github.com/tcgpages/cards-database",
+  "forkCommit": "c826a7dbc015714dbd9631c7ec0671d0499dc9cc",
+  "sourceTree": "3d765d152a6b9747b379e25f81770a54db41e71c",
+  "sourceCards": 210,
+  "marketCategory": 85,
+  "marketGroup": 23599,
+  "marketProducts": 520,
+  "marketPrices": 519,
+  "marketFiles": {
+    "groups": {
+      "sha256": "899604f1d9ae8af4801eb624d698f8ced454d5e58cb1c8168d7bb0842c7aba20",
+      "url": "https://raw.githubusercontent.com/thenotoriousJeremy/bindarr/031d0e0a32c0e97655237bec01f73e00e09e7e46/bindarr/v3/85/groups"
+    },
+    "products": {
+      "sha256": "1ac5c968254faf6e9edba62b2bddc386e631d914c7060e99730de001f57598c4",
+      "url": "https://raw.githubusercontent.com/thenotoriousJeremy/bindarr/031d0e0a32c0e97655237bec01f73e00e09e7e46/bindarr/v3/85/products"
+    },
+    "prices": {
+      "sha256": "e468650158ce83ab22787d868942c47620093b727b5176cd47a1924bab3ba41a",
+      "url": "https://raw.githubusercontent.com/thenotoriousJeremy/bindarr/031d0e0a32c0e97655237bec01f73e00e09e7e46/bindarr/v3/85/prices"
+    }
+  },
+  "priorPrices": {
+    "url": "https://raw.githubusercontent.com/landonrroy/pokefolio-data/11bc7c240a8008b92ed040a06ab70c0ffca09257/data/2026/prices-2026-03-01.tar.gz",
+    "path": "2026-03-01/85/23599/prices",
+    "sha256": "7d6118a91604dba81c38bc405aac86731c1b6b844bd0c4751efc08df373414f2",
+    "rows": 507
+  },
+  "speciesSource": "https://github.com/PokeAPI/pokeapi/blob/a0bad27a1c9d97667a3e7f863f55a6a557b1d6cb/data/v2/csv/pokemon_species_names.csv",
+  "speciesSha256": "dccdc3dfaae50ab69802b97eeeb7418d5aadf00664366d0c91f73c02345850ce",
+  "trainerNamesSha256": "17a8d3bc9f34b03a2facead502a3cad72abbc8907eabe6ddef95ec7dc3c88d02",
+  "trainerSetListSource": "https://bulbapedia.bulbagarden.net/wiki/151_(TCG)#Set_lists",
+  "qualifiedCards": 210,
+  "qualifiedPrintings": 516,
+  "byFinish": {
+    "normal": 128,
+    "pokeball": 153,
+    "masterball": 153,
+    "holo": 82
+  },
+  "skipped": {},
+  "proofSha256": "6837e5b41f7654fa22ec844cbd1347acd240e2d75a0b1e332d240844f0e5548f"
+}

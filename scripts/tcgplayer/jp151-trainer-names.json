@@ -1,0 +1,153 @@
+[
+  {
+    "name": "エネルギーシール",
+    "english": "Energy Sticker",
+    "localIds": [
+      "152"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Energy_Sticker_(151_159)"
+  },
+  {
+    "name": "スナッチアーム",
+    "english": "Grabber",
+    "localIds": [
+      "153"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Grabber_(151_162)"
+  },
+  {
+    "name": "古びたかいの化石",
+    "english": "Antique Helix Fossil",
+    "localIds": [
+      "154"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Antique_Helix_Fossil_(151_153)"
+  },
+  {
+    "name": "古びたこうらの化石",
+    "english": "Antique Dome Fossil",
+    "localIds": [
+      "155"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Antique_Dome_Fossil_(151_152)"
+  },
+  {
+    "name": "古びたひみつのコハク",
+    "english": "Antique Old Amber",
+    "localIds": [
+      "156"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Antique_Old_Amber_(151_154)"
+  },
+  {
+    "name": "安全ゴーグル",
+    "english": "Protective Goggles",
+    "localIds": [
+      "157"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Protective_Goggles_(151_164)"
+  },
+  {
+    "name": "大きなふうせん",
+    "english": "Big Air Balloon",
+    "localIds": [
+      "158"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Big_Air_Balloon_(151_155)"
+  },
+  {
+    "name": "ガチガチバンド",
+    "english": "Rigid Band",
+    "localIds": [
+      "159"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Rigid_Band_(151_165)"
+  },
+  {
+    "name": "たべのこし",
+    "english": "Leftovers",
+    "localIds": [
+      "160"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Leftovers_(151_163)"
+  },
+  {
+    "name": "エリカの招待",
+    "english": "Erika's Invitation",
+    "localIds": [
+      "161",
+      "196",
+      "206"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Erika's_Invitation_(151_160)"
+  },
+  {
+    "name": "サカキのカリスマ",
+    "english": "Giovanni's Charisma",
+    "localIds": [
+      "162",
+      "197",
+      "207"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Giovanni's_Charisma_(151_161)"
+  },
+  {
+    "name": "ナナミの手助け",
+    "english": "Daisy's Help",
+    "localIds": [
+      "163",
+      "198"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Daisy's_Help_(151_158)"
+  },
+  {
+    "name": "マサキの転送",
+    "english": "Bill's Transfer",
+    "localIds": [
+      "164",
+      "199"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Bill's_Transfer_(151_156)"
+  },
+  {
+    "name": "サイクリングロード",
+    "english": "Cycling Road",
+    "localIds": [
+      "165"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Cycling_Road_(151_157)"
+  },
+  {
+    "name": "ポケモンいれかえ",
+    "english": "Switch",
+    "localIds": [
+      "209"
+    ],
+    "category": "Trainer",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Switch_(151_206)"
+  },
+  {
+    "name": "基本超エネルギー",
+    "english": "Basic Psychic Energy",
+    "localIds": [
+      "210"
+    ],
+    "category": "Energy",
+    "translationSource": "https://bulbapedia.bulbagarden.net/wiki/Basic_Psychic_Energy_(151_207)",
+    "japaneseSource": "https://www.pokemon-card.com/card-search/details.php/card/44962"
+  }
+]
