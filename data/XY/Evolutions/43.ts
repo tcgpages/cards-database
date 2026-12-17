@@ -71,12 +71,12 @@ const card: Card = {
 		{
 			type: "normal",
 			languages: ["en"],
-			thirdParty: { tcgplayer: 124056 }
+			thirdParty: { cardmarket: 293398, tcgplayer: 124056 }
 		},
 		{
 			type: "reverse",
 			languages: ["en"],
-			thirdParty: { tcgplayer: 124056 }
+			thirdParty: { cardmarket: 293398, tcgplayer: 124056 }
 		}
 	]
 }

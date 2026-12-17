@@ -122,8 +122,12 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			languages: ["en"],
+			foil: "cosmos",
+			stamp: ["pokemon-center"],
 			thirdParty: {
 				cardmarket: 828209,
+				tcgplayer: 635617,
 			}
 		},
 		{

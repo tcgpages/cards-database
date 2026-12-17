@@ -88,8 +88,10 @@ const card: Card = {
 			type: "reverse"
 		},
 		{
-			type: "normal",
-			stamp: ["platinum"]
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["platinum"],
+			thirdParty: { tcgplayer: 155605 }
 		}
 	]
 }

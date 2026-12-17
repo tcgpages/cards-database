@@ -87,7 +87,31 @@ const card: Card = {
 	thirdParty: {
 		cardmarket: 284244,
 		tcgplayer: 101485
-	}
+	},
+
+	variants: [
+		{
+			type: 'normal',
+			languages: ['en'],
+			thirdParty: {
+				cardmarket: 284244,
+				tcgplayer: 101485
+			}
+		},
+		{
+			type: 'reverse',
+			languages: ['en'],
+			thirdParty: {
+				tcgplayer: 101485
+			}
+		},
+		{
+			type: 'normal',
+			languages: ['en'],
+			stamp: ['build-a-bear'],
+			thirdParty: { tcgplayer: 155084 }
+		},
+	]
 }
 
 export default card

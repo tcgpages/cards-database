@@ -85,8 +85,8 @@ const card: Card = {
 	},
 
 	variants: [
-		{ type: "normal", languages: ["en"] },
-		{ type: "reverse", languages: ["en"] },
+		{ type: "normal", languages: ["en"], thirdParty: { cardmarket: 281744, tcgplayer: 92260 } },
+		{ type: "reverse", languages: ["en"], thirdParty: { tcgplayer: 92260 } },
 	],
 
 	thirdParty: {

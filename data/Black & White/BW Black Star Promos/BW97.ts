@@ -75,8 +75,9 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			foil: "cosmos",
 			languages: ["en"],
-			thirdParty: { tcgplayer: 85096 }
+			thirdParty: { cardmarket: 279893, tcgplayer: 85096 }
 		}
 	]
 }
