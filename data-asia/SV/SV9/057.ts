@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "若將牠體內所含的 毒瓦斯稀釋到極限， 就能做出最高級的香水。"
 	},
 
+	evolveFrom: { ja: "ドガース" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807644,
 				tcgplayer: 614908,
+				cardtrader: 318142,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807644, tcgplayer: 614908 },
 		},
 	],
 

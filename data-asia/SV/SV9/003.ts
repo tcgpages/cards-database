@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "每天都忙著採集花蜜。 習慣在腿部的細毛上塗滿花蜜， 然後帶回巢穴裡。"
 	},
 
+	evolveFrom: { ja: "トランセル" },
 	stage: "Stage2",
 
 	attacks: [{
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807590,
 				tcgplayer: 614854,
+				cardtrader: 318123,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807590, tcgplayer: 614854 },
 		},
 	],
 

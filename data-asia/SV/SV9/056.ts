@@ -55,10 +55,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807643,
 				tcgplayer: 614907,
+				cardtrader: 318141,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807643, tcgplayer: 614907 },
 		},
 	],
 

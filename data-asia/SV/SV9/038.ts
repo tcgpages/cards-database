@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "由２隻鐵啞鈴組合而成。 因為２個大腦互相連結， 所以精神力量變得更強了。"
 	},
 
+	evolveFrom: { ja: "ダンバル" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -60,10 +61,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807625,
 				tcgplayer: 614889,
+				cardtrader: 317088,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807625, tcgplayer: 614889 },
 		},
 	],
 

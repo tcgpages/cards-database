@@ -13,10 +13,11 @@ const card: Card = {
 	illustrator: "aky CG Works",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [888],
 	hp: 230,
 	types: ["Metal"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -65,10 +66,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807656,
 				tcgplayer: 614920,
+				cardtrader: 317101,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807656, tcgplayer: 614920 },
 		},
 	],
 

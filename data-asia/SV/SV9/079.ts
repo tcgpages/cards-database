@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "5ban Graphics",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [982],
 	hp: 270,
 	types: ["Colorless"],
+	evolveFrom: { ja: "ノコッチ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -60,10 +62,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807666,
 				tcgplayer: 614930,
+				cardtrader: 317139,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807666, tcgplayer: 614930 },
 		},
 	],
 

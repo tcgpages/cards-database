@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "透過葉子來洞悉敵人的動向。 只要使出一記拳擊就能 讓大型砂石車變成廢鐵。"
 	},
 
+	evolveFrom: { ja: "ヤンチャム" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807649,
 				tcgplayer: 614913,
+				cardtrader: 318143,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807649, tcgplayer: 614913 },
 		},
 	],
 

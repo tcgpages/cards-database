@@ -37,7 +37,7 @@ const card: Card = {
 		damage: 20,
 
 		effect: {
-			ja: "自分のトラッシュから「基本エネルギー」を1枚選び、自分のポケモンにつける。",
+			ja: "自分のトラッシュから「基本{R}エネルギー」を1枚選び、自分の{N}ポケモンにつける。",
 			'zh-tw': "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。",
 			'zh-cn': "從自己的棄牌區選擇1張「基本【火】能量」卡，附於自己的【龍】寶可夢身上。"
 		}
@@ -56,10 +56,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807660,
 				tcgplayer: 614924,
+				cardtrader: 318151,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807660, tcgplayer: 614924 },
 		},
 	],
 

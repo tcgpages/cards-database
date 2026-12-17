@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "全身被長長的體毛覆蓋， 非常耐寒。冰的獠牙在 下雪時會變得更粗。"
 	},
 
+	evolveFrom: { ja: "ウリムー" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -55,10 +56,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807632,
 				tcgplayer: 614896,
+				cardtrader: 317091,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807632, tcgplayer: 614896 },
 		},
 	],
 

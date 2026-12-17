@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Hideki Ishikawa",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
@@ -18,15 +18,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807709,
 				tcgplayer: 614998,
+				cardtrader: 318634,
 			},
 		},
 	],
 
-	trainerType: "Supporter"
+	trainerType: "Supporter",
+	regulationMark: "I"
 }
 
 export default card

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "體內的火焰燃得越旺， 力量就越大。火焰的溫度 有時甚至能超過１４００度。"
 	},
 
+	evolveFrom: { ja: "Nのダルマッカ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807603,
 				tcgplayer: 614867,
+				cardtrader: 314963,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807603, tcgplayer: 614867 },
 		},
 	],
 

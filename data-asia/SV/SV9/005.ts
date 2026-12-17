@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "背上的蘑菇長得越大， 散播出來的蘑菇孢子 效果就越強。"
 	},
 
+	evolveFrom: { ja: "パラス" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -65,10 +66,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807592,
 				tcgplayer: 614856,
+				cardtrader: 318125,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807592, tcgplayer: 614856 },
 		},
 	],
 

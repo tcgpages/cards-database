@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "雖然儲存的電能越多， 移動的速度也會變得越快， 但同時也會變得更容易爆炸。"
 	},
 
+	evolveFrom: { ja: "ナンジャモのビリリダマ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -59,10 +60,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807614,
 				tcgplayer: 614878,
+				cardtrader: 317083,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807614, tcgplayer: 614878 },
 		},
 	],
 

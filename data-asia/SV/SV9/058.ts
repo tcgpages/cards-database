@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "即便是改變周圍的地形 也是小事一樁的大力士。 個性狂妄，不顧周遭的感受。"
 	},
 
+	evolveFrom: { ja: "サナギラス" },
 	stage: "Stage2",
 
 	abilities: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807645,
 				tcgplayer: 614909,
+				cardtrader: 317097,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807645, tcgplayer: 614909 },
 		},
 	],
 

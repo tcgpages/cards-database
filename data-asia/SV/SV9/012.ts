@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "看似浮在空中的花， 是牠利用斗蓬內側的毛的反射 將莖隱藏後呈現出的假象。"
 	},
 
+	evolveFrom: { ja: "ニャローテ" },
 	stage: "Stage2",
 
 	abilities: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807599,
 				tcgplayer: 614863,
+				cardtrader: 317073,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807599, tcgplayer: 614863 },
 		},
 	],
 

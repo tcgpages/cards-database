@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "如果認真起來，大齒輪外圈的 齒輪會和小齒輪完全接合。 此時轉速將會大幅提升。"
 	},
 
+	evolveFrom: { ja: "Nのギアル" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -66,10 +67,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807652,
 				tcgplayer: 614916,
+				cardtrader: 318146,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807652, tcgplayer: 614916 },
 		},
 	],
 

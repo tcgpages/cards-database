@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "sowsow",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [714],
 	hp: 60,
@@ -42,20 +42,23 @@ const card: Card = {
 
 	resistances: [{
 		type: "Fighting",
-		value: "－30"
+		value: "-30"
 	}],
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807698,
 				tcgplayer: 614987,
+				cardtrader: 318625,
 			},
 		},
 	],
 
 	retreat: 1,
+	regulationMark: "I",
 }
 
 export default card

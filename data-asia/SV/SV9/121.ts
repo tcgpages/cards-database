@@ -9,24 +9,27 @@ const card: Card = {
 	},
 
 	illustrator: "yuu",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
-		ja: "このカードは、自分の手札を1枚トラッシュしなければ使えない。\n\n自分の手札が6枚になるように、山札を引く。"
+		ja: "このカードは、自分の手札を1枚トラッシュしなければ使えない。自分の手札が6枚になるように、山札を引く。"
 	},
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807708,
 				tcgplayer: 614997,
+				cardtrader: 318633,
 			},
 		},
 	],
 
-	trainerType: "Supporter"
+	trainerType: "Supporter",
+	regulationMark: "I"
 }
 
 export default card

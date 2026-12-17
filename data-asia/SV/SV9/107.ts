@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [745],
 	hp: 120,
@@ -19,6 +19,7 @@ const card: Card = {
 		ja: "鋭い ツメや キバで 獲物を 襲う。 信頼する トレーナーの 指示には 忠実に 従う。"
 	},
 
+	evolveFrom: { ja: "イワンコ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -40,7 +41,7 @@ const card: Card = {
 			ja: "クラッチファング"
 		},
 
-		damage: "40＋",
+		damage: "40+",
 
 		effect: {
 			ja: "相手のバトルポケモンにのっているダメカンの数×40ダメージ追加。"
@@ -54,15 +55,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807694,
 				tcgplayer: 614983,
+				cardtrader: 318623,
 			},
 		},
 	],
 
 	retreat: 2,
+	regulationMark: "I",
 }
 
 export default card

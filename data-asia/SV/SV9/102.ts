@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Kuroimori",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [144],
 	hp: 110,
@@ -29,7 +29,7 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
+			ja: "自分の山札から「基本{W}エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。"
 		}
 	}, {
 		cost: ["Water", "Water", "Colorless"],
@@ -48,20 +48,23 @@ const card: Card = {
 
 	resistances: [{
 		type: "Fighting",
-		value: "－30"
+		value: "-30"
 	}],
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807689,
 				tcgplayer: 614978,
+				cardtrader: 318155,
 			},
 		},
 	],
 
 	retreat: 1,
+	regulationMark: "I",
 }
 
 export default card

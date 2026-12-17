@@ -9,12 +9,14 @@ const card: Card = {
 	},
 
 	illustrator: "N-DESIGN Inc.",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [473],
 	hp: 340,
 	types: ["Fighting"],
+	evolveFrom: { ja: "イノムー" },
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -35,7 +37,7 @@ const card: Card = {
 			ja: "とどろくこうしん"
 		},
 
-		damage: "180＋",
+		damage: "180+",
 
 		effect: {
 			ja: "自分のベンチの2進化ポケモンの数×40ダメージ追加。"
@@ -49,15 +51,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807703,
 				tcgplayer: 614992,
+				cardtrader: 318629,
 			},
 		},
 	],
 
 	retreat: 4,
+	regulationMark: "I",
 }
 
 export default card

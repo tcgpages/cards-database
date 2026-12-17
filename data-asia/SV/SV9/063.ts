@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會舉起長矛突擊敵人。 有一幅名畫描繪著 牠和蔥遊兵決鬥的場景。"
 	},
 
+	evolveFrom: { ja: "カブルモ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -66,10 +67,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807650,
 				tcgplayer: 614914,
+				cardtrader: 318144,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807650, tcgplayer: 614914 },
 		},
 	],
 

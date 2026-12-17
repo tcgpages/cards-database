@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "怨念積存在被丟棄的 布偶裡而變成了寶可夢。 可以在昏暗的巷子裡發現牠。"
 	},
 
+	evolveFrom: { ja: "カゲボウズ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -64,10 +65,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807623,
 				tcgplayer: 614887,
+				cardtrader: 317086,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807623, tcgplayer: 614887 },
 		},
 	],
 

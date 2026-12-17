@@ -10,22 +10,25 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807719,
 				tcgplayer: 615008,
+				cardtrader: 318642,
 			},
 		},
 	],
 
-	rarity: "None",
+	rarity: "Secret Rare",
 	category: "Energy",
 
 	effect: {
-		ja: "このカードは、ポケモンについているかぎり、エネルギー1個ぶんとしてはたらく。\n\nこのカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。"
+		ja: "このカードは、ポケモンについているかぎり、{C}エネルギー1個ぶんとしてはたらく。このカードをつけているポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを2個のせる。"
 	},
 
-	energyType: "Special"
+	energyType: "Special",
+	regulationMark: "I"
 }
 
 export default card

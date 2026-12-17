@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Bun Toujo",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [643],
 	hp: 130,
@@ -45,15 +45,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807696,
 				tcgplayer: 614985,
+				cardtrader: 314955,
 			},
 		},
 	],
 
-	retreat: 2
+	retreat: 2,
+	regulationMark: "I"
 }
 
 export default card

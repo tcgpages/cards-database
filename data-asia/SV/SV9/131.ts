@@ -9,12 +9,14 @@ const card: Card = {
 	},
 
 	illustrator: "takuyoa",
-	rarity: "None",
+	rarity: "Secret Rare",
 	category: "Pokemon",
+	dexId: [571],
 	hp: 280,
 	types: ["Darkness"],
+	evolveFrom: { ja: "Nのゾロア" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -47,15 +49,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807718,
 				tcgplayer: 615007,
+				cardtrader: 318641,
 			},
 		},
 	],
 
-	retreat: 2
+	retreat: 2,
+	regulationMark: "I"
 }
 
 export default card

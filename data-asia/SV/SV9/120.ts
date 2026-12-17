@@ -9,12 +9,14 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [982],
 	hp: 270,
 	types: ["Colorless"],
+	evolveFrom: { ja: "ノコッチ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -49,15 +51,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807707,
 				tcgplayer: 614996,
+				cardtrader: 318632,
 			},
 		},
 	],
 
-	retreat: 3
+	retreat: 3,
+	regulationMark: "I"
 }
 
 export default card

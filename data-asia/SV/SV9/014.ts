@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "從手腕前端射出 攝氏２０００度的火球時， 身體會因高溫而微微泛白。"
 	},
 
+	evolveFrom: { ja: "ブーバー" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807601,
 				tcgplayer: 614865,
+				cardtrader: 317075,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807601, tcgplayer: 614865 },
 		},
 	],
 

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "長得長長的角是為了 向異性求愛而存在的。 牠從不會把角當作武器。"
 	},
 
+	evolveFrom: { ja: "ホップのウールー" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -61,10 +62,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807673,
 				tcgplayer: 614937,
+				cardtrader: 317143,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807673, tcgplayer: 614937 },
 		},
 	],
 

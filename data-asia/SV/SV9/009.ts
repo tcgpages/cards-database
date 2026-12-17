@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "脫殼後變得更輕巧了。 為了防止乾燥，會將 帶狀的黏膜裹在身上。"
 	},
 
+	evolveFrom: { ja: "チョボマキ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807596,
 				tcgplayer: 614860,
+				cardtrader: 318129,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807596, tcgplayer: 614860 },
 		},
 	],
 

@@ -72,10 +72,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807654,
 				tcgplayer: 614918,
+				cardtrader: 317099,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807654, tcgplayer: 614918 },
 		},
 	],
 

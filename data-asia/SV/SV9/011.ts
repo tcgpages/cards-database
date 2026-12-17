@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會靈巧操控長長的體毛下 隱藏的藤蔓，將堅硬的 花苞甩向敵人猛打。"
 	},
 
+	evolveFrom: { ja: "ニャオハ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807598,
 				tcgplayer: 614862,
+				cardtrader: 317072,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807598, tcgplayer: 614862 },
 		},
 	],
 

@@ -35,7 +35,7 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の山札から「基本エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。",
+			ja: "自分の山札から「基本{W}エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇最多2張「基本【水】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
 			'zh-cn': "從自己的牌庫選擇最多2張「基本【水】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
 		}
@@ -64,10 +64,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807605,
 				tcgplayer: 614869,
+				cardtrader: 318130,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807605, tcgplayer: 614869 },
 		},
 	],
 
