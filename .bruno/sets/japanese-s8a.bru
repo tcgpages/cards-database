@@ -1,0 +1,34 @@
+meta {
+  name: Japanese 25th Anniversary Collection
+  type: http
+  seq: 24
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S8a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8a
+  res.body.cardCount.official: eq 28
+  res.body.cardCount.total: eq 38
+  res.body.cardCount.holo: eq 38
+  res.body.cardCount.reverse: eq 17
+  res.body.cardCount.normal: eq 0
+}
+
+tests {
+  test("all numbered pieces, both secrets and all eight basic Energies are present", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 30 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.localId)).to.have.members([
+      ...numbers, "GRA", "FIR", "WAT", "LIG", "PSY", "FIG", "DAR", "MET"
+    ])
+    expect(cards.filter(card => card.name === "ピカチュウV-UNION").map(card => card.localId))
+      .to.have.members(["025", "026", "027", "028"])
+    expect(cards.find(card => card.localId === "030").name).to.equal("ミュウ")
+  })
+}
