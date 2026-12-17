@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Ayako Ozaki",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [193],
 	hp: 70,
@@ -63,10 +63,17 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "I",
-
-	thirdParty: {
-		cardmarket: 778391
-	}
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816717,
+				tcgplayer: 623312,
+				cardtrader: 325645,
+			},
+		},
+	]
 }
 
 export default card

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "生活在火山口附近。 在熔岩冷卻後凝固而成的 殼裡面儲存火之能量。"
 	},
 
+	evolveFrom: { ja: "ヒビキのマグマッグ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -53,7 +54,7 @@ const card: Card = {
 		damage: "70×",
 
 		effect: {
-			ja: "このポケモンについているエネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
+			ja: "このポケモンについている{R}エネルギーを5枚までトラッシュし、その枚数×70ダメージ。",
 			'zh-tw': "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。",
 			'zh-cn': "將最多5張這隻寶可夢身上附加的【火】能量卡丟棄，造成其張數×70點傷害。"
 		}
@@ -65,7 +66,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816672,
+				tcgplayer: 623265,
+				cardtrader: 322056,
+			},
+		},
+	]
 }
 
 export default card

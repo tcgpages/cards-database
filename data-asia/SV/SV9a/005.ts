@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "右手的毒是速效的， 左手的毒則是慢性的。 無論哪邊的毒性都能致命。"
 	},
 
+	evolveFrom: { ja: "シロナのロゼリア" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816658,
+				tcgplayer: 623251,
+				cardtrader: 322051,
+			},
+		},
+	]
 }
 
 export default card

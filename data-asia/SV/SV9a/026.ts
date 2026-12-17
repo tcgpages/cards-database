@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "據說暴鯉龍一旦現身， 如果不把周圍的一切都 燃燒殆盡，怒火就不會平息。"
 	},
 
+	evolveFrom: { ja: "カスミのコイキング" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816679,
+				tcgplayer: 623272,
+				cardtrader: 322060,
+			},
+		},
+	]
 }
 
 export default card

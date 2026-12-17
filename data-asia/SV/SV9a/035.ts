@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "PLANETA Mochizuki",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [466],
 	hp: 280,
 	types: ["Lightning"],
+	evolveFrom: { ja: "エレブー" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Lightning", "Colorless"],
@@ -56,7 +58,18 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816688,
+				tcgplayer: 623281,
+				cardtrader: 324729,
+			},
+		},
+	]
 }
 
 export default card

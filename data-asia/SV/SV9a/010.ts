@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "用只會在某個地區栽培的 特別的蘋果進化而來。 是２隻等於１隻的寶可夢。"
 	},
 
+	evolveFrom: { ja: "カジッチュ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -49,7 +50,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816663,
+				tcgplayer: 623256,
+				cardtrader: 324264,
+			},
+		},
+	]
 }
 
 export default card

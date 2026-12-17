@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "rika",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [407],
 	hp: 130,
@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "右手的毒是速效的， 左手的毒則是慢性的。 無論哪邊的毒性都能致命。"
 	},
 
+	evolveFrom: { ja: "シロナのロゼリア" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816719,
+				tcgplayer: 623313,
+				cardtrader: 322049,
+			},
+		},
+	]
 }
 
 export default card

@@ -1,0 +1,27 @@
+meta {
+  name: Japanese Yanma illustration rare
+  type: http
+  seq: 38
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV9a-064
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV9a-064
+  res.body.name: eq ヤンヤンマ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 816717
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 623312
+}
+
+tests {
+  test("a different expansion cannot override the illustration rare", function () {
+    expect(res.getBody().thirdParty?.cardmarket).to.be.undefined
+  })
+}

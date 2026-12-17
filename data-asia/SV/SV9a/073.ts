@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Nakamura Ippan",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [309],
 	hp: 60,
@@ -53,7 +53,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816726,
+				tcgplayer: 623321,
+				cardtrader: 325649,
+			},
+		},
+	]
 }
 
 export default card

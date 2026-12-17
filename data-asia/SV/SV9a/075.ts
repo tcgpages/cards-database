@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Natsumi Yoshida",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [820],
 	hp: 120,
@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "只要發現長有樹果的樹， 即使是在對戰當中， 也會一溜煙地前去採集。"
 	},
 
+	evolveFrom: { ja: "ペパーのホシガリス" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816728,
+				tcgplayer: 623323,
+				cardtrader: 324275,
+			},
+		},
+	]
 }
 
 export default card

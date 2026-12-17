@@ -23,7 +23,7 @@ const set: Set = {
 	},
 
 	thirdParty: {
-		cardmarket: 5212
+		cardmarket: 6037
 	}
 }
 

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會在森林深處建造 集體生活用的聚落。 極為厭惡有外來者靠近。"
 	},
 
+	evolveFrom: { ja: "ペパーのノノクラゲ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -63,7 +64,18 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816701,
+				tcgplayer: 623294,
+				cardtrader: 324735,
+			},
+		},
+	]
 }
 
 export default card

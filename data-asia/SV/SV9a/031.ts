@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "膨脹起浮囊後就能 讓人坐在自己背上。 排出浮囊的氣來潛水。"
 	},
 
+	evolveFrom: { ja: "ブイゼル" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -65,7 +66,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816684,
+				tcgplayer: 623277,
+				cardtrader: 324726,
+			},
+		},
+	]
 }
 
 export default card

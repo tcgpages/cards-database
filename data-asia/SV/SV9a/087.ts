@@ -11,12 +11,14 @@ const card: Card = {
 	},
 
 	illustrator: "HICO KIM",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [445],
 	hp: 330,
 	types: ["Fighting"],
+	evolveFrom: { ja: "シロナのガバイト" },
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Fighting"],
@@ -58,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816740,
+				tcgplayer: 623335,
+				cardtrader: 324273,
+			},
+		},
+	]
 }
 
 export default card

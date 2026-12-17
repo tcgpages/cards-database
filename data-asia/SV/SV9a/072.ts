@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Orca",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [131],
 	hp: 110,
@@ -57,7 +57,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816725,
+				tcgplayer: 623320,
+				cardtrader: 325648,
+			},
+		},
+	]
 }
 
 export default card

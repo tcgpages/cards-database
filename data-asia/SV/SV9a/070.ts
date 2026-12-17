@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [157],
 	hp: 170,
@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會摩擦熊熊燃燒著的體毛， 掀起爆炸氣浪進行攻擊。 擁有深藏不露的大絕招。"
 	},
 
+	evolveFrom: { ja: "ヒビキのマグマラシ" },
 	stage: "Stage2",
 
 	attacks: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816723,
+				tcgplayer: 623318,
+				cardtrader: 325647,
+			},
+		},
+	]
 }
 
 export default card

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "極少在人們面前現身， 據說牠的住所就在 雷電落下的地方。"
 	},
 
+	evolveFrom: { ja: "ラクライ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816691,
+				tcgplayer: 623284,
+				cardtrader: 324731,
+			},
+		},
+	]
 }
 
 export default card

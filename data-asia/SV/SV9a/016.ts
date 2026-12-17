@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "戰鬥前會轉身背向對手， 向對手展示自己的火焰 有多麼厲害。"
 	},
 
+	evolveFrom: { ja: "ヒビキのヒノアラシ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816669,
+				tcgplayer: 623262,
+				cardtrader: 322053,
+			},
+		},
+	]
 }
 
 export default card

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會高速旋轉著身體在 海裡游泳，並且同時 吸食微小的浮游生物。"
 	},
 
+	evolveFrom: { ja: "カスミのヒトデマン" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -49,7 +50,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816677,
+				tcgplayer: 623270,
+				cardtrader: 324269,
+			},
+		},
+	]
 }
 
 export default card

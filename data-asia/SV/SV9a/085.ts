@@ -11,12 +11,14 @@ const card: Card = {
 	},
 
 	illustrator: "Tonji Matsuno",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [469],
 	hp: 280,
 	types: ["Grass"],
+	evolveFrom: { ja: "ヤンヤンマ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -28,7 +30,7 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
+			ja: "自分の番に、このポケモンがベンチからバトル場に出たとき、1回使える。自分の山札から「基本{G}エネルギー」を3枚まで選び、このポケモンにつける。そして山札を切る。",
 			'zh-tw': "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。",
 			'zh-cn': "在自己的回合，從備戰區將這隻寶可夢放置於戰鬥場時，可使用1次。從自己的牌庫選擇最多3張「基本【草】能量」卡，附於這隻寶可夢身上。並且重洗牌庫。"
 		}
@@ -63,7 +65,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816738,
+				tcgplayer: 623333,
+				cardtrader: 325658,
+			},
+		},
+	]
 }
 
 export default card
