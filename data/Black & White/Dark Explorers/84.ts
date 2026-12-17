@@ -80,6 +80,13 @@ const card: Card = {
 				tcgplayer: 85091
 			}
 		},
+		{
+			type: 'reverse',
+			thirdParty: {
+				cardmarket: 280412,
+				tcgplayer: 85091
+			}
+		},
 		// Both City Championships prints use the crosshatch foil.
 		{
 			type: 'reverse',
@@ -96,13 +103,6 @@ const card: Card = {
 			stamp: ['city-championships', 'staff'],
 			thirdParty: {
 				tcgplayer: 232886
-			}
-		},
-		{
-			type: 'reverse',
-			thirdParty: {
-				cardmarket: 280412,
-				tcgplayer: 85091
 			}
 		},
 	],

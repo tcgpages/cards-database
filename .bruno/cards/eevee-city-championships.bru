@@ -22,6 +22,7 @@ assert {
 tests {
   test("the participation and staff copies have distinct products alongside both pack prints", function () {
     const prints = res.getBody().variants_detailed
+    expect(prints.find(p => p.type === "reverse").thirdParty.tcgplayer).to.equal(85091)
     const promos = prints.filter(p => p.stamp?.includes("city-championships"))
     expect(promos.map(p => [p.type, p.stamp, p.thirdParty.tcgplayer])).to.have.deep.members([
       ["reverse", ["city-championships"], 209530],

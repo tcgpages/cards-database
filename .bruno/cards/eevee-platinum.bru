@@ -1,0 +1,27 @@
+meta {
+  name: Majestic Dawn Eevee Platinum reverse
+  type: http
+  seq: 44
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/dp5-62
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq dp5-62
+  res.body.thirdParty.tcgplayer: eq 85084
+}
+
+tests {
+  test("the first reverse product stays the pack copy ahead of the Platinum print", function () {
+    const reverses = res.getBody().variants_detailed.filter(p => p.type === "reverse")
+    expect(reverses.map(p => [p.stamp || [], p.thirdParty.tcgplayer])).to.deep.equal([
+      [[], 85084],
+      [["platinum"], 155605]
+    ])
+  })
+}
