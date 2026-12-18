@@ -68,7 +68,7 @@ const card: Card = {
 
 	regulationMark: "D",
 
-	rarity: "Holo Rare VMAX",
+	rarity: "Triple Rare",
 
 
 	variants: [

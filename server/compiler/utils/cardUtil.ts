@@ -6,7 +6,7 @@ import { getSet, setToSetSimple } from './setUtil'
 import translate from './translationUtil'
 import { DB_PATH, cardIsLegal, fetchRemoteFile, getDataFolder, getLastEdit, resolveText, smartGlob } from './util'
 import { objectMap, objectPick } from '@dzeio/object-util'
-import { formatVariant, variantToIdentifier, variantsForLanguage } from "./variantUtil.ts";
+import { formatVariant, variantForSet, variantToIdentifier, variantsForLanguage } from "./variantUtil.ts";
 
 export async function getCardPictures(cardId: string, card: Card, lang: SupportedLanguages): Promise<string | undefined> {
 
@@ -110,9 +110,10 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		},
 
 		variants_detailed: Array.isArray(variants)
-			? await Promise.all(variants.map(async (variant, index) => {
+			? await Promise.all(variants.map(async (rawVariant) => {
+				const variant = variantForSet(rawVariant, card.set)
 				const variantId = variantToIdentifier(variant);
-				let formattedVariant = formatVariant(variant,lang)
+				const formattedVariant = formatVariant(variant,lang)
 
 				return {
 					...formattedVariant,
