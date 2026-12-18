@@ -11,12 +11,14 @@ const card: Card = {
 	},
 
 	illustrator: "Yuriko Akase",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [943],
 	hp: 270,
 	types: ["Darkness"],
+	evolveFrom: { ja: "ペパーのオラチフ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -58,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816741,
+				tcgplayer: 623336,
+				cardtrader: 325659,
+			},
+		},
+	]
 }
 
 export default card

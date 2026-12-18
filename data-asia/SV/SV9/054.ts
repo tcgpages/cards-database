@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會把身體伸長到極限後， 用足以沖走大卡車的 氣勢噴射出沙子。"
 	},
 
+	evolveFrom: { ja: "ホップのスナヘビ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807641,
 				tcgplayer: 614905,
+				cardtrader: 318139,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807641, tcgplayer: 614905 },
 		},
 	],
 

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "雖然有堅硬的外殼， 但因為殼裡的身體很軟， 所以無法抵抗強力的攻擊。"
 	},
 
+	evolveFrom: { ja: "キャタピー" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -49,10 +50,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807589,
 				tcgplayer: 614853,
+				cardtrader: 318122,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807589, tcgplayer: 614853 },
 		},
 	],
 

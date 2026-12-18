@@ -9,12 +9,13 @@ const card: Card = {
 	},
 
 	illustrator: "aky CG Works",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [888],
 	hp: 230,
 	types: ["Metal"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -49,20 +50,23 @@ const card: Card = {
 
 	resistances: [{
 		type: "Grass",
-		value: "－30"
+		value: "-30"
 	}],
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807705,
 				tcgplayer: 614994,
+				cardtrader: 318276,
 			},
 		},
 	],
 
-	retreat: 2
+	retreat: 2,
+	regulationMark: "I"
 }
 
 export default card

@@ -9,12 +9,13 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [721],
 	hp: 220,
 	types: ["Fire"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -49,15 +50,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807700,
 				tcgplayer: 614989,
+				cardtrader: 318626,
 			},
 		},
 	],
 
 	retreat: 3,
+	regulationMark: "I",
 }
 
 export default card

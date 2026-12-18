@@ -1,0 +1,25 @@
+meta {
+  name: Japanese Salamence ex Ultra Rare
+  type: http
+  seq: 37
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV9-119
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV9-119
+  res.body.name: eq ボーマンダex
+  res.body.dexId[0]: eq 373
+  res.body.evolveFrom: eq コモルー
+  res.body.suffix: eq ex
+  res.body.rarity: eq Ultra Rare
+  res.body.variants.normal: eq false
+  res.body.variants.holo: eq true
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 807706
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 614995
+}

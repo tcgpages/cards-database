@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會發出連巨大的岩石 都能碎成粉狀的超音波。 是性情殘忍的寶可夢。"
 	},
 
+	evolveFrom: { ja: "オンバット" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -72,10 +73,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807668,
 				tcgplayer: 614932,
+				cardtrader: 318153,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807668, tcgplayer: 614932 },
 		},
 	],
 

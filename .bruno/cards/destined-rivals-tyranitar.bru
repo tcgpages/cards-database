@@ -1,0 +1,31 @@
+meta {
+  name: Pokémon Center Team Rocket’s Tyranitar
+  type: http
+  seq: 43
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv10-096
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv10-096
+  res.body.variants.holo: eq true
+  res.body.variants.reverse: eq true
+}
+
+tests {
+  test("the store exclusive is distinct from the pack and unstamped Cosmos copies", function () {
+    const prints = res.getBody().variants_detailed
+    const exclusive = prints.find(p => p.thirdParty?.cardmarket === 828209)
+    expect(exclusive.type).to.equal("holo")
+    expect(exclusive.foil).to.equal("cosmos")
+    expect(exclusive.stamp).to.deep.equal(["pokemon-center"])
+    expect(exclusive.thirdParty.tcgplayer).to.equal(635617)
+    expect(prints.some(p => p.type === "holo" && !p.stamp && p.thirdParty?.tcgplayer === 630822)).to.be.true
+    expect(prints.some(p => p.foil === "cosmos" && !p.stamp)).to.be.true
+  })
+}

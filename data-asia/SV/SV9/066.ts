@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會從尖刺的前端發出強力 電擊。紅色核心裡填充著 非常多的能量。"
 	},
 
+	evolveFrom: { ja: "Nのギギアル" },
 	stage: "Stage2",
 
 	attacks: [{
@@ -66,10 +67,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807653,
 				tcgplayer: 614917,
+				cardtrader: 318147,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807653, tcgplayer: 614917 },
 		},
 	],
 

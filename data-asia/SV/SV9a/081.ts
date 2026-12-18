@@ -11,12 +11,14 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Igarashi",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [943],
 	hp: 270,
 	types: ["Darkness"],
+	evolveFrom: { ja: "ペパーのオラチフ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -58,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816734,
+				tcgplayer: 623329,
+				cardtrader: 325654,
+			},
+		},
+	]
 }
 
 export default card

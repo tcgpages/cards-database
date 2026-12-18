@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "REND",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [162],
 	hp: 120,
@@ -19,6 +19,7 @@ const card: Card = {
 		ja: "細長い 巣穴で 子育て。 子供が 育つと 巣穴の 外で 独り立ちの 準備を させる。"
 	},
 
+	evolveFrom: { ja: "オタチ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -46,15 +47,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807697,
 				tcgplayer: 614986,
+				cardtrader: 317157,
 			},
 		},
 	],
 
 	retreat: 1,
+	regulationMark: "I",
 }
 
 export default card

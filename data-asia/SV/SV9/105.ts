@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "saino misaki",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [743],
 	hp: 70,
@@ -19,6 +19,7 @@ const card: Card = {
 		ja: "落ちこんでいる 人や ポケモンの 気持ちを 感じ取っては 手作りの 花粉団子で 元気づけたりする。"
 	},
 
+	evolveFrom: { ja: "リーリエのアブリー" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -50,15 +51,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807692,
 				tcgplayer: 614981,
+				cardtrader: 318621,
 			},
 		},
 	],
 
-	retreat: 0
+	retreat: 0,
+	regulationMark: "I"
 }
 
 export default card

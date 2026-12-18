@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會用尖牙和利爪襲擊獵物。 只要是信賴的訓練家下的 指令，牠都會忠實地聽從。"
 	},
 
+	evolveFrom: { ja: "イワンコ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807639,
 				tcgplayer: 614903,
+				cardtrader: 317096,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807639, tcgplayer: 614903 },
 		},
 	],
 

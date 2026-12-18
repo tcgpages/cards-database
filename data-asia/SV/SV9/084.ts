@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "頭腦聰明，凡是靠鳥嘴 和爪子能夠操控的工具， 牠都可以輕易地學會用法。"
 	},
 
+	evolveFrom: { ja: "ホップのココガラ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -60,10 +61,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807671,
 				tcgplayer: 614935,
+				cardtrader: 317141,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807671, tcgplayer: 614935 },
 		},
 	],
 

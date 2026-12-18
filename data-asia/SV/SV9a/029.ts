@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "被稱為是虹色的美麗鱗片 若是改變觀看的方向， 就會變化成各種顏色。"
 	},
 
+	evolveFrom: { ja: "シロナのヒンバス" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -49,7 +50,18 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816682,
+				tcgplayer: 623275,
+				cardtrader: 324724,
+			},
+		},
+	]
 }
 
 export default card

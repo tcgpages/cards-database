@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "部分的羽毛變成了鋼鐵。 即使翅膀沉重也能夠 悠遊自在地飛在空中。"
 	},
 
+	evolveFrom: { ja: "ホップのアオガラス" },
 	stage: "Stage2",
 
 	attacks: [{
@@ -72,10 +73,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807655,
 				tcgplayer: 614919,
+				cardtrader: 317100,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807655, tcgplayer: 614919 },
 		},
 	],
 

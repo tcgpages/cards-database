@@ -81,17 +81,28 @@ const card: Card = {
 			}
 		},
 		{
-			type: 'holo',
-			stamp: ['regional-championships'],
-			thirdParty: {
-				cardmarket: 449458
-			}
-		},
-		{
 			type: 'reverse',
 			thirdParty: {
 				cardmarket: 280412,
 				tcgplayer: 85091
+			}
+		},
+		// Both City Championships prints use the crosshatch foil.
+		{
+			type: 'reverse',
+			languages: ['en'],
+			stamp: ['city-championships'],
+			thirdParty: {
+				cardmarket: 449458,
+				tcgplayer: 209530
+			}
+		},
+		{
+			type: 'reverse',
+			languages: ['en'],
+			stamp: ['city-championships', 'staff'],
+			thirdParty: {
+				tcgplayer: 232886
 			}
 		},
 	],

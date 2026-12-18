@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "takuyoa",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [571],
 	hp: 280,
 	types: ["Darkness"],
+	evolveFrom: { ja: "Nのゾロア" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -58,10 +60,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807648,
 				tcgplayer: 614912,
+				cardtrader: 314954,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807648, tcgplayer: 614912 },
 		},
 	],
 

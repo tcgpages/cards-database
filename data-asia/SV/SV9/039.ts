@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會收起４隻腳飛行。 據說４個大腦比 超級電腦更優秀。"
 	},
 
+	evolveFrom: { ja: "メタング" },
 	stage: "Stage2",
 
 	attacks: [{
@@ -66,10 +67,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807626,
 				tcgplayer: 614890,
+				cardtrader: 317089,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807626, tcgplayer: 614890 },
 		},
 	],
 

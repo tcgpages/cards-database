@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "偶爾脫皮，鱗片會脫落。 含有其成分的藥可以 讓疲勞的身體活力四射。"
 	},
 
+	evolveFrom: { ja: "シロナのフカマル" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816696,
+				tcgplayer: 623289,
+				cardtrader: 322063,
+			},
+		},
+	]
 }
 
 export default card

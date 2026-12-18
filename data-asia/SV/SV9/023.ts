@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "全身都有著獨特的結構， 讓牠一接收歡樂節奏的 音波就會製造出能量。"
 	},
 
+	evolveFrom: { ja: "ハスブレロ" },
 	stage: "Stage2",
 
 	abilities: [{
@@ -61,10 +62,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807610,
 				tcgplayer: 614874,
+				cardtrader: 317079,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807610, tcgplayer: 614874 },
 		},
 	],
 

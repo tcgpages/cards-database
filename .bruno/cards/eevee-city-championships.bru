@@ -1,0 +1,34 @@
+meta {
+  name: Dark Explorers Eevee City Championships prints
+  type: http
+  seq: 40
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/bw5-84
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq bw5-84
+  res.body.variants_detailed.length: eq 4
+  res.body.variants.normal: eq true
+  res.body.variants.reverse: eq true
+  res.body.variants.holo: eq false
+}
+
+tests {
+  test("the participation and staff copies have distinct products alongside both pack prints", function () {
+    const prints = res.getBody().variants_detailed
+    expect(prints.find(p => p.type === "reverse").thirdParty.tcgplayer).to.equal(85091)
+    const promos = prints.filter(p => p.stamp?.includes("city-championships"))
+    expect(promos.map(p => [p.type, p.stamp, p.thirdParty.tcgplayer])).to.have.deep.members([
+      ["reverse", ["city-championships"], 209530],
+      ["reverse", ["city-championships", "staff"], 232886]
+    ])
+    expect(prints.filter(p => p.thirdParty.tcgplayer === 85091).map(p => p.type))
+      .to.have.members(["normal", "reverse"])
+  })
+}

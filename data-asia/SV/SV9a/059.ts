@@ -21,7 +21,18 @@ const card: Card = {
 	},
 
 	trainerType: "Item",
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816712,
+				tcgplayer: 623305,
+				cardtrader: 324738,
+			},
+		},
+	]
 }
 
 export default card

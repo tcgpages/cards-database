@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Taiga Kayama",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [479],
 	hp: 60,
@@ -66,10 +66,17 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "I",
-
-	thirdParty: {
-		cardmarket: 699710
-	}
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816727,
+				tcgplayer: 623322,
+				cardtrader: 324274,
+			},
+		},
+	]
 }
 
 export default card

@@ -1,0 +1,26 @@
+meta {
+  name: Traditional Chinese Yanma keeps its unspecified printing
+  type: http
+  seq: 39
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SV9a-064
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV9a-064
+  res.body.variants.normal: eq true
+  res.body.variants.holo: eq false
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].variantId: eq generated
+}
+
+tests {
+  test("no Japanese product is attributed to the Chinese printing", function () {
+    expect(res.getBody().variants_detailed[0].thirdParty).to.be.undefined
+  })
+}

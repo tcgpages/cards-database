@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "akagi",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [943],
 	hp: 270,
 	types: ["Darkness"],
+	evolveFrom: { ja: "ペパーのオラチフ" },
 	stage: "Stage1",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Colorless"],
@@ -58,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816705,
+				tcgplayer: 623298,
+				cardtrader: 322798,
+			},
+		},
+	]
 }
 
 export default card

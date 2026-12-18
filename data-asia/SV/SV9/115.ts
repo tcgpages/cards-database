@@ -9,12 +9,13 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [35],
 	hp: 190,
 	types: ["Psychic"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -24,7 +25,7 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "このポケモンがいるかぎり、相手の場のポケモン全員の弱点は、すべてタイプになる。［弱点は「×2」で計算する。］"
+			ja: "このポケモンがいるかぎり、相手の場の{N}ポケモン全員の弱点は、すべて{P}タイプになる。［弱点は「×2」で計算する。］"
 		}
 	}],
 
@@ -35,7 +36,7 @@ const card: Card = {
 			ja: "フルムーンロンド"
 		},
 
-		damage: "20＋",
+		damage: "20+",
 
 		effect: {
 			ja: "おたがいのベンチポケモンの数×20ダメージ追加。"
@@ -49,15 +50,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807702,
 				tcgplayer: 614991,
+				cardtrader: 318628,
 			},
 		},
 	],
 
-	retreat: 1
+	retreat: 1,
+	regulationMark: "I"
 }
 
 export default card

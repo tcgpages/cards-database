@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "在細長的巢穴中養育孩子。 孩子長大後，就會到巢穴外 讓孩子準備獨立生活。"
 	},
 
+	evolveFrom: { ja: "オタチ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -55,10 +56,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807664,
 				tcgplayer: 614928,
+				cardtrader: 317137,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807664, tcgplayer: 614928 },
 		},
 	],
 

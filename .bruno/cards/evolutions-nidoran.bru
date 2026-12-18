@@ -1,0 +1,28 @@
+meta {
+  name: Evolutions Nidoran marketplace references
+  type: http
+  seq: 42
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/xy12-43
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq xy12-43
+  res.body.variants_detailed.length: eq 2
+  res.body.variants.normal: eq true
+  res.body.variants.reverse: eq true
+}
+
+tests {
+  test("both printing records retain their product IDs", function () {
+    for (const print of res.getBody().variants_detailed) {
+      expect(print.thirdParty.cardmarket).to.equal(293398)
+      expect(print.thirdParty.tcgplayer).to.equal(124056)
+    }
+  })
+}

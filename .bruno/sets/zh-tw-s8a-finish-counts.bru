@@ -1,0 +1,20 @@
+meta {
+  name: Traditional Chinese 25th Anniversary Collection finishes
+  type: http
+  seq: 25
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/sets/S8a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8a
+  res.body.cardCount.total: eq 33
+  res.body.cardCount.holo: eq 0
+  res.body.cardCount.reverse: eq 0
+  res.body.cardCount.normal: eq 0
+}

@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "MINAMINAMI Take",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [831],
 	hp: 70,
@@ -38,15 +38,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807699,
 				tcgplayer: 614988,
+				cardtrader: 318156,
 			},
 		},
 	],
 
-	retreat: 1
+	retreat: 1,
+	regulationMark: "I"
 }
 
 export default card

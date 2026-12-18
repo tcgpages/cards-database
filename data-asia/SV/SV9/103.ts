@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Katsunori Sato",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [321],
 	hp: 240,
@@ -19,6 +19,7 @@ const card: Card = {
 		ja: "とにかく どでかいので 人気。 ホエルオーウォッチングは 各地で 人気の 観光プラン なのだ。"
 	},
 
+	evolveFrom: { ja: "ホエルコ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -28,10 +29,10 @@ const card: Card = {
 			ja: "ハイドロポンプ"
 		},
 
-		damage: "10＋",
+		damage: "10+",
 
 		effect: {
-			ja: "このポケモンについているエネルギーの数×50ダメージ追加。"
+			ja: "このポケモンについている{W}エネルギーの数×50ダメージ追加。"
 		}
 	}],
 
@@ -42,15 +43,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807690,
 				tcgplayer: 614979,
+				cardtrader: 317155,
 			},
 		},
 	],
 
 	retreat: 4,
+	regulationMark: "I",
 }
 
 export default card

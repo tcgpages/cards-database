@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會膨脹喉囊來增強電力。 可以乘著風在１天內 就飛上７００公里。"
 	},
 
+	evolveFrom: { ja: "ナンジャモのカイデン" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -35,7 +36,7 @@ const card: Card = {
 		},
 
 		effect: {
-			ja: "自分の番に、このポケモンについている「基本エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。",
+			ja: "自分の番に、このポケモンについている「基本{L}エネルギー」を1個トラッシュするなら、1回使える。自分の手札が6枚になるように、山札を引く。",
 			'zh-tw': "在自己的回合，若將1個這隻寶可夢身上附加的「基本【雷】能量」丟棄，則可使用1次。從牌庫抽卡直到自己的手牌滿6張為止。",
 			'zh-cn': "在自己的回合，若將1個這隻寶可夢身上附加的「基本【雷】能量」丟棄，則可使用1次。從牌庫抽卡直到自己的手牌滿6張為止。"
 		}
@@ -66,10 +67,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807619,
 				tcgplayer: 614883,
+				cardtrader: 314960,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807619, tcgplayer: 614883 },
 		},
 	],
 

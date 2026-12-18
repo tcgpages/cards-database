@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Teeziro",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {
@@ -18,15 +18,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807710,
 				tcgplayer: 614999,
+				cardtrader: 318635,
 			},
 		},
 	],
 
-	trainerType: "Supporter"
+	trainerType: "Supporter",
+	regulationMark: "I"
 }
 
 export default card

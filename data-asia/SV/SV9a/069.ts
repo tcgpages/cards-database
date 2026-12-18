@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Rond",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [78],
 	hp: 110,
@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "奔跑速度最快的烈焰馬 會成為首領，決定族群 前往的地點和奔跑速度。"
 	},
 
+	evolveFrom: { ja: "ポニータ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816722,
+				tcgplayer: 623317,
+				cardtrader: 324739,
+			},
+		},
+	]
 }
 
 export default card

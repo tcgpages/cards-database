@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Heisuke Kitazawa",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [492],
 	hp: 80,
@@ -59,7 +59,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816718,
+				tcgplayer: 623314,
+				cardtrader: 325646,
+			},
+		},
+	]
 }
 
 export default card

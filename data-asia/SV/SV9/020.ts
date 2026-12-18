@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "有著堅硬結實的腦袋。 會用帶有吸盤的腳纏住對手， 然後不停地用頭猛撞。"
 	},
 
+	evolveFrom: { ja: "テッポウオ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -67,10 +68,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807607,
 				tcgplayer: 614871,
+				cardtrader: 318132,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807607, tcgplayer: 614871 },
 		},
 	],
 

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "厚實的鉗子是牠最大的武器。 硬度高到甚至能讓 超甲狂犀的護具裂開。"
 	},
 
+	evolveFrom: { ja: "イシズマイ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -65,7 +66,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816661,
+				tcgplayer: 623254,
+				cardtrader: 324262,
+			},
+		},
+	]
 }
 
 export default card

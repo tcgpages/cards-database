@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "toriyufu",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [373],
 	hp: 320,
 	types: ["Dragon"],
+	evolveFrom: { ja: "コモルー" },
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Fire", "Colorless", "Colorless"],
@@ -53,10 +55,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807659,
 				tcgplayer: 614923,
+				cardtrader: 318150,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807659, tcgplayer: 614923 },
 		},
 	],
 

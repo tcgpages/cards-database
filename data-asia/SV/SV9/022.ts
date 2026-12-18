@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "北上的古老傳說記載著 牠是喜歡惡作劇的小孩 轉生而來的寶可夢。"
 	},
 
+	evolveFrom: { ja: "ハスボー" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807609,
 				tcgplayer: 614873,
+				cardtrader: 317078,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807609, tcgplayer: 614873 },
 		},
 	],
 

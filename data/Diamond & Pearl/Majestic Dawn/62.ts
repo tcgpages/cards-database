@@ -85,11 +85,14 @@ const card: Card = {
 			type: "normal"
 		},
 		{
-			type: "reverse"
+			type: "reverse",
+			thirdParty: { cardmarket: 278111, tcgplayer: 85084 }
 		},
 		{
-			type: "normal",
-			stamp: ["platinum"]
+			type: "reverse",
+			languages: ["en"],
+			stamp: ["platinum"],
+			thirdParty: { tcgplayer: 155605 }
 		}
 	]
 }

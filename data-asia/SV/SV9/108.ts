@@ -9,7 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Megumi Mizutani",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [570],
 	hp: 70,
@@ -38,15 +38,18 @@ const card: Card = {
 
 	variants: [
 		{
-			type: "normal",
+			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807695,
 				tcgplayer: 614984,
+				cardtrader: 318624,
 			},
 		},
 	],
 
-	retreat: 1
+	retreat: 1,
+	regulationMark: "I"
 }
 
 export default card

@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "除了能勝任粗重的工作，還能 製造出陶器材料的優質泥土， 所以一直以來都很受到珍視。"
 	},
 
+	evolveFrom: { ja: "ドロバンコ" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -59,7 +60,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816699,
+				tcgplayer: 623292,
+				cardtrader: 324733,
+			},
+		},
+	]
 }
 
 export default card

@@ -11,7 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "OKACHEKE",
-	rarity: "None",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [54],
 	hp: 70,
@@ -60,10 +60,17 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "I",
-
-	thirdParty: {
-		cardmarket: 821707
-	}
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816724,
+				tcgplayer: 623319,
+				cardtrader: 324760,
+			},
+		},
+	]
 }
 
 export default card

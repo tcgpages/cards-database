@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "只要感覺到人類或寶可夢 沮喪的情緒，就會送上 自製的花粉團來為其打氣。"
 	},
 
+	evolveFrom: { ja: "リーリエのアブリー" },
 	stage: "Stage1",
 
 	abilities: [{
@@ -61,10 +62,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807629,
 				tcgplayer: 614893,
+				cardtrader: 318135,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807629, tcgplayer: 614893 },
 		},
 	],
 

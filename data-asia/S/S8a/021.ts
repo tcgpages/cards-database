@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "なみのりピカチュウV",
 		'zh-tw': "衝浪皮卡丘V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "なみのり",
 			'zh-tw': "衝浪"
 		},
 
@@ -30,7 +32,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	rarity: "Double rare",
+	dexId: [25],
+
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: { cardmarket: 577386, tcgplayer: 571813 }
+		}
+	]
 }
 
 export default card

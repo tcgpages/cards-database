@@ -13,10 +13,12 @@ const card: Card = {
 	illustrator: "Nisota Niso",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [473],
 	hp: 340,
 	types: ["Fighting"],
+	evolveFrom: { ja: "イノムー" },
 	stage: "Stage2",
-	suffix: "EX",
+	suffix: "ex",
 
 	abilities: [{
 		type: "Ability",
@@ -60,10 +62,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807633,
 				tcgplayer: 614897,
+				cardtrader: 317092,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807633, tcgplayer: 614897 },
 		},
 	],
 

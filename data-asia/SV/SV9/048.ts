@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "會以強勁的力道噴出在體內 壓縮好的氣體，好讓自己 能飛在空中大搞破壞的蛹。"
 	},
 
+	evolveFrom: { ja: "ヨーギラス" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807635,
 				tcgplayer: 614899,
+				cardtrader: 317094,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807635, tcgplayer: 614899 },
 		},
 	],
 

@@ -49,7 +49,18 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816703,
+				tcgplayer: 623296,
+				cardtrader: 322065,
+			},
+		},
+	]
 }
 
 export default card

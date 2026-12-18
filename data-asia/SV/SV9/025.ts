@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "因為無比巨大而受歡迎。 觀看吼鯨王的生態在各地都是 非常受歡迎的遊覽項目。"
 	},
 
+	evolveFrom: { ja: "ホエルコ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -37,7 +38,7 @@ const card: Card = {
 		damage: "10+",
 
 		effect: {
-			ja: "このポケモンについているエネルギーの数×50ダメージ追加。",
+			ja: "このポケモンについている{W}エネルギーの数×50ダメージ追加。",
 			'zh-tw': "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。",
 			'zh-cn': "增加這隻寶可夢身上附加的【水】能量的數量×50點傷害。"
 		}
@@ -51,10 +52,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807612,
 				tcgplayer: 614876,
+				cardtrader: 317081,
 			},
+		},
+		{
+			type: "holo",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807612, tcgplayer: 614876 },
 		},
 	],
 

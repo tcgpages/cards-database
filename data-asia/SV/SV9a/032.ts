@@ -13,10 +13,11 @@ const card: Card = {
 	illustrator: "N-DESIGN Inc.",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [977],
 	hp: 260,
 	types: ["Water"],
 	stage: "Basic",
-	suffix: "EX",
+	suffix: "ex",
 
 	attacks: [{
 		cost: ["Water", "Colorless"],
@@ -58,7 +59,18 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "I"
+	regulationMark: "I",
+	variants: [
+		{
+			type: "holo",
+			languages: ["ja"],
+			thirdParty: {
+				cardmarket: 816685,
+				tcgplayer: 623278,
+				cardtrader: 324727,
+			},
+		},
+	]
 }
 
 export default card

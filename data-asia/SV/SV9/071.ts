@@ -23,6 +23,7 @@ const card: Card = {
 		'zh-cn': "細胞在殼中 以爆發般的速度變化， 正在為進化做準備。"
 	},
 
+	evolveFrom: { ja: "タツベイ" },
 	stage: "Stage1",
 
 	attacks: [{
@@ -56,10 +57,17 @@ const card: Card = {
 	variants: [
 		{
 			type: "normal",
+			languages: ["ja"],
 			thirdParty: {
 				cardmarket: 807658,
 				tcgplayer: 614922,
+				cardtrader: 318149,
 			},
+		},
+		{
+			type: "normal",
+			languages: ["zh-cn", "zh-tw"],
+			thirdParty: { cardmarket: 807658, tcgplayer: 614922 },
 		},
 	],
 

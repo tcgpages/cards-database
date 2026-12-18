@@ -1,0 +1,24 @@
+meta {
+  name: Japanese Mew and its mirror parallel
+  type: http
+  seq: 36
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8a-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8a-002
+  res.body.name: eq ミュウ
+  res.body.dexId[0]: eq 151
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 571794
+  res.body.variants_detailed[1].type: eq reverse
+  res.body.variants_detailed[1].foil: eq mirror
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 577894
+}
