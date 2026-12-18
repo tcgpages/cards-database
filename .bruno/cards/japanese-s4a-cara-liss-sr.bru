@@ -1,0 +1,20 @@
+meta {
+  name: Japanese Shiny Star V SR Trainer
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S4a-191
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S4a-191
+  res.body.name: eq ウカッツ
+  res.body.rarity: eq Ultra Rare
+  res.body.trainerType: eq Supporter
+  res.body.variants.holo: eq true
+}

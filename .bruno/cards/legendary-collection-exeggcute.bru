@@ -1,0 +1,32 @@
+meta {
+  name: Legendary Collection Exeggcute shifted energy cost
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/lc-75
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq lc-75
+  res.body.variants_detailed.length: eq 3
+  res.body.variants.normal: eq true
+  res.body.variants.reverse: eq true
+}
+
+tests {
+  test("both Firework reverses keep distinct printing identities", function () {
+    const reverse = res.getBody().variants_detailed.filter(p => p.type === "reverse")
+    const standard = reverse.find(p => !p.subtype)
+    const shifted = reverse.find(p => p.subtype === "shifted-energy-cost")
+    expect(standard.foil).to.equal("firework")
+    expect(shifted.foil).to.equal("firework")
+    expect(standard.thirdParty.tcgplayer).to.equal(85343)
+    expect(standard.variantId).to.equal("2wygz4fr84jgudf53lps0pj94")
+    expect(shifted.variantId).not.to.equal(standard.variantId)
+  })
+}

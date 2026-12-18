@@ -1,0 +1,21 @@
+meta {
+  name: Traditional Chinese Rillaboom V printed rarity
+  type: http
+  seq: 48
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/S4a-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S4a-009
+  res.body.name: eq 轟擂金剛猩V
+  res.body.rarity: eq Double rare
+  res.body.variants.normal: eq true
+  res.body.variants.holo: eq false
+  res.body.variants_detailed[0].variantId: eq generated
+}

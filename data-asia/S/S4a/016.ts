@@ -69,7 +69,7 @@ const card: Card = {
 
 	regulationMark: "D",
 
-	rarity: "Holo Rare V",
+	rarity: "Double rare",
 
 	variants: [
 		{

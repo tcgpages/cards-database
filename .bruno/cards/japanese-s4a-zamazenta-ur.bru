@@ -1,0 +1,20 @@
+meta {
+  name: Japanese Shiny Star V final UR printing
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S4a-330
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S4a-330
+  res.body.name: eq ザマゼンタV
+  res.body.rarity: eq Secret Rare
+  res.body.set.cardCount.total: eq 330
+  res.body.variants.holo: eq true
+}

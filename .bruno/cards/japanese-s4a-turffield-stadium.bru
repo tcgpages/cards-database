@@ -1,0 +1,26 @@
+meta {
+  name: Japanese Turffield Stadium type and Stadium rule
+  type: http
+  seq: 49
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S4a-179
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S4a-179
+  res.body.name: eq ターフスタジアム
+  res.body.trainerType: eq Stadium
+}
+
+tests {
+  test("the rule follows the Grass-specific search effect", function () {
+    const [ability, rule] = res.getBody().effect.split("\n")
+    expect(ability).to.include("草タイプの進化ポケモン")
+    expect(rule).to.include("スタジアムは、自分の番に1枚だけ")
+  })
+}
