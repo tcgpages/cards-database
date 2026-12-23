@@ -75,6 +75,9 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Shelgon"
+	},
 	variants: [
 		{
 			type: "holo",

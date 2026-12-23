@@ -44,6 +44,9 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Hakamo-o"
+	},
 	variants: [
 		{
 			languages: ["en"],

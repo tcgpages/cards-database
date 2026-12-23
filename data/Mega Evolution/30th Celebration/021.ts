@@ -67,6 +67,9 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Frogadier"
+	},
 	variants: [
 		{
 			type: "holo",

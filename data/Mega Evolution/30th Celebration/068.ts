@@ -59,6 +59,9 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Marill"
+	},
 	variants: [
 		{
 			type: "holo",

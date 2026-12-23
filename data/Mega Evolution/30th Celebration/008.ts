@@ -83,6 +83,9 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Spewpa"
+	},
 	variants: [
 		{
 			type: "holo",

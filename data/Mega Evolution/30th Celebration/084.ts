@@ -72,6 +72,9 @@ const card: Card = {
 
 	retreat: 3,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Palpitoad"
+	},
 	variants: [
 		{
 			type: "holo",

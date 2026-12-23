@@ -64,6 +64,9 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Lampent"
+	},
 	variants: [
 		{
 			type: "holo",

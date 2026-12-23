@@ -73,6 +73,9 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Nidoran♀"
+	},
 	variants: [
 		{
 			type: "holo",

@@ -73,6 +73,9 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Zorua"
+	},
 	variants: [
 		{
 			type: "holo",
