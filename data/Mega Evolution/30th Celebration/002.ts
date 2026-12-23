@@ -83,6 +83,9 @@ const card: Card = {
 
 	retreat: 4,
 	regulationMark: "J",
+	evolveFrom: {
+		en: "Exeggcute"
+	},
 	variants: [
 		{
 			type: "holo",
