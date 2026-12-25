@@ -1,8 +1,9 @@
-import { Set } from '../../interfaces'
+import type { SetWithReverseFoil } from '../../meta/printing'
 import serie from '../Legendary Collection'
 
-const lc: Set = {
+const lc: SetWithReverseFoil = {
 	id: "lc",
+	reverseFoil: "firework",
 
 	name: {
 		en: "Legendary Collection"

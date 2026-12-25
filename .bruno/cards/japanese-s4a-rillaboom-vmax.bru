@@ -1,0 +1,22 @@
+meta {
+  name: Japanese Rillaboom VMAX printed rarity and attack energy
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S4a-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S4a-010
+  res.body.name: eq ゴリランダーVMAX
+  res.body.rarity: eq Triple Rare
+  res.body.evolveFrom: eq ゴリランダーV
+  res.body.variants.holo: eq true
+  res.body.variants.normal: eq false
+  res.body.attacks[1].effect: contains 草エネルギー
+}

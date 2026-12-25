@@ -1,0 +1,33 @@
+meta {
+  name: Evolutions Charmander standard and Toys R Us promo printings
+  type: http
+  seq: 50
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/xy12-9
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq xy12-9
+  res.body.name: eq Charmander
+  res.body.variants_detailed.length: eq 3
+}
+
+tests {
+  test("the standard reverse stays separate from the stamped Cosmos promo", function () {
+    const prints = res.getBody().variants_detailed
+    const normal = prints.find(p => p.type === "normal")
+    const reverse = prints.find(p => p.type === "reverse")
+    const promo = prints.find(p => p.type === "holo")
+    expect(normal.thirdParty.tcgplayer).to.equal(124022)
+    expect(reverse.thirdParty.tcgplayer).to.equal(124022)
+    expect(reverse.foil).to.be.undefined
+    expect(promo.foil).to.equal("cosmos")
+    expect(promo.stamp).to.include("toys-r-us")
+    expect(promo.thirdParty.tcgplayer).to.equal(153290)
+  })
+}

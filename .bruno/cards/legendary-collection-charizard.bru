@@ -1,0 +1,36 @@
+meta {
+  name: Legendary Collection Charizard reverse foils
+  type: http
+  seq: 45
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/lc-3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq lc-3
+  res.body.variants_detailed.length: eq 4
+  res.body.variants.holo: eq true
+  res.body.variants.normal: eq true
+  res.body.variants.reverse: eq true
+}
+
+tests {
+  test("Firework applies to the pack and jumbo reverses only", function () {
+    const prints = res.getBody().variants_detailed
+    const reverse = prints.filter(p => p.type === "reverse")
+    expect(reverse.map(p => [p.size, p.foil, p.thirdParty.tcgplayer])).to.have.deep.members([
+      ["standard", "firework", 84196],
+      ["jumbo", "firework", 210841]
+    ])
+    for (const print of prints.filter(p => p.type !== "reverse")) {
+      expect(print.foil).to.be.undefined
+    }
+    expect(prints.find(p => p.type === "normal").thirdParty.tcgplayer).to.equal(118404)
+    expect(prints.find(p => p.type === "holo").thirdParty.tcgplayer).to.equal(84196)
+  })
+}
