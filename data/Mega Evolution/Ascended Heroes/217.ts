@@ -14,6 +14,7 @@ const card: Card = {
 		pt: "Energia da Equipe Rocket"
 	},
 
+	illustrator: "aky CG Works",
 	rarity: "Uncommon",
 	category: "Energy",
 
@@ -27,7 +28,7 @@ const card: Card = {
 		pt: "Esta carta só pode ser ligada a um Pokémon da Equipe Rocket. Se esta carta estiver ligada a qualquer coisa além de um Pokémon da Equipe Rocket, descarte esta carta.\n\nEnquanto esta carta estiver ligada a um Pokémon, ela fornecerá 2 Energias em qualquer combinação de Energia {P} e Energia {D}."
 	},
 
-	energyType: "Normal",
+	energyType: "Special",
 	regulationMark: "I",
 
 	variants: [

@@ -49,7 +49,7 @@ const card: Card = {
 				fr: "Lancez une pièce jusqu'à ce que vous obteniez un côté pile. Cette attaque inflige 30 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf so lang 1 Münze, bis zum ersten Mal das Ergebnis „Zahl“ kommt. Dieser Angriff fügt 30 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 30,
+			damage: "30×",
 
 		},
 		{
@@ -67,7 +67,7 @@ const card: Card = {
 				fr: "Inflige 10 dégâts supplémentaires pour chaque Énergie Darkness attachée à tous vos Pokémon.",
 				de: "Dieser Angriff fügt für jede {D}-Energie, die an deine Pokémon angelegt ist, 10 weitere Schadenpunkte zu."
 			},
-			damage: 20,
+			damage: "20+",
 
 		},
 	],

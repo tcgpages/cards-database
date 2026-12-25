@@ -49,7 +49,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur est Empoisonné, cette attaque inflige 60 dégâts supplémentaires.",
 				de: "Wenn das Verteidigende Pokémon vergiftet ist, fügt dieser Angriff 60 weitere Schadenspunkte zu."
 			},
-			damage: 10,
+			damage: "10+",
 
 		},
 		{

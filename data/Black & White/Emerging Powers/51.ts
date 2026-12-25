@@ -50,7 +50,7 @@ const card: Card = {
 				fr: "Si le Pokémon Défenseur a une Résistance à Fighting, cette attaque inflige 60 dégâts supplémentaires.",
 				de: "Wenn das Verteidigende Pokémon eine Resistenz gegenüber {F} hat, fügt dieser Angriff 60 weitere Schadenspunkte zu."
 			},
-			damage: 20,
+			damage: "20+",
 
 		},
 		{

@@ -73,7 +73,7 @@ const card: Card = {
 				fr: "Inflige 20 dégâts supplémentaires pour chaque Énergie Psychic attachée à ce Pokémon.",
 				de: "Dieser Angriff fügt 20 weitere Schadenspunkte für jede an dieses Pokémon angelegte {P}-Energie zu."
 			},
-			damage: 30,
+			damage: "30+",
 
 		},
 	],
