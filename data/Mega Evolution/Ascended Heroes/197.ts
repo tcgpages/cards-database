@@ -14,7 +14,7 @@ const card: Card = {
 		pt: "Mina Noturna"
 	},
 
-	illustrator: "Takashi Yamaguchi",
+	illustrator: "Kenichi Yamaguchi",
 	rarity: "Uncommon",
 	category: "Trainer",
 

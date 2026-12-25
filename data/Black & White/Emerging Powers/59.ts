@@ -44,7 +44,7 @@ const card: Card = {
 				fr: "Lancez 5 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de côtés face. Ce Pokémon ne peut pas attaquer pendant votre prochain tour.",
 				de: "Wirf 5 Münzen. Dieser Angriff fügt 20 Schadenspunkte mal der Anzahl „Kopf“ zu. Dieses Pokémon kann während deines nächsten Zuges nicht angreifen."
 			},
-			damage: 20,
+			damage: "20×",
 
 		},
 	],

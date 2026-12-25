@@ -66,7 +66,7 @@ const card: Card = {
 				fr: "Avant d'infliger des dégâts, vous pouvez lancer une pièce. Si c'est face, cette attaque inflige 60 dégâts supplémentaires. Si c'est pile, cette attaque ne fait rien.",
 				de: "Bevor du Schaden zufügst, kannst du 1 Münze werfen. Bei „Kopf“ fügt dieser Angriff 60 weitere Schadenspunkte zu. Bei „Zahl“ hat dieser Angriff keine Auswirkungen."
 			},
-			damage: 20,
+			damage: "20+",
 
 		},
 	],

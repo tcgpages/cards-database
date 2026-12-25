@@ -14,6 +14,7 @@ const card: Card = {
 		pt: "Energia de Prisma"
 	},
 
+	illustrator: "5ban Graphics",
 	rarity: "Uncommon",
 	category: "Energy",
 
@@ -27,7 +28,7 @@ const card: Card = {
 		pt: "Enquanto esta carta estiver ligada a um Pokémon, ela fornecerá Energia {C}.\n\nSe esta carta estiver ligada a um Pokémon Básico, esta carta fornecerá todo tipo de Energia, mas fornecerá 1 Energia por vez."
 	},
 
-	energyType: "Normal",
+	energyType: "Special",
 	regulationMark: "I",
 
 	variants: [

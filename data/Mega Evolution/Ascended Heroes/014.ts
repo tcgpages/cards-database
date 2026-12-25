@@ -24,7 +24,7 @@ const card: Card = {
 		pt: "Wurmple",
 	},
 
-	illustrator: "Dsuke",
+	illustrator: "June",
 	rarity: "Common",
 	category: "Pokemon",
 	dexId: [268],

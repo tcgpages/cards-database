@@ -64,7 +64,7 @@ const card: Card = {
 				fr: "Lancez 2 pièces. Cette attaque inflige 50 dégâts multipliés par le nombre de côtés face.",
 				de: "Wirf 2 Münzen. Dieser Angriff fügt 50 Schadenspunkte mal der Anzahl „Kopf“ zu."
 			},
-			damage: 50,
+			damage: "50×",
 
 		},
 	],

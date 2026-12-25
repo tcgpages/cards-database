@@ -68,7 +68,7 @@ const card: Card = {
 				fr: "Inflige 20 dégâts supplémentaires pour chaque Énergie Fighting attachée à ce Pokémon.",
 				de: "Dieser Angriff fügt 20 weitere Schadenspunkte für jede an dieses Pokémon angelegte {F}-Energie zu."
 			},
-			damage: 40,
+			damage: "40+",
 
 		},
 	],
