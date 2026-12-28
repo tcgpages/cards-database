@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S9-012 species
+  type: http
+  seq: 532
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9-012
+  res.body.name: eq シェイミV
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 492
+}

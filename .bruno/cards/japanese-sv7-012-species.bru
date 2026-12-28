@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV7-012 species
+  type: http
+  seq: 543
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV7-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV7-012
+  res.body.name: eq カミツオロチex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 1019
+}

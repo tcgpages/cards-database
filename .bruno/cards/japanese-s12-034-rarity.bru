@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S12-034 printed rarity
+  type: http
+  seq: 598
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12-034
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12-034
+  res.body.name: eq レジエレキVMAX
+  res.body.rarity: eq Holo Rare VMAX
+  res.body.dexId[0]: eq 894
+}

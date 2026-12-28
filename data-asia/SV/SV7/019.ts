@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "5ban Graphics",
 	category: "Pokemon",
+	dexId: [131],
 	hp: 220,
 	types: ["Water"],
 	stage: "Basic",

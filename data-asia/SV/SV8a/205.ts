@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Narano",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [134],
 	hp: 280,
 	types: ["Water"],
 	stage: "Stage1",

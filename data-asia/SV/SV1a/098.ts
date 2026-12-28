@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Souichirou Gunjima",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [914],
 	hp: 320,
 	types: ["Water"],
 	stage: "Stage2",

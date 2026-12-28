@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Shigenori Negishi",
+	rarity: "Radiant Rare",
 	category: "Pokemon",
 	hp: 160,
 	types: ["Fire"],

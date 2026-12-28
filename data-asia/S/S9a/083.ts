@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Akira Komayama",
+	rarity: "Character Super Rare",
 	category: "Pokemon",
+	dexId: [121],
 	hp: 190,
 	types: ["Water"],
 	stage: "Basic",

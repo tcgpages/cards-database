@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "akagi",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [658],
 	hp: 310,
 	types: ["Fighting"],
 	stage: "Stage2",

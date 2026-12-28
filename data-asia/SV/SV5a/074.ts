@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "GOTO minori",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [905],
 	hp: 120,

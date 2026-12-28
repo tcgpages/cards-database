@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "N-DESIGN Inc.",
+	rarity: "Holo Rare VMAX",
 	category: "Pokemon",
+	dexId: [894],
 	hp: 310,
 	types: ["Lightning"],
 	stage: "VMAX",

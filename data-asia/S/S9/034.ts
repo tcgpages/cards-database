@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "MUGENUP",
 	category: "Pokemon",
+	dexId: [26],
 	hp: 200,
 	types: ["Lightning"],
 	stage: "Basic",

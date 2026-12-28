@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Miki Tanaka",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [194],
 	hp: 60,

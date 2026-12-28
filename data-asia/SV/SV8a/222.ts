@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Uninori",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1021],
 	hp: 240,
 	types: ["Dragon"],
 	stage: "Basic",

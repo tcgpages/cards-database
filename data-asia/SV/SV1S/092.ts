@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "N-DESIGN Inc.",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [282],
 	hp: 310,
 	types: ["Psychic"],
 	stage: "Stage2",

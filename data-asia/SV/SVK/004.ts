@@ -10,6 +10,7 @@ const card: Card = {
 
 	illustrator: "Souichirou Gunjima",
 	category: "Pokemon",
+	dexId: [658],
 	hp: 130,
 	types: ["Water"],
 	stage: "Basic",

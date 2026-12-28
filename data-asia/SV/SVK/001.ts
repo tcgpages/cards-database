@@ -10,6 +10,7 @@ const card: Card = {
 
 	illustrator: "Kouki Saitou",
 	category: "Pokemon",
+	dexId: [6],
 	hp: 160,
 	types: ["Fire"],
 	stage: "Basic",

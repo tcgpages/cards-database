@@ -1,0 +1,19 @@
+meta {
+  name: Japanese M1S-018 species
+  type: http
+  seq: 530
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M1S-018
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M1S-018
+  res.body.name: eq メガユキノオーex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 460
+}

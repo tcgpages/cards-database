@@ -9,10 +9,12 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Yamashita",
+	rarity: "Hyper rare",
 	category: "Pokemon",
+	dexId: [895],
 	hp: 280,
 	types: ["Dragon"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		cost: ["Grass", "Grass", "Fire"],

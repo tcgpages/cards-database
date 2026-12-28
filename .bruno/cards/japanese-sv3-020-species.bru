@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV3-020 species
+  type: http
+  seq: 538
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV3-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV3-020
+  res.body.name: eq コオリッポex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 875
+}

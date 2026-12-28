@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "YASHIRO Nanaco",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [197],
 	hp: 280,
 	types: ["Darkness"],
 	stage: "Stage1",

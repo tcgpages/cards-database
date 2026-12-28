@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV2D-005 species
+  type: http
+  seq: 536
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV2D-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV2D-005
+  res.body.name: eq フォレトスex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 205
+}

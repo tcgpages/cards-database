@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "KIYOTAKA OSHIYAMA",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

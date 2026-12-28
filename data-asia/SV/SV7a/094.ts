@@ -25,7 +25,7 @@ const card: Card = {
 		},
 	],
 
-	rarity: "None"
+	rarity: "Secret Rare"
 }
 
 export default card

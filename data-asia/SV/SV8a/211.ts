@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "sui",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [196],
 	hp: 270,
 	types: ["Psychic"],
 	stage: "Stage1",

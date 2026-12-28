@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "osare",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1025],
 	hp: 190,
 	types: ["Darkness"],
 	stage: "Basic",

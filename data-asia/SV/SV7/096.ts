@@ -31,7 +31,7 @@ const card: Card = {
 
 	trainerType: "Tool",
 	regulationMark: "H",
-	rarity: "None"
+	rarity: "ACE SPEC Rare"
 }
 
 export default card

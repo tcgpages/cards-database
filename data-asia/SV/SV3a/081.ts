@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Akira Komayama",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

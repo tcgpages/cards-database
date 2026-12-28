@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Takeshi Nakamura",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [988],
 	hp: 140,

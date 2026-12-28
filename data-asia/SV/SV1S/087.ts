@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Nurikabe",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [551],
 	hp: 70,

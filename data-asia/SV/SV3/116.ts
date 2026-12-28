@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Oku",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [212],
 	hp: 140,

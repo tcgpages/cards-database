@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Oku",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [768],
 	hp: 270,
 	types: ["Water"],
 	stage: "Stage1",

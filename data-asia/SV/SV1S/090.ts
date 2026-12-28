@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "saino misaki",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [396],
 	hp: 60,

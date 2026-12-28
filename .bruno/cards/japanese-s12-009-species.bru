@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S12-009 species
+  type: http
+  seq: 531
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12-009
+  res.body.name: eq ブリガロンV
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 652
+}

@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Oswaldo KATO",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [945],
 	hp: 90,

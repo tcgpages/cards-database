@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "AKIRA EGAWA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [956],
 	hp: 120,

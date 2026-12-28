@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV4K-015 species
+  type: http
+  seq: 540
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV4K-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV4K-015
+  res.body.name: eq グレンアルマex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 936
+}

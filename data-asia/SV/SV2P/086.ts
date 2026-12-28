@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [199],
 	hp: 270,
 	types: ["Psychic"],
 	stage: "Stage1",

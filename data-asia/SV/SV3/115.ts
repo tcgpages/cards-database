@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "KYUPIYAMA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [228],
 	hp: 50,

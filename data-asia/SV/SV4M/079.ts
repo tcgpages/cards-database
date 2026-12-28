@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Mochizuki",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [992],
 	hp: 230,
 	types: ["Lightning"],
 	stage: "Basic",

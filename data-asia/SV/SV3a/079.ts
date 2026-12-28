@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "takuyoa",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [1000],
 	hp: 260,
 	types: ["Metal"],
 	stage: "Stage1",

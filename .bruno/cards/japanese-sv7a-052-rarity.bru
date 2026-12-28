@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SV7a-052 printed rarity
+  type: http
+  seq: 595
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV7a-052
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV7a-052
+  res.body.name: eq エネルギー転送PRO
+  res.body.rarity: eq ACE SPEC Rare
+}

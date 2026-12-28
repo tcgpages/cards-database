@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Tetsuo Hara",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [964],
 	hp: 340,
 	types: ["Water"],
 	stage: "Stage1",

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV1S-014 species
+  type: http
+  seq: 534
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV1S-014
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV1S-014
+  res.body.name: eq ギャラドスex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 130
+}

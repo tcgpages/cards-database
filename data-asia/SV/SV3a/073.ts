@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Takumi Wada",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [681],
 	hp: 150,

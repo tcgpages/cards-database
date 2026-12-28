@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "SIE NANAHARA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [575],
 	hp: 90,

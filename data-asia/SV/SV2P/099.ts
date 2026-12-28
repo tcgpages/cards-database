@@ -8,6 +8,7 @@ const card: Card = {
 		ja: "基本水エネルギー"
 	},
 
+	rarity: "Secret Rare",
 	category: "Energy",
 	energyType: "Normal",
 

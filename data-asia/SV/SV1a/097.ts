@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "kantaro",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [911],
 	hp: 340,
 	types: ["Fire"],
 	stage: "Stage2",

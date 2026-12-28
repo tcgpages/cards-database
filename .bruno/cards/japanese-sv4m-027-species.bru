@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV4M-027 species
+  type: http
+  seq: 541
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV4M-027
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV4M-027
+  res.body.name: eq テツノカイナex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 992
+}

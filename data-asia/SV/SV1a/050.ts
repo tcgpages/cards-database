@@ -14,6 +14,7 @@ const card: Card = {
 	illustrator: "kawayoo",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [745],
 	hp: 260,
 	types: ["Fighting"],
 	stage: "Stage1",

@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "takuyoa",
 	category: "Pokemon",
+	dexId: [380],
 	hp: 210,
 	types: ["Psychic"],
 	stage: "Basic",

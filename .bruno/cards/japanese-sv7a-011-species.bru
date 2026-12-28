@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV7a-011 species
+  type: http
+  seq: 544
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV7a-011
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV7a-011
+  res.body.name: eq ブラックキュレムex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 646
+}

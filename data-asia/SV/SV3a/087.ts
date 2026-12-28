@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Akira Komayama",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1000],
 	hp: 260,
 	types: ["Metal"],
 	stage: "Stage1",

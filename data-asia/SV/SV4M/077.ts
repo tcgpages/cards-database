@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "GOSSAN",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [474],
 	hp: 150,

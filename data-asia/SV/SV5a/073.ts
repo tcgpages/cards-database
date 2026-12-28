@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Tonji Matsuno",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [695],
 	hp: 100,

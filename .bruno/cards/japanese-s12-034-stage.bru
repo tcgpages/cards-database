@@ -1,0 +1,18 @@
+meta {
+  name: Japanese S12-034 stage
+  type: http
+  seq: 613
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12-034
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12-034
+  res.body.name: eq レジエレキVMAX
+  res.body.stage: eq VMAX
+}

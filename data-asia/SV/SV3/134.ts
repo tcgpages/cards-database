@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "AKIRA EGAWA",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [6],
 	hp: 330,
 	types: ["Fire"],
 	stage: "Stage2",

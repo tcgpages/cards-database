@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Jerky",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [357],
 	hp: 110,

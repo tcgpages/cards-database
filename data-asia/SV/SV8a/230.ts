@@ -12,7 +12,7 @@ const card: Card = {
 	},
 
 	illustrator: "Iori Suzuki",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

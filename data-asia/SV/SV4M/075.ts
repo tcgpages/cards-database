@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Yuka Morii",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [190],
 	hp: 60,

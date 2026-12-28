@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Taiga Kayama",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [583],
 	hp: 90,

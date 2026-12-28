@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "MUGENUP",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [26],
 	hp: 200,
 	types: ["Lightning"],
 	stage: "Basic",

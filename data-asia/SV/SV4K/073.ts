@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "kodama",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [934],
 	hp: 160,

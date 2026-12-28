@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [993],
 	hp: 130,

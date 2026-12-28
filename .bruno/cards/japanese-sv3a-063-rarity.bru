@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SV3a-063 printed rarity
+  type: http
+  seq: 601
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV3a-063
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV3a-063
+  res.body.name: eq ユキワラシ
+  res.body.rarity: eq Illustration rare
+}

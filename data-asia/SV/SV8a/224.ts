@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Natsuko Shoji été",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [133],
 	hp: 200,
 	types: ["Colorless"],
 	stage: "Basic",
