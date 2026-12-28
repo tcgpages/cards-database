@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "グルトン",
 		'zh-tw': "愛吃豚"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "一日中 エサを 探す。 優れた 嗅覚を 持つが エサ探し 以外に 使わない。",
 		'zh-tw': "一整天都在覓食。雖然擁有優秀的嗅覺， 但卻只被用在覓食上。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "もってくる",
 			'zh-tw': "呼喚"
 		},
 
 		effect: {
+			ja: "自分の山札を1枚引く。",
 			'zh-tw': "從自己的牌庫抽出1張卡。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -44,7 +49,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721159,
+				tcgplayer: 588847,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [915]
 }
 
 export default card

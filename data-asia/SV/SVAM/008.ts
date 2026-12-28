@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "リオル",
 		'zh-tw': "利歐路",
 		th: "ริโอลุ",
 		id: "Riolu"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "仲間同士で 波動を 出して コミュニケーションを とっている。 一晩中 走り続けられる。",
 		'zh-tw': "夥伴們之間會透過發出波導來與彼此溝通。 跑步可以跑上一整晚。",
 		th: "ใช้คลื่นพลังในการสื่อสารกับพวกเดียวกัน สามารถวิ่งติดต่อกันได้ทั้งคืน",
 		id: "Riolu mengeluarkan gelombang aura untuk berkomunikasi dengan kawannya. Pokémon ini dapat terus berlari sepanjang malam."
@@ -25,6 +27,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ジャブ",
 			'zh-tw': "拳",
 			th: "หมัดแย็บ",
 			id: "Jab"
@@ -34,6 +37,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "けたぐり",
 			'zh-tw': "踢倒",
 			th: "เตะเลียด",
 			id: "Tendangan Rendah"
@@ -49,7 +53,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 692879 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [447]
 }
 
 export default card

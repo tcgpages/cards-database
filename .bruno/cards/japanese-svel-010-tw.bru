@@ -1,0 +1,19 @@
+meta {
+  name: Traditional Chinese SVEL-010
+  type: http
+  seq: 266
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SVEL-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVEL-010
+  res.body.name: eq 厲害釣竿
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

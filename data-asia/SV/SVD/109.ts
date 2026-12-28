@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カラミンゴ",
 		'zh-tw': "纏紅鶴"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "シンクロと呼ばれる 習性により 群れの 全員が 一糸乱れず 一斉に 攻撃してくる。",
 		'zh-tw': "擁有被稱為同步的習性，因此攻擊時整個群體會 有條不紊地一起衝過來。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はばたく",
 			'zh-tw': "羽擊"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "きゅうこうか",
 			'zh-tw': "急降"
 		},
 
 		effect: {
+			ja: "このポケモンにも20ダメージ。",
 			'zh-tw': "這隻寶可夢也受到20點傷害。"
 		},
 
@@ -50,7 +55,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721167,
+				tcgplayer: 588852,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [973]
 }
 
 export default card

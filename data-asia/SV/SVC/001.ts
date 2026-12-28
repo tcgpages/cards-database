@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ピカチュウex",
 		'zh-tw': "皮卡丘ex"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ピカパンチ",
 			'zh-tw': "皮卡拳"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ダイナミックボルト",
 			'zh-tw': "極限伏特"
 		},
 
 		effect: {
+			ja: "コインを1回投げウラなら、このポケモンについているエネルギーを、すべてトラッシュする。",
 			'zh-tw': "擲1次硬幣若為反面，則將這隻寶可夢身上附加的能量全部丟棄。"
 		},
 
@@ -41,7 +45,16 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 702901 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [25]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ミミッキュex",
 		'zh-tw': "謎擬Ｑex",
 		th: "มิมิคคิวex",
 		id: "Mimikyu ex"
@@ -19,12 +20,14 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うつろがえり",
 			'zh-tw': "虛無折返",
 			th: "กลับสู่ความว่างเปล่า",
 			id: "Putar Balik Hampa"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。",
 			th: "หากต้องการ สลับโปเกมอนนี้กับโปเกมอนบนเบนช์",
 			id: "Pemain dapat menukar Pokémon ini dengan Pokémon Cadangan."
@@ -34,12 +37,14 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "エネバースト",
 			'zh-tw': "能量爆炸",
 			th: "เอนเนอร์จี้เบิสท์",
 			id: "Energy Burst"
 		},
 
 		effect: {
+			ja: "おたがいのバトルポケモンについているエネルギーの数×30ダメージ。",
 			'zh-tw': "造成雙方的戰鬥寶可夢身上附加的能量的數量×30點傷害。",
 			th: "แดเมจจะเท่ากับจำนวนพลังงานที่ติดอยู่กับโปเกมอนบนตำแหน่งต่อสู้ของทั้งสองฝ่าย x30",
 			id: "Serangan ini memberikan kerusakan sejumlah 30 untuk tiap Energi yang dikenakan pada Pokémon Bertarung kedua pemain."
@@ -55,7 +60,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 692949,
+				tcgplayer: 591226,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [778]
 }
 
 export default card

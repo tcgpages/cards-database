@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "モンメン",
 		'zh-tw': "木棉球"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "モンメンと ワタシラガの 綿を  混ぜて 織った 生地は 美しく  高級ブランドで 使われる。",
 		'zh-tw': "將木棉球和白蓬蓬的棉花混合後編織出的布料極其精緻， 因此常被高級品牌選用。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "きまぐれこうげき",
 			'zh-tw': "浮躁攻擊"
 		},
 
 		effect: {
+			ja: "コインを1回投げウラなら、このワザは失敗。",
 			'zh-tw': "擲1次硬幣若為反面，則這個招式失敗。"
 		},
 
@@ -38,7 +42,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 734226,
+				tcgplayer: 589004,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [546]
 }
 
 export default card

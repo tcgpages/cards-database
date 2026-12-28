@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブロロン",
 		'zh-tw': "噗隆隆"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "スクラップ工場に 放置された エンジンに 謎の 毒ポケモンが 入り込んで 生まれたと 言われる。",
 		'zh-tw': "據說牠是神秘的毒寶可夢鑽進了被放置在廢鐵工廠 的引擎裡而誕生的。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -39,7 +42,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721144,
+				tcgplayer: 588839,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [965]
 }
 
 export default card

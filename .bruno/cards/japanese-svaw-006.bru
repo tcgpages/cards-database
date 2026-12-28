@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVAW-006 printing
+  type: http
+  seq: 252
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVAW-006
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVAW-006
+  res.body.name: eq ミミッキュex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 190
+  res.body.dexId[0]: eq 778
+  res.body.attacks[0].name: eq うつろがえり
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 692949
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 591226
+}

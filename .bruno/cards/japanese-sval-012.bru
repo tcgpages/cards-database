@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SVAL-012 printing
+  type: http
+  seq: 264
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVAL-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVAL-012
+  res.body.name: eq ネストボール
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

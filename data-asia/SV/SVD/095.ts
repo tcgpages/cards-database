@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ハーデリア",
 		'zh-tw': "哈約克"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "体を 覆う 黒い 毛は ぶ厚く 弾力が ある。 するどい キバも 弾き返すぞ。",
 		'zh-tw': "覆蓋身體的黑色體毛既厚實又有彈性，就連 銳利的獠牙也會被反彈。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うしろげり",
 			'zh-tw': "後踢"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -41,7 +45,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "ヨーテリー" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721153,
+				tcgplayer: 588915,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [507]
 }
 
 export default card

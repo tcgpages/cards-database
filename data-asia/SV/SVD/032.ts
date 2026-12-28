@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "アルクジラ",
 		'zh-tw': "走鯨"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "寒冷地で ５匹ほどの 群れを 作って 暮らす。 雪や 氷に 含まれる ミネラルが 大好き。",
 		'zh-tw': "在寒冷地帶會組成約５隻規模的群體來生活。 喜歡雪或冰所含的礦物質。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つらら",
 			'zh-tw': "冰柱"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "するどいひれ",
 			'zh-tw': "銳利鰭"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721044,
+				tcgplayer: 588841,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [974]
 }
 
 export default card

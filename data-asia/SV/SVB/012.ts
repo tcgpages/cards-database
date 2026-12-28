@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガッツのつるはし",
 		'zh-tw': "堅毅十字鎬"
 	},
 
@@ -12,11 +13,23 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
+		ja: "自分の山札を上から1枚オモテにして、そのカードが闘エネルギーなら、自分のベンチポケモンにつける。闘エネルギーでないなら、相手に見せて、手札に加える。",
 		'zh-tw': "將自己的牌庫上方1張卡翻到正面，若那張卡為【鬥】能量卡，則附於自己的備戰寶可夢身上。若不為【鬥】能量卡，則在給對手看過後加入手牌。"
 	},
 
 	trainerType: "Item",
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692811,
+				tcgplayer: 588665,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

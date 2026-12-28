@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヤトウモリ",
 		'zh-tw': "夜盜火蜥"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "獲物を 挑発して 狭い 岩場に 誘い込み フラフラになる 毒ガスを 吹きかけ 仕留めるのだ。",
 		'zh-tw': "會挑釁獵物並引進狹窄的岩堆裡，接著噴出能造成 頭暈的毒瓦斯後奪其性命。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ガスでつつむ",
 			'zh-tw': "瓦斯包圍"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ひっかく",
 			'zh-tw': "抓"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721132,
+				tcgplayer: 588870,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [757]
 }
 
 export default card

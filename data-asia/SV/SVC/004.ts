@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マルマイン",
 		'zh-tw': "頑皮雷彈"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "電気エネルギーを 溜めこむほど 高速で 動けるようになるが そのぶん 爆発 しやすい。",
 		'zh-tw': "雖然儲存的電能越多，移動的速度也會變得越快，但同時也會變得更容易爆炸。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ピッカリだま",
 			'zh-tw': "光彈"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Lightning"]
 	}, {
 		name: {
+			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞"
 		},
 
@@ -41,7 +45,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "ビリリダマ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 702904,
+				tcgplayer: 588685,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [101]
 }
 
 export default card

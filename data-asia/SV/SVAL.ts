@@ -4,6 +4,7 @@ import serie from '../SV'
 const set: Set = {
 	id: 'SVAL',
 	name: {
+		ja: "スターターセットex ホゲータ＆デンリュウex",
 		'zh-tw': '起始組合ex 呆火鱷&電龍 ex',
 		id: 'Sprigatito & Lucario ex'
 	},
@@ -14,6 +15,7 @@ const set: Set = {
 		official: 21
 	},
 	releaseDate: {
+		ja: "2023-01-20",
 		'zh-tw': '2023-08-11',
 		id: '2023-03-03',
 		th: '2023-02-24'

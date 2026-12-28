@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SVEL-010 printing
+  type: http
+  seq: 263
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVEL-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVEL-010
+  res.body.name: eq すごいつりざお
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

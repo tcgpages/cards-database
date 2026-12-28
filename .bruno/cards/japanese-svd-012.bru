@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SVD-012 printing
+  type: http
+  seq: 262
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVD-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVD-012
+  res.body.name: eq パルデア ケンタロス
+  res.body.types[0]: eq Fire
+  res.body.weaknesses[0].type: eq Water
+  res.body.dexId[0]: eq 128
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ザングース",
 		'zh-tw': "貓鼬斬",
 		th: "แซงกูส",
 		id: "Zangoose"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "ハブネークとは 因縁の あいだ。 出会うと すかさず 前足の ツメを 広げて 威嚇するのだ。",
 		'zh-tw': "和飯匙蛇是死對頭。一旦撞見彼此，就會立刻 張開前腳的爪子來威嚇對方。",
 		th: "เป็นคู่ปรับกับฮาบูเนค หากเจอหน้ากันจะกางเล็บเท้าหน้าข่มขู่ในทันที",
 		id: "Hubungan Zangoose dan Seviper adalah musuh bebuyutan. Jika mereka bertemu, Pokémon ini melebarkan cakar kaki depannya dengan cepat dan mengintimidasi Seviper."
@@ -25,6 +27,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "きりさく",
 			'zh-tw': "劈開",
 			th: "ฟันแหลก",
 			id: "Menyayat"
@@ -40,7 +43,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692951,
+				tcgplayer: 591228,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [335]
 }
 
 export default card
