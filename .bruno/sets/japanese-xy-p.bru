@@ -15,14 +15,53 @@ assert {
   res.body.id: eq XY-P
   res.body.name: eq XY プロモカード
   res.body.cardCount.official: eq 0
-  res.body.cardCount.total: eq 298
-  res.body.cards.length: eq 298
+  res.body.cardCount.total: eq 442
+  res.body.cards.length: eq 442
 }
 
 tests {
   test("Japanese XY-P has exactly the expected collector IDs", function () {
     const cards = res.getBody().cards
     const numbers = Array.from({ length: 298 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(numbers).to.have.length(298)
+    numbers.push(
+      "unnumbered-30166", "unnumbered-30227", "unnumbered-30228", "unnumbered-30229",
+      "unnumbered-30230", "unnumbered-30231", "unnumbered-30348", "unnumbered-30349",
+      "unnumbered-30350", "unnumbered-30365", "unnumbered-30366", "unnumbered-30367",
+      "unnumbered-30368", "unnumbered-30369", "unnumbered-30370", "unnumbered-30372",
+      "unnumbered-30373", "unnumbered-30374", "unnumbered-30375", "unnumbered-30587",
+      "unnumbered-30588", "unnumbered-30589", "unnumbered-30657", "unnumbered-30658",
+      "unnumbered-30659", "unnumbered-30660", "unnumbered-30661", "unnumbered-30662",
+      "unnumbered-30803", "unnumbered-30966", "unnumbered-30967", "unnumbered-30968",
+      "unnumbered-31058", "unnumbered-31059", "unnumbered-31060", "unnumbered-31061",
+      "unnumbered-31062", "unnumbered-31063", "unnumbered-31064", "unnumbered-31065",
+      "unnumbered-31077", "unnumbered-31078", "unnumbered-31079", "unnumbered-31080",
+      "unnumbered-31082", "unnumbered-31083", "unnumbered-31084", "unnumbered-31085",
+      "unnumbered-31291", "unnumbered-31292", "unnumbered-31293", "unnumbered-31294",
+      "unnumbered-31295", "unnumbered-31296", "unnumbered-31297", "unnumbered-31298",
+      "unnumbered-31299", "unnumbered-31300", "unnumbered-31467", "unnumbered-31468",
+      "unnumbered-31560", "unnumbered-31561", "unnumbered-31562", "unnumbered-31565",
+      "unnumbered-31566", "unnumbered-31569", "unnumbered-31570", "unnumbered-31571",
+      "unnumbered-31572", "unnumbered-31573", "unnumbered-31574", "unnumbered-31575",
+      "unnumbered-31576", "unnumbered-31577", "unnumbered-31578", "unnumbered-31633",
+      "unnumbered-31634", "unnumbered-31635", "unnumbered-32008", "unnumbered-32011",
+      "unnumbered-32141", "unnumbered-32142", "unnumbered-32143", "unnumbered-32144",
+      "unnumbered-32145", "unnumbered-32146", "unnumbered-32147", "unnumbered-32148",
+      "unnumbered-32197", "unnumbered-32198", "unnumbered-32199", "unnumbered-32200",
+      "unnumbered-32201", "unnumbered-32202", "unnumbered-32203", "unnumbered-32204",
+      "unnumbered-32205", "unnumbered-32318", "unnumbered-32324", "unnumbered-32326",
+      "unnumbered-32327", "unnumbered-32328", "unnumbered-32329", "unnumbered-32330",
+      "unnumbered-32331", "unnumbered-32332", "unnumbered-32333", "unnumbered-32334",
+      "unnumbered-32335", "unnumbered-32354", "unnumbered-32355", "unnumbered-32356",
+      "unnumbered-32357", "unnumbered-32358", "unnumbered-32359", "unnumbered-32360",
+      "unnumbered-32361", "unnumbered-32362", "unnumbered-32363", "unnumbered-32364",
+      "unnumbered-32365", "unnumbered-32366", "unnumbered-32367", "unnumbered-32368",
+      "unnumbered-32369", "unnumbered-32370", "unnumbered-32371", "unnumbered-32372",
+      "unnumbered-32373", "unnumbered-32374", "unnumbered-32375", "unnumbered-32376",
+      "unnumbered-32377", "unnumbered-32378", "unnumbered-32379", "unnumbered-32380",
+      "unnumbered-32381", "unnumbered-32382", "unnumbered-32383", "unnumbered-32384",
+      "unnumbered-32385", "unnumbered-32386", "unnumbered-33318", "unnumbered-33319",
+    )
     expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY-P-" + n))
     expect(cards.find(card => card.localId === "001").name).to.equal("ピカチュウ")
     expect(cards.find(card => card.localId === "149").name).to.equal("カビゴン")
