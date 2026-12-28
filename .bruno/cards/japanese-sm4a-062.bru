@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SM4A-062 printing
+  type: http
+  seq: 132
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM4A-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM4A-062
+  res.body.name: eq 基本水エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 572058
+  res.body.energyType: eq Normal
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SM2p-066 printing
+  type: http
+  seq: 129
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM2p-066
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM2p-066
+  res.body.name: eq 基本悪エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 573847
+  res.body.energyType: eq Normal
+}

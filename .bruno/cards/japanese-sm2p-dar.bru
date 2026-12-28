@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SM2p-DAR printing
+  type: http
+  seq: 130
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM2p-DAR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM2p-DAR
+  res.body.name: eq 基本悪エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq None
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 573848
+  res.body.energyType: eq Normal
+}

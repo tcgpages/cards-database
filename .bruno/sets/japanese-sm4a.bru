@@ -1,0 +1,29 @@
+meta {
+  name: Japanese SM4A checklist
+  type: http
+  seq: 130
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM4A
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM4A
+  res.body.name: eq 超次元の暴獣
+  res.body.cardCount.official: eq 50
+  res.body.cardCount.total: eq 62
+  res.body.cards.length: eq 62
+}
+
+tests {
+  test("Japanese SM4A has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 62 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM4A-" + n))
+    expect(cards.find(card => card.localId === "062").name).to.equal("基本水エネルギー")
+  })
+}

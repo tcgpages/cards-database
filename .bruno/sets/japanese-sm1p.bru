@@ -1,0 +1,31 @@
+meta {
+  name: Japanese SM1p checklist
+  type: http
+  seq: 127
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM1p
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM1p
+  res.body.name: eq サン＆ムーン
+  res.body.cardCount.official: eq 51
+  res.body.cardCount.total: eq 73
+  res.body.cards.length: eq 73
+}
+
+tests {
+  test("Japanese SM1p has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 68 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FAI", "FIR", "GRA", "MET", "PSY")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM1p-" + n))
+    expect(cards.find(card => card.localId === "GRA").name).to.equal("基本草エネルギー")
+    expect(cards.find(card => card.localId === "FAI").name).to.equal("基本フェアリーエネルギー")
+  })
+}

@@ -1,0 +1,31 @@
+meta {
+  name: Japanese SM12a checklist
+  type: http
+  seq: 132
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM12a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM12a
+  res.body.name: eq TAG TEAM GX タッグオールスターズ
+  res.body.cardCount.official: eq 173
+  res.body.cardCount.total: eq 235
+  res.body.cards.length: eq 235
+}
+
+tests {
+  test("Japanese SM12a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 226 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM12a-" + n))
+    expect(cards.find(card => card.localId === "GRA").name).to.equal("基本草エネルギー")
+    expect(cards.find(card => card.localId === "FAI").name).to.equal("基本フェアリーエネルギー")
+  })
+}

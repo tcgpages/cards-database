@@ -1,0 +1,308 @@
+{
+	"description": "Japanese Sun & Moon checklists and Basic Energy printings.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"SM0": {
+			"official": 4,
+			"total": 4
+		},
+		"SMP2": {
+			"official": 24,
+			"total": 25
+		},
+		"SM1p": {
+			"official": 51,
+			"total": 73
+		},
+		"SM2K": {
+			"official": 50,
+			"total": 62
+		},
+		"SM2p": {
+			"official": 49,
+			"total": 70
+		},
+		"SM4A": {
+			"official": 50,
+			"total": 62
+		},
+		"SM5p": {
+			"official": 50,
+			"total": 68
+		},
+		"SM12a": {
+			"official": 173,
+			"total": 235
+		}
+	},
+	"method": [
+		"Reuse the upstream SM0 and SMP2 definitions and their Japanese titles. The 25th Detective Pikachu card is a secret printing beyond the denominator of 24.",
+		"SM2K 062, SM2p 066 and SM4A 062 are numbered Secret Rare cards. SM2p 066 is separate from the regular Darkness Energy. Official Japanese SM1+ and SM2+ pages use the GRA, FIR, WAT, LIG, PSY, FIG, DAR, MET and FAI style identifiers for Energy cards without numeric collector numbers.",
+		"The existing Japanese aliases SM1p, SM2p and SM5p hold the checklists. Use those paths for Energy cards. No additional plus-sign aliases are created. Reference values identify independent checklist rows only.",
+		"The product groups distinguish separately numbered cards and Basic Energy printings. SM1p has mirror printings. Japanese product references are tied to each new card only."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/products/sm/sm_0.html",
+		"https://www.pokemon-card.com/ex/smp2/",
+		"https://www.pokemon-card.com/products/sm/sm1p.html",
+		"https://www.pokemon-card.com/products/sm/sm2.html",
+		"https://www.pokemon-card.com/products/sm/sm2p.html",
+		"https://www.pokemon-card.com/products/sm/sm4.html",
+		"https://www.pokemon-card.com/products/sm/sm5p.html",
+		"https://www.pokemon-card.com/ex/sm12a"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"pikachu-s-new-friends": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pikachu-s-new-friends.json",
+				"sha256": "833d2f112d8a73e037c50a46cdf3e2f9da6c7038b74996c3f0f412d4453e7cdb"
+			},
+			"great-detective-pikachu": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/great-detective-pikachu.json",
+				"sha256": "bab191fa081ae1a8fbea493dd4e5dedc3134627eed434a5533488786cb36ccd0"
+			},
+			"enhanced-expansion-pack-sun-moon": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/enhanced-expansion-pack-sun-moon.json",
+				"sha256": "aadd19cf27757dc1a61f39b5ca90ba8568b8d9347e8291cbf24dfe42bbf83481"
+			},
+			"islands-await-you": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/islands-await-you.json",
+				"sha256": "f1be4e78def464a350d6700ac44c29df12797cdc65dc28862a64efeb8e5d7693"
+			},
+			"facing-a-new-trial": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/facing-a-new-trial.json",
+				"sha256": "5fa593eb2480fb1ad67a44bce67b641ac7c90ed63384073fcbb03b1a550a1847"
+			},
+			"ultradimensional-beasts": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ultradimensional-beasts.json",
+				"sha256": "715602434d907bd303c00c0db803ecc7c715f5d0f013c13f6acedd7b5cc03e02"
+			},
+			"ultra-force": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ultra-force.json",
+				"sha256": "fb8af111be7e644d05d7c713845f492bfabbf1ad50893190fe07b4397c64c0e9"
+			},
+			"tag-all-stars": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/tag-all-stars.json",
+				"sha256": "999379c53164ed2a0a521dd7b0e793b5335dc0a889115b12ed1d4f98de90e647"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"SM0": "https://tcgcsv.com/tcgplayer/85/23674/products",
+		"SMP2": "https://tcgcsv.com/tcgplayer/85/23869/products",
+		"SM1p": "https://tcgcsv.com/tcgplayer/85/23880/products",
+		"SM2K": "https://tcgcsv.com/tcgplayer/85/23677/products",
+		"SM2p": "https://tcgcsv.com/tcgplayer/85/23693/products",
+		"SM4A": "https://tcgcsv.com/tcgplayer/85/23682/products",
+		"SM5p": "https://tcgcsv.com/tcgplayer/85/23695/products",
+		"SM12a": "https://tcgcsv.com/tcgplayer/85/23709/products"
+	},
+	"cards": {
+		"SM0-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33001"
+		},
+		"SM0-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33002"
+		},
+		"SM0-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33003"
+		},
+		"SM0-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33004"
+		},
+		"SMP2-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36718"
+		},
+		"SMP2-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36719"
+		},
+		"SMP2-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36720"
+		},
+		"SMP2-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36721"
+		},
+		"SMP2-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36722"
+		},
+		"SMP2-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36723"
+		},
+		"SMP2-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36724"
+		},
+		"SMP2-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36725"
+		},
+		"SMP2-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36726"
+		},
+		"SMP2-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36727"
+		},
+		"SMP2-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36728"
+		},
+		"SMP2-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36729"
+		},
+		"SMP2-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36730"
+		},
+		"SMP2-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36731"
+		},
+		"SMP2-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36732"
+		},
+		"SMP2-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36733"
+		},
+		"SMP2-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36734"
+		},
+		"SMP2-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36735"
+		},
+		"SMP2-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36736"
+		},
+		"SMP2-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36737"
+		},
+		"SMP2-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36738"
+		},
+		"SMP2-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36739"
+		},
+		"SMP2-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36740"
+		},
+		"SMP2-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36741"
+		},
+		"SMP2-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36742"
+		},
+		"SM1p-GRA": {
+			"reference": "069",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33281"
+		},
+		"SM1p-FIR": {
+			"reference": "070",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33282"
+		},
+		"SM1p-PSY": {
+			"reference": "071",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33283"
+		},
+		"SM1p-MET": {
+			"reference": "072",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33284"
+		},
+		"SM1p-FAI": {
+			"reference": "073",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33285"
+		},
+		"SM2K-062": {
+			"printed": "062/050"
+		},
+		"SM2p-066": {
+			"printed": "066/049"
+		},
+		"SM2p-WAT": {
+			"reference": "no-067",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33517"
+		},
+		"SM2p-LIG": {
+			"reference": "no-068",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33518"
+		},
+		"SM2p-FIG": {
+			"reference": "no-069",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33519"
+		},
+		"SM2p-DAR": {
+			"reference": "no-070",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33520"
+		},
+		"SM4A-062": {
+			"printed": "062/050"
+		},
+		"SM5p-WAT": {
+			"reference": "no-064"
+		},
+		"SM5p-LIG": {
+			"reference": "no-065"
+		},
+		"SM5p-PSY": {
+			"reference": "no-066"
+		},
+		"SM5p-FIG": {
+			"reference": "no-067"
+		},
+		"SM5p-MET": {
+			"reference": "no-068"
+		},
+		"SM12a-GRA": {
+			"reference": "no-227"
+		},
+		"SM12a-FIR": {
+			"reference": "no-228"
+		},
+		"SM12a-WAT": {
+			"reference": "no-229"
+		},
+		"SM12a-LIG": {
+			"reference": "no-230"
+		},
+		"SM12a-PSY": {
+			"reference": "no-231"
+		},
+		"SM12a-FIG": {
+			"reference": "no-232"
+		},
+		"SM12a-DAR": {
+			"reference": "no-233"
+		},
+		"SM12a-MET": {
+			"reference": "no-234"
+		},
+		"SM12a-FAI": {
+			"reference": "no-235"
+		}
+	}
+}

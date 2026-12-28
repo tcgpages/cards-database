@@ -1,0 +1,31 @@
+meta {
+  name: Japanese SM2p checklist
+  type: http
+  seq: 129
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM2p
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM2p
+  res.body.name: eq 新たなる試練の向こう
+  res.body.cardCount.official: eq 49
+  res.body.cardCount.total: eq 70
+  res.body.cards.length: eq 70
+}
+
+tests {
+  test("Japanese SM2p has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 66 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "LIG", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM2p-" + n))
+    expect(cards.find(card => card.localId === "066").name).to.equal("基本悪エネルギー")
+    expect(cards.find(card => card.localId === "DAR").name).to.equal("基本悪エネルギー")
+  })
+}
