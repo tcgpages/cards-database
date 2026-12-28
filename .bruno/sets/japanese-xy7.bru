@@ -1,0 +1,31 @@
+meta {
+  name: Japanese XY7 checklist
+  type: http
+  seq: 168
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY7
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY7
+  res.body.name: eq バンデットリング
+  res.body.cardCount.official: eq 81
+  res.body.cardCount.total: eq 97
+  res.body.cards.length: eq 97
+}
+
+tests {
+  test("Japanese XY7 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 97 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY7-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ナゾノクサ")
+    expect(cards.find(card => card.localId === "081").name).to.equal("バッドエネルギー")
+    expect(cards.find(card => card.localId === "097").name).to.equal("トレーナーズポスト")
+  })
+}
