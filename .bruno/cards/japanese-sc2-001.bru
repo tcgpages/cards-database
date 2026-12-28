@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SC2-001 printing
+  type: http
+  seq: 315
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SC2-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SC2-001
+  res.body.name: eq リザードンV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 220
+  res.body.dexId[0]: eq 6
+  res.body.attacks[0].name: eq ツメできりさく
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 594285
+}

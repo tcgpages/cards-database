@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SO checklist
+  type: http
+  seq: 322
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SO
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SO
+  res.body.name: eq スペシャルデッキセット リザードンVSTAR vs レックウザVMAX
+  res.body.cardCount.official: eq 30
+  res.body.cardCount.total: eq 32
+  res.body.cards.length: eq 32
+}
+
+tests {
+  test("Japanese SO has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 30 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIR", "LIG")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SO-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("リザードンV")
+    expect(cards.find(card => card.localId === "LIG").name).to.equal("基本雷エネルギー")
+    expect(cards.find(card => card.localId === "030").name).to.equal("マグマの滝壺")
+  })
+}

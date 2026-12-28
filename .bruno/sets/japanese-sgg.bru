@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SGG checklist
+  type: http
+  seq: 320
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SGG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SGG
+  res.body.name: eq ハイクラスデッキ「ゲンガーVMAX」
+  res.body.cardCount.official: eq 19
+  res.body.cardCount.total: eq 21
+  res.body.cards.length: eq 21
+}
+
+tests {
+  test("Japanese SGG has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SGG-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ゲンガーV")
+    expect(cards.find(card => card.localId === "DAR").name).to.equal("基本悪エネルギー")
+    expect(cards.find(card => card.localId === "019").name).to.equal("いちげきエネルギー")
+  })
+}

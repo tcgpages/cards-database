@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SO-002 printing
+  type: http
+  seq: 323
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SO-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SO-002
+  res.body.name: eq リザードンVSTAR
+  res.body.stage: eq VSTAR
+  res.body.dexId[0]: eq 6
+  res.body.attacks[1].name: eq スターブレイズ
+}
