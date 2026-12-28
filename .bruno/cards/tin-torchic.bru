@@ -1,0 +1,27 @@
+meta {
+  name: Torchic Nintendo 017
+  type: http
+  seq: 64
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/np-17
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq np-17
+  res.body.name: eq Torchic
+}
+
+tests {
+  test("the EX Deck Tin Torchic has a separate product from the nonfoil Target copy", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    expect(prints.filter(p => p.type === "normal" && !p.foil).map(p => p.thirdParty.tcgplayer))
+      .to.deep.equal([153317])
+    expect(prints.filter(p => p.type === "holo" && p.foil === "cosmos").map(p => p.thirdParty.tcgplayer))
+      .to.deep.equal([89953])
+  })
+}

@@ -1,0 +1,29 @@
+meta {
+  name: Holon Phantoms Defense Forme Deoxys
+  type: http
+  seq: 62
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/ex13-4
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ex13-4
+  res.body.hp: eq 80
+}
+
+tests {
+  test("the Defense Forme set logo identifies the reverse of the same product", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    const stamped = prints.filter(p => p.stamp?.join("+") === "set-logo")
+    expect(stamped).to.have.lengthOf(1)
+    expect(stamped[0].type).to.equal("reverse")
+    expect(stamped[0].thirdParty.tcgplayer).to.equal(84762)
+    expect(prints.filter(p => p.type === "holo" && !p.stamp?.length && p.thirdParty?.tcgplayer === 84762))
+      .to.have.lengthOf(1)
+  })
+}
