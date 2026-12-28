@@ -1,0 +1,20 @@
+meta {
+  name: Japanese miscellaneous series
+  type: http
+  seq: 846
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/series/misc
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq misc
+  res.body.name: eq その他
+  res.body.sets.length: eq 1
+  res.body.sets[0].id: eq miscp
+  res.body.sets[0].cardCount.total: eq 1
+}

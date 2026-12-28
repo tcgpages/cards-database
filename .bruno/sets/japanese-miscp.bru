@@ -1,0 +1,26 @@
+meta {
+  name: Japanese miscellaneous promo membership
+  type: http
+  seq: 845
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/miscp
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq miscp
+  res.body.name: eq その他のプロモカード
+  res.body.serie.id: eq misc
+  res.body.serie.name: eq その他
+  res.body.cardCount.official: eq 1
+  res.body.cardCount.total: eq 1
+  res.body.cardCount.holo: eq 4
+  res.body.cards.length: eq 1
+  res.body.cards[0].id: eq miscp-001
+  res.body.cards[0].name: eq エンシェントミュウ
+  res.body.releaseDate: eq 1999-07-17
+}

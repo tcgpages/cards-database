@@ -1,0 +1,69 @@
+{
+	"description": "Expose the existing Japanese Ancient Mew in its original miscellaneous series.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"miscp": {
+			"official": 1,
+			"total": 1
+		}
+	},
+	"method": [
+		"Keep the upstream identifiers misc, miscp and miscp-001 and the existing Japanese display name. Align the Asian directory and source names with those IDs so both series and card discovery can resolve the same set. Use a Japanese translation of the existing collection header.",
+		"Use the first Japanese movie pamphlet release on 17 July 1999. Pokémon Japan confirms the original and 2019 film prints are the same card. The Japanese card entry supplies the Basic stage, PSYCHE attack and the C ruling. Keep the international source separate.",
+		"Keep the four existing Japanese holo variants and reserve the 2020 Korean print for ko. Keep the Nintedo error reference. The 2019 release has its own product. The generic Power of One item does not identify which corrected foil and is omitted."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/info/2019/20190726_001993.html",
+		"https://www.suruga-ya.jp/kaitori/kaitori_detail/G6609870",
+		"https://bulbapedia.bulbagarden.net/wiki/Ancient_Mew_(The_Power_of_One_promo)",
+		"https://tcgcsv.com/tcgplayer/85/24172/products"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"miscellaneous-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/miscellaneous-promos.json",
+				"sha256": "cce543b183b891ec95a4d6ded3ac6b43c2378a1959ec635532d4d891a66d4d28"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"miscp-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36903",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large//036903_P_MYUU.jpg",
+			"originalPath": "data-asia/Miscellaneous/Miscellaneous Promos/001.ts",
+			"checklist": "ancient-mew"
+		}
+	}
+}

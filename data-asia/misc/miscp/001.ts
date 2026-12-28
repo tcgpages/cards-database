@@ -1,5 +1,5 @@
 import { Card } from '../../../interfaces'
-import Set from "../Miscellaneous Promos"
+import Set from "../miscp"
 
 const card: Card = {
 	name: {
@@ -14,7 +14,8 @@ const card: Card = {
 	hp: 30,
 	types: ["Psychic"],
 
-	stage: "Stage1",
+	stage: "Basic",
+	regulationMark: "C",
 
 	attacks: [
 		{
@@ -23,7 +24,7 @@ const card: Card = {
 				"Psychic",
 			],
 			name: {
-				ja: "サイケ",
+				ja: "PSYCHE",
 			},
 			damage: "40",
 		},
@@ -31,7 +32,7 @@ const card: Card = {
 	weaknesses: [
 		{
 			type: "Psychic",
-			value: "x2"
+			value: "×2"
 		},
 	],
 
@@ -43,6 +44,7 @@ const card: Card = {
 			type: 'holo',
 			foil: 'glitter',
 			subtype: 'nintedo-error',
+			languages: ["ja"],
 			thirdParty: {
 				tcgplayer: 674624
 			},
@@ -51,24 +53,29 @@ const card: Card = {
 		{
 			type: 'holo',
 			foil: 'cosmos',
-			subtype: '1995-1998-copyright'
+			subtype: '1995-1998-copyright',
+			languages: ["ja"],
 		},
 		// japanese version 1 (corrected)
 		{
 			type: 'holo',
+			languages: ["ja"],
 			foil: 'glitter',
 		},
 		// japanese 2019 reprint
 		{
 			type: 'holo',
 			foil: 'glitter',
-			subtype: '2019-copyright'
+			subtype: '2019-copyright',
+			languages: ["ja"],
+			thirdParty: { tcgplayer: 617407 },
 		},
 		// korean 2020 reprint
 		{
 			type: 'holo',
 			foil: 'glitter',
-			subtype: '2020-copyright'
+			subtype: '2020-copyright',
+			languages: ["ko"],
 		},
 	],
 
