@@ -1,0 +1,30 @@
+meta {
+  name: Japanese El checklist
+  type: http
+  seq: 704
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/El
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq El
+  res.body.name: eq エキスパートデッキ リーフィアVSメタグロス ＋Online（リーフィアデッキ）
+  res.body.cardCount.official: eq 15
+  res.body.cardCount.total: eq 15
+  res.body.cards.length: eq 15
+}
+
+tests {
+  test("Japanese El has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 15 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "El-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ロゼリア")
+    expect(cards.find(card => card.localId === "015").name).to.equal("レインボーエネルギー")
+  })
+}

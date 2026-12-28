@@ -1,0 +1,30 @@
+meta {
+  name: Japanese DPt4-Slp checklist
+  type: http
+  seq: 697
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DPt4-Slp
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt4-Slp
+  res.body.name: eq 構築スタンダードデッキ「アルセウスLV.X雷＆超」
+  res.body.cardCount.official: eq 17
+  res.body.cardCount.total: eq 17
+  res.body.cards.length: eq 17
+}
+
+tests {
+  test("Japanese DPt4-Slp has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 17 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DPt4-Slp-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ラクライ")
+    expect(cards.find(card => card.localId === "017").name).to.equal("ママのきづかい")
+  })
+}

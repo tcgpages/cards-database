@@ -1,0 +1,20 @@
+meta {
+  name: Japanese DPt4-Sgf-011 printing
+  type: http
+  seq: 711
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt4-Sgf-011
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt4-Sgf-011
+  res.body.name: eq アルセウスLV.X
+  res.body.hp: eq 120
+  res.body.stage: eq LEVEL-UP
+  res.body.evolveFrom: eq アルセウス
+}

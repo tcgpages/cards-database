@@ -1,0 +1,30 @@
+meta {
+  name: Japanese L2-Sb checklist
+  type: http
+  seq: 707
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/L2-Sb
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-Sb
+  res.body.name: eq 構築スタンダードデッキ「バンギラス悪」
+  res.body.cardCount.official: eq 19
+  res.body.cardCount.total: eq 19
+  res.body.cards.length: eq 19
+}
+
+tests {
+  test("Japanese L2-Sb has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 19 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "L2-Sb-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("サワムラー")
+    expect(cards.find(card => card.localId === "019").name).to.equal("特殊悪エネルギー")
+  })
+}

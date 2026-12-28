@@ -1,0 +1,18 @@
+meta {
+  name: Japanese L2-Sh-007 printing
+  type: http
+  seq: 715
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L2-Sh-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-Sh-007
+  res.body.name: eq ハガネール
+  res.body.variants_detailed.length: eq 4
+}

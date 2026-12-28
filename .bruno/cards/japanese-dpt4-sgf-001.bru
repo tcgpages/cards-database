@@ -1,0 +1,23 @@
+meta {
+  name: Japanese DPt4-Sgf-001 printing
+  type: http
+  seq: 696
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt4-Sgf-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt4-Sgf-001
+  res.body.name: eq モンジャラ
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 114
+  res.body.attacks[0].name: eq もってくる
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 675982
+}

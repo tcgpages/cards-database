@@ -1,0 +1,18 @@
+meta {
+  name: Japanese Ran-019 printing
+  type: http
+  seq: 712
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Ran-019
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Ran-019
+  res.body.name: eq イーブイ
+  res.body.dexId[0]: eq 133
+}

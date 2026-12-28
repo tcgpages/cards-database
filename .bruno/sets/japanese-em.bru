@@ -1,0 +1,30 @@
+meta {
+  name: Japanese Em checklist
+  type: http
+  seq: 705
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/Em
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Em
+  res.body.name: eq エキスパートデッキ リーフィアVSメタグロス ＋Online（メタグロスデッキ）
+  res.body.cardCount.official: eq 14
+  res.body.cardCount.total: eq 14
+  res.body.cards.length: eq 14
+}
+
+tests {
+  test("Japanese Em has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 14 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "Em-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ムウマ")
+    expect(cards.find(card => card.localId === "014").name).to.equal("ジャッジマン")
+  })
+}
