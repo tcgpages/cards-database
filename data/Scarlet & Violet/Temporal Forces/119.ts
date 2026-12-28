@@ -92,6 +92,14 @@ const card: Card = {
 			type: "reverse",
 			foil: "galaxy",
 			stamp: ["gamestop"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 761962, tcgplayer: 543954 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
+			foil: "galaxy",
+			stamp: ["gamestop"],
 			thirdParty: {
 				cardmarket: 761962,
 			}

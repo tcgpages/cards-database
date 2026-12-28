@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Sobble",
 		fr: "Larméléon",
@@ -52,15 +52,14 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 212996 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "holo",
-				foil: "cosmos",
-				languages: ["en"],
-				thirdParty: { tcgplayer: 212996 }
-			}
-		],
 		normal: true,
 		reverse: true,
 		holo: false,

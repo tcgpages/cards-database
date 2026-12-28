@@ -44,6 +44,13 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["squirtle"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 524029, cardmarket: 524029 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["squirtle"],
 
 			thirdParty: {
 				tcgplayer: 742019,

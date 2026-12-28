@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Air Balloon",
 		fr: "Ballon",
@@ -28,21 +28,19 @@ const card: Card = {
 	trainerType: "Tool",
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476086 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476086 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "holo",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476086 }
-			},
-			{
-				type: "normal",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476086 }
-			}
-		],
 		normal: true,
 		reverse: true,
 		holo: false,

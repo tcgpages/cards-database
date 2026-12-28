@@ -1,12 +1,12 @@
 /* eslint-disable sort-keys */
 import pathLib from 'node:path'
-import { Card, Set, SupportedLanguages, Types, variant_detailed, VariantStamps, VariantType } from '../../../interfaces'
+import { Card, Set, SupportedLanguages, Types, VariantStamps, VariantType } from '../../../interfaces'
 import { CardResume, Card as CardSingle, variant_detailed as ApiVariantDetailed } from '../../../meta/definitions/api'
 import { getSet, setToSetSimple } from './setUtil'
 import translate from './translationUtil'
 import { DB_PATH, cardIsLegal, fetchRemoteFile, getDataFolder, getLastEdit, resolveText, smartGlob } from './util'
 import { objectMap, objectPick } from '@dzeio/object-util'
-import { formatVariant, variantToIdentifier, variantsForLanguage } from "./variantUtil.ts";
+import { formatVariant, variantToIdentifier, printingsForLanguage, type Printing } from "./variantUtil.ts";
 
 export async function getCardPictures(cardId: string, card: Card, lang: SupportedLanguages): Promise<string | undefined> {
 
@@ -41,7 +41,7 @@ export async function cardToCardSimple(id: string, card: Card, lang: SupportedLa
 	}
 }
 
-function variantsDetailedToVariants(variants_detailed: Array<variant_detailed>): CardSingle['variants'] {
+function variantsDetailedToVariants(variants_detailed: Array<Printing>): CardSingle['variants'] {
 	return {
 		firstEdition: variants_detailed?.some((variant) => variant.stamp?.some((stamp) => stamp === '1st-edition')) ?? false,
 		holo: variants_detailed?.some((variant) => variant.type === 'holo') ?? false,
@@ -87,15 +87,14 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		throw new Error(`Card (${localId}) dont exist in (${lang})`)
 	}
 
-	const variants = variantsForLanguage(card.variants, lang)
-	const detailed = Array.isArray(variants) ? variants : variants?.additional ?? []
+	const { flags: variants, detailed } = printingsForLanguage(card, lang)
 	const flags = variantsDetailedToVariants(detailed)
 	const details: ApiVariantDetailed[] = detailed.map(variant => ({
 		...formatVariant(variant, lang),
 		variantId: variantToIdentifier(variant)
 	} as ApiVariantDetailed))
 
-	if (!Array.isArray(variants)) {
+	if (variants) {
 		// Keep the original generated IDs and order. Only the separately
 		// documented printings receive a physical ID and product reference.
 		const base = {
@@ -121,7 +120,7 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		set: await setToSetSimple(card.set, lang),
 
 		variants: flags,
-		variants_detailed: Array.isArray(variants) || details.length ? details : undefined,
+		variants_detailed: !variants || details.length ? details : undefined,
 
 		dexId: card.dexId,
 		cameoDexIds: card.cameoDexIds,

@@ -99,6 +99,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 576682, tcgplayer: 228483 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['set-logo'],
 			thirdParty: {
 				cardmarket: 576682
 			}

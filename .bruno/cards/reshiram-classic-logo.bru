@@ -1,0 +1,19 @@
+meta {
+  name: Reshiram Classic Collection
+  type: http
+  seq: 52
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/cel25cc-CC020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq cel25cc-CC020
+  res.body.variants_detailed[0].stamp[0]: eq 25th-celebration
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 250337
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 576747
+}

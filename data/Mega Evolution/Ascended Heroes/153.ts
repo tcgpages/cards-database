@@ -1,7 +1,7 @@
-import { Card } from "../../../interfaces"
+import type { EnglishCard } from "../../../meta/english"
 import Set from "../Ascended Heroes"
 
-const card: Card = {
+const card: EnglishCard = {
 	set: Set,
 
 	name: {
@@ -71,6 +71,14 @@ const card: Card = {
 		de: "Es lebt in der Ozonschicht hoch über den Wolken und kann daher vom Boden aus nicht gesehen werden."
 	},
 
+	englishPrintings: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["pokemonxp"],
+			thirdParty: { tcgplayer: 714944 }
+		}
+	],
 	variants: [
 	{
 		type: "holo",
@@ -95,14 +103,7 @@ const card: Card = {
 			tcgplayer: 677111
 		}
 	},
-		{
-			type: "holo",
-			foil: "cosmos",
-			stamp: ["pokemonxp"],
-			languages: ["en"],
-			thirdParty: { tcgplayer: 714944 }
-		},
-	],
+],
 }
 
 export default card

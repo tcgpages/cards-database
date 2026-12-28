@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Zamazenta V",
 		fr: "Zamazenta V",
@@ -88,15 +88,14 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476065 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "holo",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476065 }
-			}
-		],
 		normal: false,
 		reverse: false,
 		holo: true,

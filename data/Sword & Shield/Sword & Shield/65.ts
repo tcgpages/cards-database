@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Pikachu",
 		fr: "Pikachu",
@@ -75,22 +75,20 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'reverse',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 253841 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 536263 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "reverse",
-				foil: "cosmos",
-				languages: ["en"],
-				thirdParty: { tcgplayer: 253841 }
-			},
-			{
-				type: "holo",
-				foil: "cosmos",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 536263 }
-			}
-		],
 		normal: true,
 		reverse: true,
 		holo: false,

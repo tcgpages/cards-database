@@ -138,6 +138,14 @@ const card: Card = {
 			type: "normal",
 			subtype: "unlimited",
 			stamp: ["poketour-99"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 275586, tcgplayer: 125897 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			subtype: "unlimited",
+			stamp: ["poketour-99"],
 			thirdParty: {
 				cardmarket: 275586
 			},

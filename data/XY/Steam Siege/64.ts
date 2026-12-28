@@ -1,17 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Steam Siege'
 
-const card: Card = {
-	variants: {
-		additional: [
-			{
-				type: 'holo',
-				foil: 'cosmos',
-				languages: ['en'],
-				thirdParty: { tcgplayer: 180721 }
-			}
-		]
-	},
+const card: EnglishCard = {
 	name: {
 		en: "Bisharp",
 		fr: "Scalproie",
@@ -24,6 +14,13 @@ const card: Card = {
 	illustrator: "Shin Nagasawa",
 	rarity: "Rare",
 	category: "Pokemon",
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 180721 }
+		}
+	],
 	set: Set,
 
 	dexId: [

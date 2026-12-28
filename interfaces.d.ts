@@ -38,7 +38,6 @@ export type VariantStamps = '1st-edition' | 'w-promo' | 'pre-release' | 'pokemon
 	| 'worlds-2024' | 'worlds-2023' | 'worlds-2022' | 'asia-2023-24' | 'thank-you' | 'jr-stamp-rally' | 'grey-star' | 'pop-tournament' | 'chase-moloney' | 'chicago-2009' | 'scrye' | 'inquest-gamer'
 	| 'jesse-parker' | 'gabriel-fernandez' | 'sakuya-ota' | 'shao-tong-yen' | 'poketour-99'  
 	| 'jose-cruz-galindo-resendiz' | '30th-anniversary' | '4th-place' | '3rd-place' | '2nd-place' | '1st-place' | 'toys-r-us' | 'build-a-bear'
-	| 'pokemonxp' | 'whats-your-favorite'
 
 export interface variant_detailed {
 	/**
@@ -108,9 +107,6 @@ export interface variant_detailed {
 }
 
 interface variants {
-	/** Documented extra printings alongside legacy generated finishes. */
-	additional?: variant_detailed[]
-
 	/**
 	 * Card base version
 	 */

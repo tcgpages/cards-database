@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Aurora Energy",
 		fr: "Énergie Boréale",
@@ -28,21 +28,19 @@ const card: Card = {
 	energyType: "Special",
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476131 }
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476131 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "normal",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476131 }
-			},
-			{
-				type: "holo",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476131 }
-			}
-		],
 		normal: true,
 		reverse: true,
 		holo: false,

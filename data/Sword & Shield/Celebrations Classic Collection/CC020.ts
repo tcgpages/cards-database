@@ -61,6 +61,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['25th-celebration'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 576747, tcgplayer: 250337 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['25th-celebration'],
 			thirdParty: {
 				cardmarket: 576747,
 				tcgplayer: 250301

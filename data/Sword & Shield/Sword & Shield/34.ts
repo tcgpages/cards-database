@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Cinderace",
 		fr: "Pyrobut",
@@ -92,21 +92,19 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 229422 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 475990 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "holo",
-				foil: "cosmos",
-				languages: ["en"],
-				thirdParty: { tcgplayer: 229422 }
-			},
-			{
-				type: "normal",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 475990 }
-			}
-		],
 		normal: false,
 		reverse: true,
 		holo: true,

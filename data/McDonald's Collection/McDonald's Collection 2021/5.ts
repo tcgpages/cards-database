@@ -70,6 +70,13 @@ const card: Card = {
 	variants: [
 		{
 			type: 'normal',
+			stamp: ['25th-celebration'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 538808, tcgplayer: 232320 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
 			stamp: ["25th-celebration"],
 
 			thirdParty: {
@@ -78,6 +85,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: 'holo',
+			stamp: ['25th-celebration'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 538823, tcgplayer: 232320 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'holo',
 			stamp: ["25th-celebration"],
 

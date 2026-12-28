@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Evolution Incense",
 		fr: "Encens d'Évolution",
@@ -28,15 +28,14 @@ const card: Card = {
 	trainerType: "Item",
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 498193 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "normal",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 498193 }
-			}
-		],
 		normal: true,
 		reverse: false,
 		holo: false,

@@ -41,6 +41,13 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["professor-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 176637 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["professor-program"],
 			thirdParty: {
 				tcgplayer: 176636
 			}

@@ -1,17 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Shining Legends'
 
-const card: Card = {
-	variants: {
-		additional: [
-			{
-				type: 'holo',
-				foil: 'cosmos',
-				languages: ['en'],
-				thirdParty: { tcgplayer: 247390 }
-			}
-		]
-	},
+const card: EnglishCard = {
 	name: {
 		en: "Pikachu",
 		fr: "Pikachu",
@@ -24,6 +14,13 @@ const card: Card = {
 	illustrator: "Kagemaru Himeno",
 	rarity: "Common",
 	category: "Pokemon",
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 247390 }
+		}
+	],
 	set: Set,
 
 	dexId: [

@@ -1,0 +1,27 @@
+meta {
+  name: Blissey Cosmos Holo
+  type: http
+  seq: 50
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/swsh10.5-052
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq swsh10.5-052
+}
+
+tests {
+  test("the Cosmos product belongs to Blissey and retains its Cardmarket ID", function () {
+    const prints = res.getBody().variants_detailed
+    const cosmos = prints.filter(p => p.type === "holo" && p.foil === "cosmos")
+    expect(cosmos).to.have.lengthOf(1)
+    expect(cosmos[0].thirdParty.tcgplayer).to.equal(279928)
+    expect(cosmos[0].thirdParty.cardmarket).to.equal(669498)
+    expect(prints.filter(p => !p.foil && p.thirdParty?.tcgplayer === 276967)).to.have.lengthOf(2)
+  })
+}

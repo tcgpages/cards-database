@@ -49,11 +49,25 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['national-championships'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 653292, tcgplayer: 278684 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['national-championships'],
 			thirdParty: {
 				cardmarket: 653292
 			}
 		},
 		{
+			type: 'reverse',
+			stamp: ['national-championships', 'staff'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 653293, tcgplayer: 718147 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'reverse',
 			stamp: ['national-championships', 'staff'],
 			thirdParty: {

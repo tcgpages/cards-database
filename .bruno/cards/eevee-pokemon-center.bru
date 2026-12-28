@@ -1,0 +1,25 @@
+meta {
+  name: Eevee Pokémon Center
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/svp-173
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq svp-173
+}
+
+tests {
+  test("only the stamped Eevee uses the Pokémon Center product", function () {
+    const prints = res.getBody().variants_detailed
+    expect(prints).to.have.lengthOf(2)
+    expect(prints.find(p => !p.stamp).thirdParty.tcgplayer).to.equal(610758)
+    expect(prints.find(p => p.stamp?.includes("pokemon-center")).thirdParty.tcgplayer).to.equal(610757)
+  })
+}

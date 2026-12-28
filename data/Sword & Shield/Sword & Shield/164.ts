@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Great Ball",
 		fr: "Super Ball",
@@ -28,15 +28,14 @@ const card: Card = {
 	trainerType: "Item",
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476118 }
+		}
+	],
 	variants: {
-		additional: [
-			{
-				type: "normal",
-				stamp: ["player-rewards-program"],
-				languages: ["en"],
-				thirdParty: { tcgplayer: 476118 }
-			}
-		],
 		normal: true,
 		reverse: true,
 		holo: false,
