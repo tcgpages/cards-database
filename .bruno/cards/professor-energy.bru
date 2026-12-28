@@ -1,0 +1,26 @@
+meta {
+  name: Professor Program Lightning Energy
+  type: http
+  seq: 53
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sve-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sve-012
+}
+
+tests {
+  test("the two stamped Cosmos parallels retain separate English products", function () {
+    const prints = res.getBody().variants_detailed.filter(p =>
+      p.size === "standard" && p.type === "reverse" && p.foil === "cosmos" && p.stamp?.length === 1)
+    const ids = stamp => prints.filter(p => p.stamp[0] === stamp).map(p => p.thirdParty.tcgplayer)
+    expect(ids("professor-program")).to.deep.equal([604498])
+    expect(ids("player-rewards-program")).to.deep.equal([651100])
+  })
+}
