@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SH checklist
+  type: http
+  seq: 300
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SH
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SH
+  res.body.name: eq ファミリーポケモンカードゲーム
+  res.body.cardCount.official: eq 53
+  res.body.cardCount.total: eq 59
+  res.body.cards.length: eq 59
+}
+
+tests {
+  test("Japanese SH has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 53 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SH-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ボクレー")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "053").name).to.equal("むしとりしょうねん")
+  })
+}

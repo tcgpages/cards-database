@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "莫魯貝可"
@@ -40,4 +41,43 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "モルペコ" },
+	illustrator: "Sanosuke Sakuma",
+	category: "Pokemon",
+	hp: 80,
+	types: ["Lightning"],
+
+	description: { ja: "どんなに 食べても すぐに お腹が すく。 電気で ローストした タネを 大切に 持ち歩く。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ねらってスパーク" },
+			cost: ["Lightning", "Colorless"],
+			effect: { ja: "相手のポケモン1匹に、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564208,
+				tcgplayer: 596203,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [877],
+}
+
+export const localized = { ja }
 export default card

@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SP5-004 printing
+  type: http
+  seq: 302
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SP5-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP5-004
+  res.body.name: eq ゲッコウガV-UNION
+  res.body.dexId[0]: eq 658
+  res.body.stage: eq V-UNION
+  res.body.attacks.length: eq 4
+  res.body.hp: eq 300
+}

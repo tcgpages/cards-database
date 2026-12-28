@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "伊布"
@@ -41,4 +42,44 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "イーブイ" },
+	illustrator: "0313",
+	category: "Pokemon",
+	hp: 50,
+	types: ["Colorless"],
+
+	description: { ja: "不安定な 遺伝子の おかげで さまざまな 進化の 可能性を 秘めている 特殊な ポケモン。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "れんぞくステップ" },
+			damage: "30×",
+			cost: ["Colorless"],
+			effect: { ja: "ウラが出るまでコインを投げ、オモテの数×30ダメージ。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564221,
+				tcgplayer: 596216,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [133],
+}
+
+export const localized = { ja }
 export default card

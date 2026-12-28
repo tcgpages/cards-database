@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "達克萊伊"
@@ -37,4 +38,43 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ダークライ" },
+	illustrator: "Uta",
+	category: "Pokemon",
+	hp: 110,
+	types: ["Darkness"],
+
+	description: { ja: "人々を 深い 眠りに 誘い 夢を 見せる 能力を 持つ。 新月の 夜に 活動する。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ダークカッター" },
+			damage: 90,
+			cost: ["Darkness", "Colorless", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Grass", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564218,
+				tcgplayer: 596213,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [491],
+}
+
+export const localized = { ja }
 export default card

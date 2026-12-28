@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "暴噬龜"
@@ -41,4 +42,45 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "カジリガメ" },
+	illustrator: "kodama",
+	category: "Pokemon",
+	hp: 140,
+	types: ["Water"],
+
+	description: { ja: "首が 伸び縮みする。 離れた ところから 首を 一気に 伸ばし 鋭い キバで 敵を しとめる。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "カムカメ" },
+
+	attacks: [
+		{
+			name: { ja: "ハードバイト" },
+			damage: "80+",
+			cost: ["Water", "Colorless", "Colorless"],
+			effect: { ja: "コインを1回投げオモテなら、50ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Lightning", value: "×2" }],
+	resistances: [],
+
+	retreat: 4,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564200,
+				tcgplayer: 596195,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [834],
+}
+
+export const localized = { ja }
 export default card

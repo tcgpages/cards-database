@@ -1,0 +1,18 @@
+meta {
+  name: Existing zh-tw SP5
+  type: http
+  seq: 301
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/sets/SP5
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP5
+  res.body.cardCount.official: eq 0
+  res.body.cards.length: eq 4
+}

@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "薩戮德"
@@ -48,4 +49,49 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ザルード" },
+	illustrator: "Anesaki Dynamic",
+	category: "Pokemon",
+	hp: 110,
+	types: ["Grass"],
+
+	description: { ja: "体に 生える ツルは ちぎれると 土の 栄養分となって 森の 植物たちを 育てるのだ。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ひっかく" },
+			damage: 20,
+			cost: ["Colorless"],
+		},
+		{
+			name: { ja: "あばれムチ" },
+			damage: "40+",
+			cost: ["Grass", "Colorless"],
+			effect: { ja: "コインを1回投げオモテなら、30ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fire", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564190,
+				tcgplayer: 596185,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [893],
+}
+
+export const localized = { ja }
 export default card

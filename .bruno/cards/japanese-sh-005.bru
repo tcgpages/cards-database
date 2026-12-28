@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SH-005 printing
+  type: http
+  seq: 300
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SH-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SH-005
+  res.body.name: eq タルップルV
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 210
+  res.body.dexId[0]: eq 842
+  res.body.attacks[0].name: eq ずつき
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564189
+}

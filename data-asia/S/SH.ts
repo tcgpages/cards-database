@@ -19,4 +19,13 @@ const set: Set = {
 	}
 }
 
+const ja: Set = {
+	id: set.id,
+	name: { ja: "ファミリーポケモンカードゲーム" },
+	serie: serie,
+	cardCount: { official: 53 },
+	releaseDate: { ja: "2021-07-09" },
+}
+
+export const localized = { ja }
 export default set

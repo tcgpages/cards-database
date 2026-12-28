@@ -3,6 +3,7 @@ import Set from "../S-P"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "破破舵輪VMAX"
@@ -46,4 +47,23 @@ const card: Card = {
 	regulationMark: "D"
 }
 
+const ja: Card = {
+	set: Set,
+	name: { ja: "基本超エネルギー" },
+	category: "Energy",
+	energyType: "Normal",
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 649807,
+				cardmarket: 525050,
+			},
+		},
+	],
+	rarity: "Promo",
+}
+
+export const localized = { ja }
 export default card

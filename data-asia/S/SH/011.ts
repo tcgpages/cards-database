@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "燒火蚣"
@@ -44,4 +45,48 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ヤクデ" },
+	illustrator: "miki kudo",
+	category: "Pokemon",
+	hp: 80,
+	types: ["Fire"],
+
+	description: { ja: "発熱した 体で 獲物を 締め上げる。 こんがり 焼けたら むしゃむしゃ いただくのだ。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "かじる" },
+			damage: 10,
+			cost: ["Fire"],
+		},
+		{
+			name: { ja: "ひのこ" },
+			damage: 20,
+			cost: ["Fire", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Water", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564195,
+				tcgplayer: 596190,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [850],
+}
+
+export const localized = { ja }
 export default card

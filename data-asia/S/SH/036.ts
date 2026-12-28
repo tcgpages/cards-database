@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "索羅亞克"
@@ -48,4 +49,47 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ゾロアーク" },
+	illustrator: "Kouki Saitou",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Darkness"],
+
+	description: { ja: "人間に 棲み処を 暴かれそうに なると 幻を みせて 森を 彷徨わせ 続ける という。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "ゾロア" },
+
+	attacks: [
+		{
+			name: { ja: "ダブルクロー" },
+			damage: "40×",
+			cost: ["Colorless"],
+			effect: { ja: "コインを2回投げ、オモテの数×40ダメージ。" },
+		},
+		{
+			name: { ja: "ナイトバースト" },
+			damage: 100,
+			cost: ["Darkness", "Darkness", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Grass", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564220 },
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [571],
+}
+
+export const localized = { ja }
 export default card
