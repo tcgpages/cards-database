@@ -1,0 +1,20 @@
+meta {
+  name: Japanese S-P-unnumbered-37794 printing
+  type: http
+  seq: 791
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S-P-unnumbered-37794
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S-P-unnumbered-37794
+  res.body.name: eq 勝利の証
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].stamp[0]: eq 1st-place
+}

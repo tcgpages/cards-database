@@ -15,8 +15,8 @@ assert {
   res.body.id: eq S-P
   res.body.name: eq ソード&シールド プロモカード
   res.body.cardCount.official: eq 0
-  res.body.cardCount.total: eq 333
-  res.body.cards.length: eq 333
+  res.body.cardCount.total: eq 343
+  res.body.cards.length: eq 343
 }
 
 tests {
@@ -61,6 +61,12 @@ tests {
       "333", "334", "335", "336", "337", "338", "339", "340", "341",
       "342", "343", "344", "345", "346", "347", "348", "349", "350",
     ]
+    expect(numbers).to.have.length(333)
+    numbers.push(
+      "unnumbered-37794", "unnumbered-37795", "unnumbered-37796", "unnumbered-42092",
+      "unnumbered-42930", "unnumbered-42931", "unnumbered-42932", "unnumbered-42933",
+      "unnumbered-42934", "unnumbered-42935",
+    )
     expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S-P-" + n))
     expect(cards.find(card => card.localId === "060").name).to.equal("基本草エネルギー")
     expect(cards.find(card => card.localId === "064").name).to.equal("基本超エネルギー")

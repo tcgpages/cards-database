@@ -1,5 +1,5 @@
 {
-	"description": "Japanese printings in Asian sets whose titles, checklists or card identities differ between languages.",
+	"description": "Japanese printings in Asian sets whose titles, checklists or card identities differ between languages. Include the documented unnumbered S-P promotional cards.",
 	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
 	"setCounts": {
 		"SVHK": {
@@ -20,7 +20,7 @@
 		},
 		"S-P": {
 			"official": 0,
-			"total": 333
+			"total": 343
 		}
 	},
 	"method": [
@@ -29,7 +29,9 @@
 		"Use matching card and printing references only. No artwork or generated files.",
 		"SH uses the Japanese 53-card denominator plus six Basic Energy. Preserve deck silhouettes in the references and do not pick a single TCGplayer link for cards sold under multiple separate stamp IDs. SP5 follows the four-part V-UNION numbering used on Japanese S8a. For each piece, use the full Japanese gameplay data from its combined entry.",
 		"S-P keeps the existing promo ID and zero denominator. Use the visible collector number on the 2023 Energy scans. Numbers 064 through 067 have unrelated Traditional Chinese source records, so use the same language-specific export as the decks. Keep 134, 194 through 207, 222 and 233 out absent an issued Japanese printing. No invented IDs for prizes.",
-		"Check S-P against the Japanese fronts, distribution listings and product groups. Normalize mirror prints as reverse with mirror foil. No separate variants for event stamps. No artwork copied."
+		"Check S-P against the Japanese fronts, distribution listings and product groups. Normalize mirror prints as reverse with mirror foil. No separate variants for event stamps. No artwork copied.",
+		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
+		"Use the three tournament groups and the Worlds 2022 participant card. The nine Victory Proof cards carry D. The Champions Festival print carries F. Japanese database images 42936 through 42943 already show 329 through 336/S-P. Do not duplicate them."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/products/sv/svh.html",
@@ -1172,6 +1174,75 @@
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/42913",
 			"printed": "350/S-P",
 			"sourceFront": "1271d73d14926ad39938fc228679f7bd"
+		},
+		"S-P-unnumbered-37794": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37794",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037794_T_SHOURINOSHOUYUUSHOU.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "champion_champions_league_2020_aichi_stamp",
+			"checklist": "no-353"
+		},
+		"S-P-unnumbered-37795": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37795",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037795_T_SHOURINOSHOUKURAI.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "2nd_place_champions_league_2020_aichi_stamp",
+			"checklist": "no-352"
+		},
+		"S-P-unnumbered-37796": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37796",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037796_T_SHOURINOSHOUKURAI.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "3rd_place_champions_league_2020_aichi_stamp",
+			"checklist": "no-351"
+		},
+		"S-P-unnumbered-42092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42092",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042092_T_CHIXYANPIONZUFUESUTEIBARU.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2022",
+			"checklist": "no-365"
+		},
+		"S-P-unnumbered-42930": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42930",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042930_T_SHIXYOURINOAKASHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "champion_champions_league_2023_yokohama_stamp",
+			"checklist": "no-371"
+		},
+		"S-P-unnumbered-42931": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42931",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042931_T_SHIXYOURINOAKASHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "2nd_place_champions_league_2023_yokohama_stamp",
+			"checklist": "no-370"
+		},
+		"S-P-unnumbered-42932": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42932",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042932_T_SHIXYOURINOAKASHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "3rd_place_champions_league_2023_yokohama_stamp",
+			"checklist": "no-369"
+		},
+		"S-P-unnumbered-42933": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42933",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042933_T_SHIXYOURINOAKASHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "champion_champions_league_2023_kyoto_stamp",
+			"checklist": "no-368"
+		},
+		"S-P-unnumbered-42934": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42934",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042934_T_SHIXYOURINOAKASHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "2nd_place_champions_league_2023_kyoto_stamp",
+			"checklist": "no-367"
+		},
+		"S-P-unnumbered-42935": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42935",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042935_T_SHIXYOURINOAKASHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "3rd_place_champions_league_2023_kyoto_stamp",
+			"checklist": "no-366"
 		}
 	}
 }
