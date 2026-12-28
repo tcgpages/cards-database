@@ -1,0 +1,22 @@
+meta {
+  name: Japanese J-002 printing
+  type: http
+  seq: 515
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/J-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq J-002
+  res.body.name: eq ラティアスとラティオス
+  res.body.hp: eq 120
+  res.body.dexId[0]: eq 380
+  res.body.dexId[1]: eq 381
+  res.body.variants_detailed[0].size: eq jumbo
+  res.body.variants_detailed[0].foil: eq mirror
+}

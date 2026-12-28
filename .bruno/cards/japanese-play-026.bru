@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PLAY-026 printing
+  type: http
+  seq: 517
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PLAY-026
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PLAY-026
+  res.body.name: eq ブラッキー☆
+  res.body.dexId[0]: eq 197
+  res.body.variants_detailed[0].foil: eq cosmos
+}

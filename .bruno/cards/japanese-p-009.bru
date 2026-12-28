@@ -1,0 +1,18 @@
+meta {
+  name: Japanese P-009 printing
+  type: http
+  seq: 512
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/P-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq P-009
+  res.body.name: eq マサキ
+  res.body.trainerType: eq Supporter
+}

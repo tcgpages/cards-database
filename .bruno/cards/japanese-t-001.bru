@@ -1,0 +1,18 @@
+meta {
+  name: Japanese T-001 printing
+  type: http
+  seq: 518
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/T-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq T-001
+  res.body.name: eq ブースター
+  res.body.evolveFrom: eq イーブイ
+}

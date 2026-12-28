@@ -1,0 +1,20 @@
+meta {
+  name: Japanese J-001 printing
+  type: http
+  seq: 514
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/J-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq J-001
+  res.body.name: eq 時を超えたセレビィ
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 251
+  res.body.variants_detailed[0].size: eq jumbo
+}

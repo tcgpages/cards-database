@@ -1,0 +1,30 @@
+meta {
+  name: Japanese PLAY checklist
+  type: http
+  seq: 508
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PLAY
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PLAY
+  res.body.name: eq PLAY プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 32
+  res.body.cards.length: eq 32
+}
+
+tests {
+  test("Japanese PLAY has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 32 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PLAY-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("レジアイスex")
+    expect(cards.find(card => card.localId === "032").name).to.equal("ジラーチex")
+  })
+}
