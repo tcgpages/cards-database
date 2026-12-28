@@ -1,0 +1,22 @@
+meta {
+  name: Japanese CLK-014 printing
+  type: http
+  seq: 287
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLK-014
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLK-014
+  res.body.name: eq ミュウツー
+  res.body.hp: eq 130
+  res.body.retreat: eq 2
+  res.body.attacks[0].name: eq サイコキネシス
+  res.body.attacks[0].cost[0]: eq Colorless
+  res.body.attacks[0].cost[1]: eq Colorless
+}
