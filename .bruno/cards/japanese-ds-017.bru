@@ -1,0 +1,26 @@
+meta {
+  name: Japanese DS-017 printing
+  type: http
+  seq: 153
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DS-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DS-017
+  res.body.name: eq クリムガン
+  res.body.dexId[0]: eq 621
+  res.body.hp: eq 110
+  res.body.rarity: eq None
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569204
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 602837
+  res.body.attacks[0].name: eq にらんでかみつく
+}

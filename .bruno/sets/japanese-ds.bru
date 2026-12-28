@@ -1,0 +1,30 @@
+meta {
+  name: Japanese DS checklist
+  type: http
+  seq: 153
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DS
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DS
+  res.body.name: eq ドラゴンセレクション
+  res.body.cardCount.official: eq 20
+  res.body.cardCount.total: eq 20
+  res.body.cards.length: eq 20
+}
+
+tests {
+  test("Japanese DS has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DS-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ミニリュウ")
+    expect(cards.find(card => card.localId === "020").name).to.equal("学習装置")
+  })
+}

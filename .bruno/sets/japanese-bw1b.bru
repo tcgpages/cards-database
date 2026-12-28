@@ -1,0 +1,32 @@
+meta {
+  name: Japanese BW1b checklist
+  type: http
+  seq: 151
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/BW1b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW1b
+  res.body.name: eq ホワイトコレクション
+  res.body.cardCount.official: eq 53
+  res.body.cardCount.total: eq 56
+  res.body.cards.length: eq 56
+}
+
+tests {
+  test("Japanese BW1b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 56 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "BW1b-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ツタージャ")
+    expect(cards.find(card => card.localId === "053").name).to.equal("チェレン")
+    expect(cards.find(card => card.localId === "056").name).to.equal("ピカチュウ")
+    expect(cards.find(card => card.localId === "002").name).to.equal("ジャノビー")
+  })
+}

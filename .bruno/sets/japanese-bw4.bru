@@ -1,0 +1,31 @@
+meta {
+  name: Japanese BW4 checklist
+  type: http
+  seq: 152
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/BW4
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW4
+  res.body.name: eq ダークラッシュ
+  res.body.cardCount.official: eq 69
+  res.body.cardCount.total: eq 76
+  res.body.cards.length: eq 76
+}
+
+tests {
+  test("Japanese BW4 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 76 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "BW4-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギダネ")
+    expect(cards.find(card => card.localId === "069").name).to.equal("ネジ山")
+    expect(cards.find(card => card.localId === "076").name).to.equal("ポケモンキャッチャー")
+  })
+}
