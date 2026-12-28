@@ -1,0 +1,26 @@
+meta {
+  name: Japanese XY10-088 printing
+  type: http
+  seq: 171
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY10-088
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY10-088
+  res.body.name: eq フーディンEX
+  res.body.dexId[0]: eq 65
+  res.body.hp: eq 160
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 563030
+  res.body.abilities[0].name: eq スプーンまげ
+  res.body.attacks[0].name: eq サプレッション
+}

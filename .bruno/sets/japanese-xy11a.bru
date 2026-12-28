@@ -1,0 +1,31 @@
+meta {
+  name: Japanese XY11a checklist
+  type: http
+  seq: 172
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY11a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY11a
+  res.body.name: eq 爆熱の闘士
+  res.body.cardCount.official: eq 54
+  res.body.cardCount.total: eq 59
+  res.body.cards.length: eq 59
+}
+
+tests {
+  test("Japanese XY11a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 59 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY11a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("タネボー")
+    expect(cards.find(card => card.localId === "054").name).to.equal("ポケモンレンジャー")
+    expect(cards.find(card => card.localId === "059").name).to.equal("ボルケニオンEX")
+  })
+}

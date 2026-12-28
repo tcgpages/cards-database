@@ -1,0 +1,31 @@
+meta {
+  name: Japanese CP5 checklist
+  type: http
+  seq: 176
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/CP5
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP5
+  res.body.name: eq 幻・伝説ドリームキラコレクション
+  res.body.cardCount.official: eq 36
+  res.body.cardCount.total: eq 38
+  res.body.cards.length: eq 38
+}
+
+tests {
+  test("Japanese CP5 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 38 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "CP5-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("セレビィ")
+    expect(cards.find(card => card.localId === "036").name).to.equal("アルセウス")
+    expect(cards.find(card => card.localId === "038").name).to.equal("ゼルネアスEX")
+  })
+}

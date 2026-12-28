@@ -1,0 +1,25 @@
+meta {
+  name: Japanese CP4-099 printing
+  type: http
+  seq: 175
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CP4-099
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP4-099
+  res.body.name: eq オンバット
+  res.body.dexId[0]: eq 714
+  res.body.hp: eq 60
+  res.body.rarity: eq None
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 562778
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605596
+  res.body.attacks[0].name: eq たいあたり
+}
