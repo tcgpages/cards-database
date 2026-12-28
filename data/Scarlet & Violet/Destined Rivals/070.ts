@@ -115,6 +115,14 @@ const card: Card = {
 			type: "holo",
 			foil: "cosmos",
 			stamp: ["eb-games"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 848308, tcgplayer: 635501 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["eb-games"],
 			thirdParty: {
 				cardmarket: 848308,
 			}
@@ -122,9 +130,30 @@ const card: Card = {
 		{
 			type: "holo",
 			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 862171, tcgplayer: 658501 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			foil: "cosmos",
 			thirdParty: {
 				cardmarket: 862171,
 			}
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["gamestop"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 635500 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 635503 }
 		},
 	],
 }

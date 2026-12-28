@@ -90,6 +90,12 @@ const card: Card = {
 				tcgplayer: 477055
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 513805 }
+		},
 	],
 }
 

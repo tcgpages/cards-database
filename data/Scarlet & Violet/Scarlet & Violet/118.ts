@@ -72,6 +72,12 @@ const card: Card = {
 		},
 		{
 			type: "reverse"
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 515385 }
 		}
 	],
 

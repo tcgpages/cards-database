@@ -77,7 +77,7 @@ function getVariantCountForType(variants: Card['variants'], type: 'normal' | 're
 	}
 
 	if (!Array.isArray(variants)) {
-		return variants[type] ? 1 : 0;
+		return (variants[type] ? 1 : 0) + getVariantCountForType(variants.additional, type);
 	}
 
 	if (type === 'firstEdition') {

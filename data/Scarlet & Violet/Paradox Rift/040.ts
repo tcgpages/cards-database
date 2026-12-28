@@ -97,6 +97,12 @@ const card: Card = {
 				cardtrader: 265174
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 602871 }
+		},
 	],
 
 	illustrator: "Ryuta Fuse",

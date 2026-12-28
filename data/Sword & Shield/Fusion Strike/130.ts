@@ -97,6 +97,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 883763, tcgplayer: 487689 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 883763
 			}

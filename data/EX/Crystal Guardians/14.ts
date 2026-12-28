@@ -89,18 +89,46 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 83892 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 174489 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
 			type: "normal",
+			stamp: ["national-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 174490 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["national-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["national-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 174491 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["national-championships","staff"]
 		},

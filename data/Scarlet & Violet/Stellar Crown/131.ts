@@ -43,6 +43,19 @@ const card: Card = {
 				tcgplayer: 567384
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619052 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 703831 }
+		},
 	],
 
 	illustrator: "MARINA Chikazawa",

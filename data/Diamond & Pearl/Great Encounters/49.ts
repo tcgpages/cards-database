@@ -93,9 +93,23 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["pre-release"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 232870 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["pre-release"]
 		},
 		{
+			type: "normal",
+			stamp: ["pre-release", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 232871 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["pre-release","staff"]
 		}

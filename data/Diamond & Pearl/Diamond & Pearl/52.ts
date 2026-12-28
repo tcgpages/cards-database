@@ -104,17 +104,45 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["pre-release"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 220758 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["pre-release"]
 		},
 		{
+			type: "normal",
+			stamp: ["pre-release", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 242915 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["pre-release","staff"]
 		},
 		{
 			type: "normal",
+			stamp: ["state-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 239498 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["state-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["state-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 239504 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["state-championships","staff"]
 		}

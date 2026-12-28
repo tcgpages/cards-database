@@ -98,6 +98,12 @@ const card: Card = {
 				cardtrader: 248726
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538734 }
+		},
 	],
 
 	illustrator: "Kagemaru Himeno",

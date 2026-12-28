@@ -78,9 +78,22 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['snowflake'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 672377, tcgplayer: 283289 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['snowflake'],
 			thirdParty: {
 				cardmarket: 672377
 			}
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476006 }
 		},
 	],
 }

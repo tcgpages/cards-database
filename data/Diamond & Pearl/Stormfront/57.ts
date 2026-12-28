@@ -79,6 +79,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["mychael-bryan"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480019 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["mychael-bryan"]
 		},
 	]

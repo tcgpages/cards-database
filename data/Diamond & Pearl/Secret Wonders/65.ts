@@ -98,6 +98,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["yuka-furusawa"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480111 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["yuka-furusawa"]
 		}
 	]

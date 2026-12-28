@@ -66,6 +66,13 @@ const card: Card = {
 				tcgplayer: 567276
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 648667 }
+		},
 	],
 
 	illustrator: "Nisota Niso",

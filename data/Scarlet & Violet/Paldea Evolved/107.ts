@@ -91,6 +91,12 @@ const card: Card = {
 				cardtrader: 248296
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 504789 }
+		},
 	],
 
 	illustrator: "Shin Nagasawa",

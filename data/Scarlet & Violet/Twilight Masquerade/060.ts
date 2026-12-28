@@ -100,6 +100,12 @@ const card: Card = {
 				cardmarket: 775951,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 560091 }
+		},
 	],
 
 	illustrator: "Ligton",

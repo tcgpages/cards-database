@@ -103,9 +103,23 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 93312 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
+			type: "normal",
+			stamp: ["countdown-calendar"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 153093 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["countdown-calendar"]
 		}

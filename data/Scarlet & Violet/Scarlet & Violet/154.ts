@@ -70,6 +70,18 @@ const card: Card = {
 		},
 		{
 			type: "reverse"
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 633142 }
+		},
+		{
+			type: "reverse",
+			stamp: ["eb-games"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 499365 }
 		}
 	],
 

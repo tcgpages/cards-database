@@ -91,10 +91,23 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 766664, tcgplayer: 563017 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos", 
 			thirdParty: {
 				cardmarket: 766664,
 			}
+		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570272 }
 		},
 	],
 

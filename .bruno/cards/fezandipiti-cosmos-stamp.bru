@@ -1,0 +1,27 @@
+meta {
+  name: Fezandipiti stamped Cosmos Holo
+  type: http
+  seq: 46
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv06-096
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv06-096
+}
+
+tests {
+  test("the stamped Cosmos Holo has its own product alongside the pack printing", function () {
+    const prints = res.getBody().variants_detailed
+    const stamped = prints.filter(p => p.type === "holo" && p.size === "standard" && p.foil === "cosmos"
+      && p.stamp?.length === 1 && p.stamp[0] === "trick-or-trade")
+    expect(stamped).to.have.lengthOf(1)
+    expect(stamped[0].thirdParty.tcgplayer).to.equal(570568)
+    expect(prints.filter(p => !p.stamp && !p.foil && p.thirdParty?.tcgplayer === 550140)).to.have.lengthOf(2)
+  })
+}

@@ -30,14 +30,35 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86142 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["miska-saari"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 477627 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["miska-saari"]
 		},
 		{
+			type: "normal",
+			stamp: ["akira-miyazaki"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479675 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["akira-miyazaki"]
 		},

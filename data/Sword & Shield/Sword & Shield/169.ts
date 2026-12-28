@@ -30,6 +30,20 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				stamp: ["player-rewards-program"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 476085 }
+			},
+			{
+				type: "normal",
+				stamp: ["player-rewards-program"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 476085 }
+			}
+		],
 		normal: false,
 		reverse: true,
 		holo: true,

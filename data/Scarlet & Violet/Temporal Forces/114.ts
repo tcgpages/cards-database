@@ -99,6 +99,13 @@ const card: Card = {
 				tcgplayer: 542858
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619140 }
+		},
 	],
 
 	illustrator: "Nobuhiro Imagawa",

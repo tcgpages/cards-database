@@ -37,6 +37,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["tom-roos"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479736 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["tom-roos"]
 		}
 	]

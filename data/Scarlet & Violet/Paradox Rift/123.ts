@@ -97,6 +97,18 @@ const card: Card = {
 				cardtrader: 265241
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 528477 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565450 }
+		},
 	],
 
 	illustrator: "Anesaki Dynamic",

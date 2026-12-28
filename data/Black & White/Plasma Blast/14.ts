@@ -97,6 +97,12 @@ const card: Card = {
 				tcgplayer: 89499
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['build-a-bear'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 155087 }
+		},
 	],
 }
 

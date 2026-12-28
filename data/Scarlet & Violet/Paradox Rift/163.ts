@@ -45,6 +45,19 @@ const card: Card = {
 				cardtrader: 265380
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565266 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703817 }
+		},
 	],
 
 	illustrator: "AYUMI ODASHIMA",

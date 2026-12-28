@@ -95,6 +95,13 @@ const card: Card = {
 				cardmarket: 845408,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["snowflake"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 650959 }
+		},
 	],
 
 	illustrator: "sui",

@@ -34,6 +34,13 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 87663 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		}

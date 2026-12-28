@@ -120,9 +120,22 @@ const card: Card = {
 		{
 			type: "holo",
 			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 804337, tcgplayer: 604491 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			foil: "cosmos",
 			thirdParty: {
 				cardmarket: 804337,
 			}
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 565473 }
 		},
 	],
 

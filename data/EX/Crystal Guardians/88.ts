@@ -29,18 +29,46 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 84893 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["akira-miyazaki"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479542 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["akira-miyazaki"]
 		},
 		{
 			type: "normal",
+			stamp: ["dylan-lefavour"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479776 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["dylan-lefavour"]
 		},
 		{
+			type: "normal",
+			stamp: ["jason-klaczynski"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479777 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jason-klaczynski"]
 		}

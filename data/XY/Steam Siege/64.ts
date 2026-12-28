@@ -2,6 +2,16 @@ import { Card } from '../../../interfaces'
 import Set from '../Steam Siege'
 
 const card: Card = {
+	variants: {
+		additional: [
+			{
+				type: 'holo',
+				foil: 'cosmos',
+				languages: ['en'],
+				thirdParty: { tcgplayer: 180721 }
+			}
+		]
+	},
 	name: {
 		en: "Bisharp",
 		fr: "Scalproie",

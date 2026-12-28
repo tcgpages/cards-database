@@ -45,6 +45,12 @@ const card: Card = {
 				cardtrader: 248830
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538759 }
+		},
 	],
 
 	illustrator: "Ayaka Yoshida",

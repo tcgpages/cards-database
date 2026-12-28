@@ -2,6 +2,16 @@ import { Card } from '../../../interfaces'
 import Set from '../Ancient Origins'
 
 const card: Card = {
+	variants: {
+		additional: [
+			{
+				type: 'holo',
+				foil: 'cosmos',
+				languages: ['en'],
+				thirdParty: { tcgplayer: 170833 }
+			}
+		]
+	},
 	name: {
 		en: "Entei",
 		fr: "Entei",

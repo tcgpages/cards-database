@@ -86,6 +86,12 @@ const card: Card = {
 				cardmarket: 794534,
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 648712 }
+		},
 	],
 
 	illustrator: "GIDORA",

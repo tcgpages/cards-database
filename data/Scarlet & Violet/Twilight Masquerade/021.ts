@@ -93,6 +93,12 @@ const card: Card = {
 				tcgplayer: 550065
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570365 }
+		},
 	],
 
 	illustrator: "Souichirou Gunjima",

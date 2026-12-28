@@ -92,6 +92,26 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				foil: "cosmos",
+				languages: ["en"],
+				thirdParty: { tcgplayer: 229420 }
+			},
+			{
+				type: "normal",
+				stamp: ["player-rewards-program"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 476002 }
+			},
+			{
+				type: "holo",
+				stamp: ["player-rewards-program"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 476002 }
+			}
+		],
 		normal: false,
 		reverse: true,
 		holo: true,

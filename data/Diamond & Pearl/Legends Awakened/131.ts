@@ -35,13 +35,34 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 123195 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
 			type: "normal",
+			stamp: ["stephen-silvestro"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479877 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["stephen-silvestro"]
 		},
 		{
+			type: "normal",
+			stamp: ["mychael-bryan"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480024 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["mychael-bryan"]
 		}

@@ -36,6 +36,12 @@ const card: Card = {
 				tcgplayer: 550208
 			}
 		},
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619163 }
+		},
 	],
 
 	illustrator: "inose yukie",

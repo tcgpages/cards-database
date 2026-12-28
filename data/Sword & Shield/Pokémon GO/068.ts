@@ -58,6 +58,13 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['sakuya-ota'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 815426, tcgplayer: 637602 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			stamp: ['sakuya-ota'],
 			thirdParty: {
 				cardmarket: 815426
 			}

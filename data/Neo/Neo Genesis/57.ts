@@ -99,6 +99,14 @@ const card: Card = {
 		{
 			type: "normal",
 			size: "jumbo",
+			stamp: ["25th-celebration"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 231455 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			size: "jumbo",
 			stamp: ["25th-celebration"]
 		}
 	]

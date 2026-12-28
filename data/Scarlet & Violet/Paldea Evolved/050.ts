@@ -70,6 +70,12 @@ const card: Card = {
 				cardtrader: 248656
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 568513 }
+		},
 	],
 
 	illustrator: "Naoki Saito",

@@ -92,6 +92,19 @@ const card: Card = {
 				cardmarket: 776165,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570569 }
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619153 }
+		},
 	],
 
 	illustrator: "Souichirou Gunjima",

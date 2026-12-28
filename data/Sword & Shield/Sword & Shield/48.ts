@@ -68,6 +68,15 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				foil: "cosmos",
+				stamp: ["snowflake"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 283291 }
+			}
+		],
 		normal: true,
 		reverse: true,
 		holo: false,

@@ -60,6 +60,13 @@ const card: Card = {
 				cardmarket: 815478,
 			},
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 619172 }
+		},
 	],
 
 	illustrator: "Oswaldo KATO",

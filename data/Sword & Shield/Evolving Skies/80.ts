@@ -99,6 +99,18 @@ const card: Card = {
 				tcgplayer: 246866
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 515673 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 514450 }
+		},
 	],
 }
 

@@ -31,22 +31,57 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 84425 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["jun-hasebe"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479527 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jun-hasebe"]
 		},
 		{
+			type: "normal",
+			stamp: ["akira-miyazaki"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479528 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["akira-miyazaki"]
 		},
 		{
 			type: "normal",
+			stamp: ["dylan-lefavour"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479771 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["dylan-lefavour"]
 		},
 		{
+			type: "normal",
+			stamp: ["tristan-robinson"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479770 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["tristan-robinson"]
 		}

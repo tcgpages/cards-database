@@ -91,25 +91,67 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["dylan-lefavour"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479747 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["dylan-lefavour"]
 		},
 		{
+			type: "normal",
+			stamp: ["jason-klaczynski"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479748 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jason-klaczynski"]
 		},
 		{
 			type: "normal",
+			stamp: ["stephen-silvestro"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479856 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["stephen-silvestro"]
 		},
 		{
+			type: "normal",
+			stamp: ["jason-martinez"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479857 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jason-martinez"]
 		},
 		{
 			type: "normal",
+			stamp: ["david-cohen"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479858 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["david-cohen"]
 		},
 		{
+			type: "normal",
+			stamp: ["yuka-furusawa"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479996 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["yuka-furusawa"]
 		}

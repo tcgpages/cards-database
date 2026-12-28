@@ -47,9 +47,22 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['player-rewards-program', 'thank-you'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 715463, tcgplayer: 274093 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['player-rewards-program', 'thank-you'],
 			thirdParty: {
 				cardmarket: 715463
 			}
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476128 }
 		},
 	],
 }

@@ -52,6 +52,19 @@ const card: Card = {
 				cardtrader: 248813
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538754 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703808 }
+		},
 	],
 
 	illustrator: "NC Empire",

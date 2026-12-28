@@ -6,9 +6,13 @@ import translate from "./translationUtil";
 const includeKeys: Array<keyof variant_detailed> = ['type', 'subtype', 'size', 'stamp', 'foil'];
 
 export function variantsForLanguage(variants: Card['variants'], lang: SupportedLanguages): Card['variants'] {
-	if (!Array.isArray(variants) || variants.length === 0) return variants
+	const availableInLanguage = (variant: variant_detailed) => !variant.languages || variant.languages.includes(lang)
+	if (!Array.isArray(variants)) {
+		return variants?.additional ? { ...variants, additional: variants.additional.filter(availableInLanguage) } : variants
+	}
+	if (variants.length === 0) return variants
 
-	const available = variants.filter(variant => !variant.languages || variant.languages.includes(lang))
+	const available = variants.filter(availableInLanguage)
 	// A card with no recorded finish in this language uses the existing unspecified-variant fallback.
 	return available.length ? available : undefined
 }

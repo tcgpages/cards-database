@@ -45,6 +45,19 @@ const card: Card = {
 				cardtrader: 265545
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 577593 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703829 }
+		},
 	],
 
 	illustrator: "inose yukie",

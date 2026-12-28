@@ -113,6 +113,13 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			stamp: ["national-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 185033 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			stamp: ["national-championships","staff"]
 		}
 	]

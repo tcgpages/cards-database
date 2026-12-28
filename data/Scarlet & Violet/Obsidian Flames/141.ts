@@ -109,6 +109,12 @@ const card: Card = {
 				cardtrader: 255826
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 599650 }
+		},
 	],
 
 	illustrator: "otumami",

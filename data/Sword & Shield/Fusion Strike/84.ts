@@ -79,6 +79,13 @@ const card: Card = {
 				tcgplayer: 253238
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['snowflake'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 514444 }
+		},
 	],
 }
 

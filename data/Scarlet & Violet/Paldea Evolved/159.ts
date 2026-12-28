@@ -97,6 +97,12 @@ const card: Card = {
 				cardtrader: 248816
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538736 }
+		},
 	],
 
 	illustrator: "Shinya Komatsu",

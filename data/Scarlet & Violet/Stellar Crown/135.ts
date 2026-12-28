@@ -43,6 +43,19 @@ const card: Card = {
 				tcgplayer: 567394
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619121 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 703835 }
+		},
 	],
 
 	illustrator: "Toyste Beach",

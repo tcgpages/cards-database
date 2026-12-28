@@ -45,6 +45,12 @@ const card: Card = {
 				cardtrader: 265275
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565477 }
+		},
 	],
 
 	illustrator: "kirisAki",

@@ -94,6 +94,12 @@ const card: Card = {
 				tcgplayer: 550057
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570364 }
+		},
 	],
 
 	illustrator: "Oswaldo KATO",

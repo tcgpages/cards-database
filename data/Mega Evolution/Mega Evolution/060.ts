@@ -106,6 +106,13 @@ const card: Card = {
 
 		{
 			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 671628 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			stamp: ["player-rewards-program"]
 		}
 	],

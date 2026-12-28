@@ -88,6 +88,13 @@ const card: Card = {
 				cardtrader: 248642
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['snowflake'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 650941 }
+		},
 	],
 
 	illustrator: "miki kudo",

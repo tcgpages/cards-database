@@ -95,6 +95,12 @@ const card: Card = {
 				cardtrader: 265191
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565464 }
+		},
 	],
 
 	illustrator: "Uta",

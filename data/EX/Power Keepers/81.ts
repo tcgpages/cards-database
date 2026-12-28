@@ -30,22 +30,57 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 88976 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["tom-roos"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479727 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["tom-roos"]
 		},
 		{
+			type: "normal",
+			stamp: ["jeremy-scharff-kim"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479728 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jeremy-scharff-kim"]
 		},
 		{
 			type: "normal",
+			stamp: ["paul-atanassov"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479820 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["paul-atanassov"]
 		},
 		{
+			type: "normal",
+			stamp: ["tristan-robinson"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479821 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["tristan-robinson"]
 		}

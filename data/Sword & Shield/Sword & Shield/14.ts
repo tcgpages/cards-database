@@ -87,6 +87,14 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				foil: "cosmos",
+				languages: ["en"],
+				thirdParty: { tcgplayer: 229421 }
+			}
+		],
 		normal: false,
 		reverse: true,
 		holo: true,

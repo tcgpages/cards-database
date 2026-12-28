@@ -122,6 +122,13 @@ const card: Card = {
 				tcgplayer: 219371
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 274102 }
+		},
 	],
 }
 

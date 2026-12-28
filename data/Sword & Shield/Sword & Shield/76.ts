@@ -88,6 +88,14 @@ const card: Card = {
 	retreat: 0,
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				foil: "cosmos",
+				languages: ["en"],
+				thirdParty: { tcgplayer: 268050 }
+			}
+		],
 		normal: false,
 		reverse: true,
 		holo: true,

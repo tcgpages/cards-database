@@ -74,6 +74,12 @@ const card: Card = {
 				tcgplayer: 726527,
 				cardmarket: 918865
 			}
+		},
+		{
+			type: "holo",
+			stamp: ["whats-your-favorite"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 728590 }
 		}
 	],
 }

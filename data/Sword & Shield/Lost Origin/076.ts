@@ -93,11 +93,25 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 742040, tcgplayer: 287017 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['gamestop'],
 			thirdParty: {
 				cardmarket: 742040
 			}
 		},
 		{
+			type: 'holo',
+			stamp: ['eb-games'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 884418, tcgplayer: 552434 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'holo',
 			stamp: ['eb-games'],
 			thirdParty: {
@@ -110,6 +124,12 @@ const card: Card = {
 				cardmarket: 670814,
 				tcgplayer: 283957
 			}
+		},
+		{
+			type: 'holo',
+			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 491618 }
 		},
 	],
 }

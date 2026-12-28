@@ -2,6 +2,16 @@ import { Card } from '../../../interfaces'
 import Set from '../Shining Legends'
 
 const card: Card = {
+	variants: {
+		additional: [
+			{
+				type: 'holo',
+				foil: 'cosmos',
+				languages: ['en'],
+				thirdParty: { tcgplayer: 247390 }
+			}
+		]
+	},
 	name: {
 		en: "Pikachu",
 		fr: "Pikachu",

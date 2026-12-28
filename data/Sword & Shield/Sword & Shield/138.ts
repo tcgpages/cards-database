@@ -89,6 +89,14 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "holo",
+				stamp: ["player-rewards-program"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 476064 }
+			}
+		],
 		normal: false,
 		reverse: false,
 		holo: true,

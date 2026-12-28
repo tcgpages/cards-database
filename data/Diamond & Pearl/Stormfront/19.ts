@@ -119,9 +119,23 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 123196 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
+			type: "normal",
+			stamp: ["mychael-bryan"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480052 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["mychael-bryan"]
 		},

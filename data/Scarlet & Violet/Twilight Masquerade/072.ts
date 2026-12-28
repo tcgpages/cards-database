@@ -93,6 +93,12 @@ const card: Card = {
 				tcgplayer: 550116
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619142 }
+		},
 	],
 
 	illustrator: "kodama",

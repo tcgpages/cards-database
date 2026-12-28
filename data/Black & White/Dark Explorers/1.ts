@@ -91,6 +91,13 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['build-a-bear'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 886900, tcgplayer: 155082 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			stamp: ['build-a-bear'],
 			thirdParty: {
 				cardmarket: 886900
 			}

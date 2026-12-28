@@ -1,0 +1,27 @@
+meta {
+  name: Munkidori stamped Cosmos Holo
+  type: http
+  seq: 45
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv06-095
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv06-095
+}
+
+tests {
+  test("the stamped Cosmos Holo has its own product alongside the pack printing", function () {
+    const prints = res.getBody().variants_detailed
+    const stamped = prints.filter(p => p.type === "holo" && p.size === "standard" && p.foil === "cosmos"
+      && p.stamp?.length === 1 && p.stamp[0] === "trick-or-trade")
+    expect(stamped).to.have.lengthOf(1)
+    expect(stamped[0].thirdParty.tcgplayer).to.equal(570567)
+    expect(prints.filter(p => !p.stamp && !p.foil && p.thirdParty?.tcgplayer === 550139)).to.have.lengthOf(2)
+  })
+}

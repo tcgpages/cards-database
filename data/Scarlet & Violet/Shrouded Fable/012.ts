@@ -98,6 +98,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 841260, tcgplayer: 664058 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['set-logo'],
 			thirdParty: {
 				cardmarket: 841260
 			}

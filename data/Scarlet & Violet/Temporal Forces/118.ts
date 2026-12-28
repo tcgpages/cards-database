@@ -103,7 +103,14 @@ const card: Card = {
 			cardmarket: 866038,
 		}
 	},
-],
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 666602 }
+		},
+	],
 
 	illustrator: "Tonji Matsuno",
 

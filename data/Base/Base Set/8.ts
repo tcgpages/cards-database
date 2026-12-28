@@ -101,6 +101,14 @@ const card: Card = {
 			type: "holo",
 			subtype: "shadowless",
 			stamp: ["1st-edition"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 660220, tcgplayer: 107004 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			subtype: "shadowless",
+			stamp: ["1st-edition"],
 			thirdParty: {
 				cardmarket: 660220
 			}

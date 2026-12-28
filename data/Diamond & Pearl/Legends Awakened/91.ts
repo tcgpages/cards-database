@@ -89,9 +89,23 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["city-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 209529 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["city-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["city-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 221172 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["city-championships","staff"]
 		}

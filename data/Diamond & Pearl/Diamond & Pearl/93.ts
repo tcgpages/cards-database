@@ -88,6 +88,14 @@ const card: Card = {
 		{
 			type: "normal",
 			size: "jumbo",
+			stamp: ["25th-celebration"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 231463 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			size: "jumbo",
 			stamp: ["25th-celebration"]
 		},
 		{
@@ -95,6 +103,13 @@ const card: Card = {
 			stamp: ["set-logo"]
 		},
 		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 177129 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			foil: "cosmos"
 		},
@@ -107,6 +122,13 @@ const card: Card = {
 			stamp: ["distributor-meeting"]
 		},
 		{
+			type: "normal",
+			stamp: ["akira-miyazaki"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479712 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["akira-miyazaki"]
 		}

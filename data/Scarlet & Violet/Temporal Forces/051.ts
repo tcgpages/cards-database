@@ -73,6 +73,13 @@ const card: Card = {
 		{
 			type: "holo",
 			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 800144, tcgplayer: 599656 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			foil: "cosmos",
 			thirdParty: {
 				cardmarket: 800144,
 			}
@@ -83,6 +90,13 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 870424,
 			}
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["pokemon-day"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 673358 }
 		},
 	],
 

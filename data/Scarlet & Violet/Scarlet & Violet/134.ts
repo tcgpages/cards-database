@@ -80,6 +80,12 @@ const card: Card = {
 		},
 		{
 			type: "holo"
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 515402 }
 		}
 	],
 

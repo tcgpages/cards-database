@@ -95,7 +95,14 @@ const card: Card = {
 			tcgplayer: 677111
 		}
 	},
-],
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["pokemonxp"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 714944 }
+		},
+	],
 }
 
 export default card

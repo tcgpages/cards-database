@@ -103,6 +103,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["w-promo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 180834 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["w-promo"]
 		},
 	],

@@ -88,13 +88,35 @@ const card: Card = {
 		{
 			type: "normal",
 			size: "jumbo",
+			stamp: ["25th-celebration"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 231454 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			size: "jumbo",
 			stamp: ["25th-celebration"]
 		},
 		{
 			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 155602 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
 			stamp: ["set-logo"]
 		},
 		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 153231 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			foil: "cosmos"
 		},

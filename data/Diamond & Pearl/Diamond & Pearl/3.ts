@@ -107,9 +107,23 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["regional-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 209564 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["regional-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["regional-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 532633 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["regional-championships","staff"]
 		}

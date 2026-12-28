@@ -79,6 +79,13 @@ const card: Card = {
 				cardmarket: 907723,
 				tcgplayer: 714357
 			}
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["30th-anniversary"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 717879 }
 		}
 	],
 }

@@ -91,6 +91,12 @@ const card: Card = {
 				tcgplayer: 542852
 			}
 		},
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 565456 }
+		},
 	],
 
 	suffix: "ex",

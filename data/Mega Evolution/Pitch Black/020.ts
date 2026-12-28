@@ -102,6 +102,12 @@ const card: Card = {
 				tcgplayer: 704777
 			}
 		},
+		{
+			type: "holo",
+			stamp: ["whats-your-favorite"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 705526 }
+		},
 	],
 }
 

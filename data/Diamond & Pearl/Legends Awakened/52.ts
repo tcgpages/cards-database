@@ -101,9 +101,23 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["state-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 221174 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["state-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["state-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 221175 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["state-championships","staff"]
 		}

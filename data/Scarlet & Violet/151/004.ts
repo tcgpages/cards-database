@@ -97,11 +97,25 @@ const card: Card = {
 		{
 			type: 'holo',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 791827, tcgplayer: 586830 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 791827
 			}
 		},
 		{
+			type: 'reverse',
+			stamp: ['eb-games'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 759873, tcgplayer: 531251 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'reverse',
 			stamp: ['eb-games'],
 			thirdParty: {
@@ -111,9 +125,22 @@ const card: Card = {
 		{
 			type: 'reverse',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 794909, tcgplayer: 587936 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 794909
 			}
+		},
+		{
+			type: 'reverse',
+			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 517557 }
 		},
 	],
 

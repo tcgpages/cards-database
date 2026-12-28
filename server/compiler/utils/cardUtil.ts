@@ -88,6 +88,26 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 	}
 
 	const variants = variantsForLanguage(card.variants, lang)
+	const detailed = Array.isArray(variants) ? variants : variants?.additional ?? []
+	const flags = variantsDetailedToVariants(detailed)
+	const details: ApiVariantDetailed[] = detailed.map(variant => ({
+		...formatVariant(variant, lang),
+		variantId: variantToIdentifier(variant)
+	} as ApiVariantDetailed))
+
+	if (!Array.isArray(variants)) {
+		// Keep the original generated IDs and order. Only the separately
+		// documented printings receive a physical ID and product reference.
+		const base = {
+			firstEdition: variants?.firstEdition ?? false,
+			holo: variants?.holo ?? false,
+			normal: variants?.normal ?? true,
+			reverse: variants?.reverse ?? false,
+			wPromo: variants?.wPromo ?? false
+		}
+		details.unshift(...(variantsToVariantsDetailed(base, lang) ?? []))
+		for (const key of Object.keys(base) as Array<keyof typeof base>) flags[key] ||= base[key]
+	}
 
 	return {
 		category: translate('category', card.category, lang) as any,
@@ -100,26 +120,8 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
 		rarity: translate('rarity', card.rarity, lang) as any,
 		set: await setToSetSimple(card.set, lang),
 
-		variants : Array.isArray(variants) ?
-			variantsDetailedToVariants(variants) : {
-			firstEdition: typeof variants?.firstEdition === 'boolean' ? variants.firstEdition : false,
-			holo: typeof variants?.holo === 'boolean' ? variants.holo : false,
-			normal: typeof variants?.normal === 'boolean' ? variants.normal : true,
-			reverse: typeof variants?.reverse === 'boolean' ? variants.reverse : false,
-			wPromo: typeof variants?.wPromo === 'boolean' ? variants.wPromo : false
-		},
-
-		variants_detailed: Array.isArray(variants)
-			? await Promise.all(variants.map(async (variant, index) => {
-				const variantId = variantToIdentifier(variant);
-				let formattedVariant = formatVariant(variant,lang)
-
-				return {
-					...formattedVariant,
-					variantId
-				} as ApiVariantDetailed
-			}))
-			: variantsToVariantsDetailed(variants, lang),
+		variants: flags,
+		variants_detailed: Array.isArray(variants) || details.length ? details : undefined,
 
 		dexId: card.dexId,
 		cameoDexIds: card.cameoDexIds,

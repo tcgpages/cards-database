@@ -77,6 +77,14 @@ const card: Card = {
 	regulationMark: "D",
 
 	variants: {
+		additional: [
+			{
+				type: "normal",
+				stamp: ["trick-or-trade"],
+				languages: ["en"],
+				thirdParty: { tcgplayer: 283833 }
+			}
+		],
 		normal: true,
 		reverse: true,
 		holo: false,

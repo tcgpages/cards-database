@@ -91,6 +91,12 @@ const card: Card = {
 				tcgplayer: 542883
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570362 }
+		},
 	],
 
 	illustrator: "KEIICHIRO ITO",

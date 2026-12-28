@@ -1,0 +1,27 @@
+meta {
+  name: Meltan stamped Cosmos Holo
+  type: http
+  seq: 47
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv07-102
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv07-102
+}
+
+tests {
+  test("the stamped Cosmos Holo has its own product alongside the pack printing", function () {
+    const prints = res.getBody().variants_detailed
+    const stamped = prints.filter(p => p.type === "holo" && p.size === "standard" && p.foil === "cosmos"
+      && p.stamp?.length === 1 && p.stamp[0] === "set-logo")
+    expect(stamped).to.have.lengthOf(1)
+    expect(stamped[0].thirdParty.tcgplayer).to.equal(664144)
+    expect(prints.filter(p => !p.stamp && !p.foil && p.thirdParty?.tcgplayer === 567328)).to.have.lengthOf(2)
+  })
+}

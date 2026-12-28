@@ -92,6 +92,13 @@ const card: Card = {
 				cardmarket: 866039,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 666604 }
+		},
 	],
 
 	illustrator: "Mitsuhiro Arita",

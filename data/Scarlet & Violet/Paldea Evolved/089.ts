@@ -98,6 +98,13 @@ const card: Card = {
 				cardtrader: 248716
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538740 }
+		},
 	],
 
 	illustrator: "Aya Kusube",

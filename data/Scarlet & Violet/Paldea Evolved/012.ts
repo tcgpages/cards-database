@@ -88,6 +88,18 @@ const card: Card = {
 				cardtrader: 248308
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 568512 }
+		},
+		{
+			type: 'reverse',
+			stamp: ['horizons'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 602874 }
+		},
 	],
 
 	illustrator: "Megumi Mizutani",

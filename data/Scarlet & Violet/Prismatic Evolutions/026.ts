@@ -95,11 +95,25 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 810425, tcgplayer: 618108 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["set-logo"],
 			thirdParty: {
 				cardmarket: 810425,
 			}
 		},
 		{
+			type: "holo",
+			stamp: ["snowflake"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 845410, tcgplayer: 650960 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["snowflake"],
 			thirdParty: {

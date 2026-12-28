@@ -120,6 +120,12 @@ const card: Card = {
 				tcgplayer: 272253
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 274412 }
+		},
 	],
 }
 

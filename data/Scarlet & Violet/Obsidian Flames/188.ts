@@ -48,6 +48,13 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['regional-championships'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 742991, tcgplayer: 528464 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['regional-championships'],
 			thirdParty: {
 				cardmarket: 742991
 			}

@@ -110,6 +110,12 @@ const card: Card = {
 				tcgplayer: 241734
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 283801 }
+		},
 	],
 }
 

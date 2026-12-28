@@ -125,6 +125,13 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["pre-release"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 275572, tcgplayer: 154997 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["pre-release"],
 			thirdParty: {
 				cardmarket: 275572
 			}

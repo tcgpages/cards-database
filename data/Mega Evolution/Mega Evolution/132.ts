@@ -48,10 +48,26 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 671311 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			stamp: ["player-rewards-program"],
 			foil: "cosmos"
 		},
-		{ 
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["ultra-ball-league"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 702301 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["ultra-ball-league"],
 			foil: "cosmos"

@@ -79,9 +79,22 @@ const card: Card = {
 		{
 			type: 'reverse',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 794906, tcgplayer: 599654 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 794906
 			}
+		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 569228 }
 		},
 	],
 

@@ -93,13 +93,34 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 125067 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
 			type: "normal",
+			stamp: ["regional-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 186827 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["regional-championships"]
 		},
 		{
+			type: "normal",
+			stamp: ["regional-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 186833 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["regional-championships","staff"]
 		}
