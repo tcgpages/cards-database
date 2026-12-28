@@ -94,6 +94,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["tristan-robinson"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479824 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["tristan-robinson"]
 		}
 	]

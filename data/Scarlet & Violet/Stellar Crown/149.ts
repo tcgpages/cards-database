@@ -94,6 +94,13 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["snowflake"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 845407, tcgplayer: 650958 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["snowflake"],
 			thirdParty: {
 				cardmarket: 845407,
 			}

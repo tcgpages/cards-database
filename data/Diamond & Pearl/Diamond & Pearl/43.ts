@@ -88,6 +88,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["jun-hasebe"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479516 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jun-hasebe"]
 		}
 	]

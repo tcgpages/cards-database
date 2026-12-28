@@ -92,6 +92,12 @@ const card: Card = {
 				tcgplayer: 219404
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 283815 }
+		},
 	],
 }
 

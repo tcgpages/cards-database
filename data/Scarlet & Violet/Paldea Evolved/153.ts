@@ -86,6 +86,12 @@ const card: Card = {
 				cardtrader: 248802
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538735 }
+		},
 	],
 
 	suffix: "ex",

@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Inteleon",
 		fr: "Lézargus",
@@ -91,6 +91,23 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 229420 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476002 }
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476002 }
+		}
+	],
 	variants: {
 		normal: false,
 		reverse: true,

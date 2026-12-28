@@ -81,11 +81,25 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 826182, tcgplayer: 633112 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["set-logo"],
 			thirdParty: {
 				cardmarket: 826182,
 			}
 		},
 		{
+			type: "holo",
+			stamp: ["set-logo", "staff"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 833946, tcgplayer: 634333 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["set-logo", "staff"],
 			thirdParty: {

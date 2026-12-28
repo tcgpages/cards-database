@@ -84,9 +84,23 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["origins-2008"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 213026 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["origins-2008"]
 		},
 		{
+			type: "normal",
+			stamp: ["origins-2008", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 213027 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["origins-2008","staff"]
 		}

@@ -1,0 +1,24 @@
+meta {
+  name: French Hatenna finishes
+  type: http
+  seq: 49
+}
+
+get {
+  url: {{BASE_URL}}/v2/fr/cards/swsh3.5-18
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq swsh3.5-18
+}
+
+tests {
+  test("the English event printing is absent from the French catalog", function () {
+    const prints = res.getBody().variants_detailed
+    expect(prints).to.have.lengthOf(2)
+    expect(prints.every(p => p.variantId === "generated" && !p.stamp && !p.thirdParty)).to.be.true
+  })
+}

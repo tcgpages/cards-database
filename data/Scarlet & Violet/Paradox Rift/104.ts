@@ -96,6 +96,12 @@ const card: Card = {
 				cardtrader: 265213
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565462 }
+		},
 	],
 
 	illustrator: "Souichirou Gunjima",

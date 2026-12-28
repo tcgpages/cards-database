@@ -97,6 +97,19 @@ const card: Card = {
 				cardtrader: 265233
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565488 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703824 }
+		},
 	],
 
 	illustrator: "Cona Nitanda",

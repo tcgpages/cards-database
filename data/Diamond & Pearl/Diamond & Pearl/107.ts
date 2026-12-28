@@ -37,6 +37,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["jeremy-scharff-kim"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479656 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jeremy-scharff-kim"]
 		}
 	]

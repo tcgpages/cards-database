@@ -109,11 +109,25 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["30th-pokeday"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 810420, tcgplayer: 621114 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["30th-pokeday"],
 			thirdParty: {
 				cardmarket: 810420,
 			}
 		},
 		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 858734, tcgplayer: 654647 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			foil: "cosmos",
 			thirdParty: {

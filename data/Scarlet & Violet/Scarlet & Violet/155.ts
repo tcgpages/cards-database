@@ -70,6 +70,12 @@ const card: Card = {
 		},
 		{
 			type: "reverse"
+		},
+		{
+			type: "holo",
+			stamp: ["pokemon-center"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 485260 }
 		}
 	],
 

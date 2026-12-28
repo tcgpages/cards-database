@@ -1,0 +1,28 @@
+meta {
+  name: Regional Championships Judge
+  type: http
+  seq: 56
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/me03-076
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq me03-076
+}
+
+tests {
+  test("both regional reverses stay separate from the pack printings", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    const ids = (type, stamps) => prints.filter(p => p.type === type &&
+      [...(p.stamp ?? [])].sort().join("+") === stamps).map(p => p.thirdParty.tcgplayer)
+    expect(ids("normal", "")).to.deep.equal([684323])
+    expect(ids("reverse", "")).to.deep.equal([684323])
+    expect(ids("reverse", "regional-championships")).to.deep.equal([688808])
+    expect(ids("reverse", "regional-championships+staff")).to.deep.equal([695405])
+  })
+}

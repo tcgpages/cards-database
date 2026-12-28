@@ -51,18 +51,46 @@ const card: Card = {
 			stamp: ['gym-challenge']
 		},
 		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 649183 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['player-rewards-program']
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 663287 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['regional-championships']
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 663284 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['regional-championships', 'staff']
 		},
 		{
+			type: "normal",
+			stamp: ["ultra-ball-league"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 682462 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['ultra-ball-league']
 		}

@@ -88,6 +88,12 @@ const card: Card = {
 				cardtrader: 255833
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 562090 }
+		},
 	],
 
 	illustrator: "Hitoshi Ariga",

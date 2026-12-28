@@ -111,6 +111,12 @@ const card: Card = {
 				cardtrader: 265184
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 569041 }
+		},
 	],
 
 	illustrator: "nisimono",

@@ -107,6 +107,19 @@ const card: Card = {
 				cardmarket: 851264,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 655977 }
+		},
+		{
+			type: "holo",
+			stamp: ["asia-promo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 680954 }
+		},
 	],
 }
 

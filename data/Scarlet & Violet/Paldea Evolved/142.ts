@@ -74,6 +74,12 @@ const card: Card = {
 				cardtrader: 248781
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 544444 }
+		},
 	],
 
 	illustrator: "Shibuzoh.",

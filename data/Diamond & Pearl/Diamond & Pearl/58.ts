@@ -96,13 +96,34 @@ const card: Card = {
 		},
 		{
 			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 213008 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["akira-miyazaki"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479716 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["akira-miyazaki"]
 		},
 		{
+			type: "normal",
+			stamp: ["dylan-lefavour"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479807 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["dylan-lefavour"]
 		}

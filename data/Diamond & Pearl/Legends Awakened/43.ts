@@ -95,29 +95,78 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["tsubasa-nakamura"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479973 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["tsubasa-nakamura"]
 		},
 		{
+			type: "normal",
+			stamp: ["jason-martinez"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479975 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jason-martinez"]
 		},
 		{
 			type: "normal",
+			stamp: ["david-cohen"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479977 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["david-cohen"]
 		},
 		{
+			type: "normal",
+			stamp: ["michael-pramawat"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480123 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["michael-pramawat"]
 		},
 		{
 			type: "normal",
+			stamp: ["mychael-bryan"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480124 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["mychael-bryan"]
 		},
 		{
 			type: "normal",
+			stamp: ["yuka-furusawa"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 534467 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["yuka-furusawa"]
 		},
 		{
+			type: "normal",
+			stamp: ["yuta-komatsuda"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480125 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["yuta-komatsuda"]
 		}

@@ -47,6 +47,12 @@ const card: Card = {
 				cardtrader: 265577
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 577594 }
+		},
 	],
 
 	illustrator: "Naoki Saito",

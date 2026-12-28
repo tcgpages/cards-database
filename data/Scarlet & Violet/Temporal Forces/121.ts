@@ -95,9 +95,29 @@ const card: Card = {
 		{
 			type: "holo",
 			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { cardmarket: 804338, tcgplayer: 604492 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			foil: "cosmos",
 			thirdParty: {
 				cardmarket: 804338,
 			}
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 565482 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 545691 }
 		},
 	],
 

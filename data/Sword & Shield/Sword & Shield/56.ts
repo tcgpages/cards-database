@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Drizzile",
 		fr: "Arrozard",
@@ -84,6 +84,18 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476001 }
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476001 }
+		}
+	],
 	variants: {
 		normal: true,
 		reverse: true,

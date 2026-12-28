@@ -88,6 +88,13 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 845429, tcgplayer: 652715 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["set-logo"],
 			thirdParty: {
 				cardmarket: 845429,
 			}
@@ -98,6 +105,13 @@ const card: Card = {
 			thirdParty: {
 				cardmarket: 845430,
 			}
+		},
+		{
+			type: "holo",
+			size: "jumbo",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 654780 }
 		},
 	],
 }

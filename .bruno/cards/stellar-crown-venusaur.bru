@@ -1,0 +1,26 @@
+meta {
+  name: Stellar Crown Venusaur ex
+  type: http
+  seq: 55
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv07-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv07-001
+}
+
+tests {
+  test("the logo promo and the oversized version use separate products", function () {
+    const prints = res.getBody().variants_detailed.filter(p =>
+      p.type === "holo" && p.stamp?.length === 1 && p.stamp[0] === "set-logo")
+    const ids = size => prints.filter(p => p.size === size).map(p => p.thirdParty.tcgplayer)
+    expect(ids("standard")).to.deep.equal([648585])
+    expect(ids("jumbo")).to.deep.equal([648584])
+  })
+}

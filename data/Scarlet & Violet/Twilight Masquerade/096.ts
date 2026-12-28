@@ -101,6 +101,19 @@ const card: Card = {
 				cardmarket: 776164,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570568 }
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619096 }
+		},
 	],
 
 	illustrator: "Kouki Saitou",

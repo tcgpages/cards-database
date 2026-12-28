@@ -80,6 +80,19 @@ const card: Card = {
 				cardtrader: 356796
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 704404 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 704405 }
+		},
 	],
 
 	illustrator: "Uninori",

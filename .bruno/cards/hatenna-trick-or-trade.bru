@@ -1,0 +1,30 @@
+meta {
+  name: Hatenna Trick or Trade
+  type: http
+  seq: 48
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/swsh3.5-18
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq swsh3.5-18
+}
+
+tests {
+  test("the extra printing preserves the two legacy finishes and their identifiers", function () {
+    const card = res.getBody()
+    const prints = card.variants_detailed
+    expect(prints.filter(p => p.variantId === "generated").map(p => p.type)).to.deep.equal(["normal", "reverse"])
+    const promo = prints.find(p => p.stamp?.includes("trick-or-trade"))
+    expect(promo.type).to.equal("normal")
+    expect(promo.variantId).not.to.equal("generated")
+    expect(promo.thirdParty.tcgplayer).to.equal(283833)
+    expect(card.variants.normal).to.be.true
+    expect(card.variants.reverse).to.be.true
+  })
+}

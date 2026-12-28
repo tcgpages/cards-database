@@ -33,10 +33,24 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 85431 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
+			type: "normal",
+			stamp: ["jun-hasebe"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479661 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jun-hasebe"]
 		},

@@ -78,18 +78,46 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86157 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["hiroki-yano"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 477771 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["hiroki-yano"]
 		},
 		{
 			type: "normal",
+			stamp: ["jason-klaczynski"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 477770 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jason-klaczynski"]
 		},
 		{
+			type: "normal",
+			stamp: ["jeremy-scharff-kim"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479693 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jeremy-scharff-kim"]
 		},

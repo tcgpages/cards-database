@@ -108,6 +108,12 @@ const card: Card = {
 				cardtrader: 265267
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 631074 }
+		},
 	],
 
 	illustrator: "Souichirou Gunjima",

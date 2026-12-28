@@ -100,6 +100,13 @@ const card: Card = {
 				cardtrader: 274241
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 570271 }
+		},
 	],
 
 	illustrator: "Nelnal",

@@ -83,6 +83,12 @@ const card: Card = {
 				cardmarket: 853514,
 			}
 		},
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619078 }
+		},
 	],
 
 	suffix: "ex",

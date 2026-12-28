@@ -34,6 +34,13 @@ const card: Card = {
 		},
 		{
 			type: "reverse"
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 538761 }
 		}
 	],
 

@@ -118,6 +118,12 @@ const card: Card = {
 				cardmarket: 861151
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 662072 }
+		},
 	],
 
 	illustrator: "Tomokazu Komiya",

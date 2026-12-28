@@ -97,6 +97,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: "reverse",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 850911, tcgplayer: 661700 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["trick-or-trade"],
 			thirdParty: {

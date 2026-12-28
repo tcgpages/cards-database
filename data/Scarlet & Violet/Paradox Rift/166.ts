@@ -45,6 +45,12 @@ const card: Card = {
 				cardtrader: 265546
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 565474 }
+		},
 	],
 
 	illustrator: "Toyste Beach",

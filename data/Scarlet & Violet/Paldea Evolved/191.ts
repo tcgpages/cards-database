@@ -45,6 +45,19 @@ const card: Card = {
 				cardtrader: 248845
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538773 }
+		},
+		{
+			type: 'reverse',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703815 }
+		},
 	],
 
 	

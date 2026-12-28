@@ -67,6 +67,13 @@ const card: Card = {
 				cardtrader: 265513
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 577592 }
+		},
 	],
 
 	illustrator: "Studio Bora Inc.",

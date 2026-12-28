@@ -35,25 +35,67 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["stephen-silvestro"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479915 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["stephen-silvestro"]
 		},
 		{
+			type: "normal",
+			stamp: ["jason-martinez"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479916 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jason-martinez"]
 		},
 		{
 			type: "normal",
+			stamp: ["david-cohen"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479917 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["david-cohen"]
 		},
 		{
+			type: "normal",
+			stamp: ["michael-pramawat"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480079 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["michael-pramawat"]
 		},
 		{
 			type: "normal",
+			stamp: ["yuta-komatsuda"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480080 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["yuta-komatsuda"]
 		},
 		{
+			type: "normal",
+			stamp: ["yuka-furusawa"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 480081 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["yuka-furusawa"]
 		},

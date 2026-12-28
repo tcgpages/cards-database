@@ -30,14 +30,35 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86136 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["jimmy-ballard"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 477624 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jimmy-ballard"]
 		},
 		{
+			type: "normal",
+			stamp: ["miska-saari"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 477625 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["miska-saari"]
 		},

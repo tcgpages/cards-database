@@ -79,6 +79,12 @@ const card: Card = {
 				cardmarket: 775950,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 560090 }
+		},
 	],
 
 	illustrator: "Narumi Sato",

@@ -98,6 +98,13 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 785587, tcgplayer: 568704 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			stamp: ['trick-or-trade'],
 			thirdParty: {
 				cardmarket: 785587
 			}
@@ -127,9 +134,28 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 742043, tcgplayer: 528230 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['set-logo'],
 			thirdParty: {
 				cardmarket: 742043
 			}
+		},
+		{
+			type: 'reverse',
+			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 512583 }
+		},
+		{
+			type: 'reverse',
+			stamp: ['eb-games'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 525634 }
 		},
 	],
 

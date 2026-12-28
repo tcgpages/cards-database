@@ -35,9 +35,23 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 177127 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			foil: "cosmos"
 		},
 		{
+			type: "normal",
+			stamp: ["professor-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 176634 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["professor-program"]
 		},

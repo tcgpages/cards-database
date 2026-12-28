@@ -48,6 +48,12 @@ const card: Card = {
 				cardtrader: 356872
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 704397 }
+		},
 	],
 }
 

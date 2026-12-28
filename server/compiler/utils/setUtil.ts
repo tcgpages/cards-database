@@ -1,6 +1,6 @@
-import { variantsForLanguage } from './variantUtil'
+import { printingsForLanguage } from './variantUtil'
 import { objectKeys, objectMap } from '@dzeio/object-util'
-import { Card, Set, SupportedLanguages } from '../../../interfaces'
+import { Set, SupportedLanguages } from '../../../interfaces'
 import { SetResume, Set as SetSingle } from '../../../meta/definitions/api'
 import { cardToCardSimple, getCards } from './cardUtil'
 import { DB_PATH, fetchRemoteFile, getDataFolder, resolveText, setIsLegal, smartGlob } from './util'
@@ -71,28 +71,17 @@ export async function setToSetSimple(set: Set, lang: SupportedLanguages): Promis
 	}
 }
 
-function getVariantCountForType(variants: Card['variants'], type: 'normal' | 'reverse' | 'holo' | 'firstEdition'): number {
-	if (!variants) {
-		return 0;
-	}
-
-	if (!Array.isArray(variants)) {
-		return variants[type] ? 1 : 0;
-	}
-
-	if (type === 'firstEdition') {
-		return variants.reduce((count, variant) =>
-			count + (variant.stamp?.some((stamp) => stamp === '1st-edition') ? 1 : 0), 0);
-	}
-
-	return variants.reduce((count, variant) => count + (variant.type === type ? 1 : 0), 0);
+function getVariantCountForType({ flags, detailed }: ReturnType<typeof printingsForLanguage>, type: 'normal' | 'reverse' | 'holo' | 'firstEdition'): number {
+	const base = flags?.[type] ? 1 : 0
+	return base + detailed.filter(variant => type === 'firstEdition'
+		? variant.stamp?.includes('1st-edition')
+		: variant.type === type).length
 }
-
 
 export async function setToSetSingle(set: Set, lang: SupportedLanguages): Promise<SetSingle> {
 	const cards = await getCards(lang, set)
 	const pics = await getSetPictures(set, lang)
-	const variants = cards.map(([, card]) => variantsForLanguage(card.variants, lang))
+	const variants = cards.map(([, card]) => printingsForLanguage(card, lang))
 	return {
 		cardCount: {
 			firstEd: variants.reduce((count, finishes) => count + getVariantCountForType(finishes, "firstEdition"), 0),

@@ -97,11 +97,26 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 855660, tcgplayer: 660074 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["set-logo"],
 			thirdParty: {
 				cardmarket: 855660,
 			}
 		},
 		{
+			type: "holo",
+			size: "jumbo",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 855661, tcgplayer: 660078 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["set-logo"],
 			size: "jumbo",

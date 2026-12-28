@@ -97,6 +97,12 @@ const card: Card = {
 				tcgplayer: 226392
 			}
 		},
+		{
+			type: 'reverse',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 253842 }
+		},
 	],
 }
 

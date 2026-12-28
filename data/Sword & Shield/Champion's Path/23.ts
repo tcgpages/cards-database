@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Champion\'s Path'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Alcremie VMAX",
 		fr: "Charmilly VMAX",
@@ -82,6 +82,13 @@ const card: Card = {
 
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 487443 }
+		}
+	],
 	variants: {
 		normal: false,
 		reverse: false,

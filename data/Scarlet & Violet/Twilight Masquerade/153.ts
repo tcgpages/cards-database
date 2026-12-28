@@ -43,6 +43,12 @@ const card: Card = {
 				tcgplayer: 550197
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619134 }
+		},
 	],
 
 	illustrator: "AYUMI ODASHIMA",

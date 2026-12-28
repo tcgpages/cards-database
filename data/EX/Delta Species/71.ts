@@ -65,14 +65,35 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 86158 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["jun-hasebe"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479694 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["jun-hasebe"]
 		},
 		{
+			type: "normal",
+			stamp: ["tom-roos"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479695 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["tom-roos"]
 		},

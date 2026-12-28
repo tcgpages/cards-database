@@ -97,6 +97,12 @@ const card: Card = {
 				tcgplayer: 272269
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 515346 }
+		},
 	],
 }
 

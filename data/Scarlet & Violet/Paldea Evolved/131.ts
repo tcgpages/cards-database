@@ -98,6 +98,12 @@ const card: Card = {
 				cardtrader: 248788
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 515680 }
+		},
 	],
 
 	illustrator: "Teeziro",

@@ -83,6 +83,12 @@ const card: Card = {
 				tcgplayer: 542841
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619123 }
+		},
 	],
 
 	illustrator: "GIDORA",

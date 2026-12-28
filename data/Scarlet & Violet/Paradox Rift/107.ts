@@ -98,6 +98,13 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 743160, tcgplayer: 527030 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['set-logo'],
 			thirdParty: {
 				cardmarket: 743160
 			}

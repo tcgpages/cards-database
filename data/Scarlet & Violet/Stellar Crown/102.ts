@@ -85,6 +85,13 @@ const card: Card = {
 				cardmarket: 841265,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 664144 }
+		},
 	],
 
 	illustrator: "Yuka Morii",

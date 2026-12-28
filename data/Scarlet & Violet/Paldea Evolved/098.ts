@@ -106,6 +106,12 @@ const card: Card = {
 				cardtrader: 248727
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538029 }
+		},
 	],
 
 	illustrator: "Ryota Murayama",

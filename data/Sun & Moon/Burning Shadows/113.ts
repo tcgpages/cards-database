@@ -51,6 +51,13 @@ const card: Card = {
 		},
 		{
 			type: "reverse",
+			stamp: ["staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 183454 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
 			stamp: ["staff"]
 		},
 	],

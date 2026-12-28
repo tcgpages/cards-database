@@ -90,6 +90,13 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 785589, tcgplayer: 568705 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			stamp: ['trick-or-trade'],
 			thirdParty: {
 				cardmarket: 785589
 			}

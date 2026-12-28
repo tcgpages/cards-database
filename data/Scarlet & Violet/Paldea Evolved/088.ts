@@ -97,6 +97,12 @@ const card: Card = {
 				cardtrader: 248715
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 515668 }
+		},
 	],
 
 	illustrator: "Atsushi Furusawa",

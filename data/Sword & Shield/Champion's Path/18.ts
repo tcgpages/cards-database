@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Champion\'s Path'
 
-const card: Card = {
+const card: EnglishCard = {
 	dexId: [856],
 
 	name: {
@@ -76,6 +76,13 @@ const card: Card = {
 	retreat: 1,
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			thirdParty: { tcgplayer: 283833 }
+		}
+	],
 	variants: {
 		normal: true,
 		reverse: true,

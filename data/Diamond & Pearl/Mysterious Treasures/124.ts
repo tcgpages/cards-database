@@ -34,6 +34,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["paul-atanassov"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479832 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["paul-atanassov"]
 		}
 	]

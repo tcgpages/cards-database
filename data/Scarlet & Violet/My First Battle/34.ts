@@ -35,6 +35,13 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["pikachu"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 742008, tcgplayer: 524035 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["pikachu"],
 
 			thirdParty: {
 				cardmarket: 742008,
@@ -51,6 +58,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: "normal",
+			stamp: ["bulbasaur"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 741984, tcgplayer: 524037 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["bulbasaur"],
 

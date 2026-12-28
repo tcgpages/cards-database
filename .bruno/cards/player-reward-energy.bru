@@ -1,0 +1,26 @@
+meta {
+  name: Black and White Grass Energy
+  type: http
+  seq: 54
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/bw1-105
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq bw1-105
+}
+
+tests {
+  test("the Play! Pokemon product does not carry over to the Poke Ball League stamp", function () {
+    const prints = res.getBody().variants_detailed.filter(p =>
+      p.size === "standard" && p.type === "holo" && p.stamp?.length === 1)
+    const ids = stamp => prints.filter(p => p.stamp[0] === stamp).map(p => p.thirdParty?.tcgplayer)
+    expect(ids("player-rewards-program")).to.deep.equal([145863])
+    expect(ids("poke-ball-league")).to.deep.equal([undefined])
+  })
+}

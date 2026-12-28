@@ -30,6 +30,19 @@ const card: Card = {
 				cardmarket: 851009,
                 tcgplayer: 656264
             }
+        },
+        {
+            type: "normal",
+            stamp: ["player-rewards-program"],
+            languages: ["en"],
+            thirdParty: { tcgplayer: 677423 }
+        },
+        {
+            type: "holo",
+            foil: "cosmos",
+            stamp: ["player-rewards-program"],
+            languages: ["en"],
+            thirdParty: { tcgplayer: 703865 }
         }
     ],
 

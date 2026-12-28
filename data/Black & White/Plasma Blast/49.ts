@@ -108,6 +108,12 @@ const card: Card = {
 				tcgplayer: 86969
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 256834 }
+		},
 	],
 }
 

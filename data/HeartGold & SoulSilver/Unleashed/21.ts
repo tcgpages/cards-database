@@ -102,11 +102,26 @@ const card: Card = {
 		{
 			type: "reverse",
 			foil: "league",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 231418 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
+			foil: "league",
 			thirdParty: {
 				tcgplayer: 220667
 			}
 		},
 		{
+			type: "reverse",
+			foil: "league",
+			stamp: ["staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 231419 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "reverse",
 			foil: "league",
 			stamp: ["staff"],

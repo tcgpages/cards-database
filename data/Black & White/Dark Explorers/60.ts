@@ -106,6 +106,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['regional-championships'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 450448, tcgplayer: 212992 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['regional-championships'],
 			thirdParty: {
 				cardmarket: 450448
 			}

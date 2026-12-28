@@ -78,6 +78,19 @@ const card: Card = {
 		},
 		{
 			type: "reverse"
+		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 515670 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 546467 }
 		}
 	],
 

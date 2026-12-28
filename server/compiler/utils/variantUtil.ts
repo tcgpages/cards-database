@@ -1,5 +1,6 @@
 
 import { Card, SupportedLanguages, variant_detailed } from "../../../interfaces";
+import type { EnglishCard, EnglishPrinting } from "../../../meta/english";
 import translate from "./translationUtil";
 
 // Adding new keys to this array will break existing identifiers, so be cautious when modifying it. Only include keys that are essential for identifying a variant uniquely.
@@ -13,7 +14,17 @@ export function variantsForLanguage(variants: Card['variants'], lang: SupportedL
 	return available.length ? available : undefined
 }
 
-export function variantToIdentifier(variant: variant_detailed): string {
+export type Printing = variant_detailed | EnglishPrinting
+
+export function printingsForLanguage(card: EnglishCard, lang: SupportedLanguages) {
+	const variants = variantsForLanguage(card.variants, lang)
+	const flags = Array.isArray(variants) ? null : variants ?? {}
+	const detailed: Printing[] = Array.isArray(variants) ? variants : []
+	const extras = lang === 'en' ? card.englishPrintings : undefined
+	return { flags, detailed: extras?.length ? [...detailed, ...extras] : detailed }
+}
+
+export function variantToIdentifier(variant: Printing): string {
 	const enVariant = formatVariant(variant,"en" as SupportedLanguages);
 
 	const str = Object.entries(enVariant)
@@ -36,7 +47,7 @@ export function variantToIdentifier(variant: variant_detailed): string {
 	return absHash.toString(36);
 }
 
-export function formatVariant(variant: variant_detailed, lang: SupportedLanguages): object {
+export function formatVariant(variant: Printing, lang: SupportedLanguages): object {
 	return {
 		type: translate('variantType', variant.type, lang) as any,
 		subtype: translate('variantSubtype', variant.subtype, lang) as any,

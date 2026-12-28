@@ -84,6 +84,12 @@ const card: Card = {
 				cardtrader: 274227
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 569323 }
+		},
 	],
 
 	illustrator: "Kouki Saitou",

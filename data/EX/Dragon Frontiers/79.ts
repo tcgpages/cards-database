@@ -31,22 +31,57 @@ const card: Card = {
 			type: "normal"
 		},
 		{
+			type: "reverse",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 88391 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["set-logo"]
 		},
 		{
 			type: "normal",
+			stamp: ["professor-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 176639 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["professor-program"]
 		},
 		{
+			type: "normal",
+			stamp: ["jun-hasebe"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479719 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jun-hasebe"]
 		},
 		{
 			type: "normal",
+			stamp: ["tom-roos"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479717 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["tom-roos"]
 		},
 		{
+			type: "normal",
+			stamp: ["jeremy-scharff-kim"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 479718 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["jeremy-scharff-kim"]
 		}

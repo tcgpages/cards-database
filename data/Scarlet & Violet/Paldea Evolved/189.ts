@@ -45,6 +45,19 @@ const card: Card = {
 				cardtrader: 248842
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538770 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703813 }
+		},
 	],
 
 	illustrator: "Studio Bora Inc.",

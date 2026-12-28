@@ -89,6 +89,13 @@ const card: Card = {
 		{
 			type: 'normal',
 			stamp: ['pokemon-together'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 748474, tcgplayer: 559566 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			stamp: ['pokemon-together'],
 			thirdParty: {
 				cardmarket: 748474
 			}
@@ -103,9 +110,23 @@ const card: Card = {
 		{
 			type: 'reverse',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 794911, tcgplayer: 587938 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 794911
 			}
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['snowflake'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 650942 }
 		},
 	],
 

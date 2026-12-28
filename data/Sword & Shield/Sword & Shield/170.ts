@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Sword & Shield'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Metal Saucer",
 		fr: "Écusson Métal",
@@ -28,6 +28,18 @@ const card: Card = {
 	trainerType: "Item",
 	regulationMark: "D",
 
+	englishPrintings: [
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476091 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			thirdParty: { tcgplayer: 476091 }
+		}
+	],
 	variants: {
 		normal: true,
 		reverse: true,

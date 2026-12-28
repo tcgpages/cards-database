@@ -47,9 +47,28 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['poke-ball-league'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 701484, tcgplayer: 556447 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['poke-ball-league'],
 			thirdParty: {
 				cardmarket: 701484
 			}
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476137 }
+		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476137 }
 		},
 	],
 }

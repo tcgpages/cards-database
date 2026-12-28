@@ -1,7 +1,7 @@
-import { Card } from "../../../interfaces"
+import type { EnglishCard } from "../../../meta/english"
 import Set from "../Pitch Black"
 
-const card: Card = {
+const card: EnglishCard = {
 	set: Set,
 
 	name: {
@@ -87,6 +87,13 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "J",
 
+	englishPrintings: [
+		{
+			type: "holo",
+			stamp: ["whats-your-favorite"],
+			thirdParty: { tcgplayer: 705526 }
+		}
+	],
 	variants: [
 		{
 			type: "holo",

@@ -1,0 +1,29 @@
+meta {
+  name: Sword and Shield Galarian Obstagoon
+  type: http
+  seq: 60
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/swsh1-119
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq swsh1-119
+  res.body.hp: eq 160
+}
+
+tests {
+  test("the stamped Cosmos Holo leaves both generated pack finishes available", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    const stamped = prints.filter(p => p.stamp?.join("+") === "set-logo")
+    expect(stamped).to.have.lengthOf(1)
+    expect(stamped[0].thirdParty.tcgplayer).to.equal(264281)
+    expect(stamped[0].type).to.equal("holo")
+    expect(stamped[0].foil).to.equal("cosmos")
+    expect(prints.filter(p => p.variantId === "generated").map(p => p.type).sort()).to.deep.equal(["holo", "reverse"])
+  })
+}

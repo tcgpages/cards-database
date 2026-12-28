@@ -91,6 +91,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 569897, tcgplayer: 242553 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['gamestop'],
 			thirdParty: {
 				cardmarket: 569897
 			}
@@ -98,11 +105,25 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['eb-games'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 569898, tcgplayer: 552433 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['eb-games'],
 			thirdParty: {
 				cardmarket: 569898
 			}
 		},
 		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 883789, tcgplayer: 268049 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'holo',
 			foil: 'cosmos',
 			thirdParty: {

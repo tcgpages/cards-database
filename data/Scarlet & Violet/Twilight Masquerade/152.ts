@@ -36,6 +36,12 @@ const card: Card = {
 				tcgplayer: 550196
 			}
 		},
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619129 }
+		},
 	],
 
 	illustrator: "Toyste Beach",

@@ -40,7 +40,15 @@ const card: Card = {
 	description: { en: "Beware the poisonous liquid it shoots from its right arm. If even a little of it gets on you, you'll experience the effects of the unidentified toxin." },
 
 	variants: [
-		{ type: "holo", foil: "cosmos" }
+		{
+			type: "holo",
+			foil: "cosmos",
+			languages: ["en"],
+			thirdParty: { tcgplayer: 191907 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo", foil: "cosmos" }
 	],
 	thirdParty: { tcgplayer: 191907 }
 }

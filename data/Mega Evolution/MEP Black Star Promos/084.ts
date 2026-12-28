@@ -74,6 +74,13 @@ const card: Card = {
 		{
 			type: "holo",
 			stamp: ["staff"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 903007, tcgplayer: 707703 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
+			stamp: ["staff"],
 			thirdParty: {
 				cardmarket: 903007
 			}

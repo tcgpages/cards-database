@@ -89,6 +89,12 @@ const card: Card = {
 				cardtrader: 248672
 			}
 		},
+		{
+			type: 'holo',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 515654 }
+		},
 	],
 
 	illustrator: "OKACHEKE",

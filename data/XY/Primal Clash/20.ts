@@ -85,6 +85,12 @@ const card: Card = {
 	variants: [
 		{ type: "normal", languages: ["en"] },
 		{ type: "reverse", languages: ["en"] },
+		{
+			type: "normal",
+			stamp: ["build-a-bear"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 155088 }
+		},
 	],
 
 	thirdParty: {

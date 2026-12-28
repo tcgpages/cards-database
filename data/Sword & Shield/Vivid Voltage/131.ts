@@ -113,6 +113,25 @@ const card: Card = {
 				tcgplayer: 226587
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476076 }
+		},
+		{
+			type: 'holo',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 476076 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 277677 }
+		},
 	],
 }
 

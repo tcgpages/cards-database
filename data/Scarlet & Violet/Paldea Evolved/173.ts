@@ -45,6 +45,19 @@ const card: Card = {
 				cardtrader: 248826
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 538755 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 703809 }
+		},
 	],
 
 	illustrator: "Toyste Beach",

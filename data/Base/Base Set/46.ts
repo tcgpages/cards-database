@@ -114,6 +114,14 @@ const card: Card = {
 			type: "normal",
 			size: "jumbo",
 			stamp: ["pikachu"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 547241, tcgplayer: 231451 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			size: "jumbo",
+			stamp: ["pikachu"],
 			thirdParty: {
 				cardmarket: 547241
 			},

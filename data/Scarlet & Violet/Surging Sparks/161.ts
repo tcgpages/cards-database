@@ -80,11 +80,24 @@ const card: Card = {
 			}
 		},
 		{
+			type: "reverse",
+			stamp: ["horizons"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 794534, tcgplayer: 602872 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["horizons"],
 			thirdParty: {
 				cardmarket: 794534,
 			}
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 648712 }
 		},
 	],
 

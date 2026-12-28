@@ -100,6 +100,12 @@ const card: Card = {
 				cardmarket: 776162,
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619100 }
+		},
 	],
 
 	illustrator: "Makura Tami",

@@ -41,6 +41,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["worlds-2010", "finalist"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 97704 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["worlds-2010","finalist"],
 		},
 		{

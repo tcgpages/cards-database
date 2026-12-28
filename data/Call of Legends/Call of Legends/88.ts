@@ -30,6 +30,13 @@ const card: Card = {
 		},
 		{
 			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 449588, tcgplayer: 149473 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			stamp: ['player-rewards-program'],
 			thirdParty: {
 				cardmarket: 449588

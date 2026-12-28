@@ -1,7 +1,7 @@
-import { Card } from "../../../interfaces"
+import type { EnglishCard } from "../../../meta/english"
 import Set from "../Delta Reign"
 
-const card: Card = {
+const card: EnglishCard = {
 	set: Set,
 
 	name: {
@@ -68,6 +68,13 @@ const card: Card = {
 	retreat: 3,
 	regulationMark: "J",
 
+	englishPrintings: [
+		{
+			type: "holo",
+			stamp: ["whats-your-favorite"],
+			thirdParty: { tcgplayer: 728528 }
+		}
+	],
 	variants: [
 		{
 			type: "holo",

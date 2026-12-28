@@ -101,6 +101,19 @@ const card: Card = {
 				cardmarket: 761972,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570273 }
+		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 565458 }
+		},
 	],
 
 	illustrator: "kodama",

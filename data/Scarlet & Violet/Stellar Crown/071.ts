@@ -74,6 +74,19 @@ const card: Card = {
 				tcgplayer: 567297
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619132 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 703836 }
+		},
 	],
 
 	illustrator: "GIDORA",

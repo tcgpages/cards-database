@@ -96,6 +96,13 @@ const card: Card = {
 				cardmarket: 883689,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 648345 }
+		},
 	],
 
 	illustrator: "Teeziro",

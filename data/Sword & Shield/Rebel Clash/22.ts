@@ -107,6 +107,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['gamestop'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 550346, tcgplayer: 234699 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			stamp: ['gamestop'],
 			thirdParty: {
 				cardmarket: 550346
 			}

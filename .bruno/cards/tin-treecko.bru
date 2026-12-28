@@ -1,0 +1,27 @@
+meta {
+  name: Treecko Nintendo 016
+  type: http
+  seq: 63
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/np-16
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq np-16
+  res.body.name: eq Treecko
+}
+
+tests {
+  test("the EX Deck Tin Treecko has a separate product from the nonfoil Target copy", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    expect(prints.filter(p => p.type === "normal" && !p.foil).map(p => p.thirdParty.tcgplayer))
+      .to.deep.equal([153316])
+    expect(prints.filter(p => p.type === "holo" && p.foil === "cosmos").map(p => p.thirdParty.tcgplayer))
+      .to.deep.equal([90035])
+  })
+}

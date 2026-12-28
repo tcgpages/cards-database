@@ -113,6 +113,27 @@ const card: Card = {
 				cardmarket: 854291,
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["gamestop"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 655978 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["eb-games"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 658354 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 659592 }
+		},
 	],
 }
 

@@ -100,6 +100,12 @@ const card: Card = {
 			foil: "cosmos",
 			thirdParty: { tcgplayer: 131861 }
 		},
+		{
+			type: "normal",
+			stamp: ["build-a-bear"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 191901 }
+		},
 	],
 
 	thirdParty: {

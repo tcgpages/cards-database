@@ -102,6 +102,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: 'reverse',
+			stamp: ['thank-you'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 547941, tcgplayer: 228310 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'normal',
 			stamp: ['thank-you'],
 			thirdParty: {

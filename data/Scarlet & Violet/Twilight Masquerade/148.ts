@@ -43,6 +43,12 @@ const card: Card = {
 				tcgplayer: 550192
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619090 }
+		},
 	],
 
 	illustrator: "Eske Yoshinob",

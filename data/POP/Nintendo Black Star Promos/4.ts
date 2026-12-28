@@ -84,6 +84,14 @@ const card: Card = {
 		{
 			type: 'normal',
 			size: 'jumbo',
+			stamp: ['winner'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 707213 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'normal',
+			size: 'jumbo',
 			stamp: ['winner']
 		}
 	]

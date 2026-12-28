@@ -118,6 +118,19 @@ const card: Card = {
 				cardmarket: 785594
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['trick-or-trade'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 568826 }
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 617567 }
+		},
 	],
 
 	illustrator: "Bun Toujo",

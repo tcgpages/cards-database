@@ -113,6 +113,13 @@ const card: Card = {
 				cardtrader: 274224
 			}
 		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['pokemon-day'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 542095 }
+		},
 	],
 
 	illustrator: "Ryota Murayama",

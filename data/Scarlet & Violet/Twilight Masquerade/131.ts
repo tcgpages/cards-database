@@ -80,6 +80,12 @@ const card: Card = {
 				tcgplayer: 550175
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619165 }
+		},
 	],
 
 	illustrator: "Jerky",

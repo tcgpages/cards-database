@@ -1,7 +1,7 @@
-import { Card } from '../../../interfaces'
+import type { EnglishCard } from '../../../meta/english'
 import Set from '../Ancient Origins'
 
-const card: Card = {
+const card: EnglishCard = {
 	name: {
 		en: "Bellossom",
 		fr: "Joliflor",
@@ -14,6 +14,13 @@ const card: Card = {
 	illustrator: "Mizue",
 	rarity: "Uncommon",
 	category: "Pokemon",
+	englishPrintings: [
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			thirdParty: { tcgplayer: 148387 }
+		}
+	],
 	set: Set,
 
 	dexId: [

@@ -96,6 +96,13 @@ const card: Card = {
 				tcgplayer: 567344
 			}
 		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619091 }
+		},
 	],
 
 	illustrator: "Toshinao Aoki",

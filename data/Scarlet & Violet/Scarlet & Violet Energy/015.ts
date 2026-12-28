@@ -53,6 +53,14 @@ const card: Card = {
 			type: "reverse",
 			foil: "cosmos",
 			stamp: ["professor-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 604494 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
+			foil: "cosmos",
+			stamp: ["professor-program"],
 		}
 	]
 

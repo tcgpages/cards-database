@@ -75,12 +75,25 @@ const card: Card = {
 	variants: [
 		{
 			type: "holo",
+			languages: ["en"],
+			thirdParty: { cardmarket: 805370, tcgplayer: 610758 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "holo",
 			thirdParty: {
 				cardmarket: 805370,
 				tcgplayer: 610757
 			},
 		},
 		{
+			type: "holo",
+			stamp: ["pokemon-center"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 806407, tcgplayer: 610757 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "holo",
 			stamp: ["pokemon-center"],
 			thirdParty: {

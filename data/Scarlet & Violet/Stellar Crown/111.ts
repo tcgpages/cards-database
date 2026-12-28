@@ -80,6 +80,19 @@ const card: Card = {
 				cardmarket: 786551,
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619159 }
+		},
+		{
+			type: "holo",
+			foil: "cosmos",
+			stamp: ["set-logo"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 576900 }
+		},
 	],
 
 	illustrator: "kodama",

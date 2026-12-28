@@ -83,6 +83,12 @@ const card: Card = {
 				tcgplayer: 542846
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["trick-or-trade"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 570320 }
+		},
 	],
 
 	illustrator: "Fujimoto Gold",

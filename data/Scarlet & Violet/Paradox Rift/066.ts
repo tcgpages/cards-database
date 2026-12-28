@@ -99,6 +99,13 @@ const card: Card = {
 		{
 			type: 'holo',
 			foil: 'cosmos',
+			languages: ['en'],
+			thirdParty: { cardmarket: 853001, tcgplayer: 602870 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'holo',
+			foil: 'cosmos',
 			thirdParty: {
 				cardmarket: 853001
 			}
@@ -110,6 +117,13 @@ const card: Card = {
 				tcgplayer: 523700,
 				cardtrader: 265138
 			}
+		},
+		{
+			type: 'holo',
+			foil: 'cosmos',
+			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 664140 }
 		},
 	],
 

@@ -96,6 +96,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["countdown-calendar"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 153108 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["countdown-calendar"]
 		}
 	]

@@ -94,6 +94,13 @@ const card: Card = {
 			stamp: ["gym-challenge"]
 		},
 		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 648690 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal", 
 			stamp: ["player-rewards-program"]
 		},

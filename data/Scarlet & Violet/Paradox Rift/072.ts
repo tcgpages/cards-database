@@ -102,6 +102,12 @@ const card: Card = {
 				cardtrader: 265180
 			}
 		},
+		{
+			type: 'normal',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: { tcgplayer: 577583 }
+		},
 	],
 
 	illustrator: "Tetsu Kayama",

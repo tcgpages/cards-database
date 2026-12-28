@@ -109,6 +109,12 @@ const card: Card = {
 				cardmarket: 776161,
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619131 }
+		},
 	],
 
 	illustrator: "Takumi Wada",

@@ -47,13 +47,14 @@ const card: Card = {
 	variants: [
 		{
 			type: 'normal',
+			languages: ['en'],
+			thirdParty: { tcgplayer: 153317 }
 		},
 		{
 			type: 'holo',
 			foil: 'cosmos',
-			thirdParty: {
-				tcgplayer: 153317
-			}
+			languages: ['en'],
+			thirdParty: { tcgplayer: 89953 }
 		}
 	]
 }

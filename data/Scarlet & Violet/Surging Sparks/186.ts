@@ -36,7 +36,13 @@ const card: Card = {
 			tcgplayer: 590042
 		}
 	},
-],
+		{
+			type: "holo",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 649141 }
+		},
+	],
 
 	illustrator: "Ayaka Yoshida",
 

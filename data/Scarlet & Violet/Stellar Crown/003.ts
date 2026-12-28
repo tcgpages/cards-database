@@ -104,6 +104,12 @@ const card: Card = {
 				cardmarket: 789023,
 			}
 		},
+		{
+			type: "normal",
+			stamp: ["player-rewards-program"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 619138 }
+		},
 	],
 
 	illustrator: "Masako Tomii",
