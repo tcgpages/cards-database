@@ -1,0 +1,37 @@
+meta {
+  name: Japanese PCG7 checklist
+  type: http
+  seq: 221
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PCG7
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG7
+  res.body.name: eq ホロンの幻影
+  res.body.cardCount.official: eq 52
+  res.body.cardCount.total: eq 60
+  res.body.cards.length: eq 60
+}
+
+tests {
+  test("Japanese PCG7 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 52 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PCG7-" + n))
+    expect(cards.find(card => card.localId === "DAR").name).to.equal("悪エネルギー")
+    expect(cards.find(card => card.localId === "FIG").name).to.equal("基本闘エネルギー")
+    expect(cards.find(card => card.localId === "FIR").name).to.equal("基本炎エネルギー")
+    expect(cards.find(card => card.localId === "GRA").name).to.equal("基本草エネルギー")
+    expect(cards.find(card => card.localId === "LIG").name).to.equal("基本雷エネルギー")
+    expect(cards.find(card => card.localId === "MET").name).to.equal("鋼エネルギー")
+    expect(cards.find(card => card.localId === "PSY").name).to.equal("基本超エネルギー")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+  })
+}

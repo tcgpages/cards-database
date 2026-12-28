@@ -1,0 +1,32 @@
+meta {
+  name: Japanese ADV3 checklist
+  type: http
+  seq: 218
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/ADV3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV3
+  res.body.name: eq 天空の覇者
+  res.body.cardCount.official: eq 54
+  res.body.cardCount.total: eq 54
+  res.body.cards.length: eq 54
+}
+
+tests {
+  test("Japanese ADV3 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 54 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "ADV3-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ベトベター")
+    expect(cards.find(card => card.localId === "054").name).to.equal("まもりのかけら")
+    expect(cards.find(card => card.localId === "023").name).to.equal("メリープ")
+    expect(cards.find(card => card.localId === "040").name).to.equal("ビブラーバ")
+  })
+}

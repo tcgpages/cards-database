@@ -1,0 +1,30 @@
+meta {
+  name: Japanese ADV5 checklist
+  type: http
+  seq: 220
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/ADV5
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV5
+  res.body.name: eq とかれた封印
+  res.body.cardCount.official: eq 83
+  res.body.cardCount.total: eq 83
+  res.body.cards.length: eq 83
+}
+
+tests {
+  test("Japanese ADV5 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 83 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "ADV5-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ズバット")
+    expect(cards.find(card => card.localId === "083").name).to.equal("磁気嵐")
+  })
+}

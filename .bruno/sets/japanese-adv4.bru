@@ -1,0 +1,32 @@
+meta {
+  name: Japanese ADV4 checklist
+  type: http
+  seq: 219
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/ADV4
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV4
+  res.body.name: eq 強化拡張パックex1マグマVSアクア ふたつの野望
+  res.body.cardCount.official: eq 80
+  res.body.cardCount.total: eq 88
+  res.body.cards.length: eq 88
+}
+
+tests {
+  test("Japanese ADV4 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 80 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "ADV4-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("アーボ")
+    expect(cards.find(card => card.localId === "080").name).to.equal("アクアエネルギー")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+  })
+}

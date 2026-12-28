@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PCG10-005 printing
+  type: http
+  seq: 229
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG10-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG10-005
+  res.body.name: eq ユレイドル
+  res.body.hp: eq 110
+  res.body.dexId[0]: eq 346
+}

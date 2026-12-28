@@ -1,0 +1,19 @@
+meta {
+  name: Japanese VS1-142 printing
+  type: http
+  seq: 225
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/VS1-142
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq VS1-142
+  res.body.name: eq R団のバンギラス
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 248
+}
