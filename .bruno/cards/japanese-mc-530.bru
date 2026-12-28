@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details MC-530
+  type: http
+  seq: 863
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MC-530
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MC-530
+  res.body.name: eq デカヌチャン
+  res.body.attacks[0].name: eq おおぶりスイング
+  res.body.attacks[0].damage: eq 240-
+}

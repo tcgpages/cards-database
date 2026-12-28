@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "ウルトラネクロズマGX",
 	},
 
-	illustrator: "PLANETA",
+	illustrator: "PLANETA Igarashi",
 	category: "Pokemon",
 	hp: 190,
 	types: ["Dragon"],

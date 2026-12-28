@@ -26,7 +26,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "ビッグバンアーム 250-" },
+			name: { ja: "ビッグバンアーム" },
+			damage: "250-",
 			cost: ["Darkness", "Darkness", "Colorless"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM2L-025
+  type: http
+  seq: 881
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM2L-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM2L-025
+  res.body.name: eq ヤンチャム
+  res.body.attacks[0].name: eq からてチョップ
+  res.body.attacks[0].damage: eq 60-
+}

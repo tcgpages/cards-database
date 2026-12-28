@@ -28,7 +28,8 @@ const card: Card = {
 			},
 		},
 		{
-			name: { ja: "ヘビーボンバー 180-" },
+			name: { ja: "ヘビーボンバー" },
+			damage: "180-",
 			cost: ["Fighting", "Colorless", "Colorless", "Colorless"],
 			effect: {
 				ja: "相手のバトルポケモンのにげるためのエネルギーの数x20ダメージぶん、このワザのダメージは小さくなる。",

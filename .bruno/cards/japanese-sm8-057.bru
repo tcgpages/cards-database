@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM8-057
+  type: http
+  seq: 887
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM8-057
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM8-057
+  res.body.name: eq アローラペルシアン
+  res.body.attacks[0].name: eq コケおどし
+  res.body.attacks[0].damage: eq 90-
+}

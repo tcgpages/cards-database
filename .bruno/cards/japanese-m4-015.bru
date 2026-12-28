@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details M4-015
+  type: http
+  seq: 860
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M4-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M4-015
+  res.body.name: eq メガカエンジシex
+  res.body.attacks[1].name: eq ビッグバンファイヤー
+  res.body.attacks[1].damage: eq 290-
+}

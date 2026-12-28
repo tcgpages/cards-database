@@ -20,7 +20,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "ちょくげきひこう" },
+			name: { ja: "ねらいうち" },
 			cost: ["Grass"],
 			effect: {
 				ja: "相手のポケモン1匹に、40ダメージ。［ベンチは弱点・抵抗力を計算しない。］",

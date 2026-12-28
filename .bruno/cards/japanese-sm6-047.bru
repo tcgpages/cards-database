@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM6-047
+  type: http
+  seq: 884
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM6-047
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM6-047
+  res.body.name: eq ルチャブル
+  res.body.attacks[1].name: eq フリーフォール
+  res.body.attacks[1].damage: eq 80-
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM5S-011
+  type: http
+  seq: 883
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM5S-011
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM5S-011
+  res.body.name: eq マスキッパ
+  res.body.attacks[1].name: eq おおいかぶさる
+  res.body.attacks[1].damage: eq 90-
+}

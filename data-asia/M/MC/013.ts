@@ -30,7 +30,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "おおいかぶさる 150-" },
+			name: { ja: "おおいかぶさる" },
+			damage: "150-",
 			cost: ["Grass", "Colorless", "Colorless"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

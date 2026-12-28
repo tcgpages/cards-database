@@ -26,7 +26,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "Attack 1" },
+			name: { ja: "ミラクルツインGX" },
 			damage: 200,
 			cost: ["Psychic", "Psychic", "Colorless"],
 			effect: {

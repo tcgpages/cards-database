@@ -1,0 +1,326 @@
+{
+	"description": "Restore printed details on existing Japanese cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"M4": {
+			"official": 83,
+			"total": 120
+		},
+		"MC": {
+			"official": 742,
+			"total": 774
+		},
+		"S-P": {
+			"official": 0,
+			"total": 296
+		},
+		"S11": {
+			"official": 100,
+			"total": 127
+		},
+		"S12a": {
+			"official": 172,
+			"total": 258
+		},
+		"S5I": {
+			"official": 70,
+			"total": 91
+		},
+		"SM11": {
+			"official": 94,
+			"total": 115
+		},
+		"SM11b": {
+			"official": 49,
+			"total": 75
+		},
+		"SM12": {
+			"official": 95,
+			"total": 117
+		},
+		"SM12a": {
+			"official": 173,
+			"total": 226
+		},
+		"SM2L": {
+			"official": 50,
+			"total": 62
+		},
+		"SM3N": {
+			"official": 51,
+			"total": 64
+		},
+		"SM5S": {
+			"official": 66,
+			"total": 78
+		},
+		"SM6": {
+			"official": 94,
+			"total": 110
+		},
+		"SM7": {
+			"official": 96,
+			"total": 112
+		},
+		"SM8": {
+			"official": 95,
+			"total": 111
+		},
+		"SM9": {
+			"official": 95,
+			"total": 118
+		},
+		"SM9b": {
+			"official": 54,
+			"total": 69
+		},
+		"SV8": {
+			"official": 106,
+			"total": 138
+		}
+	},
+	"method": [
+		"Use the printed fronts for the second attack on Duskull and the GX attack on all six Mewtwo & Mew cards. Keep the costs, effects and damage. Use the printed Decidueye move and remove the HTML escape from the Hitmonchan move. Use the full PLANETA Igarashi credit on Ultra Necrozma GX.",
+		"Recover the printed decreasing damage from 21 attack names. Use the damage string with its trailing minus, as on S7R 052. Preserve move text and costs. Four existing cards share this missing amount across languages and retain their localized move names.",
+		"The sources below identify the front used for each print. No changes to collector IDs, card titles, set membership, variants, products or artwork."
+	],
+	"checklists": [],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"ninja-spinner": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ninja-spinner.json",
+				"sha256": "4ad19853c41db234631675369426fafb0bbd7894a881838c94b54d1281fc09aa"
+			},
+			"start-deck-100-battle-collection": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/start-deck-100-battle-collection.json",
+				"sha256": "08de28b84dba6769c16f0da2571dabe1615f2fbf4a4b0ba9090617e5f93c7d32"
+			},
+			"sword-shield-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sword-shield-promos.json",
+				"sha256": "02a82888b8909b13f68137f926b53f3c26aae32219f5321d45c411b9763ea6de"
+			},
+			"lost-abyss": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/lost-abyss.json",
+				"sha256": "3b0a0efb52d51bb7262676d0235cbc6efae32f6389efd06584314668cc575523"
+			},
+			"vstar-universe": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/vstar-universe.json",
+				"sha256": "2120fda2e064856cdc14764a93baa7d2fb869233efc337aa1d6c75d137684e44"
+			},
+			"single-strike-master": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/single-strike-master.json",
+				"sha256": "6ca7d118993eaafa7c340c8173fdf2375ff5b03eed95fce8201e8cff0e032a9b"
+			},
+			"miracle-twins": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/miracle-twins.json",
+				"sha256": "ed433df90d00a7b6e54a7753d64aaf78866b8ce20492f4203546ff578bed0c5b"
+			},
+			"dream-league": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dream-league.json",
+				"sha256": "7b04f985cc1b7107a97c63e4f4377fcef71fbb195c90590f8d69b8efba0050dd"
+			},
+			"alter-genesis": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/alter-genesis.json",
+				"sha256": "0d2dc6d648398795044753f84fee5a6edb27277c5ef58a35dfd205a4401bfac8"
+			},
+			"tag-all-stars": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/tag-all-stars.json",
+				"sha256": "999379c53164ed2a0a521dd7b0e793b5335dc0a889115b12ed1d4f98de90e647"
+			},
+			"alolan-moonlight": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/alolan-moonlight.json",
+				"sha256": "210d651f2c0d46f5dd3ea5afef512a1096bbfe8949e280fadbcee5f39fab4efe"
+			},
+			"darkness-that-consumes-light": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/darkness-that-consumes-light.json",
+				"sha256": "24f592cc0f64e16354c91dddab16581e1bfa9dcf29e84332d53c0d69a08d9b43"
+			},
+			"ultra-sun": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ultra-sun.json",
+				"sha256": "e3610f7f4ef94fea359395b08891bd9852487ca681c257620a941cb8a80e465c"
+			},
+			"forbidden-light": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/forbidden-light.json",
+				"sha256": "676edbee6854d8fe981996552d4ef05414789671fa5ce2af20987cc0927c1312"
+			},
+			"sky-splitting-charisma": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sky-splitting-charisma.json",
+				"sha256": "7fcbf500bd4a849aafc90fcc05c2ef10ed642deac39d6bcaff409cd1924c871a"
+			},
+			"super-burst-impact": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/super-burst-impact.json",
+				"sha256": "53bdb2dad49a80b4c238712f8dcea15113f2e37dac4ffb040c33016d548debc5"
+			},
+			"tag-bolt": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/tag-bolt.json",
+				"sha256": "97db8ece7e27eebd2dba406632963da7373b8cf2e69990a5d669da6430bcf28f"
+			},
+			"full-metal-wall": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/full-metal-wall.json",
+				"sha256": "9760b862e782741b5436f6835de34bbb60d6112b2606e54d6c5037c4ec1f43ee"
+			},
+			"super-electric-breaker": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/super-electric-breaker.json",
+				"sha256": "79988110137ad951fe350bdafb837faf38d9e70e1289b2d7984f33cc1912c95d"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"M4-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50099",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M4/050099_P_MKAENJISHIEX.jpg"
+		},
+		"M4-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50196",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M4/050196_P_MKAENJISHIEX.jpg"
+		},
+		"MC-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48729",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/MC/048729_P_MOJIXYANBO.jpg"
+		},
+		"MC-530": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/49246",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/MC/049246_P_DEKANUCHIXYAN.jpg"
+		},
+		"S-P-282": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41517",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/041517_P_GACHIGUMAV.jpg"
+		},
+		"S11-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41871",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S11/041871_P_DORAPIONVSTAR.jpg"
+		},
+		"S11-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44902",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S11/044902_P_DORAPIONVSTAR.jpg"
+		},
+		"S12a-097": {
+			"printed": "097/172",
+			"sourceFront": "573a2a269a47c15262b45263d04023cd"
+		},
+		"S5I-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39068",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S5I/039068_P_APPURYUVMAX.jpg"
+		},
+		"S5I-082": {
+			"printed": "082/070",
+			"sourceFront": "c7193009893d49b0511a26a53fdd379a"
+		},
+		"SM11-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36776",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM11/036776_P_MYUUTSUMYUUGX.jpg"
+		},
+		"SM11-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36977",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM11/036977_P_MYUUTSUMYUUGX.jpg"
+		},
+		"SM11-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36978",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM11/036978_P_MYUUTSUMYUUGX.jpg"
+		},
+		"SM11-108": {
+			"printed": "108/094",
+			"sourceFront": "9e64bd070778eb3eb5b0d4afc0237ca2"
+		},
+		"SM11b-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37000",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM11b/037000_P_RAFURESHIAGX.jpg"
+		},
+		"SM11b-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37172",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM11b/037172_P_RAFURESHIAGX.jpg"
+		},
+		"SM11b-069": {
+			"printed": "069/049",
+			"sourceFront": "775bfb839d4497db081480b71104aa6b"
+		},
+		"SM12-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37074",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM12/037074_P_JUNAIPA.jpg"
+		},
+		"SM12a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37256",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM12a/037256_P_MYUUTSUMYUUGX.jpg"
+		},
+		"SM12a-222": {
+			"printed": "222/173",
+			"sourceFront": "180e11153f4bf6a88fa57450b5ab05d7"
+		},
+		"SM2L-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33433",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM2L/033433_P_ARORAGORONYA.jpg"
+		},
+		"SM2L-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33441",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM2L/033441_P_YANCHAMU.jpg"
+		},
+		"SM3N-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33933",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM3N/033933_P_YOMAWARU.jpg"
+		},
+		"SM5S-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34393",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM5S/034393_P_MASUKIPPA.jpg"
+		},
+		"SM6-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34721",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM6/034721_P_RUCHABURU.jpg"
+		},
+		"SM6-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/35703",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM6/035703_P_URUTORANEKUROZUMAGX.jpg"
+		},
+		"SM7-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34949",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM7/034949_P_HOERUO.jpg"
+		},
+		"SM8-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/35349",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM8/035349_P_ARORAPERUSHIAN.jpg"
+		},
+		"SM9-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/35999",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM9/035999_P_EBIWARA.jpg"
+		},
+		"SM9b-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/36281",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SM9b/036281_P_GORONYA.jpg"
+		},
+		"SV8-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46371",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV8/046371_P_TETSUNOTSUTSUMI.jpg"
+		}
+	}
+}

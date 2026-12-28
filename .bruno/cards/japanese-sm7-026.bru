@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM7-026
+  type: http
+  seq: 886
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM7-026
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM7-026
+  res.body.name: eq ホエルオー
+  res.body.attacks[0].name: eq ひきしお
+  res.body.attacks[0].damage: eq 200-
+}

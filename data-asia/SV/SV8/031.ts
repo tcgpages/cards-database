@@ -25,10 +25,11 @@ const card: Card = {
 	attacks: [
 		{
 			name: {
-				ja: "ガストコリジョン 200-",
+				ja: "ガストコリジョン",
 				'zh-tw': "瞬風衝激",
 				'zh-cn': "瞬風衝激",
 			},
+			damage: "200-",
 			cost: ["Water", "Water", "Colorless"],
 			effect: {
 				ja: "相手のバトルポケモンのにげるためのエネルギーの数×50ダメージぶん、このワザのダメージは小さくなる。",
