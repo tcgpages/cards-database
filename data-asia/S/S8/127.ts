@@ -4,23 +4,28 @@ import Set from "../S8";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "基本草エネルギー",
+		ja: "トレーニングコート",
 	},
 
-	illustrator: "",
-	category: "Energy",
-	energyType: "Normal",
+	illustrator: "5ban Graphics",
+	category: "Trainer",
+
+	effect: {
+		ja: "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから基本エネルギーを1枚選び、相手に見せて、手札に加えてよい。",
+	},
 
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 576205,
+				cardmarket: 576204,
 				tcgplayer: 569628,
 			},
 		},
 	],
 
+	trainerType: "Stadium",
+	regulationMark: "D",
 	rarity: "Secret Rare",
 };
 

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S6K-017 printing
+  type: http
+  seq: 51
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S6K-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S6K-017
+  res.body.name: eq ウオチルドンV
+  res.body.dexId[0]: eq 883
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 569245
+}

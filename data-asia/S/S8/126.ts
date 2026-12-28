@@ -4,28 +4,28 @@ import Set from "../S8";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "トレーニングコート",
+		ja: "パワータブレット",
 	},
 
 	illustrator: "Toyste Beach",
 	category: "Trainer",
 
 	effect: {
-		ja: "おたがいのプレイヤーは、自分の番ごとに1回、自分のトラッシュから基本エネルギーを1枚選び、相手に見せて、手札に加えてよい。",
+		ja: "この番、自分の「フュージョン」のポケモンが使うワザの、相手のバトルポケモンへのダメージは「+30」される。",
 	},
 
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 576204,
+				cardmarket: 576207,
 				tcgplayer: 569627,
 			},
 		},
 	],
 
-	trainerType: "Stadium",
-	regulationMark: "D",
+	trainerType: "Item",
+	regulationMark: "E",
 	rarity: "Secret Rare",
 };
 
