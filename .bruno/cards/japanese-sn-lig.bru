@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SN-LIG printing
+  type: http
+  seq: 341
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SN-LIG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SN-LIG
+  res.body.name: eq 基本雷エネルギー
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq holo
+}

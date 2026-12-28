@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "將這隻寶可夢與備戰區的【惡】寶可夢互換。",
-			ja: "このポケモンをベンチのポケモンと入れ替える。"
+			ja: "このポケモンをベンチの悪ポケモンと入れ替える。"
 		},
 
 		damage: 60,
@@ -43,7 +43,18 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "F",
-	dexId: [336]
+	dexId: [336],
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609695,
+				tcgplayer: 596235,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

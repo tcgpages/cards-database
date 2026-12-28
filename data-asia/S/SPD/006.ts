@@ -55,7 +55,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "デオキシスV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667500,
+				tcgplayer: 594043,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [386]
 }
 
 export default card

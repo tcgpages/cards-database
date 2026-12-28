@@ -31,7 +31,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "在自己的回合時，可不限次數使用。選擇1個自己的場上寶可夢身上附加的【鋼】能量，改附於自己的其他寶可夢身上。",
-			ja: "自分の番に何回でも使える。自分の場のポケモンについているエネルギーを1個選び、自分の別のポケモンにつけ替える。"
+			ja: "自分の番に何回でも使える。自分の場のポケモンについている鋼エネルギーを1個選び、自分の別のポケモンにつけ替える。"
 		}
 	}],
 
@@ -57,7 +57,19 @@ const card: Card = {
 
 	retreat: 3,
 	regulationMark: "E",
-	dexId: [437]
+	dexId: [437],
+	evolveFrom: { ja: "ドーミラー" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 606513,
+				tcgplayer: 594155,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

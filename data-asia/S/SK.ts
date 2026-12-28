@@ -4,6 +4,7 @@ import serie from '../S'
 const set: Set = {
 	id: 'SK',
 	name: {
+		ja: "プレミアムトレーナーボックス VSTAR",
 		'zh-tw': '頂級訓練家收藏箱 VSTAR'
 	},
 
@@ -14,6 +15,7 @@ const set: Set = {
 	},
 
 	releaseDate: {
+		ja: "2022-01-14",
 		'zh-tw': '2022-01-28'
 	}
 }

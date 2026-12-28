@@ -31,7 +31,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "在自己的回合時，可不限次數使用。從自己的手牌選擇1張【草】能量卡，附於自己的寶可夢（「擁有規則的寶可夢」除外）身上。",
-			ja: "自分の番に何回でも使える。自分の手札からエネルギーを1枚選び、自分のポケモン（「ルールを持つポケモン」をのぞく）につける。"
+			ja: "自分の番に何回でも使える。自分の手札から草エネルギーを1枚選び、自分のポケモン（「ルールを持つポケモン」をのぞく）につける。"
 		}
 	}],
 
@@ -52,7 +52,16 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "E",
-	dexId: [421]
+	dexId: [421],
+	evolveFrom: { ja: "チェリンボ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 606505 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

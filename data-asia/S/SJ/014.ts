@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メルメタル",
 		'zh-tw': "美錄梅塔"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "寿命が 尽きると 体が 錆びて 崩れる。 やがて 小さな 破片が メルタンに 復活する。",
 		'zh-tw': "壽命快到盡頭的時候，身體就會生鏽解體。到最後 細小的碎片會復活為美錄坦。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "エナジーコネクター",
 			'zh-tw': "能量連結"
 		},
 
 		effect: {
+			ja: "自分のトラッシュからエネルギーを1枚選び、このポケモンにつける。",
 			'zh-tw': "從自己的棄牌區選擇1張能量卡，附於這隻寶可夢身上。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Metal"]
 	}, {
 		name: {
+			ja: "ヘビーインパクト",
 			'zh-tw': "重磅衝擊"
 		},
 
@@ -50,7 +55,20 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "D"
+	regulationMark: "D",
+	evolveFrom: { ja: "メルタン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 583229,
+				tcgplayer: 594209,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [809]
 }
 
 export default card

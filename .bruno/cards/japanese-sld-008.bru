@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SLD-008 printing
+  type: http
+  seq: 338
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SLD-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SLD-008
+  res.body.name: eq ダークライVSTAR
+  res.body.stage: eq VSTAR
+  res.body.abilities[0].name: eq スターアビス
+  res.body.attacks.length: eq 1
+}

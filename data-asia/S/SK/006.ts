@@ -31,7 +31,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "在自己的回合時，可使用1次。從自己的棄牌區選擇1張【雷】能量卡，附於備戰寶可夢身上。",
-			ja: "自分の番に1回使える。自分のトラッシュからエネルギーを1枚選び、ベンチポケモンにつける。"
+			ja: "自分の番に1回使える。自分のトラッシュから雷エネルギーを1枚選び、ベンチポケモンにつける。"
 		}
 	}],
 
@@ -52,7 +52,19 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "E",
-	dexId: [180]
+	dexId: [180],
+	evolveFrom: { ja: "メリープ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 606509,
+				tcgplayer: 594166,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card
