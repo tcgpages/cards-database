@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SM-P-unnumbered-33995 printing
+  type: http
+  seq: 803
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-unnumbered-33995
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-unnumbered-33995
+  res.body.name: eq 基本炎エネルギー
+  res.body.rarity: eq Promo
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].foil: eq mirror
+}

@@ -1,16 +1,18 @@
 {
-	"description": "Japanese numbered SM-P promotional cards.",
+	"description": "Japanese numbered SM-P promotional cards. Include the documented unnumbered SM-P promotional cards.",
 	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
 	"setCounts": {
 		"SM-P": {
 			"official": 0,
-			"total": 408
+			"total": 444
 		}
 	},
 	"method": [
-		"Use the printed promo code and three-digit local IDs in the existing series. Like the other Japanese promo sets the official denominator is zero. Cross-check every numbered card against Japanese card search and the numbered checklist. Exclude unnumbered prize cards and jumbo prints.",
+		"Use the printed promo code and three-digit local IDs in the existing series. Like the other Japanese promo sets the official denominator is zero. Cross-check every numbered card against Japanese card search and the numbered checklist. Exclude jumbo prints. Keep the official unnumbered records separate from the numbered checklist.",
 		"Match the Japanese products by group, printed number and card. Cross-check the finish on the Japanese checklist against Pokumon. Represent supported mirror, cosmos and cracked-ice foils explicitly. Omit marketplace links for conflicting normal and foil listings. Treat separate stamped or alternate text versions with the same finish as one printing where there is no corresponding stamp or subtype. No price data or artwork included.",
-		"Add Japanese to the existing SM-P header and preserve the previous Traditional Chinese date. Preserve the separate Lawson Pikachu printings. Omit the conflicting holo product for non-holo 377. Read C from 400, 401 and 408. Use both species for Eevee & Snorlax-GX. The plus symbol on its GX attack describes the additional effect and is not an Energy cost."
+		"Add Japanese to the existing SM-P header and preserve the previous Traditional Chinese date. Preserve the separate Lawson Pikachu printings. Omit the conflicting holo product for non-holo 377. Read C from 400, 401 and 408. Use both species for Eevee & Snorlax-GX. The plus symbol on its GX attack describes the additional effect and is not an Energy cost.",
+		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
+		"Use all 36 unnumbered official records carrying the SM-P designation. Match the Welcome Festa, Champions League and Worlds event variants by event, year and placement. Keep the printed A on the first two Champions Festival prints and C on 2019. The EDION Energy pair has the SM-P mark and no regulation letter. Ancient Mew has no printed SM-P mark and remains outside this series."
 	],
 	"checklists": [
 		"https://pokeboon.com/jp/list-of-promotional-series/",
@@ -18,7 +20,8 @@
 		"https://tcgcsv.com/tcgplayer/85/23881/products",
 		"https://tcgcsv.com/tcgplayer/85/23881/prices",
 		"https://pokeboon.com/jp/001smp-snorlax-promo/",
-		"https://bulbapedia.bulbagarden.net/wiki/Pikachu_(SM-P_Promo_377)"
+		"https://bulbapedia.bulbagarden.net/wiki/Pikachu_(SM-P_Promo_377)",
+		"https://pokumon.com/card/champions-festival-world-championships-2018-sm-p/"
 	],
 	"cardCorpus": {
 		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
@@ -2519,6 +2522,249 @@
 			],
 			"printed": "408/SM-P",
 			"sourceFront": "58fee6e6e5f4df9f512427725fdfd360"
+		},
+		"SM-P-unnumbered-33300": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33300",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033300_T_FUSHIGINAAMEYUUSHOU.jpg",
+			"distribution": "ポケモンカードゲーム サン&ムーン ウェルカムフェスタ",
+			"checklistStamp": "champion_pulverizing_pancake_battle_stamp",
+			"checklist": "no-411"
+		},
+		"SM-P-unnumbered-33301": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33301",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033301_T_FUSHIGINAAMEKURAI.jpg",
+			"distribution": "ポケモンカードゲーム サン&ムーン ウェルカムフェスタ",
+			"checklistStamp": "2nd_place_pulverizing_pancake_battle_stamp",
+			"checklist": "no-410"
+		},
+		"SM-P-unnumbered-33302": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33302",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033302_T_FUSHIGINAAMEKURAI.jpg",
+			"distribution": "ポケモンカードゲーム サン&ムーン ウェルカムフェスタ",
+			"checklistStamp": "3rd_place_pulverizing_pancake_battle_stamp",
+			"checklist": "no-409"
+		},
+		"SM-P-unnumbered-33404": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33404",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033404_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 大阪",
+			"checklistStamp": "champion_champions_league_2017_osaka_stamp",
+			"checklist": "no-414"
+		},
+		"SM-P-unnumbered-33405": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33405",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033405_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 大阪",
+			"checklistStamp": "2nd_place_champions_league_2017_osaka_stamp",
+			"checklist": "no-413"
+		},
+		"SM-P-unnumbered-33467": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33467",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033467_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 大阪",
+			"checklistStamp": "3rd_place_champions_league_2017_osaka_stamp",
+			"checklist": "no-412"
+		},
+		"SM-P-unnumbered-33855": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33855",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033855_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 宮城",
+			"checklistStamp": "champion_champions_league_2017_sendai_stamp",
+			"checklist": "no-417"
+		},
+		"SM-P-unnumbered-33856": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33856",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033856_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 宮城",
+			"checklistStamp": "2nd_place_champions_league_2017_sendai_stamp",
+			"checklist": "no-416"
+		},
+		"SM-P-unnumbered-33857": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33857",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033857_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 宮城",
+			"checklistStamp": "3rd_place_champions_league_2017_sendai_stamp",
+			"checklist": "no-415"
+		},
+		"SM-P-unnumbered-33975": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33975",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033975_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 愛知",
+			"checklistStamp": "champion_champions_league_2017_aichi_stamp",
+			"checklist": "no-420"
+		},
+		"SM-P-unnumbered-33976": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33976",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033976_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 愛知",
+			"checklistStamp": "2nd_place_champions_league_2017_aichi_stamp",
+			"checklist": "no-419"
+		},
+		"SM-P-unnumbered-33977": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33977",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033977_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 愛知",
+			"checklistStamp": "3rd_place_champions_league_2017_aichi_stamp",
+			"checklist": "no-418"
+		},
+		"SM-P-unnumbered-33978": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33978",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033978_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 千葉",
+			"checklistStamp": "champion_champions_league_2017_chiba_stamp",
+			"checklist": "no-426"
+		},
+		"SM-P-unnumbered-33979": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33979",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033979_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 千葉",
+			"checklistStamp": "2nd_place_champions_league_2017_chiba_stamp",
+			"checklist": "no-425"
+		},
+		"SM-P-unnumbered-33980": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33980",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033980_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 千葉",
+			"checklistStamp": "3rd_place_champions_league_2017_chiba_stamp",
+			"checklist": "no-424"
+		},
+		"SM-P-unnumbered-33981": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33981",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033981_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 岡山",
+			"checklistStamp": "champion_champions_league_2017_okayama_stamp",
+			"checklist": "no-423"
+		},
+		"SM-P-unnumbered-33982": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33982",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033982_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 岡山",
+			"checklistStamp": "2nd_place_champions_league_2017_okayama_stamp",
+			"checklist": "no-422"
+		},
+		"SM-P-unnumbered-33983": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33983",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033983_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2017 岡山",
+			"checklistStamp": "3rd_place_champions_league_2017_okayama_stamp",
+			"checklist": "no-421"
+		},
+		"SM-P-unnumbered-33995": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33995",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033995_E_KIHONHONOOENERUGI.jpg",
+			"distribution": "ポケモンカードゲーム　EDIONスタンプキャンペーン",
+			"checklist": "no-427"
+		},
+		"SM-P-unnumbered-33996": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/33996",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/033996_E_KIHONMIZUENERUGI.jpg",
+			"distribution": "ポケモンカードゲーム　EDIONスタンプキャンペーン",
+			"checklist": "no-428"
+		},
+		"SM-P-unnumbered-34205": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34205",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034205_T_CHANPIONZUFESUTEIBARU.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2017",
+			"checklist": "no-430"
+		},
+		"SM-P-unnumbered-34209": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34209",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034209_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 横浜",
+			"checklistStamp": "champion_champions_league_2018_yokohama_stamp",
+			"checklist": "no-433"
+		},
+		"SM-P-unnumbered-34210": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34210",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034210_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 横浜",
+			"checklistStamp": "2nd_place_champions_league_2018_yokohama_stamp",
+			"checklist": "no-432"
+		},
+		"SM-P-unnumbered-34211": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34211",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034211_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 横浜",
+			"checklistStamp": "3rd_place_champions_league_2018_yokohama_stamp",
+			"checklist": "no-431"
+		},
+		"SM-P-unnumbered-34382": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34382",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034382_T_DENDOUNOSHO.jpg",
+			"distribution": "ポケモンカードジム 殿堂バトル",
+			"checklist": "no-443"
+		},
+		"SM-P-unnumbered-34535": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34535",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034535_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 公認大会1st",
+			"checklistStamp": "champion_champions_league_2018_1st_certified_tournament_stamp",
+			"checklist": "no-436"
+		},
+		"SM-P-unnumbered-34536": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34536",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034536_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 公認大会1st",
+			"checklistStamp": "2nd_place_champions_league_2018_1st_certified_tournament_stamp",
+			"checklist": "no-435"
+		},
+		"SM-P-unnumbered-34537": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34537",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034537_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 公認大会1st",
+			"checklistStamp": "3rd_place_champions_league_2018_1st_certified_tournament_stamp",
+			"checklist": "no-434"
+		},
+		"SM-P-unnumbered-34846": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34846",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034846_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 名古屋",
+			"checklistStamp": "champion_champions_league_2018_nagoya_stamp",
+			"checklist": "no-439"
+		},
+		"SM-P-unnumbered-34847": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34847",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034847_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 名古屋",
+			"checklistStamp": "2nd_place_champions_league_2018_nagoya_stamp",
+			"checklist": "no-438"
+		},
+		"SM-P-unnumbered-34848": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34848",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034848_T_SHOURINOKUNSHOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2018 名古屋",
+			"checklistStamp": "3rd_place_champions_league_2018_nagoya_stamp",
+			"checklist": "no-437"
+		},
+		"SM-P-unnumbered-34853": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34853",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034853_T_HAIPABORU.jpg",
+			"distribution": "ポケモンカードステーション 拡張パック「裂空のカリスマ」シールド戦",
+			"checklist": "no-444"
+		},
+		"SM-P-unnumbered-34854": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34854",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034854_T_HAU.jpg",
+			"distribution": "ポケモンカードステーション 拡張パック「裂空のカリスマ」シールド戦",
+			"checklist": "no-445"
+		},
+		"SM-P-unnumbered-34855": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/34855",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/034855_T_MAMANE.jpg",
+			"distribution": "ポケモンカードステーション 拡張パック「裂空のカリスマ」シールド戦",
+			"checklist": "no-446"
+		},
+		"SM-P-unnumbered-35389": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/35389",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/035389_T_CHANPIONZUFESUTEIBARU.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2018",
+			"checklist": "no-448"
+		},
+		"SM-P-unnumbered-37179": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37179",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SMP/037179_T_CHANPIONZUFESUTEIBARU.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2019",
+			"checklist": "no-456"
 		}
 	}
 }
