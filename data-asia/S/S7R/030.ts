@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マイナン",
 		'zh-tw': "負電拍拍"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "仲間を 応援する 習性。 負けそうになると 体から 出す 火花の 数が どんどん 増える。",
 		'zh-tw': "有著為夥伴加油的習性。當夥伴快要輸掉的時候，體內迸發出的火花數量會不斷增多。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "なかまをよぶ",
 			'zh-tw': "呼朋引伴"
 		},
 
 		effect: {
+			ja: "自分の山札からたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇最多2張【基礎】寶可夢卡，放置於備戰區。並且重洗牌庫。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "バチバチ",
 			'zh-tw': "劈哩啪啦"
 		},
 
@@ -44,7 +49,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569442 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [312]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ダンゴロ",
 		'zh-tw': "石丸子",
 		th: "ดันโกโร"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "音に 反応し 動きだす。 エネルギーコアの 影響で 触ると すこし 温かい。",
 		'zh-tw': "會對聲音產生反應而動起來。在能量核心的影響下，牠摸起來暖暖的。",
 		th: "จะเริ่มเคลื่อนตัวตอบรับกับเสียงที่ได้ยิน พอแตะตัวก็จะอุ่นเล็กน้อยเพราะอิทธิพลของแกนพลังงาน"
 	},
@@ -23,6 +25,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どろかけ",
 			'zh-tw': "擲泥",
 			th: "สาดโคลน"
 		},
@@ -31,6 +34,7 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞",
 			th: "กลิ้งโจมตี"
 		},
@@ -45,7 +49,16 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570403 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [524]
 }
 
 export default card

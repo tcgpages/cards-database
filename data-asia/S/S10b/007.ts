@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "アリアドス",
 		'zh-tw': "阿利多斯"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "糸を はいて 獲物を 捕らえる。 夜に なると 巣から 離れて 積極的に 狩りを するぞ。",
 		'zh-tw': "會吐絲來捕捉獵物。每到夜晚就會離開巢穴，積極地展開狩獵。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくいとしばり",
 			'zh-tw': "毒線束縛"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、相手のバトルポケモンをどくとマヒにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【中毒】與【麻痺】。"
 		},
 
@@ -32,10 +36,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "すいとる",
 			'zh-tw': "吸取"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「50」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「50」HP。"
 		},
 
@@ -49,7 +55,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "イトマル" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576663 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [168]
 }
 
 export default card

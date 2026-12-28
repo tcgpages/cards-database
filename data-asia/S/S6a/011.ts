@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブースターV",
 		'zh-tw': "火伊布V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "もえるいぶき",
 			'zh-tw': "燃燒氣息"
 		},
 
 		effect: {
+			ja: "自分の山札から炎エネルギーを1枚選び、このポケモンにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇1張【火】能量卡，附於這隻寶可夢身上。並且重洗牌庫。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "しゃくねつのはしら",
 			'zh-tw': "灼熱之柱"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをやけどにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【灼傷】。"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570474 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare V",
+	dexId: [136]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ミュウツーV",
 		'zh-tw': "超夢V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ちょうねんりき",
 			'zh-tw': "超念力"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Psychic", "Colorless"]
 	}, {
 		name: {
+			ja: "トランスブレイク",
 			'zh-tw': "轉移破壞"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，改附於備戰寶可夢身上。"
 		},
 
@@ -46,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576707 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare V",
+	dexId: [150]
 }
 
 export default card

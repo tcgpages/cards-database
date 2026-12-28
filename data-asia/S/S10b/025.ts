@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "コソクムシ",
 		'zh-tw': "膽小蟲"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "腐ったものや ゴミでも なんでも 食べまわる 自然の 掃除屋。 巣の まわりは いつも きれい。",
 		'zh-tw': "無論是腐爛的東西還是垃圾都能吃光光，是大自然的清道夫。巢穴附近總是保持乾淨。"
 	},
 
@@ -23,16 +25,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "よわごし",
 			'zh-tw': "懦弱"
 		},
 
 		effect: {
+			ja: "相手の場に「ポケモンV」がいるなら、このポケモンのにげるためのエネルギーは、すべてなくなる。",
 			'zh-tw': "若對手的場上有「寶可夢【V】」，則這隻寶可夢【撤退】所需的能量全部消除。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "かじる",
 			'zh-tw': "咬"
 		},
 
@@ -46,7 +51,16 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576747 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [767]
 }
 
 export default card

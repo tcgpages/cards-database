@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヌイコグマ",
 		'zh-tw': "童偶熊"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "前脚を じたばた 振って 身を 守る 様子が 可愛らしいが 大木を へし折る 威力だ。",
 		'zh-tw': "為了保護自己的身體而胡亂揮舞前腳的樣子雖然可愛，威力卻大到能將大樹折斷。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ころがる",
 			'zh-tw': "滾動"
 		},
 
@@ -41,7 +45,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569452 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [759]
 }
 
 export default card

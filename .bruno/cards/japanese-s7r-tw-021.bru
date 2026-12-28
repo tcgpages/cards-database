@@ -1,0 +1,20 @@
+meta {
+  name: Shared Traditional Chinese S7R-021
+  type: http
+  seq: 109
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/S7R-021
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S7R-021
+  res.body.name: eq 暴鯉龍VMAX
+  res.body.attacks[0].name: eq 破壞光線
+  res.body.attacks[1].name: eq 極巨暴君
+  res.body.attacks[1].damage: eq 240
+}

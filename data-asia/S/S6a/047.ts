@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブラッキーV",
 		'zh-tw': "月亮伊布V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "くろいまなざし",
 			'zh-tw': "黑色目光"
 		},
 
 		effect: {
+			ja: "次の相手の番、このワザを受けたポケモンは、にげられない。",
 			'zh-tw': "在下個對手的回合，受到這個招式的寶可夢無法撤退。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "げっこうのやいば",
 			'zh-tw': "月光利刃"
 		},
 
 		effect: {
+			ja: "このポケモンにダメカンがのっているなら、80ダメージ追加。",
 			'zh-tw': "若這隻寶可夢身上放置有傷害指示物，則增加80點傷害。"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570510 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare V",
+	dexId: [197]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガラル ヤドキングVMAX",
 		'zh-tw': "伽勒爾 呆呆王VMAX",
 		th: "กาลาร์ ยาโดคิงVMAX"
 	},
@@ -17,11 +18,13 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ダイゲキドク",
 			'zh-tw': "極巨劇毒",
 			th: "ไดเดดลีพอยซัน"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。このどくでのせるダメカンの数は12個になる。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。因這個【中毒】而放置的傷害指示物的數量改為12個。",
 			th: "ทำให้โปเกมอนบนตำแหน่งต่อสู้ของฝ่ายตรงข้ามเป็นสภาวะ [พิษ] ด้วย [พิษ] นี้ จำนวนตัวนับแดเมจที่วางจะเป็น 12 ตัว"
 		},
@@ -36,7 +39,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ガラル ヤドキングV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570412 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare VMAX",
+	dexId: [199]
 }
 
 export default card

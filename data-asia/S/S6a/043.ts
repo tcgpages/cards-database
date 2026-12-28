@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "シロデスナ",
 		'zh-tw': "噬沙堡爺"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "砂嵐を 巻き起こし 相手の 身動きを 封じてから 生気を 奪う 恐ろしい ポケモンだ。",
 		'zh-tw': "會捲起沙暴封住對手的行動，然後奪走對手的精氣，是一種很可怕的寶可夢。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "サンドホロウ",
 			'zh-tw': "沙之陰森"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Psychic", "Psychic", "Colorless"]
 	}, {
 		name: {
+			ja: "さじんあっぱく",
 			'zh-tw': "沙塵壓迫"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンがたねポケモンなら、そのポケモンをきぜつさせる。",
 			'zh-tw': "若對手的戰鬥寶可夢為【基礎】寶可夢，則將那隻寶可夢【氣絕】。"
 		},
 
@@ -49,7 +54,17 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "スナバァ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570506 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [770]
 }
 
 export default card

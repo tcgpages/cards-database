@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ペンドラー",
 		'zh-tw': "蜈蚣王",
 		th: "เพนโดรา"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "素早い 動きで 敵を 追いつめ 頭の ツノで 攻撃する。 とどめを 刺すまで 容赦しない。",
 		'zh-tw': "以敏捷的動作追趕敵人，並以頭上的角加以攻擊。在給予致命一擊前絕不罷手。",
 		th: "จะไล่ต้อนศัตรูด้วยการเคลื่อนไหวที่ว่องไวแล้วใช้เขาบนหัวโจมตี จะไม่ออมมือจนกว่าจะปลิดชีพได้"
 	},
@@ -23,11 +25,13 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくばり",
 			'zh-tw': "毒針",
 			th: "เหล็กในพิษ"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。",
 			th: "ทำให้โปเกมอนบนตำแหน่งต่อสู้ฝ่ายตรงข้ามเป็นสภาวะ [พิษ]"
 		},
@@ -36,11 +40,13 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ベノムショック",
 			'zh-tw': "毒液衝擊",
 			th: "เวนอมช็อค"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンがどくなら、120ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢【中毒】，則增加120點傷害。",
 			th: "ถ้าโปเกมอนบนตำแหน่งต่อสู้ฝ่ายตรงข้ามเป็นสภาวะ [พิษ] การโจมตีนี้จะเพิ่มแดเมจอีก 120"
 		},
@@ -55,7 +61,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ホイーガ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570417 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [545]
 }
 
 export default card

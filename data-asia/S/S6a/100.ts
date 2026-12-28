@@ -1,0 +1,23 @@
+import { Card } from "../../../interfaces"
+import Set from "../S6a"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ターフスタジアム" },
+	illustrator: "aky CG Works",
+	category: "Trainer",
+	trainerType: "Stadium",
+
+	effect: { ja: "おたがいのプレイヤーは、自分の番ごとに1回、自分の山札から草タイプの進化ポケモンを1枚選び、相手に見せて、手札に加えてよい。そして山札を切る。" },
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570562 },
+		},
+	],
+	regulationMark: "D",
+	rarity: "Secret Rare",
+}
+
+export default card

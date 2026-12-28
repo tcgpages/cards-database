@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S7R-087 printing
+  type: http
+  seq: 102
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S7R-087
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S7R-087
+  res.body.name: eq ユキメノコ
+  res.body.dexId[0]: eq 478
+  res.body.hp: eq 90
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq E
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 569499
+  res.body.abilities[0].name: eq しもふらし
+  res.body.attacks[0].name: eq クリスタルブレス
+}

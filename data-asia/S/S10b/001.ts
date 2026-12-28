@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "フシギダネ",
 		'zh-tw': "妙蛙種子"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "生まれたときから 背中に 植物の タネが あって 少しずつ 大きく 育つ。",
 		'zh-tw': "從出生的時候開始背上就有一顆植物種子。這顆種子會漸漸地長大。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つるのムチ",
 			'zh-tw': "藤鞭"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "はっぱカッター",
 			'zh-tw': "飛葉快刀"
 		},
 
@@ -41,7 +45,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576672 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [1]
 }
 
 export default card

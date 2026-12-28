@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ぐんぐんシェイク",
 		'zh-tw': "搖搖奶昔"
 	},
 
@@ -12,11 +13,20 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
+		ja: "このカードを使ったら、自分の番は終わる。\n自分の場のポケモン1匹から進化するカードを、自分の山札から1枚選び、そのポケモンにのせて進化させる。そして山札を切る。（最初の自分の番や、出したばかりのポケモンにも使える。）",
 		'zh-tw': "若使用了這張卡，則自己的回合結束。 從自己的牌庫選擇1張自己的1隻場上寶可夢進化而來的卡，放置於那隻寶可夢身上完成進化。並且重洗牌庫。（對自己的最初回合與剛使出的寶可夢也可使用。）"
 	},
 
 	trainerType: "Item",
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570523 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon"
 }
 
 export default card

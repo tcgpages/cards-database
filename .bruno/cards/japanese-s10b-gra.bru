@@ -1,0 +1,20 @@
+meta {
+  name: Japanese S10b-GRA printing
+  type: http
+  seq: 106
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S10b-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S10b-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq holo
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "フラベベ",
 		'zh-tw': "花蓓蓓"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "頭の 冠は 花の 花粉を 集めて 作ったもの。 癒しの 効果が 秘められている。",
 		'zh-tw': "頭上的冠是收集花粉製成的，蘊藏著治癒的效果。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "みつめる",
 			'zh-tw': "目不轉睛"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをねむりにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【睡眠】。"
 		},
 
@@ -37,7 +41,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570500 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [669]
 }
 
 export default card

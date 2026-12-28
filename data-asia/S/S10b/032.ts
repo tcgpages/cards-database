@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ネイティ",
 		'zh-tw': "天然雀"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "器用に 木の幹を 駆け登る。 枝先に できた 新しい 木の芽を 好んで ついばむ。",
 		'zh-tw': "能夠靈巧地跳上樹幹。喜歡在枝頭上啄食新長出來的嫩芽。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひとやすみ",
 			'zh-tw': "小憩"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「20」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「20」HP。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "つつく",
 			'zh-tw': "啄"
 		},
 
@@ -49,7 +54,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576714 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [177]
 }
 
 export default card
