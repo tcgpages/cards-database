@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SM12a-197 printing
+  type: http
+  seq: 914
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM12a-197
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM12a-197
+  res.body.name: eq ホミカ
+  res.body.regulationMark: eq C
+  res.body.legal.standard: eq false
+  res.body.illustrator: eq Jumpei Akasaka
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 544526
+  res.body.effect: eq 自分の手札にあるポケモン（「ポケモンGX・EX」をのぞく）を2枚までトラッシュし、その枚数×3枚、自分の山札を引く。
+  res.body.trainerType: eq Supporter
+}

@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "クレセリア",
 	},
 
-	illustrator: "",
+	illustrator: "Toyste Beach",
 	category: "Pokemon",
 	hp: 120,
 	types: ["Psychic"],
@@ -16,16 +16,17 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "みなぎるひかり" },
 			cost: ["Psychic"],
+			name: { ja: "クレセントグロウ" },
 			effect: {
-				ja: "自分の山札から「基本[P]エネルギー」を2枚まで選び、このポケモンにつける。そして山札を切る。",
+				ja: "自分の山札から[超]エネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。後攻プレイヤーの最初の番なら、つけられる枚数は3枚までになり、自分のポケモン1匹につける。",
 			},
 		},
 		{
-			name: { ja: "オーロラビーム" },
-			damage: 90,
-			cost: ["Psychic", "Psychic", "Colorless"],
+			cost: ["Psychic", "Psychic"],
+			name: { ja: "フォトンレーザー" },
+			effect: { ja: "自分の場にエネルギーが5個以上あるなら、90ダメージ追加。" },
+			damage: "30+",
 		},
 	],
 
@@ -43,7 +44,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
-	regulationMark: "I",
+	regulationMark: "E",
 	rarity: "Secret Rare",
 	dexId: [488],
 };

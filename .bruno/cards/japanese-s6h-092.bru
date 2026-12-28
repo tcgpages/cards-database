@@ -1,0 +1,28 @@
+meta {
+  name: Japanese S6H-092 printing
+  type: http
+  seq: 910
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S6H-092
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S6H-092
+  res.body.name: eq ドータクン
+  res.body.regulationMark: eq E
+  res.body.legal.standard: eq false
+  res.body.illustrator: eq Eske Yoshinob
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 560968
+  res.body.abilities[0].name: eq メタルトランス
+  res.body.attacks[0].name: eq しねんのずつき
+  res.body.attacks[0].damage: eq 70
+  res.body.hp: eq 110
+  res.body.retreat: eq 3
+  res.body.attacks.length: eq 1
+}
