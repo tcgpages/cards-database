@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SMC-001 printing
+  type: http
+  seq: 393
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMC-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMC-001
+  res.body.name: eq マダツボミ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 69
+  res.body.attacks[0].name: eq つるのムチ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 565101
+}

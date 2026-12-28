@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SMB-001 printing
+  type: http
+  seq: 391
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMB-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMB-001
+  res.body.name: eq ネストボール
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 565135
+}

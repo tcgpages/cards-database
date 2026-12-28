@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SMH-FAI printing
+  type: http
+  seq: 410
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMH-FAI
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMH-FAI
+  res.body.name: eq 基本フェアリーエネルギー
+  res.body.energyType: eq Normal
+}

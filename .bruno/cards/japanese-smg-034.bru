@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SMG-034 printing
+  type: http
+  seq: 408
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMG-034
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMG-034
+  res.body.illustrator: eq Naoki Saito
+  res.body.name: eq プラターヌ博士
+  res.body.trainerType: eq Supporter
+}
