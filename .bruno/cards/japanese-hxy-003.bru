@@ -1,0 +1,20 @@
+meta {
+  name: Japanese HXY-003 printing
+  type: http
+  seq: 443
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HXY-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HXY-003
+  res.body.name: eq ハリマロン
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[1].type: eq holo
+}

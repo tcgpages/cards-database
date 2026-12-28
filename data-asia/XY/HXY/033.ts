@@ -1,0 +1,47 @@
+import { Card } from "../../../interfaces"
+import Set from "../HXY"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "トリミアン" },
+	illustrator: "5ban Graphics",
+	category: "Pokemon",
+	hp: 90,
+	types: ["Colorless"],
+
+	description: { ja: "ボサボサの 体毛を 刈りこむと 姿が 美しくなる だけでなく 身体の キレが 良くなるのだ。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "にらんでかみつく" },
+			damage: 20,
+			cost: ["Colorless", "Colorless"],
+			effect: { ja: "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。" },
+		},
+		{
+			name: { ja: "するどいキバ" },
+			damage: 50,
+			cost: ["Colorless", "Colorless", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564586,
+				tcgplayer: 606197,
+			},
+		},
+	],
+	rarity: "None",
+	dexId: [676],
+}
+
+export default card

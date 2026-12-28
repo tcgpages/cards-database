@@ -1,0 +1,32 @@
+meta {
+  name: Japanese MMB-S checklist
+  type: http
+  seq: 429
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/MMB-S
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MMB-S
+  res.body.name: eq メガマスターデッキビルドBOX スピードスタイル
+  res.body.cardCount.official: eq 49
+  res.body.cardCount.total: eq 58
+  res.body.cards.length: eq 58
+}
+
+tests {
+  test("Japanese MMB-S has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 49 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "MMB-S-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("キモリ")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "049").name).to.equal("ダブル無色エネルギー")
+  })
+}

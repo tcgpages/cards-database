@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SNPr-001 species
+  type: http
+  seq: 441
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SNPr-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SNPr-001
+  res.body.name: eq ピカチュウ
+  res.body.dexId[0]: eq 25
+}

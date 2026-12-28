@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SNPo checklist
+  type: http
+  seq: 430
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SNPo
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SNPo
+  res.body.name: eq 進化パック「オンバーンBREAK」
+  res.body.cardCount.official: eq 10
+  res.body.cardCount.total: eq 10
+  res.body.cards.length: eq 10
+}
+
+tests {
+  test("Japanese SNPo has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 10 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SNPo-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("オンバーン")
+    expect(cards.find(card => card.localId === "010").name).to.equal("フウロ")
+  })
+}

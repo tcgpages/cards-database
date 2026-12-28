@@ -1,0 +1,18 @@
+meta {
+  name: Japanese 20th-073 printing
+  type: http
+  seq: 442
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/20th-073
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq 20th-073
+  res.body.name: eq カメックスEX
+  res.body.dexId[0]: eq 9
+}

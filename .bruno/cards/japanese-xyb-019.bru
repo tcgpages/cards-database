@@ -1,0 +1,20 @@
+meta {
+  name: Japanese XYB-019 printing
+  type: http
+  seq: 437
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XYB-019
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XYB-019
+  res.body.name: eq ディアルガEX
+  res.body.illustrator: eq 5ban Graphics
+  res.body.attacks[0].name: eq クロノワインド
+  res.body.attacks[1].damage: eq 150
+}
