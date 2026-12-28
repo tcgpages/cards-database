@@ -3,13 +3,13 @@ import Set from "../Pt2"
 
 const card: Card = {
 	set: Set,
-	name: { ja: "カバルドン LV.X" },
+	name: { ja: "カバルドンLV.X" },
 	illustrator: "Shizurow",
 	category: "Pokemon",
 	hp: 130,
 	types: ["Fighting"],
 	stage: "LEVEL-UP",
-	evolveFrom: { ja: "ヒポポタス" },
+	evolveFrom: { ja: "カバルドン" },
 	level: "X",
 
 	abilities: [

@@ -3,13 +3,13 @@ import Set from "../Pt4"
 
 const card: Card = {
 	set: Set,
-	name: { ja: "ボーマンダ LV.X" },
+	name: { ja: "ボーマンダLV.X" },
 	illustrator: "Ryo Ueda",
 	category: "Pokemon",
 	hp: 160,
 	types: ["Colorless"],
 	stage: "LEVEL-UP",
-	evolveFrom: { ja: "コモルー" },
+	evolveFrom: { ja: "ボーマンダ" },
 	level: "X",
 
 	abilities: [

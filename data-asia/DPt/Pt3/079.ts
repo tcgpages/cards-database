@@ -3,7 +3,7 @@ import Set from "../Pt3"
 
 const card: Card = {
 	set: Set,
-	name: { ja: "レックウザC LV.X" },
+	name: { ja: "レックウザCLV.X" },
 	illustrator: "Shizurow",
 	category: "Pokemon",
 	hp: 120,

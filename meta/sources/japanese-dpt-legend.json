@@ -42,7 +42,7 @@
 	"method": [
 		"Keep upstream Japanese IDs, titles, folders and release dates. Correct L2 and L3 to the printed denominator 080, with one additional Alph Lithograph each. The four lithographs are recorded by number and Japanese name without transliterating their Unown instructions.",
 		"Use the existing Energy identifiers for the eight unnumbered basics in each of Pt3 and Pt4. The set checklists corroborate the Energy cards independently of the numbered Japanese detail pages.",
-		"Use printed SP team markers without phonetic readings. Preserve LV.X, Prime and LEGEND metadata. Each LEGEND pair has two distinct collector numbers sharing the official Japanese gameplay page, including both species when applicable.",
+		"Use printed SP team markers without phonetic readings. Preserve LV.X, Prime and LEGEND metadata. Match the DP-P title suffix with no added space. The level-up prerequisite is the same named Pokémon without LV.X. Each LEGEND pair has two distinct collector numbers sharing the official Japanese gameplay page, including both species when applicable.",
 		"For marketplace links require the same Japanese product group, card name, matching collector number where available and per-variant evidence. Omit ambiguous references. No images included."
 	],
 	"checklists": [
