@@ -52,10 +52,11 @@
 		}
 	},
 	"method": [
-		"Use the Japanese set marks in the SV series, three-digit collector numbers and upstream type codes for unnumbered Basic Energy. Keep WCS23 001 and the numbered cards in SVK, SVLS and SVLN intact.",
+		"Use the Japanese set marks in the SV series, three-digit collector numbers and upstream type codes for unnumbered Basic Energy. Keep the numbered cards in SVK, SVLS and SVLN intact.",
 		"SVJL follows the file pattern in tcgdex/cards-database#558. Use the Japanese product identity, printed count and release date for each deck. SVM is one shared numbering across the nine decks.",
 		"The SVI deck silhouettes share collector IDs. Keep distinct finishes, including both normal and holo where supported. Preserve the list of individual silhouettes in the references below because they are not separate tcgdex stamps.",
-		"Match market references by card, number and finish where available. Omit conflicting TCGplayer listings including SVM 042 and 043. Use the printed HP on WCS23 007 and SVOM 006. No artwork is redistributed."
+		"Match market references by card, number and finish where available. Omit conflicting TCGplayer listings including SVM 042 and 043. Use the printed HP on WCS23 007 and SVOM 006. No artwork is redistributed.",
+		"Complete the existing WCS23 001 Pikachu ex. Keep its ID, title, rarity, species, two cameo IDs and G mark. Replace the automatically generated normal variant with the documented holo printing and its Japanese product references."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/products/sv/wcs23.html",
@@ -169,6 +170,11 @@
 		"SVOM": "https://tcgcsv.com/tcgplayer/85/24231/products"
 	},
 	"cards": {
+		"WCS23-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43993",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/WCS23/043993_P_PIKACHIXYUUEX.jpg",
+			"printed": "001/030"
+		},
 		"WCS23-002": {
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/43994"
 		},
