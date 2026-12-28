@@ -12,7 +12,8 @@
 		"The Japanese event shows two Nemona cards. Source records 45643 and 45644 both index as 153 in the secondary data. Their printed numbers are 153 and 154 respectively. Keep both artworks distinct.",
 		"Read the seven disputed regulation marks and the first attack of 155 from their Japanese fronts. For Pikachu 291 use the Gym campaign print. Match the market IDs by number and name. No artwork is included.",
 		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
-		"Match the 13 Champions League events and three Worlds participant cards by location, year and place. Keep the printed G on Victory Symbol, including the later prints. The three Paradise Resort prints show G, H and I respectively. Japanese database images 42956 through 42963 already show 037 through 044/SV-P. Do not duplicate them."
+		"Match the 13 Champions League events and three Worlds participant cards by location, year and place. Keep the printed G on Victory Symbol, including the later prints. The three Paradise Resort prints show G, H and I respectively. Japanese database images 42956 through 42963 already show 037 through 044/SV-P. Do not duplicate them.",
+		"Use the 198/SV-P front for the 60 HP Kariya illustration. The previous record repeated 196’s artist, HP and attacks. Keep the two Colorless cost and 20 damage on the second attack as printed. The marketplace attack text differs."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/info/004321.html",
@@ -399,6 +400,11 @@
 			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/048261_T_PARADAISURIZOTO.jpg",
 			"distribution": "ポケモンワールドチャンピオンシップス2025",
 			"checklist": "no-511"
+		},
+		"SV-P-198": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/49610",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/049610_P_IBUI.jpg",
+			"printed": "198/SV-P"
 		}
 	}
 }

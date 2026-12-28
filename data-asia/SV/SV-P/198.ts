@@ -7,9 +7,9 @@ const card: Card = {
 		ja: "イーブイ",
 	},
 
-	illustrator: "Susumu Maeya",
+	illustrator: "Kariya",
 	category: "Pokemon",
-	hp: 70,
+	hp: 60,
 	types: ["Colorless"],
 
 	description: {
@@ -20,14 +20,14 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "カラフルキャッチ" },
+			name: { ja: "なかまをよぶ" },
 			cost: ["Colorless"],
 			effect: {
-				ja: "自分の山札から、それぞれちがうタイプの基本エネルギーを3枚まで選び、相手に見せて、手札に加える。そして山札を切る。",
+				ja: "自分の山札からたねポケモンを1枚選び、ベンチに出す。そして山札を切る。",
 			},
 		},
 		{
-			name: { ja: "ずつき" },
+			name: { ja: "かじる" },
 			damage: 20,
 			cost: ["Colorless", "Colorless"],
 		},
