@@ -1,0 +1,26 @@
+import { Card } from "../../../interfaces"
+import Set from "../SM-P"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "リーリエ" },
+	illustrator: "Naoki Saito",
+	category: "Trainer",
+	trainerType: "Supporter",
+
+	effect: { ja: "自分の手札が6枚になるように、山札を引く。最初の自分の番に使ったなら、8枚になるように引く。" },
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				tcgplayer: 598474,
+				cardmarket: 471619,
+			},
+		},
+	],
+	regulationMark: "A",
+	rarity: "Promo",
+}
+
+export default card
