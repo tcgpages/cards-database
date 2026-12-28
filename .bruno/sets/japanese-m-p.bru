@@ -1,0 +1,53 @@
+meta {
+  name: Japanese M-P checklist
+  type: http
+  seq: 770
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/M-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P
+  res.body.name: eq メガ プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 190
+  res.body.cards.length: eq 190
+}
+
+tests {
+  test("Japanese M-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = [
+      "001", "002", "003", "004", "005", "006", "007", "008", "009",
+      "010", "011", "012", "013", "014", "015", "016", "017", "018",
+      "019", "020", "021", "022", "023", "024", "025", "026", "027",
+      "028", "029", "030", "031", "032", "033", "034", "035", "036",
+      "037", "038", "039", "040", "041", "042", "043", "044", "045",
+      "046", "047", "048", "049", "050", "051", "052", "053", "054",
+      "055", "056", "057", "058", "059", "060", "061", "062", "063",
+      "064", "065", "066", "067", "068", "069", "070", "071", "072",
+      "073", "074", "075", "076", "077", "078", "079", "080", "081",
+      "082", "083", "084", "085", "086", "087", "088", "089", "090",
+      "091", "092", "093", "094", "095", "096", "097", "098", "099",
+      "100", "101", "102", "103", "104", "105", "106", "107", "108",
+      "109", "110", "111", "112", "113", "114", "115", "116", "117",
+      "118", "119", "120", "121", "122", "123", "124", "125", "126",
+      "127", "131", "132", "133", "134", "135", "136", "137", "138",
+      "139", "140", "141", "142", "143", "144", "145", "146", "147",
+      "148", "149", "150", "151", "152", "153", "154", "155", "156",
+      "157", "158", "159", "160", "161", "162", "163", "164", "165",
+      "166", "167", "168", "169", "170", "171", "172", "unnumbered-48318", "unnumbered-48319",
+      "unnumbered-48320", "unnumbered-50042", "unnumbered-50043", "unnumbered-50044", "unnumbered-50045", "unnumbered-50046", "unnumbered-50047", "unnumbered-50168", "unnumbered-50169",
+      "unnumbered-50170", "unnumbered-50180", "unnumbered-50181", "unnumbered-50182", "unnumbered-50503", "unnumbered-50504", "unnumbered-50505", "unnumbered-50506", "unnumbered-50507",
+      "unnumbered-50508",
+    ]
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "M-P-" + n))
+    expect(cards.find(card => card.localId === "unnumbered-48318").name).to.equal("勝利のしるし")
+    expect(cards.find(card => card.localId === "unnumbered-50508").name).to.equal("勝利のしるし")
+  })
+}

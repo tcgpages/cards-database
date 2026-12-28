@@ -1,24 +1,28 @@
 {
-	"description": "Japanese MEGA numbered promotions.",
+	"description": "Japanese MEGA numbered promotions. Include the documented unnumbered M-P promotional cards.",
 	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
 	"setCounts": {
 		"M-P": {
 			"official": 0,
-			"total": 169
+			"total": 190
 		}
 	},
 	"method": [
 		"Add the independently confirmed Japanese M-P numbers missing from the current checklist. Preserve the existing Japanese IDs, variants and edition-independent promo denominator of zero.",
 		"The M-P 052 Poké Pad scan has the Start Deck 100 logo, artist Studio Bora Inc. and mark J. Its game text matches 135. All other additions have their own official card page. The 30th Anniversary printings 148–154 carry the anniversary stamp.",
 		"Use the Japanese number on Mega Heatran ex (169). The corresponding marketplace title says 165, so the product link is omitted. Product references are included for new printings only when the group and number agree.",
-		"Unassigned 128–130 and cards without a printed M-P number are outside this checklist. There are no synthetic card numbers."
+		"Unassigned 128–130 and cards without a printed M-P number are outside this checklist. There are no synthetic card numbers.",
+		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
+		"Include first, second and third for all five 2026 season tournaments, plus Yokohama and Chiba in the 2027 season. Both took place in 2026. As of 28 December 2026 the Miyagi, Osaka and Aichi events in the 2027 season are still ahead. Exclude the nine advance listings. The regulation mark printed on all 21 cards is I."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/info/005705.html",
 		"https://www.30th.pokemon-card.com/event/30thgym",
 		"https://www.pokemon-card.com/info/005692.html",
 		"https://bulbapedia.bulbagarden.net/wiki/M-P_Promotional_cards_(TCG)",
-		"https://tcgcsv.com/tcgplayer/85/24423/products"
+		"https://tcgcsv.com/tcgplayer/85/24423/products",
+		"https://www.pokemon-card.com/event/championshipseries/?information=cl",
+		"https://www.pokemon-card.com/info/005517.html?pubDate=20260920"
 	],
 	"cardCorpus": {
 		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
@@ -182,6 +186,180 @@
 		"M-P-172": {
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/50784/regu/all",
 			"sha256": "eea198ee6f40e979c9ab98749d992b29e1d9b6c5c81da6cab7a52a0e4729069c"
+		},
+		"M-P-unnumbered-48318": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48318",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/048318_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 横浜",
+			"checklistStamp": "champion_champions_league_2026_yokohama_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-48319": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48319",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/048319_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 横浜",
+			"checklistStamp": "2nd_place_champions_league_2026_yokohama_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-48320": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48320",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/048320_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 横浜",
+			"checklistStamp": "3rd_place_champions_league_2026_yokohama_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50042",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050042_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 Dec.",
+			"checklistStamp": "champion_champions_league_2026_aichi_dec_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50043",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050043_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 Dec.",
+			"checklistStamp": "2nd_place_champions_league_2026_aichi_dec_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50044",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050044_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 Dec.",
+			"checklistStamp": "3rd_place_champions_league_2026_aichi_dec_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50045",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050045_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 福岡",
+			"checklistStamp": "champion_champions_league_2026_fukuoka_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50046",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050046_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 福岡",
+			"checklistStamp": "2nd_place_champions_league_2026_fukuoka_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50047",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050047_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 福岡",
+			"checklistStamp": "3rd_place_champions_league_2026_fukuoka_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50168": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50168",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050168_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 大阪",
+			"checklistStamp": "champion_champions_league_2026_osaka_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50169": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50169",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050169_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 大阪",
+			"checklistStamp": "2nd_place_champions_league_2026_osaka_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50170": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50170",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050170_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 大阪",
+			"checklistStamp": "3rd_place_champions_league_2026_osaka_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50180": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50180",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050180_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 May",
+			"checklistStamp": "champion_champions_league_2026_aichi_may_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50181": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50181",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050181_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 May",
+			"checklistStamp": "2nd_place_champions_league_2026_aichi_may_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50182": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50182",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050182_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2026 愛知 May",
+			"checklistStamp": "3rd_place_champions_league_2026_aichi_may_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50503": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50503",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050503_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 横浜",
+			"checklistStamp": "champion_champions_league_2027_yokohama_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50504": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50504",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050504_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 横浜",
+			"checklistStamp": "2nd_place_champions_league_2027_yokohama_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50505": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50505",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050505_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 横浜",
+			"checklistStamp": "3rd_place_champions_league_2027_yokohama_stamp",
+			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50506": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50506",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050506_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 千葉",
+			"checklistStamp": "champion_champions_league_2027_chiba_stamp",
+			"checklist": "no-502"
+		},
+		"M-P-unnumbered-50507": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50507",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050507_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 千葉",
+			"checklistStamp": "2nd_place_champions_league_2027_chiba_stamp",
+			"checklist": "no-501"
+		},
+		"M-P-unnumbered-50508": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50508",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050508_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 千葉",
+			"checklistStamp": "3rd_place_champions_league_2027_chiba_stamp",
+			"checklist": "no-500"
 		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
 	}
 }
