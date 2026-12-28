@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../web1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Dugtrio",
+		ja: "ダグトリオ",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "地下に行きます",
+				ja: "もぐる",
 			},
 			effect: {
 				ja: "このポケモンがあなたのベンチにある限り、攻撃<em>（あなたと相手の両方）でこのポケモンに与えられたすべての損害を防ぎます</em>。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG6-043 title
+  type: http
+  seq: 583
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG6-043
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG6-043
+  res.body.name: eq レックウザδ-デルタ種
+  res.body.dexId[0]: eq 384
+}

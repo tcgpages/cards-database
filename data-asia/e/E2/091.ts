@@ -4,11 +4,12 @@ import Set from "../E2"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "金属エネルギー",
+		ja: "鋼エネルギー",
 	},
 
 	rarity: "Uncommon",
-	category: "Trainer",
+	category: "Energy",
+	energyType: "Special",
 
 };
 

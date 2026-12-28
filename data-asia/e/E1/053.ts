@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "オーク教授の研究",
+		ja: "オーキドはかせの研究",
 	},
 
 	rarity: "Uncommon",
@@ -20,6 +20,7 @@ const card: Card = {
 			subtype: "unlimited",
 		},
 	],
+	trainerType: "Supporter",
 };
 
 export default card

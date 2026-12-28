@@ -1,0 +1,17 @@
+meta {
+  name: Japanese VS1-001 title
+  type: http
+  seq: 555
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/VS1-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq VS1-001
+  res.body.name: eq ハヤトのピジョット
+}

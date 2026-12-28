@@ -1,0 +1,18 @@
+meta {
+  name: Japanese VS1-143 title
+  type: http
+  seq: 557
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/VS1-143
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq VS1-143
+  res.body.name: eq 鋼エネルギー
+  res.body.energyType: eq Special
+}

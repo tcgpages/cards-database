@@ -19,6 +19,7 @@ const card: Card = {
 			stamp: ["1st-edition"],
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

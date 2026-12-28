@@ -1,0 +1,17 @@
+meta {
+  name: Japanese E5-001 printing
+  type: http
+  seq: 651
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E5-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E5-001
+  res.body.variants_detailed[1].variantId: eq 2fnyg4g532wu1466u4mbwpu2o1e
+}

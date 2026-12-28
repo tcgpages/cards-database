@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG4-001 title
+  type: http
+  seq: 579
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG4-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG4-001
+  res.body.name: eq ナゾノクサ
+}

@@ -5,7 +5,7 @@ const card: Card = {
 	set: Set,
 	cameoDexIds: [57],
 	name: {
-		ja: "ポケモン再送信",
+		ja: "ポケモン再転送",
 	},
 
 	rarity: "Uncommon",
@@ -20,6 +20,7 @@ const card: Card = {
 			stamp: ["1st-edition"],
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG1-002 title
+  type: http
+  seq: 575
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG1-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG1-002
+  res.body.name: eq トランセル
+}

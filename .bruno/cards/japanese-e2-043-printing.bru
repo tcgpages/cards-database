@@ -1,0 +1,19 @@
+meta {
+  name: Japanese E2-043 printing
+  type: http
+  seq: 650
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E2-043
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E2-043
+  res.body.abilities[0].type: eq Poke-BODY
+  res.body.abilities[0].name: eq エナジーバリア
+  res.body.variants_detailed[1].variantId: eq 2fnyg4g532wu18r396n1ly75loy
+}

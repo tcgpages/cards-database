@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PCG2-067 title
+  type: http
+  seq: 577
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG2-067
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG2-067
+  res.body.name: eq レックウザ☆
+  res.body.dexId[0]: eq 384
+  res.body.stage: eq Basic
+}

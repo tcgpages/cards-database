@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG4-032 title
+  type: http
+  seq: 580
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG4-032
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG4-032
+  res.body.name: eq スイクン☆
+  res.body.stage: eq Basic
+}

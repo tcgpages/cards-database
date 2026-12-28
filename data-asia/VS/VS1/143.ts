@@ -4,7 +4,7 @@ import Set from "../VS1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "金属エネルギー",
+		ja: "鋼エネルギー",
 	},
 
 	rarity: "None",
@@ -19,6 +19,7 @@ const card: Card = {
 			stamp: ["1st-edition"],
 		},
 	],
+	energyType: "Special",
 };
 
 export default card

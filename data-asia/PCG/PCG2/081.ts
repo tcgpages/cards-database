@@ -1,14 +1,14 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "エネルギーを癒します",
+		ja: "ヒーリングエネルギー",
 	},
 
 	rarity: "Uncommon",
-	category: "Trainer",
+	category: "Energy",
 
 	variants: [
 		{
@@ -20,6 +20,7 @@ const card: Card = {
 			stamp: ["1st edition"],
 		},
 	],
+	energyType: "Special",
 };
 
 export default card

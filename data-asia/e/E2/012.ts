@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ジャンプラフ-012/092",
+		ja: "ワタッコ",
 	},
 
 	rarity: "Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "綿毛",
+				ja: "ふわふわ",
 			},
 			effect: {
 				ja: "相手のターン中、ジャンプラフが対戦相手の攻撃によって損傷または影響を受ける場合、すでに少なくとも1つのダメージカウンターがあり、コインをひっくり返します。頭の場合、その攻撃のすべての影響（損傷を含む）を防ぎます。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

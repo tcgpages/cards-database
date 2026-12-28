@@ -1,0 +1,17 @@
+meta {
+  name: Japanese E5-001 title
+  type: http
+  seq: 567
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E5-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E5-001
+  res.body.name: eq ビードル
+}

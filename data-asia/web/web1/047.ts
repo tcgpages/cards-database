@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../web1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ジェンガー",
+		ja: "ゲンガー",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "闇の力",
+				ja: "やみのちから",
 			},
 			effect: {
 				ja: "ターン中に、あなたの手からジェンガーを演奏してポケモンの1つを進化させると、コインをひっくり返すことができます。頭の場合は、対戦相手のポケモンの1つを選択します。相手はそのポケモンとそれに取り付けられたすべてのカードを彼または彼女の手に返します。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

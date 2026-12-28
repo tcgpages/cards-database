@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG3-001 title
+  type: http
+  seq: 578
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG3-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG3-001
+  res.body.name: eq アーボ
+}

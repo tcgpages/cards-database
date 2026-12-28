@@ -1,18 +1,18 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "レイカザの星",
+		ja: "レックウザ☆",
 	},
 
 	rarity: "Shiny rare",
 	category: "Pokemon",
-	dexId: [384.1],
+	dexId: [384],
 	hp: 90,
 	types: ["Colorless"],
-	stage: "Stage1",
+	stage: "Basic",
 
 	attacks: [
 		{

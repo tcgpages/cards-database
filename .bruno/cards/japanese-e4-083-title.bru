@@ -1,0 +1,17 @@
+meta {
+  name: Japanese E4-083 title
+  type: http
+  seq: 565
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E4-083
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E4-083
+  res.body.name: eq ミステリープレートα
+}

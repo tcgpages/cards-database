@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "スキプルーム",
+		ja: "ポポッコ",
 	},
 
 	rarity: "Common",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "軽量",
+				ja: "かるいからだ",
 			},
 			effect: {
 				ja: "あなたはそれに取り付けられた各草のエネルギーについてスキプルームを後退させるために無色の少ない支払いをします。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

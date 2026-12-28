@@ -4,7 +4,7 @@ import Set from "../E3"
 const card: Card = {
     set: Set,
     name: {
-        ja: "エネルギースイッチ",
+        ja: "エネルギーつけかえ",
     },
 
     rarity: "Uncommon",
@@ -15,6 +15,7 @@ const card: Card = {
             type: "normal",
         },
     ],
+	trainerType: "Item",
 };
 
 export default card

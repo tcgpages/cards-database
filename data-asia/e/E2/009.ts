@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "アリアドス-009/092",
+		ja: "アリアドス",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "グルーイスライム",
+				ja: "ねばねば",
 			},
 			effect: {
 				ja: "アリアドスが遊んでいる限り、各プレイヤーはアクティブなポクモンを後退させるために追加の無色を支払う必要があります。 Gluey Slimeは、プレーンをプレイしている場合でも、プレイヤーにポクモンを後退させるために追加の無色よりも多く支払うことはできません。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

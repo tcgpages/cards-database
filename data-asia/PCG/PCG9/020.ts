@@ -1,16 +1,16 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG9"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "バゴン（デルタ種）",
+		ja: "タツベイδ-デルタ種",
 	},
 
 	rarity: "Common",
 	category: "Pokemon",
 	dexId: [371],
-	hp: 50,
+	hp: 40,
 	types: ["Water"],
 	stage: "Basic",
 

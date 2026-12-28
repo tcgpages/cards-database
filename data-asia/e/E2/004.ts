@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "MUK -004/092",
+		ja: "ベトベトン",
 	},
 
 	rarity: "Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "ヘビー級",
+				ja: "おもいからだ",
 			},
 			effect: {
 				ja: "MUKに草のエネルギーが取り付けられている限り、追加の{{e}} {{e}} {{e}}を支払う必要があります。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

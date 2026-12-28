@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG1-002 printing
+  type: http
+  seq: 653
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG1-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG1-002
+  res.body.variants_detailed[1].variantId: eq 2fnyg4g532wu18r396n1ly75loy
+}

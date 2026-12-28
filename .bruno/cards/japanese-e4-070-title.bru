@@ -1,0 +1,19 @@
+meta {
+  name: Japanese E4-070 title
+  type: http
+  seq: 566
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E4-070
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E4-070
+  res.body.name: eq ちていのかせき
+  res.body.category: eq Pokemon
+  res.body.hp: eq 30
+}

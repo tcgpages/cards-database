@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../web1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "暗いアイビサウルス",
+		ja: "わるいフシギソウ",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "ブドウの引っ張り",
+				ja: "つるでひっぱる",
 			},
 			effect: {
 				ja: "ダークイヴィサウルスが退却する順番中に、相手のベンチポケモンを1つ選択し、アクティブなポケモンと交換します。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

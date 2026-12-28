@@ -1,15 +1,15 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG9"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Rayquaza Ex（デルタ種）",
+		ja: "レックウザexδ-デルタ種",
 	},
 
 	rarity: "Holo Rare",
 	category: "Pokemon",
-	dexId: [384.1],
+	dexId: [384],
 	hp: 110,
 	types: ["Lightning"],
 	stage: "Basic",

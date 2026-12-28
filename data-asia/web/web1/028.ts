@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../web1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "暗いスローブロ",
+		ja: "わるいヤドラン",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "リールイン",
+				ja: "つりあげる",
 			},
 			effect: {
 				ja: "このポケモンを手から演奏してポケモンを1つ進化させると、捨てられた山から3個のポケモンを手に入れることができます。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "togetic -062/092",
+		ja: "トゲチック",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "奇跡のシフト",
+				ja: "ミラクルシフト",
 			},
 			effect: {
 				ja: "ターン中に（攻撃の前）</em> </em>、1枚のポクモンに取り付けられた基本的なエネルギーカードを捨てます。次に、廃棄パイルから基本的なエネルギーカードを選択し、そのPokmonに取り付けます。 ToGeticが特別な状態の影響を受ける場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [
