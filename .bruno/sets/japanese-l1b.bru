@@ -1,0 +1,31 @@
+meta {
+  name: Japanese L1b checklist
+  type: http
+  seq: 186
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/L1b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L1b
+  res.body.name: eq ソウルシルバーコレクション
+  res.body.cardCount.official: eq 70
+  res.body.cardCount.total: eq 71
+  res.body.cards.length: eq 71
+}
+
+tests {
+  test("Japanese L1b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 71 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "L1b-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("キャタピー")
+    expect(cards.find(card => card.localId === "070").name).to.equal("レインボーエネルギー")
+    expect(cards.find(card => card.localId === "071").name).to.equal("アルフの石版")
+  })
+}

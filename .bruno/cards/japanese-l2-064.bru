@@ -1,0 +1,23 @@
+meta {
+  name: Japanese L2-064 printing
+  type: http
+  seq: 190
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L2-064
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-064
+  res.body.name: eq エンテイ&ライコウLEGEND
+  res.body.dexId[0]: eq 244
+  res.body.dexId[1]: eq 243
+  res.body.hp: eq 140
+  res.body.suffix: eq Legend
+  res.body.types[0]: eq Fire
+  res.body.types[1]: eq Lightning
+}

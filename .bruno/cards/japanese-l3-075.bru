@@ -1,0 +1,27 @@
+meta {
+  name: Japanese L3-075 printing
+  type: http
+  seq: 188
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L3-075
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L3-075
+  res.body.name: eq レックウザ&デオキシスLEGEND
+  res.body.dexId[0]: eq 384
+  res.body.hp: eq 140
+  res.body.rarity: eq LEGEND
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 668860
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608451
+  res.body.abilities[0].name: eq うちゅうウイルス
+  res.body.attacks[0].name: eq オゾンクライマックス
+}

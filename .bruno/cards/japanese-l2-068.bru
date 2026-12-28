@@ -1,0 +1,25 @@
+meta {
+  name: Japanese L2-068 printing
+  type: http
+  seq: 187
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L2-068
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-068
+  res.body.name: eq ライコウ&スイクンLEGEND
+  res.body.dexId[0]: eq 243
+  res.body.hp: eq 160
+  res.body.rarity: eq LEGEND
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 669070
+  res.body.attacks[0].name: eq らいでんのやり
+}

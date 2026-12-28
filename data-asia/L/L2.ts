@@ -10,7 +10,7 @@ const set: Set = {
 	serie: serie,
 
 	cardCount: {
-		official: 70
+		official: 80
 	},
 	releaseDate: '2010-02-11'
 }

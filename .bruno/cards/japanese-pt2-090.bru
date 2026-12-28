@@ -1,0 +1,25 @@
+meta {
+  name: Japanese Pt2-090 printing
+  type: http
+  seq: 182
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt2-090
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt2-090
+  res.body.name: eq そらをとぶピカチュウ
+  res.body.dexId[0]: eq 25
+  res.body.hp: eq 40
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 678170
+  res.body.attacks[0].name: eq でんきショック
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Japanese Pt1-015 printing
+  type: http
+  seq: 191
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-015
+  res.body.name: eq シェイミ LV.X
+  res.body.stage: eq LEVEL-UP
+  res.body.dexId[0]: eq 492
+  res.body.hp: eq 110
+}

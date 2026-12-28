@@ -1,0 +1,26 @@
+meta {
+  name: Japanese Pt4-076 printing
+  type: http
+  seq: 184
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt4-076
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt4-076
+  res.body.name: eq アルセウス
+  res.body.dexId[0]: eq 493
+  res.body.hp: eq 80
+  res.body.rarity: eq Holo Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 676226
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 607649
+  res.body.attacks[0].name: eq はもんのうねり
+}

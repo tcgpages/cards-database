@@ -1,0 +1,33 @@
+meta {
+  name: Japanese L1a checklist
+  type: http
+  seq: 185
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/L1a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L1a
+  res.body.name: eq ハートゴールドコレクション
+  res.body.cardCount.official: eq 70
+  res.body.cardCount.total: eq 71
+  res.body.cards.length: eq 71
+}
+
+tests {
+  test("Japanese L1a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 71 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "L1a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ビードル")
+    expect(cards.find(card => card.localId === "070").name).to.equal("ダブル無色エネルギー")
+    expect(cards.find(card => card.localId === "071").name).to.equal("アルフの石版")
+    expect(cards.find(card => card.localId === "034").name).to.equal("デンリュウ")
+    expect(cards.find(card => card.localId === "046").name).to.equal("ドンファン")
+  })
+}
