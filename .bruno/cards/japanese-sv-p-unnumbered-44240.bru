@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SV-P-unnumbered-44240 printing
+  type: http
+  seq: 782
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-unnumbered-44240
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-unnumbered-44240
+  res.body.name: eq 勝利のしるし
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq G
+  res.body.variants_detailed[0].stamp[0]: eq 1st-place
+}

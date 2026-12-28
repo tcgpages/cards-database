@@ -1,16 +1,18 @@
 {
-	"description": "Complete the numbered Japanese SV-P collector list.",
+	"description": "Complete the numbered Japanese SV-P collector list. Include the documented unnumbered SV-P promotional cards.",
 	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
 	"setCounts": {
 		"SV-P": {
 			"official": 0,
-			"total": 291
+			"total": 333
 		}
 	},
 	"method": [
 		"Use the original SV-P set and three-digit IDs. Cover 001 through 291. Keep the existing zero denominator for the promo series. Unnumbered prizes are not assigned invented collector numbers.",
 		"The Japanese event shows two Nemona cards. Source records 45643 and 45644 both index as 153 in the secondary data. Their printed numbers are 153 and 154 respectively. Keep both artworks distinct.",
-		"Read the seven disputed regulation marks and the first attack of 155 from their Japanese fronts. For Pikachu 291 use the Gym campaign print. Match the market IDs by number and name. No artwork is included."
+		"Read the seven disputed regulation marks and the first attack of 155 from their Japanese fronts. For Pikachu 291 use the Gym campaign print. Match the market IDs by number and name. No artwork is included.",
+		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
+		"Match the 13 Champions League events and three Worlds participant cards by location, year and place. Keep the printed G on Victory Symbol, including the later prints. The three Paradise Resort prints show G, H and I respectively. Japanese database images 42956 through 42963 already show 037 through 044/SV-P. Do not duplicate them."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/info/004321.html",
@@ -106,6 +108,297 @@
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/45800",
 			"front": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045800_T_NANJIXYAMO.jpg",
 			"regulationMark": "G"
+		},
+		"SV-P-unnumbered-42953": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42953",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/042953_T_SHIXYOURINOSHIRUSHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 愛知",
+			"checklistStamp": "champion_champions_league_2023_aichi_stamp",
+			"checklist": "no-502"
+		},
+		"SV-P-unnumbered-42954": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42954",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/042954_T_SHIXYOURINOSHIRUSHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 愛知",
+			"checklistStamp": "2nd_place_champions_league_2023_aichi_stamp",
+			"checklist": "no-501"
+		},
+		"SV-P-unnumbered-42955": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42955",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/042955_T_SHIXYOURINOSHIRUSHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 愛知",
+			"checklistStamp": "3rd_place_champions_league_2023_aichi_stamp",
+			"checklist": "no-500"
+		},
+		"SV-P-unnumbered-43134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43134",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043134_T_SHIXYOURINOSHIRUSHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 宮城",
+			"checklistStamp": "champion_champions_league_2023_miyagi_stamp",
+			"checklist": "no-502"
+		},
+		"SV-P-unnumbered-43135": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43135",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043135_T_SHIXYOURINOSHIRUSHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 宮城",
+			"checklistStamp": "2nd_place_champions_league_2023_miyagi_stamp",
+			"checklist": "no-501"
+		},
+		"SV-P-unnumbered-43136": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43136",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/043136_T_SHIXYOURINOSHIRUSHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 宮城",
+			"checklistStamp": "3rd_place_champions_league_2023_miyagi_stamp",
+			"checklist": "no-500"
+		},
+		"SV-P-unnumbered-44237": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44237",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044237_T_SHIXYOURINOSHIRUSHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 新潟",
+			"checklistStamp": "champion_champions_league_2023_niigata_stamp",
+			"checklist": "no-502"
+		},
+		"SV-P-unnumbered-44238": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44238",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044238_T_SHIXYOURINOSHIRUSHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 新潟",
+			"checklistStamp": "2nd_place_champions_league_2023_niigata_stamp",
+			"checklist": "no-501"
+		},
+		"SV-P-unnumbered-44239": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44239",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044239_T_SHIXYOURINOSHIRUSHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 新潟",
+			"checklistStamp": "3rd_place_champions_league_2023_niigata_stamp",
+			"checklist": "no-500"
+		},
+		"SV-P-unnumbered-44240": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44240",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044240_T_SHIXYOURINOSHIRUSHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 横浜",
+			"checklistStamp": "champion_champions_league_2024_yokohama_stamp",
+			"checklist": "no-506"
+		},
+		"SV-P-unnumbered-44241": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44241",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044241_T_SHIXYOURINOSHIRUSHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 横浜",
+			"checklistStamp": "2nd_place_champions_league_2024_yokohama_stamp",
+			"checklist": "no-505"
+		},
+		"SV-P-unnumbered-44242": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44242",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044242_T_SHIXYOURINOSHIRUSHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 横浜",
+			"checklistStamp": "3rd_place_champions_league_2024_yokohama_stamp",
+			"checklist": "no-504"
+		},
+		"SV-P-unnumbered-44243": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44243",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/044243_T_PARADAISURIZOTO.jpg",
+			"distribution": "ポケモンカードゲーム ワールドチャンピオンシップス2023 横浜",
+			"checklist": "no-503"
+		},
+		"SV-P-unnumbered-45407": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45407",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045407_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 京都",
+			"checklistStamp": "champion_champions_league_2024_kyoto_stamp",
+			"checklist": "no-506"
+		},
+		"SV-P-unnumbered-45408": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45408",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045408_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 京都",
+			"checklistStamp": "2nd_place_champions_league_2024_kyoto_stamp",
+			"checklist": "no-505"
+		},
+		"SV-P-unnumbered-45409": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45409",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045409_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 京都",
+			"checklistStamp": "3rd_place_champions_league_2024_kyoto_stamp",
+			"checklist": "no-504"
+		},
+		"SV-P-unnumbered-45414": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45414",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045414_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 福岡",
+			"checklistStamp": "champion_champions_league_2024_fukuoka_stamp",
+			"checklist": "no-506"
+		},
+		"SV-P-unnumbered-45415": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45415",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045415_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 福岡",
+			"checklistStamp": "2nd_place_champions_league_2024_fukuoka_stamp",
+			"checklist": "no-505"
+		},
+		"SV-P-unnumbered-45416": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45416",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045416_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 福岡",
+			"checklistStamp": "3rd_place_champions_league_2024_fukuoka_stamp",
+			"checklist": "no-504"
+		},
+		"SV-P-unnumbered-45659": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45659",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045659_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 愛知",
+			"checklistStamp": "champion_champions_league_2024_aichi_stamp",
+			"checklist": "no-506"
+		},
+		"SV-P-unnumbered-45660": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45660",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045660_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 愛知",
+			"checklistStamp": "2nd_place_champions_league_2024_aichi_stamp",
+			"checklist": "no-505"
+		},
+		"SV-P-unnumbered-45661": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45661",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/045661_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 愛知",
+			"checklistStamp": "3rd_place_champions_league_2024_aichi_stamp",
+			"checklist": "no-504"
+		},
+		"SV-P-unnumbered-46142": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46142",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046142_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 札幌",
+			"checklistStamp": "champion_champions_league_2024_sapporo_stamp",
+			"checklist": "no-506"
+		},
+		"SV-P-unnumbered-46143": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46143",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046143_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 札幌",
+			"checklistStamp": "2nd_place_champions_league_2024_sapporo_stamp",
+			"checklist": "no-505"
+		},
+		"SV-P-unnumbered-46144": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46144",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046144_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2024 札幌",
+			"checklistStamp": "3rd_place_champions_league_2024_sapporo_stamp",
+			"checklist": "no-504"
+		},
+		"SV-P-unnumbered-46228": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46228",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046228_T_PARADAISURIZOTO.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2024",
+			"checklist": "no-507"
+		},
+		"SV-P-unnumbered-46306": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46306",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046306_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 東京",
+			"checklistStamp": "champion_champions_league_2025_tokyo_stamp",
+			"checklist": "no-510"
+		},
+		"SV-P-unnumbered-46307": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46307",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046307_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 東京",
+			"checklistStamp": "2nd_place_champions_league_2025_tokyo_stamp",
+			"checklist": "no-509"
+		},
+		"SV-P-unnumbered-46308": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46308",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/046308_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 東京",
+			"checklistStamp": "3rd_place_champions_league_2025_tokyo_stamp",
+			"checklist": "no-508"
+		},
+		"SV-P-unnumbered-47006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47006",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047006_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 大阪",
+			"checklistStamp": "champion_champions_league_2025_osaka_stamp",
+			"checklist": "no-510"
+		},
+		"SV-P-unnumbered-47007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47007",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047007_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 大阪",
+			"checklistStamp": "2nd_place_champions_league_2025_osaka_stamp",
+			"checklist": "no-509"
+		},
+		"SV-P-unnumbered-47008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47008",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047008_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 大阪",
+			"checklistStamp": "3rd_place_champions_league_2025_osaka_stamp",
+			"checklist": "no-508"
+		},
+		"SV-P-unnumbered-47292": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47292",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047292_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 福岡",
+			"checklistStamp": "champion_champions_league_2025_fukuoka_stamp",
+			"checklist": "no-510"
+		},
+		"SV-P-unnumbered-47293": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47293",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047293_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 福岡",
+			"checklistStamp": "2nd_place_champions_league_2025_fukuoka_stamp",
+			"checklist": "no-509"
+		},
+		"SV-P-unnumbered-47294": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47294",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047294_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 福岡",
+			"checklistStamp": "3rd_place_champions_league_2025_fukuoka_stamp",
+			"checklist": "no-508"
+		},
+		"SV-P-unnumbered-47359": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47359",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047359_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 宮城",
+			"checklistStamp": "champion_champions_league_2025_miyagi_stamp",
+			"checklist": "no-510"
+		},
+		"SV-P-unnumbered-47360": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47360",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047360_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 宮城",
+			"checklistStamp": "2nd_place_champions_league_2025_miyagi_stamp",
+			"checklist": "no-509"
+		},
+		"SV-P-unnumbered-47361": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47361",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047361_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 宮城",
+			"checklistStamp": "3rd_place_champions_league_2025_miyagi_stamp",
+			"checklist": "no-508"
+		},
+		"SV-P-unnumbered-47500": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47500",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047500_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 愛知",
+			"checklistStamp": "champion_champions_league_2025_aichi_stamp",
+			"checklist": "no-510"
+		},
+		"SV-P-unnumbered-47501": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47501",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047501_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 愛知",
+			"checklistStamp": "2nd_place_champions_league_2025_aichi_stamp",
+			"checklist": "no-509"
+		},
+		"SV-P-unnumbered-47502": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47502",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047502_T_SHIXYOURINOSHIRUSHI.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2025 愛知",
+			"checklistStamp": "3rd_place_champions_league_2025_aichi_stamp",
+			"checklist": "no-508"
+		},
+		"SV-P-unnumbered-48261": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48261",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/048261_T_PARADAISURIZOTO.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2025",
+			"checklist": "no-511"
 		}
 	}
 }
