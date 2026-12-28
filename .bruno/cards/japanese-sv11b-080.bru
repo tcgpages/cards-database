@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SV11B-080 printing
+  type: http
+  seq: 940
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV11B-080
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV11B-080
+  res.body.name: eq 古びたふたの化石
+  res.body.rarity: eq Common
+  res.body.regulationMark: eq H
+  res.body.legal.standard: eq true
+}

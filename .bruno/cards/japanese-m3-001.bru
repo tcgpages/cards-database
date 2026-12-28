@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-001 printing
+  type: http
+  seq: 924
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-001
+  res.body.name: eq イトマル
+  res.body.rarity: eq Common
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+}

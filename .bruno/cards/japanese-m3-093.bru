@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-093 printing
+  type: http
+  seq: 927
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-093
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-093
+  res.body.name: eq ジュナイパーex
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+}

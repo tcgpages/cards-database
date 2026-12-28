@@ -26,7 +26,7 @@ const card: Card = {
 	variants: [{"type": "holo"}],
 
 	retreat: 0,
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Ultra Rare",
 	dexId: [227],
 

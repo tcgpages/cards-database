@@ -17,7 +17,7 @@ const card: Card = {
 	variants: [{"type": "normal"}],
 
 	trainerType: "Item",
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Uncommon",
 
 	thirdParty: {

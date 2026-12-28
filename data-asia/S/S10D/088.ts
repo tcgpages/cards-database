@@ -17,7 +17,7 @@ const card: Card = {
 	},
 
 	trainerType: "Stadium",
-	regulationMark: "F",
+	regulationMark: "E",
 	variants: [
 		{
 			type: "holo",

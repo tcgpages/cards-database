@@ -42,7 +42,7 @@ const card: Card = {
 	variants: [{ type: "holo" }],
 
 	retreat: 2,
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Mega Hyper Rare",
 	dexId: [718],
 

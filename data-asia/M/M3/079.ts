@@ -18,7 +18,7 @@ const card: Card = {
 
 	variants: [{"type": "holo"}],
 
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Rare",
 
 	thirdParty: {

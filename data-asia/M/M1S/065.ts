@@ -6,7 +6,7 @@ const card: Card = {
 	name: {
 		ja: "テッカニン"
 	},
-	illustrator: "Teeziro",
+	illustrator: "Tetsu Kayama",
 	category: "Pokemon",
 	hp: 80,
 	types: ["Grass"],

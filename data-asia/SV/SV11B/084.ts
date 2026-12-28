@@ -17,7 +17,7 @@ const card: Card = {
 	variants: [{ type: "normal" }, { type: "reverse", foil: "pokeball" }],
 
 	trainerType: "Supporter",
-	regulationMark: "I",
+	regulationMark: "G",
 	rarity: "Uncommon",
 
 	thirdParty: {

@@ -1,0 +1,20 @@
+meta {
+  name: Japanese S10D-088 printing
+  type: http
+  seq: 939
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S10D-088
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S10D-088
+  res.body.name: eq 頂への雪道
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq E
+  res.body.legal.standard: eq false
+}

@@ -32,7 +32,7 @@ const card: Card = {
 	},
 
 	retreat: 1,
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Special illustration rare",
 	dexId: [36],
 

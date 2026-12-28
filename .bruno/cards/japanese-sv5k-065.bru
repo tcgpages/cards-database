@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SV5K-065 printing
+  type: http
+  seq: 942
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV5K-065
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV5K-065
+  res.body.name: eq ブーストエナジー 古代
+  res.body.rarity: eq Uncommon
+  res.body.regulationMark: eq G
+  res.body.legal.standard: eq false
+}

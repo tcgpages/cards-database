@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-117 printing
+  type: http
+  seq: 934
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-117
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-117
+  res.body.name: eq メガジガルデex
+  res.body.rarity: eq Mega Hyper Rare
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+}

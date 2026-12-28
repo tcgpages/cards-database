@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-080 printing
+  type: http
+  seq: 926
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-080
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-080
+  res.body.name: eq ロック闘エネルギー
+  res.body.rarity: eq Rare
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+}

@@ -26,7 +26,7 @@ const card: Card = {
 	variants: [{"type": "normal"}],
 
 	retreat: 1,
-	regulationMark: "I",
+	regulationMark: "J",
 	rarity: "Common",
 	dexId: [677],
 

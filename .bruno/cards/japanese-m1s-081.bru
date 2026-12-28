@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M1S-081 printing
+  type: http
+  seq: 923
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M1S-081
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M1S-081
+  res.body.name: eq なかよしポフィン
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq H
+  res.body.legal.standard: eq true
+}
