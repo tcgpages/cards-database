@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "大師球",
@@ -23,4 +24,49 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ビッパ" },
+	illustrator: "Naoyo Kimura",
+	category: "Pokemon",
+	hp: 60,
+	types: ["Colorless"],
+
+	description: { ja: "いつも 大木や 石を かじって  丈夫な 前歯を 削っている。  水辺に 巣を 作り 暮らす。" },
+	stage: "Basic",
+
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "へっちゃらがお" },
+			effect: { ja: "このポケモンは、ベンチにいるかぎり、ワザのダメージを受けない。" },
+		},
+	],
+
+	attacks: [
+		{
+			name: { ja: "ひっさつまえば" },
+			damage: 30,
+			cost: ["Colorless", "Colorless"],
+			effect: { ja: "コインを1回投げウラなら、このワザは失敗。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752333 },
+		},
+	],
+	regulationMark: "F",
+	rarity: "None",
+	dexId: [399],
+}
+
+export const localized = { ja }
 export default card

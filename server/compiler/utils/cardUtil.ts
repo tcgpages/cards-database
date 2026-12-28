@@ -4,7 +4,7 @@ import { Card, Set, SupportedLanguages, Types, VariantStamps, VariantType } from
 import { CardResume, Card as CardSingle, variant_detailed as ApiVariantDetailed } from '../../../meta/definitions/api'
 import { getSet, setToSetSimple } from './setUtil'
 import translate from './translationUtil'
-import { DB_PATH, cardIsLegal, fetchRemoteFile, getDataFolder, getLastEdit, resolveText, smartGlob } from './util'
+import { DB_PATH, cardIsLegal, dataForLanguage, fetchRemoteFile, getDataFolder, getLastEdit, resolveText, smartGlob } from './util'
 import { objectMap, objectPick } from '@dzeio/object-util'
 import { formatVariant, variantToIdentifier, printingsForLanguage, type Printing } from "./variantUtil.ts";
 
@@ -190,9 +190,9 @@ export async function cardToCardSingle(localId: string, card: Card, lang: Suppor
  */
 export async function getCard(set: Set, id: string, lang: SupportedLanguages): Promise<Card> {
 	try {
-		return (await import(`../../${DB_PATH}/${getDataFolder(lang)}/${set.serie.name.en ?? set.serie.name[lang]}/${set.name.en ?? set.name[lang]}/${id}.ts`)).default
+		return dataForLanguage<Card>(await import(`../../${DB_PATH}/${getDataFolder(lang)}/${set.serie.name.en ?? set.serie.name[lang]}/${set.name.en ?? set.name[lang]}/${id}.ts`), lang)
 	} catch {
-		return (await import(`../../${DB_PATH}/${getDataFolder(lang)}/${set.serie.id}/${set.id}/${id}.ts`)).default
+		return dataForLanguage<Card>(await import(`../../${DB_PATH}/${getDataFolder(lang)}/${set.serie.id}/${set.id}/${id}.ts`), lang)
 	}
 }
 

@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "鐵臂膀",
@@ -64,4 +65,44 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ワンパチ" },
+	illustrator: "kurumitsu",
+	category: "Pokemon",
+	hp: 70,
+	types: ["Lightning"],
+
+	description: { ja: "走る ときに しっぽの 根元から  電気を 生み出す。 ガラルでは  牧羊犬として 人気。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "きまぐれタックル" },
+			damage: 20,
+			cost: ["Colorless"],
+			effect: { ja: "コインを1回投げウラなら、このワザは失敗。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752322,
+				tcgplayer: 588753,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [835],
+}
+
+export const localized = { ja }
 export default card

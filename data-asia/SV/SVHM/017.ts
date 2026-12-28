@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "竹蘭的霸氣",
@@ -23,4 +24,51 @@ const card: Card = {
 	regulationMark: "F"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "テツノコウベ" },
+	illustrator: "KEIICHIRO ITO",
+	category: "Pokemon",
+	hp: 130,
+	types: ["Colorless"],
+
+	description: { ja: "古い 書物に 記された テツノコウベという 物体は このポケモンかも しれない。" },
+	stage: "Basic",
+
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "オートマーシャル" },
+			effect: { ja: "このポケモンが、バトル場で相手のポケモンからワザのダメージを受けたとき、ワザを使ったポケモンにダメカンを3個のせる。" },
+		},
+	],
+
+	attacks: [
+		{
+			name: { ja: "ブラストウインド" },
+			damage: 110,
+			cost: ["Colorless", "Colorless", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Lightning", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-30" }],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752335,
+				tcgplayer: 588766,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [993],
+}
+
+export const localized = { ja }
 export default card

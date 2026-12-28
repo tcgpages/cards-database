@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SVHM-005 printing
+  type: http
+  seq: 273
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVHM-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVHM-005
+  res.body.name: eq パルスワン
+  res.body.hp: eq 120
+  res.body.dexId[0]: eq 836
+  res.body.set.cardCount.official: eq 53
+  res.body.set.cardCount.total: eq 53
+}

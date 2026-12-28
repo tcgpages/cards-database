@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "烈焰馬",
@@ -58,4 +59,47 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ギャロップ" },
+	illustrator: "Ryota Murayama",
+	category: "Pokemon",
+	hp: 110,
+	types: ["Fire"],
+
+	description: { ja: "燃える たてがみを はためかせ  時速 ２４０キロの 速度で  大草原を 駆けぬけるのだ。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "ポニータ" },
+
+	attacks: [
+		{
+			name: { ja: "かえん" },
+			damage: 20,
+			cost: ["Colorless"],
+		},
+		{
+			name: { ja: "もうかのとっしん" },
+			damage: 120,
+			cost: ["Fire", "Colorless"],
+			effect: { ja: "このポケモンにも30ダメージ。" },
+		},
+	],
+
+	weaknesses: [{ type: "Water", value: "×2" }],
+	resistances: [],
+
+	retreat: 0,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752222 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [78],
+}
+
+export const localized = { ja }
 export default card

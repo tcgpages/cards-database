@@ -21,4 +21,13 @@ const set: Set = {
 	}
 }
 
+const ja: Set = {
+	id: set.id,
+	name: { ja: "スターターデッキ＆ビルドセット「古代のコライドンex」" },
+	serie: serie,
+	cardCount: { official: 53 },
+	releaseDate: { ja: "2024-01-26" },
+}
+
+export const localized = { ja }
 export default set

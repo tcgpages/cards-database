@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "高科技雷達",
@@ -23,4 +24,49 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ミライドンex" },
+	illustrator: "PLANETA Mochizuki",
+	category: "Pokemon",
+	hp: 220,
+	types: ["Dragon"],
+	stage: "Basic",
+	suffix: "EX",
+
+	attacks: [
+		{
+			name: { ja: "リジェクトボルト" },
+			damage: "60+",
+			cost: ["Lightning", "Psychic"],
+			effect: { ja: "相手のバトルポケモンにダメカンがのっているなら、100ダメージ追加。" },
+		},
+		{
+			name: { ja: "サイバードライブ" },
+			damage: 220,
+			cost: ["Lightning", "Psychic", "Colorless"],
+			effect: { ja: "次の自分の番、このポケモンは「サイバードライブ」が使えない。" },
+		},
+	],
+
+	weaknesses: [],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 752329,
+				tcgplayer: 588760,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [1008],
+}
+
+export const localized = { ja }
 export default card

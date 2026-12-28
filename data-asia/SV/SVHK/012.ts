@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "巢穴球",
@@ -23,4 +24,49 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "コライドンex" },
+	illustrator: "PLANETA Igarashi",
+	category: "Pokemon",
+	hp: 230,
+	types: ["Dragon"],
+	stage: "Basic",
+	suffix: "EX",
+
+	attacks: [
+		{
+			name: { ja: "ほうふくてっつい" },
+			damage: "20+",
+			cost: ["Colorless", "Colorless"],
+			effect: { ja: "このポケモンにのっているダメカンの数×10ダメージ追加。" },
+		},
+		{
+			name: { ja: "カイザータックル" },
+			damage: 280,
+			cost: ["Fire", "Fighting", "Fighting"],
+			effect: { ja: "このポケモンにも60ダメージ。" },
+		},
+	],
+
+	weaknesses: [],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 752263,
+				tcgplayer: 588707,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [1007],
+}
+
+export const localized = { ja }
 export default card

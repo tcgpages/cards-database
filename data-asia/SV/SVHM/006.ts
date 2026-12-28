@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "小灰怪",
@@ -53,4 +54,50 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "テツノカイナ" },
+	illustrator: "Souichirou Gunjima",
+	category: "Pokemon",
+	hp: 140,
+	types: ["Lightning"],
+
+	description: { ja: "ある探検記に 記された テツノカイナという 物体と 似た点が 多い ポケモン。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ショックウェーブ" },
+			damage: 30,
+			cost: ["Lightning", "Colorless"],
+			effect: { ja: "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。" },
+		},
+		{
+			name: { ja: "ちょうごうきんハンド" },
+			damage: "80+",
+			cost: ["Lightning", "Lightning", "Colorless"],
+			effect: { ja: "相手のバトルポケモンが「ポケモンex・V」なら、80ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 3,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752324,
+				tcgplayer: 588755,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [992],
+}
+
+export const localized = { ja }
 export default card

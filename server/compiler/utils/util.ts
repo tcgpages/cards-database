@@ -86,6 +86,17 @@ export function setIsLegal(type: 'standard' | 'expanded', set: Set): boolean {
 	return false
 }
 
+// A printed set code can identify different checklists in different languages.
+// Select a complete entry so the prints never share gameplay or variant fields.
+export type DataModule<T> = {
+	default: T
+	localized?: Partial<Record<SupportedLanguages, T>>
+}
+
+export function dataForLanguage<T>(source: DataModule<T>, lang: SupportedLanguages): T {
+	return source.localized?.[lang] ?? source.default
+}
+
 export function getDataFolder(lang: SupportedLanguages) {
 	return ['ja', 'ko', 'zh-tw', 'id', 'th', 'zh-cn'].includes(lang) ? 'data-asia' : 'data'
 }

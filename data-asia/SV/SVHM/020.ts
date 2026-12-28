@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "博士的研究",
@@ -23,4 +24,24 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "エレキジェネレーター" },
+	illustrator: "Toyste Beach",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "自分の山札を上から5枚見て、その中から「基本雷エネルギー」を2枚まで選び、ベンチの雷ポケモンに好きなようにつける。残りのカードは山札にもどして切る。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752338 },
+		},
+	],
+	regulationMark: "G",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

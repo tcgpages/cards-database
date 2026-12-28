@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "鐵脖頸",
@@ -64,4 +65,50 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "テツノブジン" },
+	illustrator: "takuyoa",
+	category: "Pokemon",
+	hp: 130,
+	types: ["Psychic"],
+
+	description: { ja: "とある 探検記の中で テツノブジンという 名で 記された 物体の 可能性が ある。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ジェミニレーザー" },
+			damage: 20,
+			cost: ["Colorless"],
+			effect: { ja: "相手のベンチポケモン1匹にも、20ダメージ。［ベンチは弱点・抵抗力を計算しない。］" },
+		},
+		{
+			name: { ja: "しねんのやいば" },
+			damage: 120,
+			cost: ["Psychic", "Psychic", "Colorless"],
+			effect: { ja: "次の自分の番、このポケモンは「しねんのやいば」が使えない。" },
+		},
+	],
+
+	weaknesses: [{ type: "Metal", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752328,
+				tcgplayer: 588759,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [1006],
+}
+
+export const localized = { ja }
 export default card

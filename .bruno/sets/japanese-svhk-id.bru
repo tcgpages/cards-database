@@ -1,0 +1,19 @@
+meta {
+  name: Existing id SVHK
+  type: http
+  seq: 278
+}
+
+get {
+  url: {{BASE_URL}}/v2/id/sets/SVHK
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVHK
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 24
+  res.body.cards.length: eq 24
+}

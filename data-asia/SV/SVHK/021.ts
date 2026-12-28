@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "博士的研究",
@@ -23,4 +24,27 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "カウンターキャッチャー" },
+	illustrator: "Toyste Beach",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "このカードは、自分のサイドの残り枚数が、相手のサイドの残り枚数より多いときにしか使えない。\n相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752272,
+				tcgplayer: 588716,
+			},
+		},
+	],
+	regulationMark: "G",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

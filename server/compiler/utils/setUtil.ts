@@ -3,18 +3,18 @@ import { objectKeys, objectMap } from '@dzeio/object-util'
 import { Set, SupportedLanguages } from '../../../interfaces'
 import { SetResume, Set as SetSingle } from '../../../meta/definitions/api'
 import { cardToCardSimple, getCards } from './cardUtil'
-import { DB_PATH, fetchRemoteFile, getDataFolder, resolveText, setIsLegal, smartGlob } from './util'
+import { DB_PATH, type DataModule, dataForLanguage, fetchRemoteFile, getDataFolder, resolveText, setIsLegal, smartGlob } from './util'
 
 
-const setCache = new Map<string, Set>()
+const setCache = new Map<string, DataModule<Set>>()
 
-async function loadSet(file: string): Promise<Set> {
+async function loadSet(file: string, lang: SupportedLanguages): Promise<Set> {
 	const cached = setCache.get(file)
-	if (cached) return cached
+	if (cached) return dataForLanguage(cached, lang)
 
-	const set: Set = (await import(`../../${file}`)).default
-	setCache.set(file, set)
-	return set
+	const source: DataModule<Set> = await import(`../../${file}`)
+	setCache.set(file, source)
+	return dataForLanguage(source, lang)
 }
 
 export function isSetAvailable(set: Set, lang: SupportedLanguages): boolean {
@@ -29,12 +29,12 @@ export async function getSet(name: string, serie = '*', lang: SupportedLanguages
 	const query = `${DB_PATH}/${getDataFolder(lang)}/${serie}/${name}.ts`
 	const [file] = await smartGlob(query)
 	if (!file) throw new Error(`No set matches ${query}`)
-	return loadSet(file)
+	return loadSet(file, lang)
 }
 
 export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Array<Set>> {
 	const files = await smartGlob(`${DB_PATH}/${getDataFolder(lang)}/${serie}/*.ts`)
-	const sets = (await Promise.all(files.map(loadSet)))
+	const sets = (await Promise.all(files.map(file => loadSet(file, lang))))
 		// Filter sets
 		.filter((set) => isSetAvailable(set, lang))
 		// Sort sets by release date
