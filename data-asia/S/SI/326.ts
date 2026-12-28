@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ジュラルドンVMAX",
 		'zh-tw': "鋁鋼龍VMAX"
 	},
 
@@ -18,20 +19,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "まてんろう",
 			'zh-tw': "摩天樓"
 		},
 
 		effect: {
+			ja: "このポケモンは、特殊エネルギーがついている相手のポケモンから、ワザのダメージを受けない。",
 			'zh-tw': "這隻寶可夢不會受到對手的身上附有特殊能量的寶可夢招式的傷害。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "キョダイフンサイ",
 			'zh-tw': "超極巨碎骨粉身"
 		},
 
 		effect: {
+			ja: "このワザのダメージは、相手のバトルポケモンにかかっている効果を計算しない。",
 			'zh-tw': "這個招式的傷害不計算對手的戰鬥寶可夢身上的附加效果。"
 		},
 
@@ -40,7 +45,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ジュラルドンV" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588036,
+				tcgplayer: 595915,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [884]
 }
 
 export default card

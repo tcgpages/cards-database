@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ユキワラシ",
 		'zh-tw': "雪童子"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "寒い 土地でしか 生きられない。 マイナス １００度の 環境でも 元気に 跳ねまわっているよ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587808,
+				tcgplayer: 595635,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [361]
 }
 
 export default card

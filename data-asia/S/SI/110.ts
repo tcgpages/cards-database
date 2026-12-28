@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カチコール",
 		'zh-tw': "冰寶"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "かいてんアタック",
 			'zh-tw': "迴轉攻擊"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "極寒の 地域に 生息する。 クレベースの 背中と 自分の 足を 凍りつかせて 固定する。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587820,
+				tcgplayer: 595651,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [712]
 }
 
 export default card

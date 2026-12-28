@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SI checklist
+  type: http
+  seq: 350
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SI
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI
+  res.body.name: eq スタートデッキ100
+  res.body.cardCount.official: eq 414
+  res.body.cardCount.total: eq 430
+  res.body.cards.length: eq 430
+}
+
+tests {
+  test("Japanese SI has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 422 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SI-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギバナV")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "414").name).to.equal("れんげきエネルギー")
+  })
+}

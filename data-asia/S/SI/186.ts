@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゴビット",
 		'zh-tw': "泥偶小人"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はたく",
 			'zh-tw': "拍擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "パンチ",
 			'zh-tw': "出拳"
 		},
 
@@ -41,7 +44,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "粘土から つくられた ポケモン。 何千年も 前の 主の 命令を 今も 守っている。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587896,
+				tcgplayer: 595746,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [622]
 }
 
 export default card

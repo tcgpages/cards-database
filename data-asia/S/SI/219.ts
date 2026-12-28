@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マクノシタ",
 		'zh-tw': "幕下力士"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "強い マクノシタを 育てるために トレーナーたちが 伝統的に 作る ナベ料理が あるという。",
 		'zh-tw': "據說為了培育強大的幕下力士， 訓練家們會製作一種 傳統的火鍋料理。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つきたおし",
 			'zh-tw': "撞倒"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587929,
+				tcgplayer: 595785,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [296]
 }
 
 export default card

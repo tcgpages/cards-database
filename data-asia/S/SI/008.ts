@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キノココ",
 		'zh-tw': "蘑蘑菇"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "タネばくだん",
 			'zh-tw': "種子炸彈"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "頭の てっぺんから 毒胞子を 噴き出す。 胞子を 吸いこむと 体の 節々が 痛くなる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587718,
+				tcgplayer: 595533,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [285]
 }
 
 export default card

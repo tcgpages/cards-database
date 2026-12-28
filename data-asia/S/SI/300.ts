@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ボスゴドラVMAX",
 		'zh-tw': "波士可多拉VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "クラックストンプ",
 			'zh-tw': "斷裂頓足"
 		},
 
 		effect: {
+			ja: "相手の山札を上から1枚トラッシュする。",
 			'zh-tw': "將對手的牌庫上方1張卡丟棄。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Metal", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ダイトッシン",
 			'zh-tw': "極巨猛撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -49,7 +54,18 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ボスゴドラV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 588010 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [306]
 }
 
 export default card

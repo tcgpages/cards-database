@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "プリン",
 		'zh-tw': "胖丁"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はたく",
 			'zh-tw': "拍擊"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "みんなでころがる",
 			'zh-tw': "一同滾動"
 		},
 
 		effect: {
+			ja: "自分のベンチの、ワザ「みんなでころがる」を持つポケモンの数×20ダメージ。",
 			'zh-tw': "造成自己的備戰區的，持有「一同滾動」招式的寶可夢的數量×20點傷害。"
 		},
 
@@ -40,7 +44,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "歌う 歌は 棲む 地方によって 全然 違っている。 中には シャウトするような ものまで あるぞ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 587872 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [39]
 }
 
 export default card

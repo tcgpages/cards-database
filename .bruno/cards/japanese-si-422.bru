@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SI-422 printing
+  type: http
+  seq: 356
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-422
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-422
+  res.body.name: eq ガラル ファイヤーV
+  res.body.regulationMark: eq E
+  res.body.illustrator: eq aky CG Works
+  res.body.attacks[0].name: eq オーラバーン
+}

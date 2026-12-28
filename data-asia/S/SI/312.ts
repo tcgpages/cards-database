@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ダイオウドウ",
 		'zh-tw': "大王銅象"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "群れを つくって 暮らしている。 鼻の 握力は 大岩も 粉々に 砕くほど 強い。",
 		'zh-tw': "群居的寶可夢。 鼻子的握力十分強勁， 甚至能把大石頭弄得粉碎。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かいりき",
 			'zh-tw': "怪力"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Metal", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "10まんばりき",
 			'zh-tw': "十萬馬力"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -50,7 +55,20 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ゾウドウ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588022,
+				tcgplayer: 595897,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [879]
 }
 
 export default card

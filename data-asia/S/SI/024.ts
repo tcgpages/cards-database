@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "イワパレス",
 		'zh-tw': "岩殿居蟹"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "シザークロス",
 			'zh-tw': "十字剪"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、60ダメージ追加。",
 			'zh-tw': "擲1次硬幣若為正面，則增加60點傷害。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Grass", "Colorless"]
 	}, {
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "太い ツメが 最大の 武器。 ドサイドンの プロテクターにさえ ひびを 入れるほど 硬いぞ。" },
+	evolveFrom: { ja: "イシズマイ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587734,
+				tcgplayer: 595549,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [558]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ペンドラー",
 		'zh-tw': "蜈蚣王"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくばり",
 			'zh-tw': "毒針"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ベノムショック",
 			'zh-tw': "毒液衝擊"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンがどくなら、120ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢【中毒】，則增加120點傷害。"
 		},
 
@@ -44,7 +49,22 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "素早い 動きで 敵を 追いつめ 頭の ツノで 攻撃する。 とどめを 刺すまで 容赦しない。" },
+	evolveFrom: { ja: "ホイーガ" },
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 587986,
+				tcgplayer: 595853,
+			},
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [545]
 }
 
 export default card

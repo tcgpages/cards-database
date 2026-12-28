@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SI-DAR printing
+  type: http
+  seq: 357
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-DAR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-DAR
+  res.body.name: eq 基本悪エネルギー
+  res.body.energyType: eq Normal
+}

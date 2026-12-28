@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "コオリッポ",
 		'zh-tw': "冰砌鵝"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "スノーアイス",
 			'zh-tw': "雪花冰"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "ブロックフェイス",
 			'zh-tw': "冰塊頭"
 		},
 
 		effect: {
+			ja: "次の相手の番、このポケモンはたねポケモンからワザのダメージを受けない。",
 			'zh-tw': "在下個對手的回合，這隻寶可夢不會受到【基礎】寶可夢招式的傷害。"
 		},
 
@@ -40,7 +44,26 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "暑さに 弱い 顔を いつも 氷で 冷やしている。 頭の 毛を 海に たらして 餌を釣る。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587833,
+				tcgplayer: 595667,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595668 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [875]
 }
 
 export default card

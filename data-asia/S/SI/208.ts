@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マンキー",
 		'zh-tw': "猴怪"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひっかく",
 			'zh-tw': "抓"
 		},
 
@@ -29,7 +31,21 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "１匹が 怒りだすと まわりも 怒りだすので マンキーの 群れに 静寂が 訪れることは ない。" },
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 587918,
+				tcgplayer: 595772,
+			},
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [56]
 }
 
 export default card

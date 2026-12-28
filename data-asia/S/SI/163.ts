@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガラル ギャロップV",
 		'zh-tw': "伽勒爾 烈焰馬V"
 	},
 
@@ -17,20 +18,24 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "リブラホーン",
 			'zh-tw': "天秤角擊"
 		},
 
 		effect: {
+			ja: "相手のポケモン1匹に、そのポケモンの残りHPが「100」になるように、ダメカンをのせる。",
 			'zh-tw': "在對手的1隻寶可夢身上放置傷害指示物直到那隻寶可夢的剩餘HP變為「100」為止。"
 		},
 
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "サイコキネシス",
 			'zh-tw': "精神強念"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンについているエネルギーの数×30ダメージ追加。",
 			'zh-tw': "增加對手的戰鬥寶可夢身上附加的能量的數量×30點傷害。"
 		},
 
@@ -49,7 +54,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587873,
+				tcgplayer: 595719,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [78]
 }
 
 export default card

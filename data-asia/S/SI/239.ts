@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "トロッゴン",
 		'zh-tw': "大炭車"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ワイルドタックル",
 			'zh-tw': "狂野衝撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "脚を 高速で 回転させて 時速３０キロで 走る。 摂氏 １０００度の 炎を 噴き出す。" },
+	evolveFrom: { ja: "タンドン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587949,
+				tcgplayer: 595806,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [838]
 }
 
 export default card

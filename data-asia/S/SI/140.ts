@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "コリンク",
 		'zh-tw': "小貓怪"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "危険を 感じると 全身の 体毛が 光る。 相手が 目を くらませている あいだに 逃げる。",
 		'zh-tw': "一旦感知到危險， 全身的體毛就會發光， 趁對手眼睛被閃到時逃之夭夭。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うしろげり",
 			'zh-tw': "後踢"
 		},
 
@@ -34,7 +37,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587850,
+				tcgplayer: 595689,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [403]
 }
 
 export default card

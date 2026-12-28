@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "れんげきウーラオスV",
 		'zh-tw': "連擊武道熊師V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひるがえす",
 			'zh-tw': "狡兔三窟"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ひゃくれつラッシュ",
 			'zh-tw': "百裂猛攻"
 		},
 
@@ -41,7 +45,25 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587958,
+				tcgplayer: 595816,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 595816 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [892]
 }
 
 export default card

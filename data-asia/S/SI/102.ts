@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "フローゼル",
 		'zh-tw': "浮潛鼬"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "なみのり",
 			'zh-tw': "衝浪"
 		},
 
@@ -29,7 +31,24 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "水中の 獲物を 追いかける うちに 浮き袋が 発達した。 ゴムボートのように 人を 乗せる。" },
+	evolveFrom: { ja: "ブイゼル" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 587812 },
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595641 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [419]
 }
 
 export default card

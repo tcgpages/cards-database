@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "パルスワンV",
 		'zh-tw': "逐電犬V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "スマッシュターン",
 			'zh-tw': "粉碎迴轉"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Lightning"]
 	}, {
 		name: {
+			ja: "エレキバレット",
 			'zh-tw': "電氣子彈"
 		},
 
 		effect: {
+			ja: "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "對手的1隻備戰寶可夢也受到30點傷害。[在備戰區不計算弱點・抵抗力。]"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 587866 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [836]
 }
 
 export default card

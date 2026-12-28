@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゴロンダ",
 		'zh-tw': "流氓熊貓"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ノックハンマー",
 			'zh-tw': "敲擊之錘"
 		},
 
 		effect: {
+			ja: "相手の山札を上から1枚トラッシュする。",
 			'zh-tw': "將對手的牌庫上方1張卡丟棄。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Darkness", "Darkness", "Colorless"]
 	}, {
 		name: {
+			ja: "おどしとる",
 			'zh-tw': "恐嚇掠奪"
 		},
 
 		effect: {
+			ja: "相手の手札からオモテを見ないで1枚選び、トラッシュする。",
 			'zh-tw': "在不看正面的情況下，選擇1張對手的手牌，將其丟棄。"
 		},
 
@@ -44,7 +49,21 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "葉っぱで 相手の 動きを 読む。 大型 ダンプカーを 一撃で スクラップにする パンチを もつ。" },
+	evolveFrom: { ja: "ヤンチャム" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587994,
+				tcgplayer: 595863,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [675]
 }
 
 export default card

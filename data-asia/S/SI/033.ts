@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ラランテス",
 		'zh-tw': "蘭螳花"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "リーフドレイン",
 			'zh-tw': "綠葉吸取"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "ソーラーカッター",
 			'zh-tw': "日光刀"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "舞を 舞うように 敵を 切り裂く。 雅な 姿 から もっとも 艶やかな くさポケモンと 呼ばれる。" },
+	evolveFrom: { ja: "カリキリ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587743,
+				tcgplayer: 595559,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [754]
 }
 
 export default card

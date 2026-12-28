@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メガヤンマ",
 		'zh-tw': "遠古巨蜓"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "むしくい",
 			'zh-tw': "蟲咬"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "きゅうこうか",
 			'zh-tw': "急降"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -40,7 +44,27 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "６本の 脚で 大人を 抱えて 楽々と 飛ぶ ことが できる。 尻尾の 羽で バランスを とる。" },
+	evolveFrom: { ja: "ヤンヤンマ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587716,
+				tcgplayer: 595529,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595530 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [469]
 }
 
 export default card

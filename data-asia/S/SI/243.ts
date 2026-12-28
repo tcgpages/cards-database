@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "タタッコ",
 		'zh-tw': "拳拳蛸"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "３歳児 くらいの 賢さ。 触手は よくちぎれるが 再生するので 気にしない。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587953,
+				tcgplayer: 595811,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [852]
 }
 
 export default card

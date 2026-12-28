@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "サダイジャVMAX",
 		'zh-tw': "沙螺蟒VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "サンドインパルス",
 			'zh-tw': "沙之脈衝"
 		},
 
 		effect: {
+			ja: "相手のベンチポケモン全員にも、それぞれ20ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "對手的所有備戰寶可夢也各受到20點傷害。[在備戰區不計算弱點・抵抗力。]"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "キョダイサイクロン",
 			'zh-tw': "超極巨旋風氣旋"
 		},
 
 		effect: {
+			ja: "自分の場のポケモンについているエネルギーを好きなだけ選び、自分のポケモンに好きなようにつけ替える。",
 			'zh-tw': "選擇自己的場上寶可夢身上附加的任意數量的能量，以任意方式改附於自己的寶可夢身上。"
 		},
 
@@ -44,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "サダイジャV" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587952,
+				tcgplayer: 595810,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [844]
 }
 
 export default card

@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SI-079 printing
+  type: http
+  seq: 351
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-079
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-079
+  res.body.name: eq パルシェン
+  res.body.abilities[0].name: eq シェルアーマー
+  res.body.attacks[0].name: eq アクアスプリット
+  res.body.attacks.length: eq 1
+}

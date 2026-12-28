@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "アーマーガアVMAX",
 		'zh-tw': "鋼鎧鴉VMAX"
 	},
 
@@ -18,20 +19,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "ラスターボディ",
 			'zh-tw': "潔淨之軀"
 		},
 
 		effect: {
+			ja: "このポケモンは、相手のポケモンから特性の効果を受けない。",
 			'zh-tw': "這隻寶可夢不會受到對手的寶可夢的特性的效果的影響。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "キョダイハリケーン",
 			'zh-tw': "超極巨風狂暴雨"
 		},
 
 		effect: {
+			ja: "次の自分の番、このポケモンは「キョダイハリケーン」が使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用「超極巨風狂暴雨」。"
 		},
 
@@ -50,7 +55,20 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "アーマーガアV" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588020,
+				tcgplayer: 595895,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [823]
 }
 
 export default card

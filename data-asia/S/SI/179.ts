@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブーピッグ",
 		'zh-tw': "噗噗豬"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "げんわくダンス",
 			'zh-tw': "眩目舞"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをこんらんにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【混亂】。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Psychic", "Colorless"]
 	}, {
 		name: {
+			ja: "パワージェム",
 			'zh-tw': "力量寶石"
 		},
 
@@ -45,7 +49,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "黒真珠で サイコパワーを 増幅させる。 不思議な ステップで 相手の 心を 操る。" },
+	evolveFrom: { ja: "バネブー" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587889,
+				tcgplayer: 595738,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [326]
 }
 
 export default card

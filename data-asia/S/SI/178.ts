@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "バネブー",
 		'zh-tw': "跳跳豬"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "とびだしヘッド",
 			'zh-tw': "魯莽頭擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "パワージェム",
 			'zh-tw': "力量寶石"
 		},
 
@@ -41,7 +44,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "尻尾で 飛び跳ねて 心臓を 動かしている。 パールルの 作った 真珠を 頭に 乗せている。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587888,
+				tcgplayer: 595737,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [325]
 }
 
 export default card

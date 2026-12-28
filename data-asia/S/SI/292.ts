@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガラル ニャイキング",
 		'zh-tw': "伽勒爾 喵頭目"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "戦いに 明け暮れて 進化した 結果 伸ばすと 短剣に 変わる 物騒な ツメを 手に入れた。",
 		'zh-tw': "在日復一日的戰鬥中得以進化。進化的結果是那危險的指甲， 留長後能當作短劍來用。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "げきをとばす",
 			'zh-tw': "鼓勵"
 		},
 
 		effect: {
+			ja: "自分の山札から基本エネルギーを2枚まで選び、自分のポケモンに好きなようにつける。そして山札を切る。",
 			'zh-tw': "從自己的牌庫選擇最多2張基本能量卡，以任意方式附於自己的寶可夢身上。並且重洗牌庫。"
 		},
 
 		cost: ["Metal"]
 	}, {
 		name: {
+			ja: "ヘッドバング",
 			'zh-tw': "鐵頭碰"
 		},
 
@@ -49,7 +54,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ガラル ニャース" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588002,
+				tcgplayer: 595875,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [863]
 }
 
 export default card

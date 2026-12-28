@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "クレベース",
 		'zh-tw': "冰岩怪"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "フロストバリア",
 			'zh-tw': "冰霜屏障"
 		},
 
 		effect: {
+			ja: "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
 			'zh-tw': "在下個對手的回合，這隻寶可夢受到招式的傷害「-30」點。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Water", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "日中の 活動で 体の 亀裂は 深くなるが 一晩で 亀裂の ない 体に もどる。" },
+	evolveFrom: { ja: "カチコール" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587821,
+				tcgplayer: 595652,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [713]
 }
 
 export default card

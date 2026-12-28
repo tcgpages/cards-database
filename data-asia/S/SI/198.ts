@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ネクロズマV",
 		'zh-tw': "奈克洛茲瑪V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "プリズムレイ",
 			'zh-tw': "稜鏡之光"
 		},
 
 		effect: {
+			ja: "相手のベンチポケモン2匹にも、それぞれ20ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "對手的2隻備戰寶可夢也各受到20點傷害。[在備戰區不計算弱點・抵抗力。]"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "スペシャルレーザー",
 			'zh-tw': "特殊鐳射"
 		},
 
 		effect: {
+			ja: "このポケモンに特殊エネルギーがついているなら、120ダメージ追加。",
 			'zh-tw': "若這隻寶可夢身上附有特殊能量，則增加120點傷害。"
 		},
 
@@ -50,7 +55,19 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587908,
+				tcgplayer: 595758,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [800]
 }
 
 export default card

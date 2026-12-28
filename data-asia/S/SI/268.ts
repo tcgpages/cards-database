@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "グレッグル",
 		'zh-tw': "不良蛙"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どつく",
 			'zh-tw': "推擊"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "毒を 薄めると 薬に なる。 薬品会社の マスコットに なって 人気者に なった。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587978,
+				tcgplayer: 595839,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [453]
 }
 
 export default card

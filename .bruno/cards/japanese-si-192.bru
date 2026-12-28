@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SI-192 printing
+  type: http
+  seq: 352
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-192
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-192
+  res.body.name: eq ニンフィアVMAX
+  res.body.stage: eq VMAX
+  res.body.hp: eq 310
+  res.body.retreat: eq 2
+  res.body.dexId[0]: eq 700
+}

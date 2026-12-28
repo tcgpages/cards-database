@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "オーロットVMAX",
 		'zh-tw': "朽木妖VMAX"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ミッシングフォレスト",
 			'zh-tw': "遺失的森林"
 		},
 
 		effect: {
+			ja: "相手のトラッシュにあるサポートの枚数×40ダメージ。",
 			'zh-tw': "造成對手的棄牌區的支援者卡的張數×40點傷害。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Grass", "Colorless"]
 	}, {
 		name: {
+			ja: "ダイジュモク",
 			'zh-tw': "極巨樹木"
 		},
 
@@ -40,7 +44,18 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "オーロットV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 587739 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [709]
 }
 
 export default card
