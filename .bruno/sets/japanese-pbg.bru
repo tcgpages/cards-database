@@ -1,0 +1,32 @@
+meta {
+  name: Japanese PBG checklist
+  type: http
+  seq: 480
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PBG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PBG
+  res.body.name: eq プラズマ団バトルギフトセット
+  res.body.cardCount.official: eq 16
+  res.body.cardCount.total: eq 18
+  res.body.cards.length: eq 18
+}
+
+tests {
+  test("Japanese PBG has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 16 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "PSY")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PBG-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ヤミラミ")
+    expect(cards.find(card => card.localId === "PSY").name).to.equal("基本超エネルギー")
+    expect(cards.find(card => card.localId === "016").name).to.equal("プラズマエネルギー")
+  })
+}

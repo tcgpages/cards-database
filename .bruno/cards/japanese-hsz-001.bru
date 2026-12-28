@@ -1,0 +1,23 @@
+meta {
+  name: Japanese HSZ-001 printing
+  type: http
+  seq: 474
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HSZ-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HSZ-001
+  res.body.name: eq シェイミ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 70
+  res.body.dexId[0]: eq 492
+  res.body.attacks[0].name: eq なかまをよぶ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 568888
+}

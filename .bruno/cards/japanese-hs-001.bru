@@ -1,0 +1,22 @@
+meta {
+  name: Japanese HS-001 printing
+  type: http
+  seq: 461
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HS-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS-001
+  res.body.name: eq ツタージャ
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 495
+  res.body.attacks[0].name: eq たいあたり
+}

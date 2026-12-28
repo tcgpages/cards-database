@@ -7,7 +7,7 @@ import type { Query } from '../../libs/QueryEngine/filter'
 import { recordToQuery } from '../../libs/QueryEngine/parsers'
 import { betterSorter, checkLanguage, unique } from '../../util'
 import { getAllCards, findOneCard, findCards, toBrief, getCardById } from '../Components/Card'
-import { findOneSet, findSets, setToBrief } from '../Components/Set'
+import { findOneSet, findSets, sets, setToBrief } from '../Components/Set'
 import { findOneSerie, findSeries, serieToBrief } from '../Components/Serie'
 
 type CustomRequest = Request & {
@@ -54,7 +54,19 @@ server
 
 	// Midleware that handle url transformation
 	.use((req: CustomRequest, _, next) => {
-		// this is ugly BUT it fix the problem with + not becoming spaces
+		// Preserve literal set codes such as HS+ before decoding spaces in names and queries.
+		if (req.path.includes('+')) {
+			const [, lang, endpoint, key] = req.path.split('/')
+			if (key && checkLanguage(lang) && (endpoint === 'sets' || endpoint === 'cards')) {
+				const id = key.toLowerCase().replace(/\.json$/, '')
+				const literal = sets[lang].some(set => set.id.includes('+') && (endpoint === 'sets'
+					? id === set.id.toLowerCase()
+					: id.startsWith(set.id.toLowerCase() + '-')))
+				if (literal) {
+					req.url = req.url.replace(key, () => key.replaceAll('+', '%2B'))
+				}
+			}
+		}
 		req.url = req.url.replace(/\+/g, ' ')
 		next()
 	})

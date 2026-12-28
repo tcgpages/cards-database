@@ -1,0 +1,18 @@
+meta {
+  name: Japanese HSZ-004 printing
+  type: http
+  seq: 489
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HSZ-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HSZ-004
+  res.body.name: eq ジャローダ
+  res.body.hp: eq 140
+}

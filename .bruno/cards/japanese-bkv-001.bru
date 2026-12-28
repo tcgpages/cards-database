@@ -1,0 +1,24 @@
+meta {
+  name: Japanese BKv-001 printing
+  type: http
+  seq: 464
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BKv-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKv-001
+  res.body.name: eq クルミル
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 540
+  res.body.attacks[0].name: eq かじる
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605025
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569802
+}
