@@ -1,0 +1,17 @@
+meta {
+  name: Japanese neo2-055 title
+  type: http
+  seq: 632
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo2-055
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo2-055
+  res.body.name: eq たまごの化石
+}

@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "マグネトン",
+		ja: "レアコイル",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "電磁電力",
+				ja: "でんじりょく",
 			},
 			effect: {
 				ja: "ターン<em>（攻撃の前に）</em>中に好きなように、1つのマグネム人、マグネトン、または暗いマグネトンに1つのエネルギーカードを取り付けて、マグネムイト、マグネトン、または暗いマグネトンの別の1つの1つに取り付けることができます。マグネトンが眠ったり、混乱したり、麻痺している場合、この力は使用できません。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

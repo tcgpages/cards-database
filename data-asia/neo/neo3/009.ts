@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "マグマプール",
+				ja: "やけのこり",
 			},
 			effect: {
 				ja: "Magcargoがアクティブなポケモンであり、ベンチに移動する場合は、Magcargoに取り付けられた1つのFire Energyカードを削除し、新しいアクティブポケモンに取り付けます。 <em>（リトリートコストを支払うために使用したエネルギーカードを選択することはできません。）</em>",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

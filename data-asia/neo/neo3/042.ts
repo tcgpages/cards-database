@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "アエロダクチル",
+		ja: "プテラ",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "先史時代の記憶",
+				ja: "げんしのきおく",
 			},
 			effect: {
 				ja: "進化したポケモン攻撃<em>（たとえ対戦相手であっても）</em> </em>はいつでも、基本的なポケモンカードまたはそれに添付された進化カードからの攻撃を使用できます。その攻撃のエネルギーコストに対してまだ支払う必要があります。このパワーは、アエロダクチルが眠っている、混乱し、麻痺している間に機能しなくなります。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

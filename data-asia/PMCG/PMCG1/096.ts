@@ -4,7 +4,7 @@ import Set from "../PMCG1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ダブル無色エネルギー",
+		ja: "無色2個エネルギー",
 	},
 
 	illustrator: "Keiji Kinebuchi",
@@ -26,6 +26,7 @@ const card: Card = {
 			},
 		},
 	],
+	energyType: "Special",
 };
 
 export default card

@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ポケモンブリーダーフィールド",
+		ja: "ポケモン育て屋夫婦",
 	},
 
 	rarity: "Uncommon",
@@ -15,6 +15,7 @@ const card: Card = {
 			type: "normal",
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

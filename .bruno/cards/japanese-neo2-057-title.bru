@@ -1,0 +1,17 @@
+meta {
+  name: Japanese neo2-057 title
+  type: http
+  seq: 634
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo2-057
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo2-057
+  res.body.name: eq 遺跡の石版
+}

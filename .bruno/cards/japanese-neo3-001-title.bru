@@ -1,0 +1,17 @@
+meta {
+  name: Japanese neo3-001 title
+  type: http
+  seq: 635
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo3-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo3-001
+  res.body.name: eq ズバット
+}

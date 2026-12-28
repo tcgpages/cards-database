@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "entei",
+		ja: "エンテイ",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "ハウル",
+				ja: "おたけび",
 			},
 			effect: {
 				ja: "あなたがあなたの手からenteiをプレイするとき、あなたはあなたのデッキのトップ5カードを捨てることができます。 <em>（それよりもデッキにカードが少ない場合は、それらすべてを捨ててください。）</em>それらのいずれかがファイアエネルギーカードである場合は、選択したファイアポケモンのいずれかに添付してください。このパワーを使用して、順番を終了します。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [
