@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-156 printing
+  type: http
+  seq: 84
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-156
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-156
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Promo
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq reverse
+  res.body.variants_detailed[0].foil: eq mirror
+}

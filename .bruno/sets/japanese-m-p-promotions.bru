@@ -1,0 +1,29 @@
+meta {
+  name: Japanese M-P numbered promotions
+  type: http
+  seq: 80
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/M-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P
+  res.body.cardCount.official: eq 0
+}
+
+tests {
+  test("M-P cards retain their Japanese promo numbers", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 172 }, (_, i) => i + 1)
+      .filter(n => n < 128 || n > 130)
+      .map(n => "M-P-" + String(n).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.include.members(numbers)
+    expect(cards.find(card => card.localId === "165").name).to.equal("メガシグナル")
+    expect(cards.find(card => card.localId === "169").name).to.equal("メガヒードランex")
+  })
+}
