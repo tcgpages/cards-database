@@ -1,0 +1,22 @@
+meta {
+  name: Arceus V zh-tw resistance
+  type: http
+  seq: 821
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/S9-083
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9-083
+  res.body.name: eq 阿爾宙斯V
+  res.body.hp: eq 220
+  res.body.types[0]: eq Colorless
+  res.body.dexId[0]: eq 493
+  res.body.resistances.length: eq 0
+  res.body.weaknesses[0].type: eq Fighting
+}

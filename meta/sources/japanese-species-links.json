@@ -81,8 +81,10 @@
 	},
 	"method": [
 		"Add missing species numbers on existing cards. Check the set and collector number against CardCorpus, the Japanese name and HP against Japanese card search, and require both sources to agree on the species. Check existing Japanese title matches where available. The field belongs to the shared printing across languages.",
-		"Preserve all existing IDs, titles, variants, set counts, and gameplay data. Koko (S-P 106) and the fossil (E4 070) have no Pokémon species number.",
-		"Restore the missing rarity field on the 364 cards whose files lack it in these sets, and replace the None placeholder on 127 others with documented marks. Compare exact name, number and printed rarity. When the Japanese record has no rarity code, check the mark on the card front. Preserve genuine unmarked prints. Map SR to Ultra Rare and UR to Secret Rare as in other Japanese sets. Map RRR to the corresponding VSTAR or VMAX rarity. Fix the 23 VSTAR stages previously marked as VMAX, requiring the species name, title suffix, V evolution and printed predecessor to agree."
+		"Preserve all existing IDs, titles, variants, set counts and attack costs. Koko (S-P 106) and the fossil (E4 070) have no Pokémon species number.",
+		"Restore the missing rarity field on the 364 cards whose files lack it in these sets, and replace the None placeholder on 127 others with documented marks. Compare exact name, number and printed rarity. When the Japanese record has no rarity code, check the mark on the card front. Preserve genuine unmarked prints. Map SR to Ultra Rare and UR to Secret Rare as in other Japanese sets. Map RRR to the corresponding VSTAR or VMAX rarity. Fix the 23 VSTAR stages previously marked as VMAX, requiring the species name, title suffix, V evolution and printed predecessor to agree.",
+		"SV3 125 and 134 are Darkness-type Tera Charizard ex with a Grass weakness. Check the two Japanese fronts, the Traditional Chinese and Thai card search entries and the matching base printing 066 in each language. Keep the two Fire Energy attack cost.",
+		"Arceus V S9 083 has Fighting weakness and no printed resistance. Drop the spurious Colorless entry without a value."
 	],
 	"checklists": [],
 	"cardCorpus": {
@@ -571,7 +573,8 @@
 			"printed": "083/100",
 			"dexId": [
 				493
-			]
+			],
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040985_P_ARUSEUSUV.jpg"
 		},
 		"S9-084": {
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/40986",
@@ -2049,7 +2052,9 @@
 			"dexId": [
 				6
 			],
-			"rarity": "Super Rare (SR)"
+			"rarity": "Super Rare (SR)",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV3/044151_P_RIZADONEX.jpg",
+			"localizedRecord": "https://asia.pokemon-card.com/th/card-search/detail/12869/"
 		},
 		"SV3-126": {
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/44152",
@@ -2109,7 +2114,9 @@
 			"dexId": [
 				6
 			],
-			"rarity": "Special Art Rare (SAR)"
+			"rarity": "Special Art Rare (SAR)",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV3/044160_P_RIZADONEX.jpg",
+			"localizedRecord": "https://asia.pokemon-card.com/tw/card-search/detail/15894/"
 		},
 		"SV3-135": {
 			"url": "https://www.pokemon-card.com/card-search/details.php/card/44161",

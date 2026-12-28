@@ -15,7 +15,7 @@ const card: Card = {
 	category: "Pokemon",
 	dexId: [6],
 	hp: 330,
-	types: ["Fire"],
+	types: ["Darkness"],
 	stage: "Stage2",
 	suffix: "EX",
 
@@ -54,7 +54,7 @@ const card: Card = {
 	}],
 
 	weaknesses: [{
-		type: "Water",
+		type: "Grass",
 		value: "×2"
 	}],
 
