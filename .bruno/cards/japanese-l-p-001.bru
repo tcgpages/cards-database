@@ -1,0 +1,18 @@
+meta {
+  name: Japanese L-P-001 printing
+  type: http
+  seq: 376
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L-P-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L-P-001
+  res.body.name: eq メガニウム
+  res.body.dexId[0]: eq 154
+}

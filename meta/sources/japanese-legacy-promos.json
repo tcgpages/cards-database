@@ -1,0 +1,2369 @@
+{
+	"description": "Japanese numbered XY-P, L-P promotional cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"XY-P": {
+			"official": 0,
+			"total": 298
+		},
+		"L-P": {
+			"official": 0,
+			"total": 79
+		}
+	},
+	"method": [
+		"Use the printed promo code and three-digit local IDs in the existing series. Like the other Japanese promo sets the official denominator is zero. Cross-check every numbered card against Japanese card search and the numbered checklist. Exclude unnumbered prize cards and jumbo prints.",
+		"Match the Japanese products by group, printed number and card. Cross-check the finish on the Japanese checklist against Pokumon. Represent supported mirror, cosmos and cracked-ice foils explicitly. Omit marketplace links for conflicting normal and foil listings. Treat separate stamped or alternate text versions with the same finish as one printing where there is no corresponding stamp or subtype. No price data or artwork included.",
+		"Use the September 2009 release month for LEGEND. The XY campaign began with the Pokémon Game Show in August 2013. XY-P 127 to 129 are printed with that suffix despite joined numbers in the transcription.",
+		"Use the Japanese Basic Energy names already in DPt-P 022 through 029, including the basic prefix on all eight L-P Energy. Keep the number as the identity on L-P 028 and XY-P 019 and 218. No separate suffix for text or stamp differences. XY-P 078 is Dedenne. Reject the unrelated Double Dragon Energy product labeled 078/078. Mega Sachiko-EX is a special Pokémon card with no species number."
+	],
+	"checklists": [
+		"https://pokeboon.com/jp/list-of-promotional-series/",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json",
+		"https://tcgcsv.com/tcgplayer/85/23908/products",
+		"https://tcgcsv.com/tcgplayer/85/23908/prices",
+		"https://tcgcsv.com/tcgplayer/85/24023/products",
+		"https://tcgcsv.com/tcgplayer/85/24023/prices",
+		"https://pokeboon.com/jp/001lp-meganium-promo/",
+		"https://bulbapedia.bulbagarden.net/wiki/XY-P_Promotional_cards_(TCG)",
+		"https://pokumon.com/pokemon-game-show-2013/"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"xy-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/xy-promos.json",
+				"sha256": "c311a98be3c5af7f1ba966b9ff9b40191945b6f5252d437a07b08a40b8dca32d"
+			},
+			"legend-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/legend-promos.json",
+				"sha256": "d01254b3baa7576c99e166758a4a287dc79455896f7095434d33fd8b607ba73b"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"XY-P-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30167",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-001-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30174",
+			"printingCheck": [
+				"https://pokumon.com/card/raichu-002-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30205",
+			"printingCheck": [
+				"https://pokumon.com/card/energy-retrieval-003-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30206",
+			"printingCheck": [
+				"https://pokumon.com/card/energy-switch-004-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30207",
+			"printingCheck": [
+				"https://pokumon.com/card/super-scoop-up-005-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30208",
+			"printingCheck": [
+				"https://pokumon.com/card/pal-pad-006-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30209",
+			"printingCheck": [
+				"https://pokumon.com/card/full-heal-007-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30210",
+			"printingCheck": [
+				"https://pokumon.com/card/noibat-008-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30211",
+			"printingCheck": [
+				"https://pokumon.com/card/noivern-009-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30212",
+			"printingCheck": [
+				"https://pokumon.com/card/garchomp-ex-010-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30213",
+			"printingCheck": [
+				"https://pokumon.com/card/summer-campaign-skiddo-011-xy-p-japanese-promo/",
+				"https://pokumon.com/card/xy-super-hot-start-up-skiddo-011-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30214",
+			"printingCheck": [
+				"https://pokumon.com/card/lizardon-mega-battle-honedge-012-xy-p-japanese-promo/",
+				"https://pokumon.com/card/xy-super-hot-start-up-honedge-012-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30215",
+			"printingCheck": [
+				"https://pokumon.com/card/daiichi-pan-dedenne-013-xy-p-japanese-promo/",
+				"https://pokumon.com/card/lizardon-mega-battle-dedenne-013-xy-p-japanese-promo/",
+				"https://pokumon.com/card/marumiya-dedenne-013-xy-p-japanese-promo/",
+				"https://pokumon.com/card/summer-campaign-dedenne-013-xy-p-japanese-promo/",
+				"https://pokumon.com/card/xy-super-hot-start-up-dedenne-013-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30335",
+			"printingCheck": [
+				"https://pokumon.com/card/clefairy-014-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30336",
+			"printingCheck": [
+				"https://pokumon.com/card/pancham-015-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30216",
+			"printingCheck": [
+				"https://pokumon.com/card/helioptile-016-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30217",
+			"printingCheck": [
+				"https://pokumon.com/card/gogoat-017-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30337",
+			"printingCheck": [
+				"https://pokumon.com/card/talonflame-018-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30338",
+			"printingCheck": [
+				"https://pokumon.com/card/lizardon-mega-battle-muscle-band-019-xy-p-japanese-promo/",
+				"https://pokumon.com/card/muscle-band-019-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30339",
+			"printingCheck": [
+				"https://pokumon.com/card/scatterbug-020-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30340",
+			"printingCheck": [
+				"https://pokumon.com/card/greninja-ex-021-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30341",
+			"printingCheck": [
+				"https://pokumon.com/card/trevenant-022-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30342",
+			"printingCheck": [
+				"https://pokumon.com/card/diglett-023-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30343",
+			"printingCheck": [
+				"https://pokumon.com/card/doublade-024-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30344",
+			"printingCheck": [
+				"https://pokumon.com/card/slurpuff-025-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30345",
+			"printingCheck": [
+				"https://pokumon.com/card/goomy-026-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30346",
+			"printingCheck": [
+				"https://pokumon.com/card/hand-scope-027-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30347",
+			"printingCheck": [
+				"https://pokumon.com/card/professor-sycamore-028-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30351",
+			"printingCheck": [
+				"https://pokumon.com/card/chesnaught-ex-029-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30352",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-ex-030-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30353",
+			"printingCheck": [
+				"https://pokumon.com/card/goodra-031-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30354",
+			"printingCheck": [
+				"https://pokumon.com/card/fiery-torch-032-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30472",
+			"printingCheck": [
+				"https://pokumon.com/card/pyroar-033-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30473",
+			"printingCheck": [
+				"https://pokumon.com/card/chespin-034-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30474",
+			"printingCheck": [
+				"https://pokumon.com/card/daiichi-pan-fennekin-035-xy-p-japanese-promo/",
+				"https://pokumon.com/card/fennekin-035-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30475",
+			"printingCheck": [
+				"https://pokumon.com/card/froakie-036-xy-p-japanese-promo/",
+				"https://pokumon.com/card/marumiya-froakie-036-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30476",
+			"printingCheck": [
+				"https://pokumon.com/card/darkrai-037-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30477",
+			"printingCheck": [
+				"https://pokumon.com/card/hawlucha-ex-038-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30355",
+			"printingCheck": [
+				"https://pokumon.com/card/shiftry-039-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30356",
+			"printingCheck": [
+				"https://pokumon.com/card/spheal-040-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30357",
+			"printingCheck": [
+				"https://pokumon.com/card/meowstic-041-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30358",
+			"printingCheck": [
+				"https://pokumon.com/card/skrelp-042-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30359",
+			"printingCheck": [
+				"https://pokumon.com/card/tyrunt-043-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30360",
+			"printingCheck": [
+				"https://pokumon.com/card/krookodile-ex-044-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30361",
+			"printingCheck": [
+				"https://pokumon.com/card/sliggoo-045-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30362",
+			"printingCheck": [
+				"https://pokumon.com/card/enhanced-hammer-046-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30363",
+			"printingCheck": [
+				"https://pokumon.com/card/trick-coin-047-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30364",
+			"printingCheck": [
+				"https://pokumon.com/card/delphox-ex-048-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30371",
+			"printingCheck": [
+				"https://pokumon.com/card/binacle-049-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30478",
+			"printingCheck": [
+				"https://pokumon.com/card/team-japans-pikachu-050-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30579",
+			"printingCheck": [
+				"https://pokumon.com/card/xerneas-051-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30580",
+			"printingCheck": [
+				"https://pokumon.com/card/yveltal-052-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30581",
+			"printingCheck": [
+				"https://pokumon.com/card/diancie-053-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30582",
+			"printingCheck": [
+				"https://pokumon.com/card/diancie-054-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30641",
+			"printingCheck": [
+				"https://pokumon.com/card/gengar-spirit-link-055-xy-p-japanese-promo/",
+				"https://pokumon.com/card/v-jump-gengar-spirit-link-055-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30590",
+			"printingCheck": [
+				"https://pokumon.com/card/poketvs-ad-pikachu-056-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30585",
+			"printingCheck": [
+				"https://pokumon.com/card/klefki-057-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30586",
+			"printingCheck": [
+				"https://pokumon.com/card/carbink-058-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30479",
+			"printingCheck": [
+				"https://pokumon.com/card/pangoro-059-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30591",
+			"printingCheck": [
+				"https://pokumon.com/card/landorus-060-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30592",
+			"printingCheck": [
+				"https://pokumon.com/card/chespin-061-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30593",
+			"printingCheck": [
+				"https://pokumon.com/card/fennekin-062-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30594",
+			"printingCheck": [
+				"https://pokumon.com/card/froakie-063-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30595",
+			"printingCheck": [
+				"https://pokumon.com/card/daiichi-pan-pikachu-064-xy-p-japanese-promo/",
+				"https://pokumon.com/card/marumiya-pikachu-064-xy-p-japanese-promo/",
+				"https://pokumon.com/card/mcdonalds-logo-pikachu-064-xy-p-japanese-promo/",
+				"https://pokumon.com/card/pikachu-064-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30596",
+			"printingCheck": [
+				"https://pokumon.com/card/daiichi-pan-hawlucha-065-xy-p-japanese-promo/",
+				"https://pokumon.com/card/hawlucha-065-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30597",
+			"printingCheck": [
+				"https://pokumon.com/card/lucario-ex-066-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30598",
+			"printingCheck": [
+				"https://pokumon.com/card/machamp-067-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30599",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-068-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30600",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-069-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30601",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-070-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30602",
+			"printingCheck": [
+				"https://pokumon.com/card/chesnaught-071-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30603",
+			"printingCheck": [
+				"https://pokumon.com/card/delphox-072-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30604",
+			"printingCheck": [
+				"https://pokumon.com/card/greninja-073-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30605",
+			"printingCheck": [
+				"https://pokumon.com/card/venusaur-ex-074-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30606",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-ex-075-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30607",
+			"printingCheck": [
+				"https://pokumon.com/card/blastoise-ex-076-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30642",
+			"printingCheck": [
+				"https://pokumon.com/card/ditto-077-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30643",
+			"printingCheck": [
+				"https://pokumon.com/card/dedenne-078-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30644",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-gengar-ex-079-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30645",
+			"printingCheck": [
+				"https://pokumon.com/card/wobbuffet-080-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30646",
+			"printingCheck": [
+				"https://pokumon.com/card/litleo-081-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30647",
+			"printingCheck": [
+				"https://pokumon.com/card/heliolisk-082-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30648",
+			"printingCheck": [
+				"https://pokumon.com/card/zubat-083-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30649",
+			"printingCheck": [
+				"https://pokumon.com/card/gallade-ex-084-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30650",
+			"printingCheck": [
+				"https://pokumon.com/card/swirlix-085-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30651",
+			"printingCheck": [
+				"https://pokumon.com/card/zweilous-086-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30652",
+			"printingCheck": [
+				"https://pokumon.com/card/blissey-087-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30653",
+			"printingCheck": [
+				"https://pokumon.com/card/healing-scarf-088-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30654",
+			"printingCheck": [
+				"https://pokumon.com/card/trevor-089-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30655",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-090-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30656",
+			"printingCheck": [
+				"https://pokumon.com/card/sylveon-091-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30804",
+			"printingCheck": [
+				"https://pokumon.com/card/diancie-ex-092-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30805",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-diancie-ex-093-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30806",
+			"printingCheck": [
+				"https://pokumon.com/card/warm-pikachu-094-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30807",
+			"printingCheck": [
+				"https://pokumon.com/card/warm-pikachu-095-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30808",
+			"printingCheck": [
+				"https://pokumon.com/card/warm-pikachu-096-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30809",
+			"printingCheck": [
+				"https://pokumon.com/card/warm-pikachu-097-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30810",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-tokyos-pikachu-098-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30811",
+			"printingCheck": [
+				"https://pokumon.com/card/cosplay-pikachu-099-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30812",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-100-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30813",
+			"printingCheck": [
+				"https://pokumon.com/card/metagross-ex-101-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30814",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-metagross-ex-102-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30815",
+			"printingCheck": [
+				"https://pokumon.com/card/torchic-103-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30850",
+			"printingCheck": [
+				"https://pokumon.com/card/regirock-104-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30851",
+			"printingCheck": [
+				"https://pokumon.com/card/inkay-105-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30852",
+			"printingCheck": [
+				"https://pokumon.com/card/meowth-106-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30954",
+			"printingCheck": [
+				"https://pokumon.com/card/treecko-107-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30955",
+			"printingCheck": [
+				"https://pokumon.com/card/torchic-108-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30956",
+			"printingCheck": [
+				"https://pokumon.com/card/mudkip-109-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30957",
+			"printingCheck": [
+				"https://pokumon.com/card/vulpix-110-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30958",
+			"printingCheck": [
+				"https://pokumon.com/card/lanturn-111-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30959",
+			"printingCheck": [
+				"https://pokumon.com/card/tynamo-112-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30960",
+			"printingCheck": [
+				"https://pokumon.com/card/rhydon-113-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30961",
+			"printingCheck": [
+				"https://pokumon.com/card/flygon-ex-114-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30962",
+			"printingCheck": [
+				"https://pokumon.com/card/fearow-115-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30963",
+			"printingCheck": [
+				"https://pokumon.com/card/swablu-116-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30964",
+			"printingCheck": [
+				"https://pokumon.com/card/energy-recycler-117-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30965",
+			"printingCheck": [
+				"https://pokumon.com/card/acro-bike-118-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30969",
+			"printingCheck": [
+				"https://pokumon.com/card/team-aqua-grunt-119-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30970",
+			"printingCheck": [
+				"https://pokumon.com/card/team-magma-grunt-120-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30971",
+			"printingCheck": [
+				"https://pokumon.com/card/steven-121-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31055",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-ex-122-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31056",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-ex-123-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31057",
+			"printingCheck": [
+				"https://pokumon.com/card/salamence-124-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30972",
+			"printingCheck": [
+				"https://pokumon.com/card/muscle-band-125-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/30973",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-spirit-link-126-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-127": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31066",
+			"printingCheck": [
+				"https://pokumon.com/card/blaziken-127-xy-p-japanese-promo/"
+			],
+			"printed": "127/XY-P",
+			"sourceFront": "147abcf47b2ae10349b956d8c048ecae"
+		},
+		"XY-P-128": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31067",
+			"printingCheck": [
+				"https://pokumon.com/card/wurmple-128-xy-p-japanese-promo/"
+			],
+			"printed": "128/XY-P",
+			"sourceFront": "c5a08298fff9552887f8aceefd59ea5a"
+		},
+		"XY-P-129": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31068",
+			"printingCheck": [
+				"https://pokumon.com/card/jirachi-129-xy-p-japanese-promo/"
+			],
+			"printed": "129/XY-P",
+			"sourceFront": "59795f86e43e27e1bcfb50f4fdf6ef0e"
+		},
+		"XY-P-130": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31069",
+			"printingCheck": [
+				"https://pokumon.com/card/malamar-130-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-131": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31070",
+			"printingCheck": [
+				"https://pokumon.com/card/ralts-131-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-132": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31071",
+			"printingCheck": [
+				"https://pokumon.com/card/dragonair-132-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-133": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31072",
+			"printingCheck": [
+				"https://pokumon.com/card/tyrantrum-ex-133-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31073",
+			"printingCheck": [
+				"https://pokumon.com/card/taillow-134-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-135": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31074",
+			"printingCheck": [
+				"https://pokumon.com/card/heavy-boots-135-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-136": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31075",
+			"printingCheck": [
+				"https://pokumon.com/card/rare-candy-136-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-137": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31076",
+			"printingCheck": [
+				"https://pokumon.com/card/swampert-ex-137-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-138": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31081",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-blaziken-ex-138-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-139": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31086",
+			"printingCheck": [
+				"https://pokumon.com/card/all-night-party-139-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-140": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31087",
+			"printingCheck": [
+				"https://pokumon.com/card/umbreon-140-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-141": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31088",
+			"printingCheck": [
+				"https://pokumon.com/card/sylveon-141-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-142": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31089",
+			"printingCheck": [
+				"https://pokumon.com/card/celebi-142-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-143": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31152",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-143-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-144": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31153",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-144-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-145": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31154",
+			"printingCheck": [
+				"https://pokumon.com/card/latias-145-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-146": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31155",
+			"printingCheck": [
+				"https://pokumon.com/card/latios-146-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-147": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31156",
+			"printingCheck": [
+				"https://pokumon.com/card/sableye-147-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-148": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31157",
+			"printingCheck": [
+				"https://pokumon.com/card/daiichi-pan-chespin-148-xy-p-japanese-promo/",
+				"https://pokumon.com/card/marumiya-chespin-148-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-149": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31158",
+			"printingCheck": [
+				"https://pokumon.com/card/snorlax-149-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-150": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31162",
+			"printingCheck": [
+				"https://pokumon.com/card/pretend-magikarp-pikachu-150-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-151": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31163",
+			"printingCheck": [
+				"https://pokumon.com/card/pretend-gyarados-pikachu-151-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-152": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31164",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-ex-152-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-153": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31165",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-ex-153-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-154": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31166",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-154-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-155": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31167",
+			"printingCheck": [
+				"https://pokumon.com/card/hoopa-155-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-156": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31168",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-156-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-157": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31169",
+			"printingCheck": [
+				"https://pokumon.com/card/hoopa-157-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-158": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31170",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-ex-158-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-159": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31171",
+			"printingCheck": [
+				"https://pokumon.com/card/hippopotas-159-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-160": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31172",
+			"printingCheck": [
+				"https://pokumon.com/card/regigigas-160-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-161": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31173",
+			"printingCheck": [
+				"https://pokumon.com/card/reshiram-161-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-162": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31174",
+			"printingCheck": [
+				"https://pokumon.com/card/altaria-162-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-163": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31465",
+			"printingCheck": [
+				"https://pokumon.com/card/sceptile-ex-163-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-164": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31466",
+			"printingCheck": [
+				"https://pokumon.com/card/skyla-164-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-165": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31554",
+			"printingCheck": [
+				"https://pokumon.com/card/vivillon-165-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-166": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31555",
+			"printingCheck": [
+				"https://pokumon.com/card/pansear-166-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-167": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31556",
+			"printingCheck": [
+				"https://pokumon.com/card/froakie-167-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-168": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31470",
+			"printingCheck": [
+				"https://pokumon.com/card/aurorus-ex-168-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-169": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31471",
+			"printingCheck": [
+				"https://pokumon.com/card/marowak-169-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-170": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31557",
+			"printingCheck": [
+				"https://pokumon.com/card/gastly-170-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-171": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31558",
+			"printingCheck": [
+				"https://pokumon.com/card/floette-171-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-172": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31472",
+			"printingCheck": [
+				"https://pokumon.com/card/energy-reset-172-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-173": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31559",
+			"printingCheck": [
+				"https://pokumon.com/card/hex-maniac-173-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-174": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31564",
+			"printingCheck": [
+				"https://pokumon.com/card/latios-174-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-175": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31567",
+			"printingCheck": [
+				"https://pokumon.com/card/event-organizer-pikachu-175-xy-p-japanese-promo/",
+				"https://pokumon.com/card/pikachu-175-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-176": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31568",
+			"printingCheck": [
+				"https://pokumon.com/card/mewtwo-176-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-177": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31587",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-177-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-178": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31580",
+			"printingCheck": [
+				"https://pokumon.com/card/shinx-178-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-179": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31581",
+			"printingCheck": [
+				"https://pokumon.com/card/luxio-179-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-180": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31582",
+			"printingCheck": [
+				"https://pokumon.com/card/luxray-180-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-181": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31583",
+			"printingCheck": [
+				"https://pokumon.com/card/luxray-break-181-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-182": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31584",
+			"printingCheck": [
+				"https://pokumon.com/card/aerodactyl-ex-182-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-183": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31585",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-aerodactyl-ex-183-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-184": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31586",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-184-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-185": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31588",
+			"printingCheck": [
+				"https://pokumon.com/card/mawile-ex-185-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-186": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31589",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-mawile-ex-186-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-187": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31590",
+			"printingCheck": [
+				"https://pokumon.com/card/aerodactyl-spirit-link-187-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-188": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31591",
+			"printingCheck": [
+				"https://pokumon.com/card/mawile-spirit-link-188-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-189": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31563",
+			"printingCheck": [
+				"https://pokumon.com/card/beheeyem-189-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-190": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31636",
+			"printingCheck": [
+				"https://pokumon.com/card/mewtwo-ex-190-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-191": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31637",
+			"printingCheck": [
+				"https://pokumon.com/card/mewtwo-ex-191-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-192": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31592",
+			"printingCheck": [
+				"https://pokumon.com/card/leafeon-ex-192-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-193": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31593",
+			"printingCheck": [
+				"https://pokumon.com/card/ninetales-ex-193-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-194": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31594",
+			"printingCheck": [
+				"https://pokumon.com/card/vaporeon-ex-194-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-195": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31595",
+			"printingCheck": [
+				"https://pokumon.com/card/jolteon-ex-195-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-196": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31596",
+			"printingCheck": [
+				"https://pokumon.com/card/meowstic-ex-196-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-197": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31597",
+			"printingCheck": [
+				"https://pokumon.com/card/golem-ex-197-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-198": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31598",
+			"printingCheck": [
+				"https://pokumon.com/card/revitalizer-198-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-199": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31599",
+			"printingCheck": [
+				"https://pokumon.com/card/olympia-199-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-200": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31600",
+			"printingCheck": [
+				"https://pokumon.com/card/clemont-200-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-201": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31469",
+			"printingCheck": [
+				"https://pokumon.com/card/evosoda-201-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-202": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31579",
+			"printingCheck": [
+				"https://pokumon.com/card/mewtwo-202-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-203": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31638",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-203-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-204": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31639",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-tokyos-pikachu-204-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-205": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31646",
+			"printingCheck": [
+				"https://pokumon.com/card/suicune-205-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-206": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31642",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-206-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-207": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31640",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-207-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-208": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31641",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-208-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-209": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31643",
+			"printingCheck": [
+				"https://pokumon.com/card/greninja-209-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-210": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31644",
+			"printingCheck": [
+				"https://pokumon.com/card/rainbow-energy-210-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-211": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31645",
+			"printingCheck": [
+				"https://pokumon.com/card/eco-arm-211-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-212": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31649",
+			"printingCheck": [
+				"https://pokumon.com/card/shaymin-ex-212-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-213": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31860",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-ex-213-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-214": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31861",
+			"printingCheck": [
+				"https://pokumon.com/card/lucario-214-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-215": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31862",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-215-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-216": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31650",
+			"printingCheck": [
+				"https://pokumon.com/card/noctowl-break-216-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-217": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31863",
+			"printingCheck": [
+				"https://pokumon.com/card/mandibuzz-break-217-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-218": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31647",
+			"printingCheck": [
+				"https://pokumon.com/card/ash-greninja-ex-218-xy-p-japanese-promo/",
+				"https://pokumon.com/card/lottery-prize-ash-greninja-ex-218-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-219": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32121",
+			"printingCheck": [
+				"https://pokumon.com/card/azelf-219-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-220": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31865",
+			"printingCheck": [
+				"https://pokumon.com/card/assault-vest-220-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-221": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/31864",
+			"printingCheck": [
+				"https://pokumon.com/card/okuge-sama-and-maiko-han-pikachu-221-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-222": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32133",
+			"printingCheck": [
+				"https://pokumon.com/card/chikorita-222-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-223": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32134",
+			"printingCheck": [
+				"https://pokumon.com/card/cyndaquil-223-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-224": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32135",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-224-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-225": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32136",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-break-225-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-226": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32137",
+			"printingCheck": [
+				"https://pokumon.com/card/totodile-226-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-227": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32138",
+			"printingCheck": [
+				"https://pokumon.com/card/smeargle-227-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-228": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32139",
+			"printingCheck": [
+				"https://pokumon.com/card/lugia-228-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-229": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32006",
+			"printingCheck": [
+				"https://pokumon.com/card/alakazam-spirit-link-229-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-230": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32191",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-230-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-231": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32192",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-231-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-232": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32193",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-232-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-233": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32007",
+			"printingCheck": [
+				"https://pokumon.com/card/venusaur-ex-233-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-234": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32009",
+			"printingCheck": [
+				"https://pokumon.com/card/blastoise-ex-234-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-235": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32010",
+			"printingCheck": [
+				"https://pokumon.com/card/jirachi-235-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-236": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32122",
+			"printingCheck": [
+				"https://pokumon.com/card/burmy-236-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-237": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32123",
+			"printingCheck": [
+				"https://pokumon.com/card/braixen-237-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-238": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32124",
+			"printingCheck": [
+				"https://pokumon.com/card/talonflame-break-238-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-239": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32125",
+			"printingCheck": [
+				"https://pokumon.com/card/black-kyurem-239-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-240": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32126",
+			"printingCheck": [
+				"https://pokumon.com/card/weezing-240-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-241": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32127",
+			"printingCheck": [
+				"https://pokumon.com/card/larvitar-241-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-242": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32128",
+			"printingCheck": [
+				"https://pokumon.com/card/bronzor-242-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-243": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32012",
+			"printingCheck": [
+				"https://pokumon.com/card/captivating-poke-puff-243-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-244": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32129",
+			"printingCheck": [
+				"https://pokumon.com/card/max-elixir-244-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-245": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32140",
+			"printingCheck": [
+				"https://pokumon.com/card/garchomp-ex-245-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-246": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32149",
+			"printingCheck": [
+				"https://pokumon.com/card/professor-sycamore-246-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-247": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32154",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-libre-247-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-248": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32194",
+			"printingCheck": [
+				"https://pokumon.com/card/victini-248-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-249": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32150",
+			"printingCheck": [
+				"https://pokumon.com/card/volcanion-249-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-250": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32152",
+			"printingCheck": [
+				"https://pokumon.com/card/meowth-250-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-251": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32195",
+			"printingCheck": [
+				"https://pokumon.com/card/zygarde-251-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-252": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32196",
+			"printingCheck": [
+				"https://pokumon.com/card/zygarde-252-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-253": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32297",
+			"printingCheck": [
+				"https://pokumon.com/card/salamence-ex-253-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-254": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32298",
+			"printingCheck": [
+				"https://pokumon.com/card/salamence-ex-254-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-255": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32299",
+			"printingCheck": [
+				"https://pokumon.com/card/trevor-255-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-256": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32325",
+			"printingCheck": [
+				"https://pokumon.com/card/karen-256-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-257": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32322",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-salamence-ex-257-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-258": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32323",
+			"printingCheck": [
+				"https://pokumon.com/card/salamence-spirit-link-258-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-259": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32300",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-259-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-260": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32301",
+			"printingCheck": [
+				"https://pokumon.com/card/pancham-260-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-261": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32302",
+			"printingCheck": [
+				"https://pokumon.com/card/snorlax-261-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-262": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32313",
+			"printingCheck": [
+				"https://pokumon.com/card/slowbro-ex-262-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-263": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32314",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-slowbro-ex-263-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-264": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32312",
+			"printingCheck": [
+				"https://pokumon.com/card/surfing-pikachu-264-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-265": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32315",
+			"printingCheck": [
+				"https://pokumon.com/card/slowbro-spirit-link-265-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-266": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32206",
+			"printingCheck": [
+				"https://pokumon.com/card/volcanion-266-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-267": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32388",
+			"printingCheck": [
+				"https://pokumon.com/card/arcanine-break-267-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-268": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32316",
+			"printingCheck": [
+				"https://pokumon.com/card/magearna-268-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-269": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32305",
+			"printingCheck": [
+				"https://pokumon.com/card/ampharos-269-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-270": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32306",
+			"printingCheck": [
+				"https://pokumon.com/card/gallade-270-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-271": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32307",
+			"printingCheck": [
+				"https://pokumon.com/card/diancie-271-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-272": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32308",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-rayquaza-ex-272-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-273": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32309",
+			"printingCheck": [
+				"https://pokumon.com/card/lopunny-273-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-274": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32310",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-274-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-275": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32311",
+			"printingCheck": [
+				"https://pokumon.com/card/poncho-wearing-pikachu-275-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-276": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32317",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-ex-276-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-277": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32336",
+			"printingCheck": [
+				"https://pokumon.com/card/giovannis-scheme-277-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-278": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32337",
+			"printingCheck": [
+				"https://pokumon.com/card/here-comes-team-rocket-278-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-279": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32387",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-279-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-280": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32319",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-280-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-281": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32320",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-281-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-282": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32321",
+			"printingCheck": [
+				"https://pokumon.com/card/trade-please-282-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-283": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32338",
+			"printingCheck": [
+				"https://pokumon.com/card/yanmega-283-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-284": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32339",
+			"printingCheck": [
+				"https://pokumon.com/card/giratina-284-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-285": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32340",
+			"printingCheck": [
+				"https://pokumon.com/card/trevenant-285-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-286": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32341",
+			"printingCheck": [
+				"https://pokumon.com/card/machamp-ex-286-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-287": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32342",
+			"printingCheck": [
+				"https://pokumon.com/card/tyranitar-287-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-288": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32343",
+			"printingCheck": [
+				"https://pokumon.com/card/dragalge-288-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-289": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32344",
+			"printingCheck": [
+				"https://pokumon.com/card/lasss-special-289-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-290": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32345",
+			"printingCheck": [
+				"https://pokumon.com/card/ash-greninja-290-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-291": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32346",
+			"printingCheck": [
+				"https://pokumon.com/card/altaria-291-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-292": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32347",
+			"printingCheck": [
+				"https://pokumon.com/card/flying-pikachu-292-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-293": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32348",
+			"printingCheck": [
+				"https://pokumon.com/card/mario-pikachu-293-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-294": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32349",
+			"printingCheck": [
+				"https://pokumon.com/card/mario-pikachu-294-xy-p-japanese-promo/"
+			],
+			"printed": "294/XY-P",
+			"sourceFront": "b13311a307ba349d3fd7fc3d922ad389"
+		},
+		"XY-P-295": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32350",
+			"printingCheck": [
+				"https://pokumon.com/card/luigi-pikachu-295-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-296": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32351",
+			"printingCheck": [
+				"https://pokumon.com/card/luigi-pikachu-296-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-297": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32352",
+			"printingCheck": [
+				"https://pokumon.com/card/suzukisan-297-xy-p-japanese-promo/"
+			]
+		},
+		"XY-P-298": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/32353",
+			"printingCheck": [
+				"https://pokumon.com/card/mega-sachiko-ex-298-xy-p-japanese-promo/"
+			],
+			"printed": "298/XY-P",
+			"sourceFront": "d69c8f552fcce1348bff56e93a2eee51"
+		},
+		"L-P-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25265",
+			"printingCheck": [
+				"https://pokumon.com/card/meganium-001-l-p-japanese-promo/"
+			]
+		},
+		"L-P-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25266",
+			"printingCheck": [
+				"https://pokumon.com/card/feraligatr-002-l-p-japanese-promo/"
+			]
+		},
+		"L-P-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25267",
+			"printingCheck": [
+				"https://pokumon.com/card/typhlosion-003-l-p-japanese-promo/"
+			]
+		},
+		"L-P-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25268",
+			"printingCheck": [
+				"https://pokumon.com/card/gyarados-004-l-p-japanese-promo/"
+			]
+		},
+		"L-P-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25270",
+			"printingCheck": [
+				"https://pokumon.com/card/chikorita-005-l-p-japanese-promo/"
+			]
+		},
+		"L-P-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25272",
+			"printingCheck": [
+				"https://pokumon.com/card/cyndaquil-006-l-p-japanese-promo/"
+			]
+		},
+		"L-P-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25273",
+			"printingCheck": [
+				"https://pokumon.com/card/totodile-007-l-p-japanese-promo/"
+			]
+		},
+		"L-P-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25274",
+			"printingCheck": [
+				"https://pokumon.com/card/mareep-008-l-p-japanese-promo/"
+			]
+		},
+		"L-P-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25275",
+			"printingCheck": [
+				"https://pokumon.com/card/phanpy-009-l-p-japanese-promo/"
+			]
+		},
+		"L-P-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25277",
+			"printingCheck": [
+				"https://pokumon.com/card/teddiursa-010-l-p-japanese-promo/"
+			]
+		},
+		"L-P-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25284",
+			"printingCheck": [
+				"https://pokumon.com/card/grass-energy-011-l-p-japanese-promo/"
+			]
+		},
+		"L-P-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25285",
+			"printingCheck": [
+				"https://pokumon.com/card/fire-energy-012-l-p-japanese-promo/"
+			]
+		},
+		"L-P-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25286",
+			"printingCheck": [
+				"https://pokumon.com/card/water-energy-013-l-p-japanese-promo/"
+			]
+		},
+		"L-P-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25287",
+			"printingCheck": [
+				"https://pokumon.com/card/lightning-energy-014-l-p-japanese-promo/"
+			]
+		},
+		"L-P-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25288",
+			"printingCheck": [
+				"https://pokumon.com/card/psychic-energy-015-l-p-japanese-promo/"
+			]
+		},
+		"L-P-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25289",
+			"printingCheck": [
+				"https://pokumon.com/card/fighting-energy-016-l-p-japanese-promo/"
+			]
+		},
+		"L-P-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25290",
+			"printingCheck": [
+				"https://pokumon.com/card/darkness-energy-017-l-p-japanese-promo/"
+			]
+		},
+		"L-P-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25291",
+			"printingCheck": [
+				"https://pokumon.com/card/metal-energy-018-l-p-japanese-promo/"
+			]
+		},
+		"L-P-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25313",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-019-l-p-japanese-promo/"
+			]
+		},
+		"L-P-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25315",
+			"printingCheck": [
+				"https://pokumon.com/card/cresselia-020-l-p-japanese-promo/"
+			]
+		},
+		"L-P-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25317",
+			"printingCheck": [
+				"https://pokumon.com/card/darkrai-021-l-p-japanese-promo/"
+			]
+		},
+		"L-P-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25278",
+			"printingCheck": [
+				"https://pokumon.com/card/sentret-022-l-p-japanese-promo/"
+			]
+		},
+		"L-P-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25280",
+			"printingCheck": [
+				"https://pokumon.com/card/professor-elms-training-method-023-l-p-japanese-promo/"
+			]
+		},
+		"L-P-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25282",
+			"printingCheck": [
+				"https://pokumon.com/card/copycat-024-l-p-japanese-promo/"
+			]
+		},
+		"L-P-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25292",
+			"printingCheck": [
+				"https://pokumon.com/card/hoothoot-025-l-p-japanese-promo/"
+			]
+		},
+		"L-P-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25294",
+			"printingCheck": [
+				"https://pokumon.com/card/noctowl-026-l-p-japanese-promo/"
+			]
+		},
+		"L-P-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25296",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-027-l-p-japanese-promo/"
+			]
+		},
+		"L-P-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25319",
+			"printingCheck": [
+				"https://pokumon.com/card/slowpoke-028-l-p-japanese-promo/",
+				"https://pokumon.com/card/updated-slowpoke-028-l-p-japanese-promo/"
+			]
+		},
+		"L-P-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25321",
+			"printingCheck": [
+				"https://pokumon.com/card/slowbro-029-l-p-japanese-promo/"
+			]
+		},
+		"L-P-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25323",
+			"printingCheck": [
+				"https://pokumon.com/card/slowking-prime-030-l-p-japanese-promo/"
+			]
+		},
+		"L-P-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25329",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-031-l-p-japanese-promo/"
+			]
+		},
+		"L-P-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25331",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-032-l-p-japanese-promo/"
+			]
+		},
+		"L-P-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25333",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-033-l-p-japanese-promo/"
+			]
+		},
+		"L-P-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25343",
+			"printingCheck": [
+				"https://pokumon.com/card/chikorita-034-l-p-japanese-promo/"
+			]
+		},
+		"L-P-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25345",
+			"printingCheck": [
+				"https://pokumon.com/card/cyndaquil-035-l-p-japanese-promo/"
+			]
+		},
+		"L-P-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25347",
+			"printingCheck": [
+				"https://pokumon.com/card/totodile-036-l-p-japanese-promo/"
+			]
+		},
+		"L-P-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25349",
+			"printingCheck": [
+				"https://pokumon.com/card/mareep-037-l-p-japanese-promo/"
+			]
+		},
+		"L-P-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25351",
+			"printingCheck": [
+				"https://pokumon.com/card/phanpy-038-l-p-japanese-promo/"
+			]
+		},
+		"L-P-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25352",
+			"printingCheck": [
+				"https://pokumon.com/card/teddiursa-039-l-p-japanese-promo/"
+			]
+		},
+		"L-P-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25335",
+			"printingCheck": [
+				"https://pokumon.com/card/wobbuffet-040-l-p-japanese-promo/"
+			]
+		},
+		"L-P-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25337",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-041-l-p-japanese-promo/"
+			]
+		},
+		"L-P-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25339",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-042-l-p-japanese-promo/"
+			]
+		},
+		"L-P-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25341",
+			"printingCheck": [
+				"https://pokumon.com/card/victory-medal-043-l-p-japanese-promo/"
+			]
+		},
+		"L-P-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25483",
+			"printingCheck": [
+				"https://pokumon.com/card/raichu-prime-044-l-p-japanese-promo/"
+			]
+		},
+		"L-P-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25485",
+			"printingCheck": [
+				"https://pokumon.com/card/latias-045-l-p-japanese-promo/"
+			]
+		},
+		"L-P-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25487",
+			"printingCheck": [
+				"https://pokumon.com/card/latios-046-l-p-japanese-promo/"
+			]
+		},
+		"L-P-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25325",
+			"printingCheck": [
+				"https://pokumon.com/card/lugia-047-l-p-japanese-promo/"
+			]
+		},
+		"L-P-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25327",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-048-l-p-japanese-promo/"
+			]
+		},
+		"L-P-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25727",
+			"printingCheck": [
+				"https://pokumon.com/card/scyther-049-l-p-japanese-promo/"
+			],
+			"printed": "049/L-P",
+			"sourceFront": "94f5ae80d4956ae9a7a1c89f2c362288"
+		},
+		"L-P-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25728",
+			"printingCheck": [
+				"https://pokumon.com/card/houndour-050-l-p-japanese-promo/"
+			]
+		},
+		"L-P-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25729",
+			"printingCheck": [
+				"https://pokumon.com/card/legend-box-051-l-p-japanese-promo/"
+			]
+		},
+		"L-P-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25731",
+			"printingCheck": [
+				"https://pokumon.com/card/burned-tower-052-l-p-japanese-promo/"
+			]
+		},
+		"L-P-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26079",
+			"printingCheck": [
+				"https://pokumon.com/card/espeon-prime-053-l-p-japanese-promo/"
+			]
+		},
+		"L-P-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26081",
+			"printingCheck": [
+				"https://pokumon.com/card/umbreon-prime-054-l-p-japanese-promo/"
+			]
+		},
+		"L-P-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26083",
+			"printingCheck": [
+				"https://pokumon.com/card/masters-scroll-055-l-p-japanese-promo/"
+			]
+		},
+		"L-P-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26085",
+			"printingCheck": [
+				"https://pokumon.com/card/zangoose-056-l-p-japanese-promo/"
+			]
+		},
+		"L-P-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26087",
+			"printingCheck": [
+				"https://pokumon.com/card/lost-remover-057-l-p-japanese-promo/"
+			]
+		},
+		"L-P-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26089",
+			"printingCheck": [
+				"https://pokumon.com/card/lapras-058-l-p-japanese-promo/"
+			]
+		},
+		"L-P-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26179",
+			"printingCheck": [
+				"https://pokumon.com/card/entei-059-l-p-japanese-promo/"
+			]
+		},
+		"L-P-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26180",
+			"printingCheck": [
+				"https://pokumon.com/card/suicune-060-l-p-japanese-promo/"
+			]
+		},
+		"L-P-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26181",
+			"printingCheck": [
+				"https://pokumon.com/card/raikou-061-l-p-japanese-promo/"
+			]
+		},
+		"L-P-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26182",
+			"printingCheck": [
+				"https://pokumon.com/card/entei-062-l-p-japanese-promo/"
+			]
+		},
+		"L-P-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26183",
+			"printingCheck": [
+				"https://pokumon.com/card/suicune-063-l-p-japanese-promo/"
+			]
+		},
+		"L-P-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26184",
+			"printingCheck": [
+				"https://pokumon.com/card/raikou-064-l-p-japanese-promo/"
+			]
+		},
+		"L-P-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26185",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-065-l-p-japanese-promo/"
+			]
+		},
+		"L-P-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26186",
+			"printingCheck": [
+				"https://pokumon.com/card/lugia-066-l-p-japanese-promo/"
+			]
+		},
+		"L-P-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26091",
+			"printingCheck": [
+				"https://pokumon.com/card/shuckle-067-l-p-japanese-promo/"
+			]
+		},
+		"L-P-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26178",
+			"printingCheck": [
+				"https://pokumon.com/card/masters-key-068-l-p-japanese-promo/"
+			]
+		},
+		"L-P-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26187",
+			"printingCheck": [
+				"https://pokumon.com/card/electabuzz-069-l-p-japanese-promo/"
+			]
+		},
+		"L-P-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26188",
+			"printingCheck": [
+				"https://pokumon.com/card/indigo-plateau-070-l-p-japanese-promo/"
+			]
+		},
+		"L-P-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26191",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-071-l-p-japanese-promo/"
+			]
+		},
+		"L-P-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26192",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-072-l-p-japanese-promo/"
+			]
+		},
+		"L-P-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26193",
+			"printingCheck": [
+				"https://pokumon.com/card/palkia-073-l-p-japanese-promo/"
+			]
+		},
+		"L-P-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26194",
+			"printingCheck": [
+				"https://pokumon.com/card/dialga-074-l-p-japanese-promo/"
+			]
+		},
+		"L-P-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26195",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-075-l-p-japanese-promo/"
+			]
+		},
+		"L-P-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26196",
+			"printingCheck": [
+				"https://pokumon.com/card/deoxys-076-l-p-japanese-promo/"
+			]
+		},
+		"L-P-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26197",
+			"printingCheck": [
+				"https://pokumon.com/card/porygon-077-l-p-japanese-promo/"
+			]
+		},
+		"L-P-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26198",
+			"printingCheck": [
+				"https://pokumon.com/card/porygon2-078-l-p-japanese-promo/"
+			]
+		},
+		"L-P-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26212",
+			"printingCheck": [
+				"https://pokumon.com/card/shopping-pikachu-079-l-p-japanese-promo/"
+			]
+		}
+	}
+}
