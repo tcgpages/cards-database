@@ -1,0 +1,29 @@
+meta {
+  name: Master Ball League Poke Pad
+  type: http
+  seq: 58
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/me02.5-198
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq me02.5-198
+}
+
+tests {
+  test("the Cosmos participant reference leaves both pack finishes unchanged", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard")
+    const participant = prints.filter(p => p.thirdParty?.tcgplayer === 735420)
+    expect(participant).to.have.lengthOf(1)
+    expect(participant[0].type).to.equal("holo")
+    expect(participant[0].foil).to.equal("cosmos")
+    expect(participant[0].stamp).to.deep.equal(["master-ball-league"])
+    expect(prints.filter(p => p.thirdParty?.tcgplayer === 676010).map(p => p.type).sort())
+      .to.deep.equal(["normal", "reverse"])
+  })
+}

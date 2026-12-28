@@ -129,6 +129,14 @@ const card: Card = {
 				tcgplayer: 725080
 			}
 		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["gym-challenge"],
+			thirdParty: {
+				tcgplayer: 714876
+			}
+		},
 	],
 }
 

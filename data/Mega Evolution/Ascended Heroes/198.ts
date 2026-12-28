@@ -46,6 +46,15 @@ const card: Card = {
 			tcgplayer: 676010
 		}
 	},
+	{
+		type: "holo",
+		foil: "cosmos",
+		languages: ["en"],
+		stamp: ["master-ball-league"],
+		thirdParty: {
+			tcgplayer: 735420
+		}
+	},
 ],
 }
 

@@ -90,6 +90,14 @@ const card: Card = {
 				tcgplayer: 671676
 			}
 		},
+		{
+			type: "holo",
+			languages: ["en"],
+			stamp: ["great-ball-league"],
+			thirdParty: {
+				tcgplayer: 680953
+			}
+		},
 	],
 }
 

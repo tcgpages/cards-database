@@ -1,0 +1,27 @@
+meta {
+  name: Great Ball League Reshiram ex
+  type: http
+  seq: 59
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/sv10.5w-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq sv10.5w-020
+}
+
+tests {
+  test("the League stamp distinguishes the fourth Holo product", function () {
+    const prints = res.getBody().variants_detailed.filter(p => p.size === "standard" && p.type === "holo")
+    const ids = stamp => prints.filter(p => (p.stamp ?? []).join("+") === stamp).map(p => p.thirdParty.tcgplayer)
+    expect(ids("")).to.deep.equal([642132])
+    expect(ids("set-logo")).to.deep.equal([668958])
+    expect(ids("player-rewards-program")).to.deep.equal([671676])
+    expect(ids("great-ball-league")).to.deep.equal([680953])
+  })
+}
