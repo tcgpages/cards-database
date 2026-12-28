@@ -57,12 +57,31 @@ const card: Card = {
 
 	variants: [
 		{
+			languages: ["ja"],
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 566380,
+				cardmarket: 719477,
+			},
+		},
+		{
+			languages: ["ko", "zh-tw", "id", "th", "zh-cn"],
 			type: "normal",
 			thirdParty: {
 				cardmarket: 719477,
 			},
 		},
 		{
+			languages: ["ja"],
+			type: "reverse",
+			foil: "pokeball",
+			thirdParty: {
+				tcgplayer: 566583,
+				cardmarket: 837291,
+			},
+		},
+		{
+			languages: ["ko", "zh-tw", "id", "th", "zh-cn"],
 			type: "reverse",
 			foil: "pokeball",
 			thirdParty: {
@@ -70,6 +89,16 @@ const card: Card = {
 			},
 		},
 		{
+			languages: ["ja"],
+			type: "reverse",
+			foil: "masterball",
+			thirdParty: {
+				tcgplayer: 566736,
+				cardmarket: 837292,
+			},
+		},
+		{
+			languages: ["ko", "zh-tw", "id", "th", "zh-cn"],
 			type: "reverse",
 			foil: "masterball",
 			thirdParty: {

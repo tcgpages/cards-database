@@ -57,6 +57,15 @@ const card: Card = {
 
 	variants: [
 		{
+			languages: ["ja"],
+			type: "holo",
+			thirdParty: {
+				tcgplayer: 566518,
+				cardmarket: 719626,
+			},
+		},
+		{
+			languages: ["ko", "zh-tw", "id", "th", "zh-cn"],
 			type: "holo",
 			thirdParty: {
 				cardmarket: 719626,
