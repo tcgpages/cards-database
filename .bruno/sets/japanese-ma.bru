@@ -1,0 +1,30 @@
+meta {
+  name: Japanese MA checklist
+  type: http
+  seq: 70
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/MA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MA
+  res.body.name: eq プレミアムトレーナーボックスMEGA
+  res.body.cardCount.official: eq 43
+  res.body.cardCount.total: eq 43
+  res.body.cards.length: eq 43
+}
+
+tests {
+  test("Japanese MA has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 43 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "MA-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("シェイミ")
+    expect(cards.find(card => card.localId === "043").name).to.equal("プリズムエネルギー")
+  })
+}

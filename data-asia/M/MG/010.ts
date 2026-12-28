@@ -1,0 +1,40 @@
+import { Card } from "../../../interfaces"
+import Set from "../MG"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ワンパチ" },
+	illustrator: "Ayako Ozaki",
+	category: "Pokemon",
+	hp: 70,
+	types: ["Lightning"],
+
+	description: { ja: "おやつに 釣られて 人の 仕事を  手伝う 食いしん坊。 パチパチと  電気を まとって ひた走る。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "じゃれつく" },
+			damage: "20+",
+			cost: ["Lightning", "Colorless"],
+			effect: { ja: "コインを1回投げオモテなら、20ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 732896 },
+		},
+	],
+	regulationMark: "I",
+	rarity: "None",
+	dexId: [835],
+}
+
+export default card
