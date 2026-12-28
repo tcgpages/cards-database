@@ -1,0 +1,93 @@
+{
+	"description": "Correct product identities on five Japanese Leader’s Stadium cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"PMCG5": {
+			"official": 96,
+			"total": 96
+		}
+	},
+	"method": [
+		"Keep the upstream PMCG5 numbering, Japanese titles and normal finishes. Compare species, HP, level and attacks against the Japanese card fronts and Japanese product group 23725.",
+		"Separate the two Oddish and Vulpix printings by HP and attacks. The 50 HP Vulpix has the Uncommon diamond. The 40 HP Vulpix has the Common circle.",
+		"Product 576778 belongs to the 40 HP Bellsprout at PMCG5-010. The 50 HP Bulbasaur at PMCG5-007 is product 576779."
+	],
+	"checklists": [
+		"https://tcgcsv.com/tcgplayer/85/23725/products",
+		"https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/marketplaces/japanese/leader-s-stadium-gym-heroes.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"leader-s-stadium-gym-heroes": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/leader-s-stadium-gym-heroes.json",
+				"sha256": "02f8bf904efcce76842ec2d6edfc7b7a8d4412f2dd5a229d00953c404fc5c253"
+			}
+		}
+	},
+	"cards": {
+		"PMCG5-002": {
+			"url": "https://www.tcgplayer.com/product/576790/pokemon-japan-leaders-stadium-erikas-oddish-lv15",
+			"printing": "Erika's Oddish (Lv.15)",
+			"hp": 50,
+			"attacks": [
+				"Blot",
+				"Sporadic Sponging"
+			],
+			"rarity": "Common",
+			"checklistEntry": "no-043-erika-s-oddish-v1",
+			"sourceFront": "25f15ded4a7d25ce2e202ee3186604a9"
+		},
+		"PMCG5-003": {
+			"url": "https://www.tcgplayer.com/product/576791/pokemon-japan-leaders-stadium-erikas-oddish-lv10",
+			"printing": "Erika's Oddish (Lv.10)",
+			"hp": 40,
+			"attacks": [
+				"Strange Powder"
+			],
+			"rarity": "Common",
+			"checklistEntry": "no-043-erika-s-oddish-v2",
+			"sourceFront": "4501b5848ef175eac1b5adb9f0c954d6"
+		},
+		"PMCG5-007": {
+			"url": "https://www.tcgplayer.com/product/576779/pokemon-japan-leaders-stadium-erikas-bulbasaur",
+			"printing": "Erika's Bulbasaur",
+			"hp": 50,
+			"attacks": [
+				"Sleep Seed",
+				"Errand-Running"
+			],
+			"rarity": "Uncommon",
+			"checklistEntry": "no-001",
+			"sourceFront": "d71db19846c64e78ee1d61f8f998853e"
+		},
+		"PMCG5-017": {
+			"url": "https://www.tcgplayer.com/product/576769/pokemon-japan-leaders-stadium-brocks-vulpix-lv16",
+			"printing": "Brock's Vulpix (Lv.16)",
+			"hp": 50,
+			"attacks": [
+				"Hypnotic Gaze",
+				"Fire Ring"
+			],
+			"rarity": "Uncommon",
+			"checklistEntry": "no-037-brock-s-vulpix-v2",
+			"sourceFront": "fccc65abda99c29617c32dc3eefe30c9"
+		},
+		"PMCG5-018": {
+			"url": "https://www.tcgplayer.com/product/576768/pokemon-japan-leaders-stadium-brocks-vulpix-lv10",
+			"printing": "Brock's Vulpix (Lv.10)",
+			"hp": 40,
+			"attacks": [
+				"Flame",
+				"Quick Attack"
+			],
+			"rarity": "Common",
+			"checklistEntry": "no-037-brock-s-vulpix-v1",
+			"sourceFront": "d590a550752e9dcd478b60d48df86bd7"
+		}
+	}
+}

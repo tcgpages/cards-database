@@ -8,7 +8,7 @@ const card: Card = {
 	},
 	illustrator: "Ken Sugimori",
 
-	rarity: "Uncommon",
+	rarity: "Common",
 	category: "Pokemon",
 	dexId: [37],
 	hp: 40,
@@ -40,7 +40,7 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				tcgplayer: 576769
+				tcgplayer: 576768
 			},
 		},
 	],

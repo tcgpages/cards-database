@@ -1,0 +1,20 @@
+meta {
+  name: Japanese PMCG5-003 printing
+  type: http
+  seq: 786
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG5-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG5-003
+  res.body.name: eq エリカのナゾノクサ
+  res.body.hp: eq 40
+  res.body.rarity: eq Common
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 576791
+}
