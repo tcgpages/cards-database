@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S1H-073 printing
+  type: http
+  seq: 90
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S1H-073
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S1H-073
+  res.body.name: eq ザマゼンタV
+  res.body.dexId[0]: eq 889
+  res.body.hp: eq 230
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 568511
+  res.body.abilities[0].name: eq ふくつのたて
+  res.body.attacks[0].name: eq アサルトタックル
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S3-117 printing
+  type: http
+  seq: 94
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S3-117
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S3-117
+  res.body.name: eq セキタンザン
+  res.body.dexId[0]: eq 839
+  res.body.hp: eq 160
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 568823
+  res.body.abilities[0].name: eq タールジェネレート
+  res.body.attacks[0].name: eq やきなだれ
+}

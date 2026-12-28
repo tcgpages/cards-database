@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S3a checklist
+  type: http
+  seq: 95
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S3a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S3a
+  res.body.name: eq 伝説の鼓動
+  res.body.cardCount.official: eq 76
+  res.body.cardCount.total: eq 94
+  res.body.cards.length: eq 94
+}
+
+tests {
+  test("Japanese S3a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 94 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S3a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ビードル")
+    expect(cards.find(card => card.localId === "076").name).to.equal("ツインエネルギー")
+    expect(cards.find(card => card.localId === "094").name).to.equal("タフネスマント")
+  })
+}
