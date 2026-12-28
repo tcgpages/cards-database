@@ -69,6 +69,13 @@ const card: Card = {
 			}
 		},
 		{
+			type: "reverse",
+			stamp: ["horizons"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 794286, tcgplayer: 602873 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["horizons"],
 			thirdParty: {

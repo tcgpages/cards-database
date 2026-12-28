@@ -114,11 +114,25 @@ const card: Card = {
 		{
 			type: 'reverse',
 			stamp: ['set-logo'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 749909, tcgplayer: 545659 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
+			type: 'reverse',
+			stamp: ['set-logo'],
 			thirdParty: {
 				cardmarket: 749909
 			}
 		},
 		{
+			type: 'reverse',
+			stamp: ['eb-games'],
+			languages: ['en'],
+			thirdParty: { cardmarket: 782654, tcgplayer: 531781 }
+		},
+		{
+			languages: ['fr', 'es', 'es-mx', 'it', 'pt', 'pt-br', 'pt-pt', 'de', 'nl', 'pl', 'ru'],
 			type: 'reverse',
 			stamp: ['eb-games'],
 			thirdParty: {

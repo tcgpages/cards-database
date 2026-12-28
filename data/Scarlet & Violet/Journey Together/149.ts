@@ -62,10 +62,24 @@ const card: Card = {
 			stamp: ['player-rewards-program']
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 663287 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['regional-championships']
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 663284 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: 'normal',
 			stamp: ['regional-championships', 'staff']
 		},

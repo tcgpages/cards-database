@@ -58,10 +58,24 @@ const card: Card = {
 			foil: "cosmos"
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 557097 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["regional-championships"]
 		},
 		{
+			type: "reverse",
+			stamp: ["regional-championships", "staff"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 557098 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
 			type: "normal",
 			stamp: ["regional-championships", "staff"]
 		}

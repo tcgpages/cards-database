@@ -1,0 +1,32 @@
+meta {
+  name: Worlds 2005 Tropical Tidal Wave
+  type: http
+  seq: 57
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/np-27
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq np-27
+}
+
+tests {
+  test("staff and tournament placements have their own products", function () {
+    const prints = res.getBody().variants_detailed.filter(p =>
+      p.size === "standard" && p.type === "normal" && p.stamp?.includes("worlds-2005"))
+    const ids = placement => prints.filter(p =>
+      p.stamp.filter(s => s !== "worlds-2005").join("+") === placement).map(p => p.thirdParty.tcgplayer)
+    expect(ids("")).to.deep.equal([90050])
+    expect(ids("staff")).to.deep.equal([224551])
+    expect(ids("finalist")).to.deep.equal([224548])
+    expect(ids("quarter-finalist")).to.deep.equal([224549])
+    expect(ids("semi-finalist")).to.deep.equal([224550])
+    expect(ids("top-sixteen")).to.deep.equal([224552])
+    expect(ids("top-thirty-two")).to.deep.equal([224547])
+  })
+}

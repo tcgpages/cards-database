@@ -76,6 +76,14 @@ const card: Card = {
 			type: "reverse",
 			foil: "league",
 			stamp: ["30th-pokeday"],
+			languages: ["en"],
+			thirdParty: { cardmarket: 871308, tcgplayer: 678169 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "reverse",
+			foil: "league",
+			stamp: ["30th-pokeday"],
 			thirdParty: {
 				cardmarket: 871308,
 			}

@@ -92,6 +92,13 @@ const card: Card = {
 		{
 			type: "normal",
 			stamp: ["pokemon-day"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 701479 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
+			stamp: ["pokemon-day"],
 		},
 	],
 

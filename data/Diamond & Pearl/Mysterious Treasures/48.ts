@@ -108,6 +108,13 @@ const card: Card = {
 		},
 		{
 			type: "normal",
+			stamp: ["pre-release"],
+			languages: ["en"],
+			thirdParty: { tcgplayer: 164204 }
+		},
+		{
+			languages: ["fr", "es", "es-mx", "it", "pt", "pt-br", "pt-pt", "de", "nl", "pl", "ru"],
+			type: "normal",
 			stamp: ["pre-release"]
 		},
 		{
