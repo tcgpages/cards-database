@@ -1,0 +1,18 @@
+meta {
+  name: Japanese WCS23-007 printing
+  type: http
+  seq: 242
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/WCS23-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq WCS23-007
+  res.body.name: eq カイデン
+  res.body.hp: eq 50
+}
