@@ -1,0 +1,19 @@
+meta {
+  name: Japanese MPS-009 printing
+  type: http
+  seq: 736
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MPS-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MPS-009
+  res.body.name: eq はじまりの樹のミュウ
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 151
+}

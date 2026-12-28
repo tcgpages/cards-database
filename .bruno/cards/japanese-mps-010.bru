@@ -1,0 +1,19 @@
+meta {
+  name: Japanese MPS-010 printing
+  type: http
+  seq: 737
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MPS-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MPS-010
+  res.body.name: eq 波導の勇者ルカリオ
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 448
+}

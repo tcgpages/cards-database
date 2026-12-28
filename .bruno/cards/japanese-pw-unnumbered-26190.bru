@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PW-unnumbered-26190 printing
+  type: http
+  seq: 741
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PW-unnumbered-26190
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PW-unnumbered-26190
+  res.body.name: eq ピカチュウ
+  res.body.dexId[0]: eq 25
+  res.body.hp: eq 50
+}

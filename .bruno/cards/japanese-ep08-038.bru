@@ -1,0 +1,18 @@
+meta {
+  name: Japanese EP08-038 printing
+  type: http
+  seq: 739
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/EP08-038
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq EP08-038
+  res.body.name: eq ポケモン図鑑HANDY910is
+  res.body.trainerType: eq Item
+}

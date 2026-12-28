@@ -1,0 +1,19 @@
+meta {
+  name: Japanese EP08-024 printing
+  type: http
+  seq: 738
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/EP08-024
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq EP08-024
+  res.body.name: eq ライチュウ
+  res.body.hp: eq 90
+  res.body.variants_detailed.length: eq 4
+}
