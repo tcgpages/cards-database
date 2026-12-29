@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Tetsu Kayama",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [825],
 	hp: 80,

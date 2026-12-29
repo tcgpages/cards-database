@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "rika",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

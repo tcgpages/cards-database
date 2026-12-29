@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP2-031 printing
+  type: http
+  seq: 210
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP2-031
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP2-031
+  res.body.name: eq ワニノコ
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 158
+}

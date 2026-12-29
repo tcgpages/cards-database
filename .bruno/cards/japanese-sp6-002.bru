@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SP6-002 printing
+  type: http
+  seq: 339
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SP6-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP6-002
+  res.body.stage: eq VSTAR
+  res.body.abilities[0].name: eq へんかんスター
+  res.body.attacks.length: eq 1
+}

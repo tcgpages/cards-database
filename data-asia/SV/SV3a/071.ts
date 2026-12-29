@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Masako Tomii",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [717],
 	hp: 130,

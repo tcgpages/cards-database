@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM11b-062
+  type: http
+  seq: 875
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM11b-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM11b-062
+  res.body.name: eq ラフレシアGX
+  res.body.attacks[0].name: eq だいかいか
+  res.body.attacks[0].damage: eq 180-
+}

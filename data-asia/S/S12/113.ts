@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Naoki Saito",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

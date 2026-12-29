@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キノココ",
 		'zh-tw': "蘑蘑菇",
 		th: "คิโนโคโค",
 		id: "Shroomish"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "湿った 場所を 好み 昼間は 森の 木陰で じっと している。 頭から 毒の 粉を 出す。",
 		'zh-tw': "喜歡潮濕的地方，白天會動也不動地待在森林的樹蔭下。 會從頭上放出毒粉。",
 		th: "ชอบพื้นที่เปียกชื้น ตอนกลางวันจะอยู่นิ่ง ๆ ใต้เงาไม้ในป่า ปล่อยผงพิษออกจากหัวได้",
 		id: "Shroomish menyukai tempat lembap. Selama siang hari, ia hanya terdiam di balik bayangan pohon di hutan. Pokémon ini mengeluarkan bubuk beracun dari kepalanya."
@@ -25,12 +27,14 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "すいとる",
 			'zh-tw': "吸取",
 			th: "ดูดซับ",
 			id: "Menyerap"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「10」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「10」HP。",
 			th: "ฟื้นฟู HP ของโปเกมอนนี้ [10]",
 			id: "Pulihkan HP Pokémon ini sejumlah 10."
@@ -46,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692872,
+				tcgplayer: 591244,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [285]
 }
 
 export default card

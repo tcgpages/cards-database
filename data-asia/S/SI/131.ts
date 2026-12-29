@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "チョンチー",
 		'zh-tw': "燈籠魚"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "エレキボール",
 			'zh-tw': "電球"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "暗い 海底では いつも 点滅している 触手の 灯り だけが 通信手段。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587841,
+				tcgplayer: 595678,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [170]
 }
 
 export default card

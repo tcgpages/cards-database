@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Hideki Ishikawa",
+	rarity: "Hyper rare",
 	category: "Trainer",
 
 	effect: {

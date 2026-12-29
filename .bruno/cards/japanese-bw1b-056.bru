@@ -1,0 +1,25 @@
+meta {
+  name: Japanese BW1b-056 printing
+  type: http
+  seq: 151
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW1b-056
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW1b-056
+  res.body.name: eq ピカチュウ
+  res.body.dexId[0]: eq 25
+  res.body.hp: eq 60
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569990
+  res.body.attacks[0].name: eq たいでん
+}

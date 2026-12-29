@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV2-053 printing
+  type: http
+  seq: 226
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV2-053
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV2-053
+  res.body.name: eq マルチエネルギー
+  res.body.rarity: eq Uncommon
+  res.body.energyType: eq Special
+}

@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Yamashita",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [219],
 	hp: 270,
 	types: ["Fire"],
 	stage: "Stage1",

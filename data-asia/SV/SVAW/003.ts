@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ウェルカモ",
 		'zh-tw': "湧躍鴨",
 		th: "เวลคาโมะ",
 		id: "Quaxwell"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "ひたすらに 浅瀬を 走り込んで 足腰を 鍛え 仲間同士で 足技の 華麗さを 競いあう。",
 		'zh-tw': "會在淺灘不斷跑步來鍛鍊下盤的筋骨，好跟夥伴們 競爭誰的腿技最為華麗。",
 		th: "ขยันวิ่งไปมาบริเวณน้ำตื้นเพื่อให้ขาและสะโพกแข็งแรง แข่งความงดงามของเทคนิคการใช้ขากับพวกพ้อง",
 		id: "Quaxwell melatih kaki dan pinggangnya dengan terus berlari di perairan dangkal. Pokémon ini saling mengadu keindahan teknik serangan kaki dengan sesamanya."
@@ -25,6 +27,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "みずかけ",
 			'zh-tw': "潑水",
 			th: "สาดน้ำ",
 			id: "Guyuran Air"
@@ -34,6 +37,7 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "かいてんげり",
 			'zh-tw': "迴轉踢",
 			th: "หมุนตัวเตะ",
 			id: "Tendangan Berputar"
@@ -49,7 +53,24 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "クワッス" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692944,
+				tcgplayer: 591223,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [913]
 }
 
 export default card

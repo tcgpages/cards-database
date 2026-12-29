@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S3 checklist
+  type: http
+  seq: 94
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S3
+  res.body.name: eq ムゲンゾーン
+  res.body.cardCount.official: eq 100
+  res.body.cardCount.total: eq 119
+  res.body.cards.length: eq 119
+}
+
+tests {
+  test("Japanese S3 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 119 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S3-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("パラス")
+    expect(cards.find(card => card.localId === "100").name).to.equal("パワフル無色エネルギー")
+    expect(cards.find(card => card.localId === "119").name).to.equal("キャプチャーエネルギー")
+  })
+}

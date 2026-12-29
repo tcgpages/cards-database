@@ -1,0 +1,33 @@
+meta {
+  name: Japanese DPt-P checklist
+  type: http
+  seq: 751
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DPt-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-P
+  res.body.name: eq DPt プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 65
+  res.body.cards.length: eq 65
+}
+
+tests {
+  test("Japanese DPt-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 51 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("unnumbered-24332", "unnumbered-24333", "unnumbered-24334", "unnumbered-24335", "unnumbered-24337", "unnumbered-24339", "unnumbered-24341", "unnumbered-24343", "unnumbered-24344", "unnumbered-24346", "unnumbered-24347", "unnumbered-24348", "unnumbered-24350", "unnumbered-24351")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DPt-P-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("マスキッパG[ギンガ]")
+    expect(cards.find(card => card.localId === "051").name).to.equal("勝利のメダル")
+    expect(cards.find(card => card.localId === "unnumbered-24332").name).to.equal("ギザみみピチューM[ムービー]")
+    expect(cards.find(card => card.localId === "unnumbered-24351").name).to.equal("トロピカルウインド")
+  })
+}

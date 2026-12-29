@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Toshinao Aoki",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [989],
 	hp: 220,
 	types: ["Fighting"],
 	stage: "Basic",

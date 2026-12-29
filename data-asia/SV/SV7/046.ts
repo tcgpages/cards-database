@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "You Iribi",
 	category: "Pokemon",
+	dexId: [927],
 	hp: 250,
 	types: ["Psychic"],
 	stage: "Stage1",

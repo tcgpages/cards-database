@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "パモ",
 		'zh-tw': "布撥"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "頬の 電気袋は 未発達。 前脚の 肉球で 懸命に 擦ると ようやく 発電できる。",
 		'zh-tw': "臉頰上的電囊尚未發達。必須拼命摩擦前腳的肉球，才終於能製造出電力。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "バチバチ",
 			'zh-tw': "劈哩啪啦"
 		},
 
@@ -34,7 +37,23 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 702907,
+				tcgplayer: 588680,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [921]
 }
 
 export default card

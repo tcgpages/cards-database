@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SMP2-025 printing
+  type: http
+  seq: 127
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMP2-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMP2-025
+  res.body.name: eq ヨシダ警部補
+  res.body.category: eq Trainer
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 596464
+}

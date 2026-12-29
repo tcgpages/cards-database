@@ -25,7 +25,7 @@ const card: Card = {
 	],
 
 	trainerType: "Supporter",
-	regulationMark: "H",
+	regulationMark: "G",
 	rarity: "Promo",
 };
 

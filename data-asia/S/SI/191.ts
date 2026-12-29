@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ニンフィアV",
 		'zh-tw': "仙子伊布V"
 	},
 
@@ -19,16 +20,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "ドリームギフト",
 			'zh-tw': "夢境之禮"
 		},
 
 		effect: {
+			ja: "自分の番に1回使えて、使ったなら、自分の番は終わる。自分の山札からグッズを1枚選び、相手に見せて、手札に加える。そして山札を切る。",
 			'zh-tw': "在自己的回合時可使用1次，若使用，則自己的回合結束。從自己的牌庫選擇1張物品卡，在給對手看過後加入手牌。並且重洗牌庫。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "マジカルショット",
 			'zh-tw': "魔法射擊"
 		},
 
@@ -36,18 +40,29 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}],
 
-	weaknesses: [{
-		type: "Darkness",
-		value: "×2"
-	}],
+	weaknesses: [{ type: "Metal", value: "×2" }],
 
-	resistances: [{
-		type: "Fighting",
-		value: "-30"
-	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587901,
+				tcgplayer: 595751,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595751 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [700]
 }
 
 export default card

@@ -14,6 +14,7 @@ const card: Card = {
 	illustrator: "aky CG Works",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [1006],
 	hp: 220,
 	types: ["Psychic"],
 	stage: "Basic",

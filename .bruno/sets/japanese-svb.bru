@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SVB checklist
+  type: http
+  seq: 251
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVB
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVB
+  res.body.name: eq プレミアムトレーナーボックスex
+  res.body.cardCount.official: eq 28
+  res.body.cardCount.total: eq 28
+  res.body.cards.length: eq 28
+}
+
+tests {
+  test("Japanese SVB has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 28 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVB-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ネストボール")
+    expect(cards.find(card => card.localId === "028").name).to.equal("ダブルターボエネルギー")
+  })
+}

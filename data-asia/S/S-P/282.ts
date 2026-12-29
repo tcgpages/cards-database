@@ -26,7 +26,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "ピートショルダー 220-" },
+			name: { ja: "ピートショルダー" },
+			damage: "220-",
 			cost: ["Fighting", "Fighting", "Fighting"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

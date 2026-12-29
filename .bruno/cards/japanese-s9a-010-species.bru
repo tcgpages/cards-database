@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S9a-010 species
+  type: http
+  seq: 533
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9a-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9a-010
+  res.body.name: eq ビリジオンV
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 640
+}

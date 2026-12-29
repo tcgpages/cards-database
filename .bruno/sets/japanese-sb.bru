@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SB checklist
+  type: http
+  seq: 310
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SB
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SB
+  res.body.name: eq プレミアムトレーナーボックス ソード＆シールド
+  res.body.cardCount.official: eq 24
+  res.body.cardCount.total: eq 24
+  res.body.cards.length: eq 24
+}
+
+tests {
+  test("Japanese SB has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 24 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SB-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("エネルギー回収")
+    expect(cards.find(card => card.localId === "024").name).to.equal("トリプル加速エネルギー")
+  })
+}

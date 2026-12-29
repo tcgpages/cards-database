@@ -4,6 +4,7 @@ import serie from '../S'
 const set: Set = {
 	id: 'SPZ',
 	name: {
+		ja: "VSTAR&VMAX ハイクラスデッキ ゼラオラ",
 		'zh-tw': 'VSTAR&VMAX 高級牌組 捷拉奧拉'
 	},
 
@@ -13,6 +14,7 @@ const set: Set = {
 		official: 20
 	},
 	releaseDate: {
+		ja: "2022-07-15",
 		'zh-tw': '2022-08-26'
 	}
 }

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "オリーヴァ",
 		'zh-tw': "奧利瓦"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "穏やかで とても 慈悲深い。 栄養豊富な 美味しい オイルを 弱った ポケモンに 分け与える。",
 		'zh-tw': "性情溫和，慈悲為懷。會把營養豐富且美味可口 的油分給虛弱的寶可夢。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "いやしのかじつ",
 			'zh-tw': "治癒果實"
 		},
 
 		effect: {
+			ja: "自分のベンチポケモン1匹のHPを、すべて回復する。",
 			'zh-tw': "將自己的1隻備戰寶可夢的HP全部恢復。"
 		},
 
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "オイルショット",
 			'zh-tw': "油之射擊"
 		},
 
@@ -44,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "オリーニョ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721021,
+				tcgplayer: 588898,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [930]
 }
 
 export default card

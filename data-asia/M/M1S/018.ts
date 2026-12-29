@@ -8,6 +8,7 @@ const card: Card = {
 	},
 	illustrator: "5ban Graphics",
 	category: "Pokemon",
+	dexId: [460],
 	hp: 350,
 	types: ["Water"],
 	stage: "MEGA",

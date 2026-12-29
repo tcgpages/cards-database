@@ -1,0 +1,19 @@
+meta {
+  name: Japanese CS1-004 printing
+  type: http
+  seq: 485
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CS1-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CS1-004
+  res.body.name: eq ポカブ
+  res.body.hp: eq 70
+  res.body.dexId[0]: eq 498
+}

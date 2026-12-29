@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ズバット",
 		'zh-tw': "超音蝠"
 	},
 
@@ -16,16 +17,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "やみにかくれる",
 			'zh-tw': "藏入黑暗"
 		},
 
 		effect: {
+			ja: "このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "將這隻寶可夢與備戰寶可夢互換。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "スピードひこう",
 			'zh-tw': "高速飛行"
 		},
 
@@ -39,7 +43,25 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "日光を 浴びると ヤケドするほど 皮膚が 薄い。 寒くなると 群れて 身体を 寄せあい 暖めあうのだ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587959,
+				tcgplayer: 595817,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [41]
 }
 
 export default card

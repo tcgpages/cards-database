@@ -1,0 +1,26 @@
+meta {
+  name: Japanese ADV2-046 printing
+  type: http
+  seq: 217
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV2-046
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV2-046
+  res.body.name: eq ボスゴドラex
+  res.body.dexId[0]: eq 306
+  res.body.hp: eq 150
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 784420
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 613533
+  res.body.attacks[0].name: eq つのでえぐる
+}

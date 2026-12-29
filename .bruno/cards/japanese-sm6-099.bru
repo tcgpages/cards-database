@@ -1,0 +1,18 @@
+meta {
+  name: Printed Japanese details SM6-099
+  type: http
+  seq: 885
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM6-099
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM6-099
+  res.body.name: eq ウルトラネクロズマGX
+  res.body.illustrator: eq PLANETA Igarashi
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Japanese S-P-305 printing
+  type: http
+  seq: 304
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S-P-305
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S-P-305
+  res.body.name: eq ルカリオVSTAR
+  res.body.dexId[0]: eq 448
+  res.body.stage: eq VSTAR
+  res.body.attacks[1].name: eq はどうスター
+  res.body.hp: eq 270
+}

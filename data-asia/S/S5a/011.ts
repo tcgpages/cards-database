@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メノクラゲ",
 		'zh-tw': "瑪瑙水母",
 		th: "เมโนคุราเกะ"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "身体の ９９パーセントが 水分。 残りの １パーセントに 毒素を 作る 器官が あるのだ。",
 		'zh-tw': "身體的９９％是水分。剩下的１％之中包含了用來製造毒素的器官。",
 		th: "ร่างกาย 99 เปอร์เซ็นต์เป็นน้ำ อีก 1 เปอร์เซ็นต์ที่เหลือเป็นอวัยวะสร้างสารพิษ"
 	},
@@ -23,6 +25,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひっぱたく",
 			'zh-tw': "重摑",
 			th: "ตบแรง"
 		},
@@ -37,7 +40,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570376 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [72]
 }
 
 export default card

@@ -1,0 +1,24 @@
+meta {
+  name: Japanese DPt-GBhi-001 printing
+  type: http
+  seq: 685
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-GBhi-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-GBhi-001
+  res.body.name: eq コロボーシ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 401
+  res.body.attacks[0].name: eq ずつき
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 678458
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608956
+}

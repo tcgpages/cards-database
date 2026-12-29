@@ -1,0 +1,24 @@
+meta {
+  name: Japanese Bk-001 printing
+  type: http
+  seq: 700
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Bk-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Bk-001
+  res.body.name: eq ゼニガメ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 7
+  res.body.attacks[0].name: eq みずかけ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 669894
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 609427
+}

@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S2a-084 printing
+  type: http
+  seq: 93
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S2a-084
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S2a-084
+  res.body.name: eq ゴリランダー
+  res.body.dexId[0]: eq 812
+  res.body.hp: eq 170
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 570358
+  res.body.abilities[0].name: eq ボルテージビート
+  res.body.attacks[0].name: eq ぶちかます
+}

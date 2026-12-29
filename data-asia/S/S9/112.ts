@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "kawayoo",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [493],
 	hp: 220,
 	types: ["Colorless"],
 	stage: "Basic",

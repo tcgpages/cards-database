@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マルヤクデ",
 		'zh-tw': "焚焰蚣"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "攻撃的な 性質。 焼けた 体も 危険だが 大きな キバも 鋭いぞ。",
 		'zh-tw': "性情極具攻擊性。危險的不只是牠燒燙的身體，大大的獠牙也銳利無比。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "とぐろをまく",
 			'zh-tw': "盤蜷"
 		},
 
 		effect: {
+			ja: "次の自分の番、このポケモンが使うワザの、相手のバトルポケモンへのダメージは「＋90」される。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢使用的招式，對對手的戰鬥寶可夢造成的傷害「+90」點。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Fire", "Colorless"]
 	}, {
 		name: {
+			ja: "バーニングトレイン",
 			'zh-tw': "燃燒列車"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ヤクデ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569429 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [851]
 }
 
 export default card

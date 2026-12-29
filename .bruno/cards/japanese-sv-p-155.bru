@@ -1,0 +1,27 @@
+meta {
+  name: Japanese SV-P-155 attacks
+  type: http
+  seq: 294
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-155
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-155
+  res.body.name: eq タイカイデンex
+  res.body.regulationMark: eq H
+  res.body.attacks[0].name: eq リターンチャージ
+  res.body.attacks[0].cost[0]: eq Lightning
+  res.body.attacks[1].name: eq サンダーランス
+}
+
+tests {
+  test("Return Charge switches without dealing damage", function () {
+    expect(res.getBody().attacks[0]).to.not.have.property("damage")
+  })
+}

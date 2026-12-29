@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SMP1 checklist
+  type: http
+  seq: 392
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMP1
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMP1
+  res.body.name: eq イワンコ全力デッキ
+  res.body.cardCount.official: eq 13
+  res.body.cardCount.total: eq 13
+  res.body.cards.length: eq 13
+}
+
+tests {
+  test("Japanese SMP1 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 13 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMP1-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ニャビー")
+    expect(cards.find(card => card.localId === "013").name).to.equal("キテルグマ")
+  })
+}

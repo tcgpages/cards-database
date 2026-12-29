@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "フシギバナV",
 		'zh-tw': "妙蛙花V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "リーフドレイン",
 			'zh-tw': "綠葉吸取"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Grass", "Colorless"]
 	}, {
 		name: {
+			ja: "すてみタックル",
 			'zh-tw': "捨身衝撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587711,
+				tcgplayer: 595523,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [3]
 }
 
 export default card

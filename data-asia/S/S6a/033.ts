@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "シビビール",
 		'zh-tw': "麻麻鰻"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "食欲 旺盛な ポケモン。 獲物を 見つけると 襲いかかり 電気で しびれさせてから 食べる。",
 		'zh-tw': "食慾旺盛的寶可夢。一發現獵物就會發動襲擊，用電流使其麻痺後大快朵頤。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ピッカリだま",
 			'zh-tw': "光彈"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Lightning"]
 	}, {
 		name: {
+			ja: "かみなり",
 			'zh-tw': "打雷"
 		},
 
 		effect: {
+			ja: "このポケモンにも20ダメージ。",
 			'zh-tw': "這隻寶可夢也受到20點傷害。"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "シビシラス" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570496 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [603]
 }
 
 export default card

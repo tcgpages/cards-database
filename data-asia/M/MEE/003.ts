@@ -1,0 +1,40 @@
+import { Card } from "../../../interfaces"
+import Set from "../MEE"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "パモ" },
+	illustrator: "TOMATO MARKET",
+	category: "Pokemon",
+	hp: 60,
+	types: ["Lightning"],
+
+	description: { ja: "手の 肉球が 放電器官。 後ろ脚で ようやく 立ち上がると 手のひらから 電撃を 放つ。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "でんこうせっか" },
+			damage: "10+",
+			cost: ["Lightning"],
+			effect: { ja: "コインを1回投げオモテなら、20ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 709117 },
+		},
+	],
+	regulationMark: "J",
+	rarity: "None",
+	dexId: [921],
+}
+
+export default card

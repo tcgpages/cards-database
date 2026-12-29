@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SVF-013 printing
+  type: http
+  seq: 261
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVF-013
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVF-013
+  res.body.name: eq すごいつりざお
+  res.body.regulationMark: eq G
+}

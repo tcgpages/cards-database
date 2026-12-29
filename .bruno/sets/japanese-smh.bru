@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SMH checklist
+  type: http
+  seq: 398
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMH
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMH
+  res.body.name: eq GXスタートデッキ
+  res.body.cardCount.official: eq 131
+  res.body.cardCount.total: eq 140
+  res.body.cards.length: eq 140
+}
+
+tests {
+  test("Japanese SMH has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 131 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMH-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("カイロス")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "131").name).to.equal("ダブル無色エネルギー")
+  })
+}

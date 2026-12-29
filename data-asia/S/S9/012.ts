@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "Satoshi Shirai",
 	category: "Pokemon",
+	dexId: [492],
 	hp: 190,
 	types: ["Grass"],
 	stage: "Basic",

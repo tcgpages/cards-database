@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S1W checklist
+  type: http
+  seq: 91
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S1W
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S1W
+  res.body.name: eq ソード
+  res.body.cardCount.official: eq 60
+  res.body.cardCount.total: eq 75
+  res.body.cards.length: eq 75
+}
+
+tests {
+  test("Japanese S1W has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 75 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S1W-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ロゼリア")
+    expect(cards.find(card => card.localId === "060").name).to.equal("ビート")
+    expect(cards.find(card => card.localId === "075").name).to.equal("ふうせん")
+  })
+}

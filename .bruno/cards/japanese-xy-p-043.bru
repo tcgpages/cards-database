@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-043 fossil
+  type: http
+  seq: 1051
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-043
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-043
+  res.body.name: eq チゴラス
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq アゴの化石
+}

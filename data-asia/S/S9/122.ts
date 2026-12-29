@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Megumi Mizutani",
+	rarity: "Hyper rare",
 	category: "Trainer",
 
 	effect: {

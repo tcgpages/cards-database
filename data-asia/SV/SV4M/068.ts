@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "KEIICHIRO ITO",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [949],
 	hp: 120,

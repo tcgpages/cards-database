@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Shibuzoh.",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [973],
 	hp: 110,

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-401 printing
+  type: http
+  seq: 363
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-401
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-401
+  res.body.name: eq アローラの仲間たち
+  res.body.regulationMark: eq C
+  res.body.trainerType: eq Supporter
+}

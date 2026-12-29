@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "はくばバドレックスV",
 		'zh-tw': "白馬蕾冠王V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つきさす",
 			'zh-tw': "突刺"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "ブリザードランス",
 			'zh-tw': "雪矛"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを2個選び、トラッシュする。",
 			'zh-tw': "選擇2個這隻寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587835,
+				tcgplayer: 595670,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [898]
 }
 
 export default card

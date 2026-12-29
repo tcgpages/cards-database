@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM9-055
+  type: http
+  seq: 888
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM9-055
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM9-055
+  res.body.name: eq エビワラー
+  res.body.attacks[0].name: eq ヒット&アウェー
+  res.body.attacks[0].damage: eq 30
+}

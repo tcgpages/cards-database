@@ -1,0 +1,47 @@
+import { Card } from "../../../interfaces"
+import Set from "../SVI"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "セレビィ" },
+	illustrator: "satoma",
+	category: "Pokemon",
+	hp: 80,
+	types: ["Grass"],
+
+	description: { ja: "時を 超える 力を もつ。 森の 神様として さまざまな 時代に 記録が 残されている。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "もってくる" },
+			cost: ["Colorless"],
+			effect: { ja: "自分の山札を1枚引く。" },
+		},
+		{
+			name: { ja: "リーフステップ" },
+			damage: 30,
+			cost: ["Grass"],
+		},
+	],
+
+	weaknesses: [{ type: "Fire", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 761021,
+				tcgplayer: 593363,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [251],
+}
+
+export default card

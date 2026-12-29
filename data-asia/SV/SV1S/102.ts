@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Pani Kobayashi",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [984],
 	hp: 250,
 	types: ["Fighting"],
 	stage: "Basic",

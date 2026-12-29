@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ビードル",
 		'zh-tw': "獨角蟲",
 		th: "บีเดิล"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "毒針は とても 強力。 目立つ 体の 色は 相手に 警戒を させるためだ。",
 		'zh-tw': "毒針非常厲害。鮮豔的體色是用來警告對手的。",
 		th: "เข็มพิษมันมีพิษรุนแรงมาก สีสันตามตัวที่ดูเด่นสะดุดตาก็เพื่อทำให้ฝ่ายตรงข้ามคอยระวังตัว"
 	},
@@ -23,6 +25,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つきさす",
 			'zh-tw': "突刺",
 			th: "แทง"
 		},
@@ -37,7 +40,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570366 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [13]
 }
 
 export default card

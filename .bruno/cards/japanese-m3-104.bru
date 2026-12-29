@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-104 printing
+  type: http
+  seq: 931
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-104
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-104
+  res.body.name: eq ワンダーパッチ
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq I
+  res.body.legal.standard: eq true
+}

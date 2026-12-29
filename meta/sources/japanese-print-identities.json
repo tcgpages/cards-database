@@ -1,0 +1,103 @@
+{
+	"description": "Restore the original Japanese Roxie full art and four gold Pokémon with details from the wrong releases.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"S6H": {
+			"official": 70,
+			"total": 95
+		},
+		"S6K": {
+			"official": 70,
+			"total": 95
+		},
+		"S7D": {
+			"official": 67,
+			"total": 90
+		},
+		"S8": {
+			"official": 100,
+			"total": 129
+		},
+		"SM12a": {
+			"official": 173,
+			"total": 226
+		}
+	},
+	"method": [
+		"Match the text, HP, attacks, abilities, artist and regulation mark to the illustrated 197/173 and four UR card fronts. The cards used later regulation marks G, I or J and the rules of different printings.",
+		"The matchingPrinting and gameplaySource references identify another printing of the same gameplay. Use its Japanese wording. Keep the target illustration, rarity, product links, collector number and finish.",
+		"SM12a 197 is Roxie from the Sun & Moon series. Leave the later Performance supporter and the newer Pokémon printings unchanged."
+	],
+	"checklists": [],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"silver-lance": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/silver-lance.json",
+				"sha256": "01de76097631c1e18604297307d3361e2bb7650393024d54de807353740ae79c"
+			},
+			"jet-black-spirit": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/jet-black-spirit.json",
+				"sha256": "9f491ac22522b59ae0a0653cdb129b4c2413b5f6a8a964f5e8d9284253a7e884"
+			},
+			"skyscraping-perfection": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/skyscraping-perfection.json",
+				"sha256": "cb5ee0f5a67feb19632fe33aad1a391b2bd104854c2386fb71f7e995764c13eb"
+			},
+			"fusion-arts": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/fusion-arts.json",
+				"sha256": "c3774753cebd1ada049ae9c445d6259b2152d9e149b4390866313760817f9147"
+			},
+			"tag-all-stars": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/tag-all-stars.json",
+				"sha256": "999379c53164ed2a0a521dd7b0e793b5335dc0a889115b12ed1d4f98de90e647"
+			}
+		}
+	},
+	"cards": {
+		"S6H-092": {
+			"sourceFront": "c6eb8dc13842663ded51945cbc4c81ea",
+			"title": "ドータクン",
+			"artist": "Eske Yoshinob",
+			"mark": "E",
+			"matchingPrinting": "S5I-050",
+			"gameplaySource": "https://www.pokemon-card.com/card-search/details.php/card/39110"
+		},
+		"S6K-092": {
+			"sourceFront": "331cb81852e92d8f90e13c2d13b20246",
+			"title": "マルマイン",
+			"artist": "Ryo Ueda",
+			"mark": "D",
+			"matchingPrinting": "S4-033",
+			"gameplaySource": "https://www.pokemon-card.com/card-search/details.php/card/38531"
+		},
+		"S7D-087": {
+			"sourceFront": "4725fd5cec2a75dc817ae6a394fb3a75",
+			"title": "クレセリア",
+			"artist": "Toyste Beach",
+			"mark": "E",
+			"matchingPrinting": "S6K-029",
+			"gameplaySource": "https://www.pokemon-card.com/card-search/details.php/card/39460"
+		},
+		"S8-125": {
+			"sourceFront": "9b1bb4ad803deb82b9cea090ccb363db",
+			"title": "モココ",
+			"artist": "Studio Bora Inc.",
+			"mark": "E",
+			"matchingPrinting": "S12a-037",
+			"gameplaySource": "https://www.pokemon-card.com/card-search/details.php/card/42298"
+		},
+		"SM12a-197": {
+			"sourceFront": "ec3ec87f33f92a87acf2f8ead936d83b",
+			"title": "ホミカ",
+			"artist": "Jumpei Akasaka",
+			"mark": "C",
+			"matchingPrinting": "SM11b-046",
+			"gameplaySource": "https://www.pokemon-card.com/card-search/details.php/card/37043"
+		}
+	}
+}

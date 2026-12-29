@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "若自己的場上的【惡】能量有3個以上，則增加90點傷害。",
-			ja: "自分の場にエネルギーが3個以上あるなら、90ダメージ追加。"
+			ja: "自分の場に悪エネルギーが3個以上あるなら、90ダメージ追加。"
 		},
 
 		damage: "30＋",
@@ -51,7 +51,19 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "F",
-	dexId: [904]
+	dexId: [904],
+	evolveFrom: { ja: "ヒスイ ハリーセン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609694,
+				tcgplayer: 596234,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

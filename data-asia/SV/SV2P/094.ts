@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Amelicart",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [931],
 	hp: 160,
 	types: ["Colorless"],
 	stage: "Basic",

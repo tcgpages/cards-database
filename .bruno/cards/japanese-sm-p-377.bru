@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SM-P-377 printing
+  type: http
+  seq: 366
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-377
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-377
+  res.body.name: eq ピカチュウ
+  res.body.variants_detailed[0].type: eq normal
+}

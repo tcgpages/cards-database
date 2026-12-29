@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "かそくづき" },
+			effect: { ja: "次の自分の番、このポケモンは「かそくづき」が使えない。" },
 			damage: 30,
 			cost: ["Fighting"],
 		},
@@ -32,6 +33,7 @@ const card: Card = {
 	variants: [{ type: "normal" }],
 
 	retreat: 2,
+	regulationMark: "I",
 	rarity: "Promo",
 	dexId: [447],
 };

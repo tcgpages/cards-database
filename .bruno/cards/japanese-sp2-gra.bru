@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SP2-GRA printing
+  type: http
+  seq: 325
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SP2-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP2-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq holo
+}

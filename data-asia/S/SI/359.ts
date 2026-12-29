@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ジジーロンV",
 		'zh-tw': "老翁龍V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "スパイクドロー",
 			'zh-tw': "扣殺抽出"
 		},
 
 		effect: {
+			ja: "自分の山札を2枚引く。",
 			'zh-tw': "從自己的牌庫抽出2張卡。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "りゅうのはどう",
 			'zh-tw': "龍之波動"
 		},
 
 		effect: {
+			ja: "自分の山札を上から2枚トラッシュする。",
 			'zh-tw': "將自己的牌庫上方2張卡丟棄。"
 		},
 
@@ -45,7 +50,25 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588069,
+				tcgplayer: 595957,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 595957 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [780]
 }
 
 export default card

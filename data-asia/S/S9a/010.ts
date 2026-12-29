@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "Saki Hayashiro",
 	category: "Pokemon",
+	dexId: [640],
 	hp: 200,
 	types: ["Grass"],
 	stage: "Basic",

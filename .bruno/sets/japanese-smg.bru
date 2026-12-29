@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SMG checklist
+  type: http
+  seq: 397
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMG
+  res.body.name: eq デッキビルドBOX「ウルトラサン」「ウルトラムーン」
+  res.body.cardCount.official: eq 41
+  res.body.cardCount.total: eq 41
+  res.body.cards.length: eq 41
+}
+
+tests {
+  test("Japanese SMG has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 41 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMG-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("アクアパッチ")
+    expect(cards.find(card => card.localId === "041").name).to.equal("ダブルドラゴンエネルギー")
+  })
+}

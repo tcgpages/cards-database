@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SML checklist
+  type: http
+  seq: 403
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SML
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SML
+  res.body.name: eq ファミリーポケモンカードゲーム
+  res.body.cardCount.official: eq 51
+  res.body.cardCount.total: eq 57
+  res.body.cards.length: eq 57
+}
+
+tests {
+  test("Japanese SML has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 51 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FAI", "FIR", "GRA", "LIG", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SML-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("キャタピー")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "051").name).to.equal("むしとりしょうねん")
+  })
+}

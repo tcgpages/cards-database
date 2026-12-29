@@ -1,0 +1,17 @@
+meta {
+  name: Existing zh-tw SH 001
+  type: http
+  seq: 307
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SH-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.name: eq 小木靈
+  res.body.set.cardCount.official: eq 38
+}

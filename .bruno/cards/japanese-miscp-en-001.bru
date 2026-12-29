@@ -1,0 +1,19 @@
+meta {
+  name: English Ancient Mew stays independent
+  type: http
+  seq: 848
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/cards/miscp-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq miscp-001
+  res.body.name: eq Ancient Mew
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 108589
+}

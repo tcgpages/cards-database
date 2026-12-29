@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M-P-unnumbered-48319 printing
+  type: http
+  seq: 772
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-unnumbered-48319
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-unnumbered-48319
+  res.body.name: eq 勝利のしるし
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq I
+  res.body.variants_detailed[0].stamp[0]: eq 2nd-place
+}

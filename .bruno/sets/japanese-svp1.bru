@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SVP1 checklist
+  type: http
+  seq: 255
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVP1
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVP1
+  res.body.name: eq exスペシャルセット
+  res.body.cardCount.official: eq 7
+  res.body.cardCount.total: eq 7
+  res.body.cards.length: eq 7
+}
+
+tests {
+  test("Japanese SVP1 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 7 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVP1-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ノノクラゲ")
+    expect(cards.find(card => card.localId === "007").name).to.equal("ハカドッグex")
+  })
+}

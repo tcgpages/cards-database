@@ -1,0 +1,49 @@
+import { Card } from "../../../interfaces"
+import Set from "../SMI"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ラプラス" },
+	illustrator: "Saya Tsuruta",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Water"],
+
+	description: { ja: "密漁で 絶滅寸前に。 大切に 保護 された 結果 逆に 増え過ぎてきたという。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "アクアバレット" },
+			damage: 20,
+			cost: ["Water"],
+			effect: { ja: "相手のベンチポケモン1匹にも、20ダメージ。［ベンチは弱点・抵抗力を計算しない。］" },
+		},
+		{
+			name: { ja: "ハイドロポンプ" },
+			damage: "70+",
+			cost: ["Colorless", "Colorless", "Colorless"],
+			effect: { ja: "このポケモンについている水エネルギーの数×10ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Grass", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564846,
+				tcgplayer: 596676,
+			},
+		},
+	],
+	regulationMark: "B",
+	rarity: "None",
+	dexId: [131],
+}
+
+export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "デオキシス",
 		'zh-tw': "代歐奇希斯"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "宇宙ウイルスが 突然変異を  起こして ポケモンに なった。  オーロラの 近くに 現れる。",
 		'zh-tw': "宇宙病毒發生突變後變成了寶可夢。 出現在極光的附近。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "サイコパンチ",
 			'zh-tw': "精神拳"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "ゲノムスパイラル",
 			'zh-tw': "基因螺旋"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーをすべて、ベンチポケモンに好きなようにつけ替える。",
 			'zh-tw': "將這隻寶可夢身上附加的所有能量卡，以任意方式改附於備戰寶可夢身上。"
 		},
 
@@ -50,7 +55,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 734225,
+				tcgplayer: 589003,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [386]
 }
 
 export default card

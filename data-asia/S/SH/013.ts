@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "千針魚"
@@ -47,4 +48,48 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ハリーセン" },
+	illustrator: "HYOGONOSUKE",
+	category: "Pokemon",
+	hp: 80,
+	types: ["Water"],
+
+	description: { ja: "全身の 小さな 針は ウロコが 変化したもの。 刺さると 毒で 気を失う。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "もってくる" },
+			cost: ["Colorless"],
+			effect: { ja: "自分の山札を1枚引く。" },
+		},
+		{
+			name: { ja: "トゲでさす" },
+			damage: 30,
+			cost: ["Water", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Lightning", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564197,
+				tcgplayer: 596192,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [211],
+}
+
+export const localized = { ja }
 export default card

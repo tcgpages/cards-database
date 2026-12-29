@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "Shin Nagasawa",
 	category: "Pokemon",
+	dexId: [724],
 	hp: 220,
 	types: ["Fighting"],
 	stage: "Basic",

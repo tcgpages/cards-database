@@ -1,0 +1,31 @@
+meta {
+  name: Japanese XY8b checklist
+  type: http
+  seq: 170
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY8b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY8b
+  res.body.name: eq 赤い閃光
+  res.body.cardCount.official: eq 59
+  res.body.cardCount.total: eq 65
+  res.body.cards.length: eq 65
+}
+
+tests {
+  test("Japanese XY8b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 65 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY8b-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("パラス")
+    expect(cards.find(card => card.localId === "059").name).to.equal("バーニングエネルギー")
+    expect(cards.find(card => card.localId === "065").name).to.equal("ミュウツーEX")
+  })
+}

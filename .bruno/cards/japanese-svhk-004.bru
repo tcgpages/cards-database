@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SVHK-004 printing
+  type: http
+  seq: 270
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVHK-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVHK-004
+  res.body.name: eq ネオラントV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 170
+  res.body.dexId[0]: eq 457
+  res.body.attacks[0].name: eq アクアリターン
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 752255
+}

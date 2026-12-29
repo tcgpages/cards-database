@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SP3-001 printing
+  type: http
+  seq: 318
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SP3-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP3-001
+  res.body.name: eq はくばバドレックスV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 210
+  res.body.dexId[0]: eq 898
+  res.body.attacks[0].name: eq ふぶき
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 557962
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 593955
+}

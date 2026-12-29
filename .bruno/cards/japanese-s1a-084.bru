@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S1a-084 printing
+  type: http
+  seq: 92
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S1a-084
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S1a-084
+  res.body.name: eq モスノウ
+  res.body.dexId[0]: eq 873
+  res.body.hp: eq 90
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 570267
+  res.body.abilities[0].name: eq ひょうせつのまい
+  res.body.attacks[0].name: eq オーロラビーム
+}

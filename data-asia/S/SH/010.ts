@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "閃焰王牌V"
@@ -37,4 +38,44 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "エースバーンV" },
+	illustrator: "5ban Graphics",
+	category: "Pokemon",
+	hp: 220,
+	types: ["Fire"],
+	stage: "Basic",
+	suffix: "V",
+
+	attacks: [
+		{
+			name: { ja: "ブレイズキック" },
+			damage: 210,
+			cost: ["Fire", "Fire", "Colorless"],
+			effect: { ja: "このポケモンについている炎エネルギーを2個選び、トラッシュする。" },
+		},
+	],
+
+	weaknesses: [{ type: "Water", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564194 },
+		},
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 596189 },
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [815],
+}
+
+export const localized = { ja }
 export default card

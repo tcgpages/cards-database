@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Psychic"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		name: {
@@ -54,7 +54,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "デオキシスV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667501,
+				tcgplayer: 594044,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [386]
 }
 
 export default card

@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "PLANETA Yamashita",
 	category: "Pokemon",
+	dexId: [308],
 	hp: 260,
 	types: ["Fighting"],
 	stage: "Stage1",

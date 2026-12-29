@@ -31,7 +31,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "在自己的回合，當從手牌使出這張卡並完成進化時，可使用1次。從自己的棄牌區選擇1張【水】能量卡，附於自己的寶可夢身上。",
-			ja: "自分の番に、このカードを手札から出して進化させたとき、1回使える。自分のトラッシュからエネルギーを1枚選び、自分のポケモンにつける。"
+			ja: "自分の番に、このカードを手札から出して進化させたとき、1回使える。自分のトラッシュから水エネルギーを1枚選び、自分のポケモンにつける。"
 		}
 	}],
 
@@ -57,7 +57,16 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "E",
-	dexId: [478]
+	dexId: [478],
+	evolveFrom: { ja: "ユキワラシ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 606507 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Teeziro",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [769],
 	hp: 90,

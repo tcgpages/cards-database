@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ペルシアン",
 		'zh-tw': "貓老大"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ネコにこばん",
 			'zh-tw': "聚寶功"
 		},
 
 		effect: {
+			ja: "自分の山札を1枚引く。",
 			'zh-tw': "從自己的牌庫抽出1張卡。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "かみつく",
 			'zh-tw': "咬住"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "優雅で 上品な 身のこなし。 野蛮な ニャイキングとは そりが あわず お互いを 見下している。" },
+	evolveFrom: { ja: "ニャース" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588041,
+				tcgplayer: 595922,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [53]
 }
 
 export default card

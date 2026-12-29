@@ -1,0 +1,20 @@
+meta {
+  name: Existing th SVHM-005
+  type: http
+  seq: 277
+}
+
+get {
+  url: {{BASE_URL}}/v2/th/cards/SVHM-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVHM-005
+  res.body.name: eq ลาทิอาส
+  res.body.hp: eq 110
+  res.body.set.cardCount.official: eq 22
+  res.body.set.cardCount.total: eq 24
+}

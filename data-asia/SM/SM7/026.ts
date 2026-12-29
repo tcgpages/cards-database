@@ -20,7 +20,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "ひきしお 200-" },
+			name: { ja: "ひきしお" },
+			damage: "200-",
 			cost: ["Water", "Water", "Water", "Water"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数x40ダメージぶん、このワザのダメージは小さくなる。",

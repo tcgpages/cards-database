@@ -1,0 +1,17 @@
+meta {
+  name: Japanese neo2-056 title
+  type: http
+  seq: 633
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo2-056
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo2-056
+  res.body.name: eq 退化スプレーHYPER
+}

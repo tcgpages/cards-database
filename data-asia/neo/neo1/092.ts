@@ -4,7 +4,7 @@ import Set from "../neo1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "スーパーエネルギー検索",
+		ja: "超エネルギー回収",
 	},
 
 	rarity: "Rare",
@@ -15,6 +15,7 @@ const card: Card = {
 			type: "normal",
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese CLK-020 printing
+  type: http
+  seq: 286
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLK-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLK-020
+  res.body.name: eq パソコン通信
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Shigenori Negishi",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1000],
 	hp: 260,
 	types: ["Metal"],
 	stage: "Stage1",

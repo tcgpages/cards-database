@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Nurikabe",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [136],
 	hp: 270,
 	types: ["Fire"],
 	stage: "Stage1",

@@ -1,0 +1,32 @@
+meta {
+  name: Japanese GBR checklist
+  type: http
+  seq: 471
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/GBR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq GBR
+  res.body.name: eq ガブリアスデッキ30
+  res.body.cardCount.official: eq 15
+  res.body.cardCount.total: eq 18
+  res.body.cards.length: eq 18
+}
+
+tests {
+  test("Japanese GBR has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 15 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIG", "LIG", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "GBR-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("コイキング")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "015").name).to.equal("ブレンドエネルギー 水雷闘鋼")
+  })
+}

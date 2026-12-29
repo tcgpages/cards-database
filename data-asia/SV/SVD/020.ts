@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カルボウ",
 		'zh-tw': "炭小侍"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "焼けた 木炭に 命が 宿り ポケモンになった。 燃える 闘志で 強敵にも 戦いを 挑む。",
 		'zh-tw': "生命寄宿在燃燒的木炭上變成了寶可夢。即使敵人再強， 也會以燃燒的鬥志迎面而戰。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "なぐる",
 			'zh-tw': "打擊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "かえん",
 			'zh-tw': "烈焰"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721032,
+				tcgplayer: 588918,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [935]
 }
 
 export default card

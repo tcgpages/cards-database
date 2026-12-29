@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SV11B-084 printing
+  type: http
+  seq: 941
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV11B-084
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV11B-084
+  res.body.name: eq 博士の研究
+  res.body.rarity: eq Uncommon
+  res.body.regulationMark: eq G
+  res.body.legal.standard: eq false
+}

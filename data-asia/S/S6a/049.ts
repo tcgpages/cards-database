@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゾロア",
 		'zh-tw': "索羅亞"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "普段 おしゃべりな 子どもが 無口に なった ときは ゾロアが 入れ替わって いるかも しれないよ。",
 		'zh-tw': "平常很愛說話的孩子如果突然變得很沉默，就有可能是索羅亞假扮的。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うしろげり",
 			'zh-tw': "後踢"
 		},
 
@@ -34,7 +37,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570512 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [570]
 }
 
 export default card

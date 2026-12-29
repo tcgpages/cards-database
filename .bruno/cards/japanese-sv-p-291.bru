@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SV-P-291 printing
+  type: http
+  seq: 292
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-291
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-291
+  res.body.name: eq ピカチュウ
+  res.body.dexId[0]: eq 25
+  res.body.hp: eq 70
+  res.body.attacks[0].name: eq げきとうスパーク
+  res.body.attacks[0].damage: eq 30+
+  res.body.regulationMark: eq I
+}

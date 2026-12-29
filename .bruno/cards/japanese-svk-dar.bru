@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SVK-DAR printing
+  type: http
+  seq: 235
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVK-DAR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVK-DAR
+  res.body.name: eq 基本悪エネルギー
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 779958
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 639742
+}

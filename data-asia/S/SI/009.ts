@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キノガッサ",
 		'zh-tw': "斗笠菇"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "インパクトブロー",
 			'zh-tw': "衝擊打擊"
 		},
 
 		effect: {
+			ja: "次の自分の番、このポケモンは「インパクトブロー」が使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用「衝擊打擊」。"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "毒の 胞子を ばらまき 吸いこんで 苦しむ 相手に 強烈な パンチを くらわせる。" },
+	evolveFrom: { ja: "キノココ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587719,
+				tcgplayer: 595534,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [286]
 }
 
 export default card

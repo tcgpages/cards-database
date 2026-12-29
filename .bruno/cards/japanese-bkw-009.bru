@@ -1,0 +1,19 @@
+meta {
+  name: Japanese BKW-009 printing
+  type: http
+  seq: 486
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BKW-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKW-009
+  res.body.name: eq エネコ
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 300
+}

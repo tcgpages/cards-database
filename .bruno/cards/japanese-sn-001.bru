@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SN-001 printing
+  type: http
+  seq: 334
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SN-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SN-001
+  res.body.name: eq ピカチュウV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 200
+  res.body.dexId[0]: eq 25
+  res.body.attacks[0].name: eq ピカドライブ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 606624
+}

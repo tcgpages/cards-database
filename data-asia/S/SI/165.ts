@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "スリープ",
 		'zh-tw': "催眠貘"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はたく",
 			'zh-tw': "拍擊"
 		},
 
@@ -34,7 +36,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "獲物を 眠らせ 見ている ユメを 喰らう。 悪いユメは すっぱくて あまり 好んで 食べないらしい。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587875,
+				tcgplayer: 595722,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [96]
 }
 
 export default card

@@ -10,7 +10,9 @@ const card: Card = {
 	},
 
 	illustrator: "Hataya",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [895],
 	hp: 220,
 	types: ["Dragon"],
 	stage: "Basic",

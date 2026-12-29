@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ポリゴン2",
 		'zh-tw': "多邊獸Ⅱ"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "トライアタック",
 			'zh-tw': "三重攻擊"
 		},
 
 		effect: {
+			ja: "コインを3回投げ、オモテの数×30ダメージ。",
 			'zh-tw': "擲3次硬幣，造成正面出現的次數×30點傷害。"
 		},
 
@@ -33,7 +36,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "宇宙空間 でも 死なないが 無重力 では うまく 身動きを とることが できない。" },
+	evolveFrom: { ja: "ポリゴン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588049,
+				tcgplayer: 595931,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [233]
 }
 
 export default card

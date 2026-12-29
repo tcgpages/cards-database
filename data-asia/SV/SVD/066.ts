@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "リククラゲ",
 		'zh-tw': "陸地水母"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "森の奥に 集団で 暮らす コロニーを 作る。 よそ者が 近寄ることを ひどく 嫌う。",
 		'zh-tw': "會在森林深處建造集體生活用的聚落。 極為厭惡有外來者靠近。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ダブルウィップ",
 			'zh-tw': "雙重鞭打"
 		},
 
 		effect: {
+			ja: "コインを2回投げ、オモテの数×100ダメージ。",
 			'zh-tw': "擲2次硬幣，造成正面出現的次數×100點傷害。"
 		},
 
@@ -45,7 +50,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "ノノクラゲ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721118,
+				tcgplayer: 588908,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [949]
 }
 
 export default card

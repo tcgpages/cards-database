@@ -1,0 +1,17 @@
+meta {
+  name: Spaces in set names
+  type: http
+  seq: 497
+}
+
+get {
+  url: {{BASE_URL}}/v2/en/sets/Base+Set
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq base1
+  res.body.name: eq Base Set
+}

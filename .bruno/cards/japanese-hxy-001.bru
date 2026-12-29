@@ -1,0 +1,24 @@
+meta {
+  name: Japanese HXY-001 printing
+  type: http
+  seq: 420
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HXY-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HXY-001
+  res.body.name: eq ビードル
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 40
+  res.body.dexId[0]: eq 13
+  res.body.attacks[0].name: eq いとをはく
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564554
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 606220
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese BW9-044 fossil
+  type: http
+  seq: 1033
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW9-044
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW9-044
+  res.body.name: eq アーケン
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq はねの化石
+}

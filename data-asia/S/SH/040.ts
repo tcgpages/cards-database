@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "傷藥"
@@ -19,4 +20,24 @@ const card: Card = {
 	regulationMark: "D"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "きずぐすり" },
+	illustrator: "Ryo Ueda",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "自分のポケモンを1匹選び、HPを「30」回復する。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564224 },
+		},
+	],
+	regulationMark: "D",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

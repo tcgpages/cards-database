@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV8a-003 species
+  type: http
+  seq: 545
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV8a-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV8a-003
+  res.body.name: eq リーフィアex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 470
+}

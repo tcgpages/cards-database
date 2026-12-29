@@ -1,0 +1,265 @@
+{
+	"description": "Japanese 25th Anniversary releases and missing high-class pack Energy cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"S8a-P": {
+			"official": 25,
+			"total": 25
+		},
+		"S8a-G": {
+			"official": 15,
+			"total": 16
+		},
+		"S8b": {
+			"official": 184,
+			"total": 293
+		},
+		"S12a": {
+			"official": 172,
+			"total": 262
+		}
+	},
+	"method": [
+		"S8a-P and S8a-G are separate Japanese product codes. They use the S8a capitalization and printed suffixes. The promo pack has 25 classic cards. The Golden Box has 15 numbered cards and a separate LIG card.",
+		"The Golden Box date follows the independent checklist. Pokémon Japan postponed the original October release to winter 2021 without specifying an exact day in the notice. The first card has mark E, the other 14 numbered cards have D.",
+		"Use the Japanese Pokémon Power labels from the original designs for S8a-P 001, 002, 003 and 005. Keep the stamped printings separate from the older originals.",
+		"S8b has eight unnumbered Basic Energy types. By contrast, the Japanese S12a artwork prints 251–254 of 172, even though the page metadata omits the numbers. Use the actual numbers and match neighboring 255–258. There is no second unnumbered S12a run in this change."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/ex/25th/products/",
+		"https://www.pokemon-card.com/info/2021/20211004_003142.html",
+		"https://www.pokemon-card.com/card-search/index.php?regulation_detail=all&pg=11015",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"promo-card-pack-25th-anniversary-edition": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/promo-card-pack-25th-anniversary-edition.json",
+				"sha256": "ad7e94fa7f6bb15b6391e457213abe441f9234cc57cc52c0bb4c3ce5d7502c7f"
+			},
+			"25th-anniversary-golden-box": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/25th-anniversary-golden-box.json",
+				"sha256": "6587c3dd8782690dc2fafea5d4f67bcb653a765ac8e3c8fa46536981bc7914bf"
+			},
+			"vmax-climax": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/vmax-climax.json",
+				"sha256": "83cae5632e6e4263cd0f5f9a54b6643859e529e86c6205f3eb1d83a1de632be6"
+			},
+			"vstar-universe": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/vstar-universe.json",
+				"sha256": "2120fda2e064856cdc14764a93baa7d2fb869233efc337aa1d6c75d137684e44"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"S8a-P": "https://tcgcsv.com/tcgplayer/85/23847/products",
+		"S8a-G": "https://tcgcsv.com/tcgplayer/85/23838/products",
+		"S8b": "https://tcgcsv.com/tcgplayer/85/23644/products",
+		"S12a": "https://tcgcsv.com/tcgplayer/85/23645/products"
+	},
+	"cards": {
+		"S8a-P-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50753"
+		},
+		"S8a-P-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50754"
+		},
+		"S8a-P-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50755"
+		},
+		"S8a-P-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50756"
+		},
+		"S8a-P-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50757"
+		},
+		"S8a-P-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50758"
+		},
+		"S8a-P-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50759"
+		},
+		"S8a-P-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50760"
+		},
+		"S8a-P-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50761"
+		},
+		"S8a-P-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50762"
+		},
+		"S8a-P-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50763"
+		},
+		"S8a-P-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50764"
+		},
+		"S8a-P-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50765"
+		},
+		"S8a-P-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50766"
+		},
+		"S8a-P-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50767"
+		},
+		"S8a-P-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50768"
+		},
+		"S8a-P-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50769"
+		},
+		"S8a-P-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50770"
+		},
+		"S8a-P-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50771"
+		},
+		"S8a-P-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50772"
+		},
+		"S8a-P-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50773"
+		},
+		"S8a-P-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50774"
+		},
+		"S8a-P-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50775"
+		},
+		"S8a-P-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50776"
+		},
+		"S8a-P-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50777"
+		},
+		"S8a-G-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41664"
+		},
+		"S8a-G-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41665"
+		},
+		"S8a-G-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41666"
+		},
+		"S8a-G-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41667"
+		},
+		"S8a-G-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41668"
+		},
+		"S8a-G-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41669"
+		},
+		"S8a-G-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41670"
+		},
+		"S8a-G-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41671"
+		},
+		"S8a-G-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41672"
+		},
+		"S8a-G-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41673"
+		},
+		"S8a-G-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41674"
+		},
+		"S8a-G-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41675"
+		},
+		"S8a-G-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41676"
+		},
+		"S8a-G-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41677"
+		},
+		"S8a-G-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41678"
+		},
+		"S8a-G-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41679"
+		},
+		"S8b-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41144",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041144_E_KIHONKUSAENERUGI.jpg"
+		},
+		"S8b-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41145",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041145_E_KIHONHONOOENERUGI.jpg"
+		},
+		"S8b-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41146",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041146_E_KIHONMIZUENERUGI.jpg"
+		},
+		"S8b-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41147",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041147_E_KIHONKAMINARIENERUGI.jpg"
+		},
+		"S8b-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41148",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041148_E_KIHONCHIXYOUENERUGI.jpg"
+		},
+		"S8b-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41149",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041149_E_KIHONTOUENERUGI.jpg"
+		},
+		"S8b-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41150",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041150_E_KIHONAKUENERUGI.jpg"
+		},
+		"S8b-MET": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41151",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S8b/041151_E_KIHONHAGANEENERUGI.jpg"
+		},
+		"S12a-251": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42944",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042944_E_KIHONKUSAENERUGI.jpg"
+		},
+		"S12a-252": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42945",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042945_E_KIHONHONOOENERUGI.jpg"
+		},
+		"S12a-253": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42946",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042946_E_KIHONMIZUENERUGI.jpg"
+		},
+		"S12a-254": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42947",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/S12a/042947_E_KIHONKAMINARIENERUGI.jpg"
+		}
+	}
+}

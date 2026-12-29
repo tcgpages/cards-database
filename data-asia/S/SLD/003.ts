@@ -56,7 +56,19 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "F",
-	dexId: [430]
+	dexId: [430],
+	evolveFrom: { ja: "ヤミカラス" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609692,
+				tcgplayer: 596232,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

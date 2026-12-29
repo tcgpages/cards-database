@@ -3,18 +3,20 @@ import { objectKeys, objectMap } from '@dzeio/object-util'
 import { Set, SupportedLanguages } from '../../../interfaces'
 import { SetResume, Set as SetSingle } from '../../../meta/definitions/api'
 import { cardToCardSimple, getCards } from './cardUtil'
-import { DB_PATH, fetchRemoteFile, getDataFolder, resolveText, setIsLegal, smartGlob } from './util'
+import { DB_PATH, type DataModule, dataForLanguage, fetchRemoteFile, getDataFolder, resolveText, setIsLegal, smartGlob } from './util'
 
 
-const setCache = new Map<string, Set>()
+const setCache = new Map<string, DataModule<Set>>()
 
-async function loadSet(file: string): Promise<Set> {
+type LoadedSet = Set & { separateChecklist?: boolean }
+
+async function loadSet(file: string, lang: SupportedLanguages): Promise<LoadedSet> {
 	const cached = setCache.get(file)
-	if (cached) return cached
-
-	const set: Set = (await import(`../../${file}`)).default
-	setCache.set(file, set)
-	return set
+	const source: DataModule<Set> = cached ?? await import(`../../${file}`)
+	if (!cached) setCache.set(file, source)
+	const set = dataForLanguage(source, lang)
+	// Both sides of a split code have their own totals, including the default export.
+	return source.localized ? { ...set, separateChecklist: true } : set
 }
 
 export function isSetAvailable(set: Set, lang: SupportedLanguages): boolean {
@@ -29,17 +31,24 @@ export async function getSet(name: string, serie = '*', lang: SupportedLanguages
 	const query = `${DB_PATH}/${getDataFolder(lang)}/${serie}/${name}.ts`
 	const [file] = await smartGlob(query)
 	if (!file) throw new Error(`No set matches ${query}`)
-	return loadSet(file)
+	return loadSet(file, lang)
 }
 
-export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Array<Set>> {
+export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Array<LoadedSet>> {
 	const files = await smartGlob(`${DB_PATH}/${getDataFolder(lang)}/${serie}/*.ts`)
-	const sets = (await Promise.all(files.map(loadSet)))
+	const sets = (await Promise.all(files.map(file => loadSet(file, lang))))
 		// Filter sets
 		.filter((set) => isSetAvailable(set, lang))
 		// Sort sets by release date
+		// Series also compare these dates. Localize copies so the module cache stays shared.
+		.map(set => typeof set.releaseDate === 'object' ? { ...set, releaseDate: releaseDateFor(set, lang) } : set)
 		.sort((a, b) => a.releaseDate > b.releaseDate ? 1 : -1)
 	return sets
+}
+
+function releaseDateFor(set: Set, lang: SupportedLanguages) {
+	const date = set.releaseDate
+	return typeof date === 'object' ? date[lang] ?? date[objectKeys(date)[0]]! : date
 }
 
 export async function getSetPictures(set: Set, lang: SupportedLanguages): Promise<[string | undefined, string | undefined]> {
@@ -99,7 +108,7 @@ export async function setToSetSingle(set: Set, lang: SupportedLanguages): Promis
 		},
 		logo: pics[0],
 		name: resolveText(set.name, lang),
-		releaseDate: typeof set.releaseDate === 'object' ? set.releaseDate[lang] ?? set.releaseDate[objectKeys(set.releaseDate)[0]]! : set.releaseDate,
+		releaseDate: releaseDateFor(set, lang),
 		serie: {
 			id: set.serie.id,
 			name: resolveText(set.serie.name, lang)

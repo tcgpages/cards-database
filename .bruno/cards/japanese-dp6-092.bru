@@ -1,0 +1,27 @@
+meta {
+  name: Japanese DP6-092 printing
+  type: http
+  seq: 208
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP6-092
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP6-092
+  res.body.name: eq リザードン
+  res.body.dexId[0]: eq 6
+  res.body.hp: eq 120
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 690651
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608118
+  res.body.abilities[0].name: eq エナジーバーン
+  res.body.attacks[0].name: eq ほのおのうず
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Japanese MP1-001 printing
+  type: http
+  seq: 72
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MP1-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MP1-001
+  res.body.name: eq アイアント
+  res.body.hp: eq 90
+  res.body.dexId[0]: eq 632
+  res.body.regulationMark: eq H
+  res.body.illustrator: eq KEIICHIRO ITO
+  res.body.attacks[0].name: eq かみくだく
+  res.body.variants_detailed[0].type: eq normal
+}

@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "故勒頓ex",
@@ -53,4 +54,46 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "イダイナキバ" },
+	illustrator: "Mitsuhiro Arita",
+	category: "Pokemon",
+	hp: 140,
+	types: ["Fighting"],
+
+	description: { ja: "近年 目撃例が ある。 イダイナキバという 名は ある本に 記された 生物から 取られた。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "つきたおし" },
+			damage: 30,
+			cost: ["Fighting", "Colorless"],
+		},
+		{
+			name: { ja: "ふんぬとつげき" },
+			damage: "80+",
+			cost: ["Fighting", "Colorless", "Colorless"],
+			effect: { ja: "自分のベンチポケモンにダメカンがのっているなら、80ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Psychic", value: "×2" }],
+	resistances: [],
+
+	retreat: 4,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752261 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [984],
+}
+
+export const localized = { ja }
 export default card

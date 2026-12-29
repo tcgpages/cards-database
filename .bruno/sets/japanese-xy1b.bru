@@ -1,0 +1,31 @@
+meta {
+  name: Japanese XY1b checklist
+  type: http
+  seq: 161
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY1b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY1b
+  res.body.name: eq コレクションY
+  res.body.cardCount.official: eq 60
+  res.body.cardCount.total: eq 63
+  res.body.cards.length: eq 63
+}
+
+tests {
+  test("Japanese XY1b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 63 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY1b-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ビードル")
+    expect(cards.find(card => card.localId === "060").name).to.equal("ダブル無色エネルギー")
+    expect(cards.find(card => card.localId === "063").name).to.equal("イベルタルEX")
+  })
+}

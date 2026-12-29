@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM3N-019
+  type: http
+  seq: 882
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM3N-019
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM3N-019
+  res.body.name: eq ヨマワル
+  res.body.attacks[1].name: eq ホロウショット
+  res.body.attacks[1].damage: eq 20
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カビゴン",
 		'zh-tw': "卡比獸"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "１日に 食べ物を ４００キロ 食べないと 気がすまない。 食べ終わると 眠ってしまう。",
 		'zh-tw': "每天不吃下４００公斤的食物絕不會善罷甘休。吃飽了就會開始睡覺。"
 	},
 
@@ -23,20 +25,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "とおせんぼ",
 			'zh-tw': "擋道"
 		},
 
 		effect: {
+			ja: "このポケモンがバトル場にいるかぎり、相手のバトルポケモンは、にげられない。",
 			'zh-tw': "只要這隻寶可夢在戰鬥場上，對手的戰鬥寶可夢無法撤退。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "たおれこむ",
 			'zh-tw': "倒下"
 		},
 
 		effect: {
+			ja: "このポケモンをねむりにする。",
 			'zh-tw': "將這隻寶可夢【睡眠】。"
 		},
 
@@ -50,7 +56,16 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576733 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Rare",
+	dexId: [143]
 }
 
 export default card

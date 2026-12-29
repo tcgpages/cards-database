@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "竹蘭的霸氣",
@@ -23,4 +24,27 @@ const card: Card = {
 	regulationMark: "F"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "いれかえカート" },
+	illustrator: "Toyste Beach",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "自分のバトル場のたねポケモンをベンチポケモンと入れ替える。その後、ベンチに入れ替えたポケモンのHPを「30」回復する。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752269,
+				tcgplayer: 588713,
+			},
+		},
+	],
+	regulationMark: "F",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

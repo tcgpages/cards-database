@@ -28,7 +28,8 @@ const card: Card = {
 			},
 		},
 		{
-			name: { ja: "おおいかぶさる 90-" },
+			name: { ja: "おおいかぶさる" },
+			damage: "90-",
 			cost: ["Grass", "Grass"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数x10ダメージぶん、このワザのダメージは小さくなる。",

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "モルペコV",
 		'zh-tw': "莫魯貝可V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かじってにげる",
 			'zh-tw': "咬後撤退"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ハラペコスパイク",
 			'zh-tw': "空腹扣殺"
 		},
 
 		effect: {
+			ja: "この番、手札から「マリィのプライド」を出して使っていたなら、120ダメージ追加。",
 			'zh-tw': "在這個回合，若從手牌使出了「瑪俐的驕傲」，則增加120點傷害。"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 588000 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [877]
 }
 
 export default card

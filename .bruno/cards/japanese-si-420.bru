@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SI-420 printing
+  type: http
+  seq: 355
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-420
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-420
+  res.body.name: eq ガラル フリーザーV
+  res.body.regulationMark: eq E
+  res.body.attacks[0].name: eq サイコビーム
+  res.body.dexId[0]: eq 144
+}

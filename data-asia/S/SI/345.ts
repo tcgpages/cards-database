@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヤルキモノ",
 		'zh-tw': "過動猿"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "体を 動かしていないと ストレスが たまりすぎて 具合が 悪くなって しまうのだ。",
 		'zh-tw': "如果不活動身體， 就會累積過多的壓力， 使身體狀況變糟。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたきこわす",
 			'zh-tw': "敲壞"
 		},
 
 		effect: {
+			ja: "場に出ているスタジアムをトラッシュする。",
 			'zh-tw': "將場上的競技場卡丟棄。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "きりさく",
 			'zh-tw': "劈開"
 		},
 
@@ -45,7 +50,21 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ナマケロ" },
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 588055,
+				tcgplayer: 595940,
+			},
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [288]
 }
 
 export default card

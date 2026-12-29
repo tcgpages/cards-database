@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "捕蟲少年"
@@ -19,4 +20,24 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "むしとりしょうねん" },
+	illustrator: "Yuu Nishida",
+	category: "Trainer",
+	trainerType: "Supporter",
+
+	effect: { ja: "自分の山札を2枚引く。コインを1回投げオモテなら、さらに2枚引く。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564237 },
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

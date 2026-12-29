@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVAL-007 printing
+  type: http
+  seq: 250
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVAL-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVAL-007
+  res.body.name: eq デンリュウex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 330
+  res.body.dexId[0]: eq 181
+  res.body.attacks[0].name: eq エレキボール
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 692926
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 591281
+}

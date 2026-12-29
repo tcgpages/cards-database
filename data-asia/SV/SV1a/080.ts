@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Shinji Kanda",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [129],
 	hp: 30,

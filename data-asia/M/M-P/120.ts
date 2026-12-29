@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "ほのおのキバ" },
+			effect: { ja: "相手のバトルポケモンをやけどにする。" },
 			damage: 20,
 			cost: ["Fire", "Fire"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [725],
 };

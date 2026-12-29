@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "aky CG Works",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [1007],
 	hp: 230,
 	types: ["Fighting"],
 	stage: "Basic",

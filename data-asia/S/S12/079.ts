@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "Mitsuhiro Arita",
 	category: "Pokemon",
+	dexId: [249],
 	hp: 220,
 	types: ["Colorless"],
 	stage: "Basic",

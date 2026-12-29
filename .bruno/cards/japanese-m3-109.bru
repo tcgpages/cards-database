@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-109 printing
+  type: http
+  seq: 932
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-109
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-109
+  res.body.name: eq 活力の森
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq I
+  res.body.legal.standard: eq true
+}

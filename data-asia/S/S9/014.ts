@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "N-DESIGN Inc.",
 	category: "Pokemon",
+	dexId: [6],
 	hp: 220,
 	types: ["Fire"],
 	stage: "Basic",

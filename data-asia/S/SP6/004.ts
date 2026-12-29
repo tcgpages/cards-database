@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Metal"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		name: {
@@ -54,7 +54,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ザシアンV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 666779,
+				tcgplayer: 594023,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [888]
 }
 
 export default card

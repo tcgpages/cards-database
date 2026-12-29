@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Anesaki Dynamic",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [128],
 	hp: 130,

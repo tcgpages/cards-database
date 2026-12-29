@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "リオル",
 		'zh-tw': "利歐路"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "仲間同士で 波動を 出して コミュニケーションを とっている。 一晩中 走り続けられる。",
 		'zh-tw': "夥伴們之間會透過發出波導來與彼此溝通。 跑步可以跑上一整晚。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "パンチ",
 			'zh-tw': "出拳"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "とつげき",
 			'zh-tw': "突擊"
 		},
 
 		effect: {
+			ja: "このポケモンにも20ダメージ。",
 			'zh-tw': "這隻寶可夢也受到20點傷害。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721111,
+				tcgplayer: 588833,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [447]
 }
 
 export default card

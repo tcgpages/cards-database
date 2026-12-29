@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SM7a-060 printing
+  type: http
+  seq: 1016
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM7a-060
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM7a-060
+  res.body.name: eq ユニットエネルギー草炎水
+  res.body.localId: eq "060"
+  res.body.set.id: eq SM7a
+  res.body.set.cardCount.official: eq 60
+  res.body.set.cardCount.total: eq 73
+}

@@ -4,13 +4,13 @@ import Set from "../neo1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "slowpoke",
+		ja: "ヤドン",
 	},
 
 	rarity: "Common",
 	category: "Pokemon",
 	dexId: [79],
-	hp: 40,
+	hp: 50,
 	types: ["Psychic"],
 	stage: "Basic",
 

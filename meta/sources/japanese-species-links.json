@@ -1,0 +1,4299 @@
+{
+	"description": "Missing species links and rarity marks on existing Japanese cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"M1S": {
+			"official": 63,
+			"total": 92
+		},
+		"S12": {
+			"official": 98,
+			"total": 125
+		},
+		"S9": {
+			"official": 100,
+			"total": 127
+		},
+		"S9a": {
+			"official": 67,
+			"total": 93
+		},
+		"SV1S": {
+			"official": 78,
+			"total": 108
+		},
+		"SV1a": {
+			"official": 73,
+			"total": 103
+		},
+		"SV2D": {
+			"official": 71,
+			"total": 99
+		},
+		"SV2P": {
+			"official": 71,
+			"total": 99
+		},
+		"SV3": {
+			"official": 108,
+			"total": 141
+		},
+		"SV3a": {
+			"official": 62,
+			"total": 92
+		},
+		"SV4K": {
+			"official": 66,
+			"total": 95
+		},
+		"SV4M": {
+			"official": 66,
+			"total": 95
+		},
+		"SV5a": {
+			"official": 66,
+			"total": 96
+		},
+		"SV7": {
+			"official": 102,
+			"total": 135
+		},
+		"SV7a": {
+			"official": 64,
+			"total": 94
+		},
+		"SV8a": {
+			"official": 187,
+			"total": 237
+		},
+		"SVK": {
+			"official": 44,
+			"total": 44
+		},
+		"SVLN": {
+			"official": 22,
+			"total": 22
+		},
+		"SVLS": {
+			"official": 22,
+			"total": 22
+		}
+	},
+	"method": [
+		"Add missing species numbers on existing cards. Check the set and collector number against CardCorpus, the Japanese name and HP against Japanese card search, and require both sources to agree on the species. Check existing Japanese title matches where available. The field belongs to the shared printing across languages.",
+		"Preserve all existing IDs, titles, variants, set counts and attack costs. Koko (S-P 106) and the fossil (E4 070) have no Pokémon species number.",
+		"Restore the missing rarity field on the 364 cards whose files lack it in these sets, and replace the None placeholder on 127 others with documented marks. Compare exact name, number and printed rarity. When the Japanese record has no rarity code, check the mark on the card front. Preserve genuine unmarked prints. Map SR to Ultra Rare and UR to Secret Rare as in other Japanese sets. Map RRR to the corresponding VSTAR or VMAX rarity. Fix the 23 VSTAR stages previously marked as VMAX, requiring the species name, title suffix, V evolution and printed predecessor to agree.",
+		"SV3 125 and 134 are Darkness-type Tera Charizard ex with a Grass weakness. Check the two Japanese fronts, the Traditional Chinese and Thai card search entries and the matching base printing 066 in each language. Keep the two Fire Energy attack cost.",
+		"Arceus V S9 083 has Fighting weakness and no printed resistance. Drop the spurious Colorless entry without a value."
+	],
+	"checklists": [],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"star-birth": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/star-birth.json",
+				"sha256": "df50b4b88852017ba1cacf42cfda5ba22a787e88a5c2f2b95f5f8a876cee85d7"
+			},
+			"battle-region": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-region.json",
+				"sha256": "ca094cbfa4caee13f1b392cf6259ee6f0139eb9fef2e9ddd978214ad79b993f5"
+			},
+			"paradigm-trigger": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/paradigm-trigger.json",
+				"sha256": "17eb042de80f4d7a4e4955a2b7cc02af051bd6cb7ce94982aaf77ba27c1e0f08"
+			},
+			"scarlet-ex": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/scarlet-ex.json",
+				"sha256": "b069f45b85161431e1a6ca36e04530fc348dbdfd81bc0e3bae4136d6482c0ef3"
+			},
+			"triplet-beat": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/triplet-beat.json",
+				"sha256": "327ffc9f6ae598d7f37e5f05661c41a833f78cedb189a0ef020629e9bdf611ba"
+			},
+			"clay-burst": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/clay-burst.json",
+				"sha256": "843ee5f4c1312a93ae2430fca2dc74ad664333a611e2deb20ef0b3d7b8b5a794"
+			},
+			"snow-hazard": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/snow-hazard.json",
+				"sha256": "85de3acbf4df1409fb7d6cf9106cf05b196e03f9260d6842e0c0a6dc55b0be22"
+			},
+			"ruler-of-the-black-flame": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ruler-of-the-black-flame.json",
+				"sha256": "e3e71c21832662277734bcfbb2d181c2bdd77a264888938c5831654f0b205846"
+			},
+			"raging-surf": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/raging-surf.json",
+				"sha256": "5e111e714e93d8f7d2b266603b01a2686288dbecae42b2e66a7ec73d4a8086a4"
+			},
+			"ancient-roar": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ancient-roar.json",
+				"sha256": "1ef68e553eba342e9a4c1a092b841072603fdfd606672d6bc341b2f66ba19b76"
+			},
+			"future-flash": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/future-flash.json",
+				"sha256": "f586924d0b127698eadc20c5c506eab13ce1b6ad3edb1faca70df5dea1b371ca"
+			},
+			"crimson-haze": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/crimson-haze.json",
+				"sha256": "de7947285a362b23c3d9f50259a7cfb5551885451e7f434a8661f3d672fe93dd"
+			},
+			"stellar-miracle": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/stellar-miracle.json",
+				"sha256": "45d8fe9112f6c82fcc370e272944a41ed0111e494be386d3943c33d4e426f5d5"
+			},
+			"stellar-miracle-deck-build-box": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/stellar-miracle-deck-build-box.json",
+				"sha256": "5add31585757a7ecb58ec4a1aa5243c0b49e96789746170e8ff4ac91a82f938d"
+			},
+			"ceruledge-ex-starter-set-tera-type-stellar": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ceruledge-ex-starter-set-tera-type-stellar.json",
+				"sha256": "81796e28b0627f28b5580dace974dfb8b6740a033de83c2dfa39165cac3f1e17"
+			},
+			"sylveon-ex-starter-set-tera-type-stellar": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sylveon-ex-starter-set-tera-type-stellar.json",
+				"sha256": "4681aef803b5997dcbcb633f55e50ff25c2dc6bc17e340040f080bddfbf62954"
+			},
+			"paradise-dragona": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/paradise-dragona.json",
+				"sha256": "59df23da2974011d29b2c1e2d852cb5b1340ea89e910c38818605d547be8d6c2"
+			},
+			"terastal-festival-ex": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/terastal-festival-ex.json",
+				"sha256": "ec6856612972dec866469e98f5bfac5517c318bc4a757be3a8c49c836e7afd97"
+			},
+			"mega-symphonia": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mega-symphonia.json",
+				"sha256": "618c5d2f13cda24e6445964b58ab441a45ab1a53f6bddd48fda75c005607439d"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"M1S-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47814",
+			"printed": "018/063",
+			"dexId": [
+				460
+			]
+		},
+		"M1S-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/48462",
+			"printed": "076/063",
+			"dexId": [
+				460
+			]
+		},
+		"S12-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42101",
+			"printed": "009/098",
+			"dexId": [
+				652
+			]
+		},
+		"S12-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42110",
+			"printed": "018/098",
+			"dexId": [
+				139
+			]
+		},
+		"S12-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42125",
+			"printed": "033/098",
+			"dexId": [
+				894
+			]
+		},
+		"S12-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42126",
+			"printed": "034/098",
+			"dexId": [
+				894
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "09261ccd566c699b1aed6b95072072de"
+		},
+		"S12-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42127",
+			"printed": "035/098",
+			"dexId": [
+				201
+			]
+		},
+		"S12-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42128",
+			"printed": "036/098",
+			"dexId": [
+				201
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "fa0e7e63c8ea0bcbfaa23f08b68ae462"
+		},
+		"S12-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42138",
+			"printed": "046/098",
+			"dexId": [
+				59
+			]
+		},
+		"S12-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42148",
+			"printed": "056/098",
+			"dexId": [
+				435
+			]
+		},
+		"S12-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42168",
+			"printed": "076/098",
+			"dexId": [
+				895
+			]
+		},
+		"S12-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42169",
+			"printed": "077/098",
+			"dexId": [
+				895
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "c60ccb79b62ae8f092e4122337d573c6"
+		},
+		"S12-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42171",
+			"printed": "079/098",
+			"dexId": [
+				249
+			]
+		},
+		"S12-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42172",
+			"printed": "080/098",
+			"dexId": [
+				249
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "57e9783243b7147776b70bf08bab45a6"
+		},
+		"S12-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42531",
+			"printed": "099/098",
+			"dexId": [
+				652
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42532",
+			"printed": "100/098",
+			"dexId": [
+				139
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42533",
+			"printed": "101/098",
+			"dexId": [
+				894
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42534",
+			"printed": "102/098",
+			"dexId": [
+				201
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42535",
+			"printed": "103/098",
+			"dexId": [
+				201
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42536",
+			"printed": "104/098",
+			"dexId": [
+				59
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42537",
+			"printed": "105/098",
+			"dexId": [
+				435
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42538",
+			"printed": "106/098",
+			"dexId": [
+				435
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42539",
+			"printed": "107/098",
+			"dexId": [
+				895
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42540",
+			"printed": "108/098",
+			"dexId": [
+				895
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42541",
+			"printed": "109/098",
+			"dexId": [
+				249
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42542",
+			"printed": "110/098",
+			"dexId": [
+				249
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42543",
+			"printed": "111/098",
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42544",
+			"printed": "112/098",
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42545",
+			"printed": "113/098",
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42546",
+			"printed": "114/098",
+			"rarity": "Super Rare (SR)"
+		},
+		"S12-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44930",
+			"printed": "115/098",
+			"dexId": [
+				894
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44931",
+			"printed": "116/098",
+			"dexId": [
+				201
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44932",
+			"printed": "117/098",
+			"dexId": [
+				895
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44933",
+			"printed": "118/098",
+			"dexId": [
+				249
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44934",
+			"printed": "119/098",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44935",
+			"printed": "120/098",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44936",
+			"printed": "121/098",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44937",
+			"printed": "122/098",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S12-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44938",
+			"printed": "123/098",
+			"dexId": [
+				249
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S12-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44939",
+			"printed": "124/098",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S12-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44940",
+			"printed": "125/098",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40914",
+			"printed": "012/100",
+			"dexId": [
+				492
+			]
+		},
+		"S9-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40915",
+			"printed": "013/100",
+			"dexId": [
+				492
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "1349eebeb1923d91b8d4c5bf108fa8bb"
+		},
+		"S9-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40916",
+			"printed": "014/100",
+			"dexId": [
+				6
+			]
+		},
+		"S9-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40917",
+			"printed": "015/100",
+			"dexId": [
+				6
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "93ff7755951c0d9554cc636574fe173f"
+		},
+		"S9-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40932",
+			"printed": "030/100",
+			"dexId": [
+				457
+			]
+		},
+		"S9-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40936",
+			"printed": "034/100",
+			"dexId": [
+				26
+			]
+		},
+		"S9-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40951",
+			"printed": "049/100",
+			"dexId": [
+				547
+			]
+		},
+		"S9-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40952",
+			"printed": "050/100",
+			"dexId": [
+				547
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "9f7e616db0e2e9ab582118af944d227a"
+		},
+		"S9-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40966",
+			"printed": "064/100",
+			"dexId": [
+				430
+			]
+		},
+		"S9-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40974",
+			"printed": "072/100",
+			"dexId": [
+				330
+			]
+		},
+		"S9-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40985",
+			"printed": "083/100",
+			"dexId": [
+				493
+			],
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S9/040985_P_ARUSEUSUV.jpg"
+		},
+		"S9-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/40986",
+			"printed": "084/100",
+			"dexId": [
+				493
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "8ca21768e7b3b04932a3362f812697c8"
+		},
+		"S9-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41343",
+			"printed": "101/100",
+			"dexId": [
+				492
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41344",
+			"printed": "102/100",
+			"dexId": [
+				6
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41345",
+			"printed": "103/100",
+			"dexId": [
+				6
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41346",
+			"printed": "104/100",
+			"dexId": [
+				457
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41347",
+			"printed": "105/100",
+			"dexId": [
+				457
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41348",
+			"printed": "106/100",
+			"dexId": [
+				26
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41349",
+			"printed": "107/100",
+			"dexId": [
+				547
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41350",
+			"printed": "108/100",
+			"dexId": [
+				430
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41351",
+			"printed": "109/100",
+			"dexId": [
+				430
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41352",
+			"printed": "110/100",
+			"dexId": [
+				330
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41353",
+			"printed": "111/100",
+			"dexId": [
+				493
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41354",
+			"printed": "112/100",
+			"dexId": [
+				493
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41355",
+			"printed": "113/100",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41356",
+			"printed": "114/100",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41357",
+			"printed": "115/100",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41358",
+			"printed": "116/100",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44852",
+			"printed": "117/100",
+			"dexId": [
+				492
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44853",
+			"printed": "118/100",
+			"dexId": [
+				6
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44854",
+			"printed": "119/100",
+			"dexId": [
+				547
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44855",
+			"printed": "120/100",
+			"dexId": [
+				493
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44856",
+			"printed": "121/100",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44857",
+			"printed": "122/100",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44858",
+			"printed": "123/100",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44859",
+			"printed": "124/100",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44860",
+			"printed": "125/100",
+			"dexId": [
+				493
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44861",
+			"printed": "126/100",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9-127": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44862",
+			"printed": "127/100",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41196",
+			"printed": "010/067",
+			"dexId": [
+				640
+			]
+		},
+		"S9a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41197",
+			"printed": "011/067",
+			"rarity": "Radiant Rare (K)",
+			"sourceFront": "8ee7cb230f547f5ee5c165e32656ba24"
+		},
+		"S9a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41203",
+			"printed": "017/067",
+			"dexId": [
+				121
+			]
+		},
+		"S9a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41212",
+			"printed": "026/067",
+			"rarity": "Radiant Rare (K)",
+			"sourceFront": "58b8d33f38d678bdfb3af8da9d8ad752"
+		},
+		"S9a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41214",
+			"printed": "028/067",
+			"dexId": [
+				157
+			]
+		},
+		"S9a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41215",
+			"printed": "029/067",
+			"dexId": [
+				157
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "f2c07c6a387eef03a0c2862fe11c4837"
+		},
+		"S9a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41229",
+			"printed": "043/067",
+			"rarity": "Radiant Rare (K)",
+			"sourceFront": "841bbe46c2efa9807d498322be0cedfd"
+		},
+		"S9a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41230",
+			"printed": "044/067",
+			"dexId": [
+				724
+			]
+		},
+		"S9a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41231",
+			"printed": "045/067",
+			"dexId": [
+				724
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "58b90cd778b1c5d1ce57029287e87819"
+		},
+		"S9a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41238",
+			"printed": "052/067",
+			"dexId": [
+				503
+			]
+		},
+		"S9a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41239",
+			"printed": "053/067",
+			"dexId": [
+				503
+			],
+			"rarity": "Triple Rare (RRR)",
+			"sourceFront": "804486bae06a3106d6a9eba74dde72b6"
+		},
+		"S9a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41240",
+			"printed": "054/067",
+			"dexId": [
+				445
+			]
+		},
+		"S9a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41496",
+			"printed": "068/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41497",
+			"printed": "069/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41498",
+			"printed": "070/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41499",
+			"printed": "071/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41500",
+			"printed": "072/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41501",
+			"printed": "073/067",
+			"rarity": "Character Rare (CHR)"
+		},
+		"S9a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41502",
+			"printed": "074/067",
+			"dexId": [
+				640
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41503",
+			"printed": "075/067",
+			"dexId": [
+				121
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41504",
+			"printed": "076/067",
+			"dexId": [
+				157
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41505",
+			"printed": "077/067",
+			"dexId": [
+				724
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41506",
+			"printed": "078/067",
+			"dexId": [
+				503
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41507",
+			"printed": "079/067",
+			"dexId": [
+				445
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41508",
+			"printed": "080/067",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41509",
+			"printed": "081/067",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41510",
+			"printed": "082/067",
+			"rarity": "Super Rare (SR)"
+		},
+		"S9a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41511",
+			"printed": "083/067",
+			"dexId": [
+				121
+			],
+			"rarity": "Character Super Rare (CSR)"
+		},
+		"S9a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41512",
+			"printed": "084/067",
+			"dexId": [
+				445
+			],
+			"rarity": "Character Super Rare (CSR)"
+		},
+		"S9a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44863",
+			"printed": "085/067",
+			"dexId": [
+				157
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44864",
+			"printed": "086/067",
+			"dexId": [
+				724
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44865",
+			"printed": "087/067",
+			"dexId": [
+				503
+			],
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44866",
+			"printed": "088/067",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44867",
+			"printed": "089/067",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44868",
+			"printed": "090/067",
+			"rarity": "Hyper Rare (HR)"
+		},
+		"S9a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44869",
+			"printed": "091/067",
+			"dexId": [
+				503
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44870",
+			"printed": "092/067",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"S9a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44871",
+			"printed": "093/067",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1S-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42560",
+			"printed": "014/078",
+			"dexId": [
+				130
+			]
+		},
+		"SV1S-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42574",
+			"printed": "028/078",
+			"dexId": [
+				282
+			]
+		},
+		"SV1S-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42595",
+			"printed": "049/078",
+			"dexId": [
+				984
+			]
+		},
+		"SV1S-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42596",
+			"printed": "050/078",
+			"dexId": [
+				1007
+			]
+		},
+		"SV1S-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42601",
+			"printed": "055/078",
+			"dexId": [
+				454
+			]
+		},
+		"SV1S-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42614",
+			"printed": "068/078",
+			"dexId": [
+				916
+			]
+		},
+		"SV1S-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43039",
+			"printed": "079/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43040",
+			"printed": "080/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43041",
+			"printed": "081/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43042",
+			"printed": "082/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43043",
+			"printed": "083/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43044",
+			"printed": "084/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43045",
+			"printed": "085/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43046",
+			"printed": "086/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43047",
+			"printed": "087/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43048",
+			"printed": "088/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43049",
+			"printed": "089/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43050",
+			"printed": "090/078",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1S-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43051",
+			"printed": "091/078",
+			"dexId": [
+				130
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43052",
+			"printed": "092/078",
+			"dexId": [
+				282
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43053",
+			"printed": "093/078",
+			"dexId": [
+				984
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43054",
+			"printed": "094/078",
+			"dexId": [
+				1007
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43055",
+			"printed": "095/078",
+			"dexId": [
+				454
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43056",
+			"printed": "096/078",
+			"dexId": [
+				916
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43057",
+			"printed": "097/078",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43058",
+			"printed": "098/078",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43059",
+			"printed": "099/078",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43060",
+			"printed": "100/078",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1S-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43061",
+			"printed": "101/078",
+			"dexId": [
+				282
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1S-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43062",
+			"printed": "102/078",
+			"dexId": [
+				984
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1S-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43063",
+			"printed": "103/078",
+			"dexId": [
+				1007
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1S-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43064",
+			"printed": "104/078",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1S-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43065",
+			"printed": "105/078",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1S-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44945",
+			"printed": "106/078",
+			"dexId": [
+				1007
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1S-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44946",
+			"printed": "107/078",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1S-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44947",
+			"printed": "108/078",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42972",
+			"printed": "007/073",
+			"dexId": [
+				908
+			]
+		},
+		"SV1a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42985",
+			"printed": "020/073",
+			"dexId": [
+				911
+			]
+		},
+		"SV1a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42995",
+			"printed": "030/073",
+			"dexId": [
+				914
+			]
+		},
+		"SV1a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43003",
+			"printed": "038/073",
+			"dexId": [
+				702
+			]
+		},
+		"SV1a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43015",
+			"printed": "050/073",
+			"dexId": [
+				745
+			]
+		},
+		"SV1a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43019",
+			"printed": "054/073",
+			"dexId": [
+				980
+			]
+		},
+		"SV1a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43279",
+			"printed": "074/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43280",
+			"printed": "075/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43281",
+			"printed": "076/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43282",
+			"printed": "077/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43283",
+			"printed": "078/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43284",
+			"printed": "079/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43285",
+			"printed": "080/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43286",
+			"printed": "081/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43287",
+			"printed": "082/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43288",
+			"printed": "083/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43289",
+			"printed": "084/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43290",
+			"printed": "085/073",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV1a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43291",
+			"printed": "086/073",
+			"dexId": [
+				908
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43292",
+			"printed": "087/073",
+			"dexId": [
+				911
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43293",
+			"printed": "088/073",
+			"dexId": [
+				914
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43294",
+			"printed": "089/073",
+			"dexId": [
+				702
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43295",
+			"printed": "090/073",
+			"dexId": [
+				745
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43296",
+			"printed": "091/073",
+			"dexId": [
+				980
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43297",
+			"printed": "092/073",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43298",
+			"printed": "093/073",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43299",
+			"printed": "094/073",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43300",
+			"printed": "095/073",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV1a-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43301",
+			"printed": "096/073",
+			"dexId": [
+				908
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1a-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43302",
+			"printed": "097/073",
+			"dexId": [
+				911
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1a-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43303",
+			"printed": "098/073",
+			"dexId": [
+				914
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1a-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43304",
+			"printed": "099/073",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1a-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43305",
+			"printed": "100/073",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV1a-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44951",
+			"printed": "101/073",
+			"dexId": [
+				908
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1a-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44952",
+			"printed": "102/073",
+			"dexId": [
+				911
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV1a-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44953",
+			"printed": "103/073",
+			"dexId": [
+				914
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2D-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43141",
+			"printed": "005/071",
+			"dexId": [
+				205
+			]
+		},
+		"SV2D-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43152",
+			"printed": "016/071",
+			"dexId": [
+				1004
+			]
+		},
+		"SV2D-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43161",
+			"printed": "025/071",
+			"dexId": [
+				939
+			]
+		},
+		"SV2D-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43171",
+			"printed": "035/071",
+			"dexId": [
+				959
+			]
+		},
+		"SV2D-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43185",
+			"printed": "049/071",
+			"dexId": [
+				1003
+			]
+		},
+		"SV2D-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43194",
+			"printed": "058/071",
+			"dexId": [
+				715
+			]
+		},
+		"SV2D-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43640",
+			"printed": "072/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43641",
+			"printed": "073/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43642",
+			"printed": "074/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43643",
+			"printed": "075/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43644",
+			"printed": "076/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43645",
+			"printed": "077/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43646",
+			"printed": "078/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43647",
+			"printed": "079/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43648",
+			"printed": "080/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43649",
+			"printed": "081/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43650",
+			"printed": "082/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43651",
+			"printed": "083/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2D-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43652",
+			"printed": "084/071",
+			"dexId": [
+				205
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43653",
+			"printed": "085/071",
+			"dexId": [
+				1004
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43654",
+			"printed": "086/071",
+			"dexId": [
+				939
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43655",
+			"printed": "087/071",
+			"dexId": [
+				959
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43656",
+			"printed": "088/071",
+			"dexId": [
+				1003
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43657",
+			"printed": "089/071",
+			"dexId": [
+				715
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43658",
+			"printed": "090/071",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43659",
+			"printed": "091/071",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2D-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43660",
+			"printed": "092/071",
+			"dexId": [
+				1004
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2D-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43661",
+			"printed": "093/071",
+			"dexId": [
+				959
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2D-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43662",
+			"printed": "094/071",
+			"dexId": [
+				1003
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2D-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43663",
+			"printed": "095/071",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2D-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43664",
+			"printed": "096/071",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2D-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44957",
+			"printed": "097/071",
+			"dexId": [
+				1003
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2D-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44958",
+			"printed": "098/071",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2D-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44959",
+			"printed": "099/071",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2P-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43222",
+			"printed": "015/071",
+			"dexId": [
+				1001
+			]
+		},
+		"SV2P-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43235",
+			"printed": "028/071",
+			"dexId": [
+				1002
+			]
+		},
+		"SV2P-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43237",
+			"printed": "030/071",
+			"dexId": [
+				199
+			]
+		},
+		"SV2P-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43247",
+			"printed": "040/071",
+			"dexId": [
+				979
+			]
+		},
+		"SV2P-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43261",
+			"printed": "054/071",
+			"dexId": [
+				879
+			]
+		},
+		"SV2P-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43272",
+			"printed": "065/071",
+			"dexId": [
+				931
+			]
+		},
+		"SV2P-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43665",
+			"printed": "072/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43666",
+			"printed": "073/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43667",
+			"printed": "074/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43668",
+			"printed": "075/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43669",
+			"printed": "076/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43670",
+			"printed": "077/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43671",
+			"printed": "078/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43672",
+			"printed": "079/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43673",
+			"printed": "080/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43674",
+			"printed": "081/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43675",
+			"printed": "082/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43676",
+			"printed": "083/071",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV2P-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43677",
+			"printed": "084/071",
+			"dexId": [
+				1001
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43678",
+			"printed": "085/071",
+			"dexId": [
+				1002
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43679",
+			"printed": "086/071",
+			"dexId": [
+				199
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43680",
+			"printed": "087/071",
+			"dexId": [
+				979
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43681",
+			"printed": "088/071",
+			"dexId": [
+				879
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43682",
+			"printed": "089/071",
+			"dexId": [
+				931
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43683",
+			"printed": "090/071",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43684",
+			"printed": "091/071",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV2P-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43685",
+			"printed": "092/071",
+			"dexId": [
+				1001
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2P-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43686",
+			"printed": "093/071",
+			"dexId": [
+				1002
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2P-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43687",
+			"printed": "094/071",
+			"dexId": [
+				931
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2P-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43688",
+			"printed": "095/071",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2P-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43689",
+			"printed": "096/071",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV2P-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44954",
+			"printed": "097/071",
+			"dexId": [
+				1002
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2P-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44955",
+			"printed": "098/071",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV2P-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44956",
+			"printed": "099/071",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43862",
+			"printed": "020/108",
+			"dexId": [
+				875
+			]
+		},
+		"SV3-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43874",
+			"printed": "032/108",
+			"dexId": [
+				248
+			]
+		},
+		"SV3-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43893",
+			"printed": "051/108",
+			"dexId": [
+				416
+			]
+		},
+		"SV3-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43907",
+			"printed": "065/108",
+			"dexId": [
+				970
+			]
+		},
+		"SV3-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43908",
+			"printed": "066/108",
+			"dexId": [
+				6
+			]
+		},
+		"SV3-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43915",
+			"printed": "073/108",
+			"dexId": [
+				359
+			]
+		},
+		"SV3-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43927",
+			"printed": "085/108",
+			"dexId": [
+				966
+			]
+		},
+		"SV3-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43931",
+			"printed": "089/108",
+			"dexId": [
+				18
+			]
+		},
+		"SV3-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44135",
+			"printed": "109/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44136",
+			"printed": "110/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44137",
+			"printed": "111/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44138",
+			"printed": "112/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44139",
+			"printed": "113/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44140",
+			"printed": "114/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44141",
+			"printed": "115/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44142",
+			"printed": "116/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44143",
+			"printed": "117/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44144",
+			"printed": "118/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44145",
+			"printed": "119/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44146",
+			"printed": "120/108",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV3-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44147",
+			"printed": "121/108",
+			"dexId": [
+				875
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44148",
+			"printed": "122/108",
+			"dexId": [
+				248
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44149",
+			"printed": "123/108",
+			"dexId": [
+				416
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44150",
+			"printed": "124/108",
+			"dexId": [
+				970
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44151",
+			"printed": "125/108",
+			"dexId": [
+				6
+			],
+			"rarity": "Super Rare (SR)",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV3/044151_P_RIZADONEX.jpg",
+			"localizedRecord": "https://asia.pokemon-card.com/th/card-search/detail/12869/"
+		},
+		"SV3-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44152",
+			"printed": "126/108",
+			"dexId": [
+				359
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-127": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44153",
+			"printed": "127/108",
+			"dexId": [
+				966
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-128": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44154",
+			"printed": "128/108",
+			"dexId": [
+				18
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-129": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44155",
+			"printed": "129/108",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-130": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44156",
+			"printed": "130/108",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-131": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44157",
+			"printed": "131/108",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-132": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44158",
+			"printed": "132/108",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3-133": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44159",
+			"printed": "133/108",
+			"dexId": [
+				875
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV3-134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44160",
+			"printed": "134/108",
+			"dexId": [
+				6
+			],
+			"rarity": "Special Art Rare (SAR)",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/SV3/044160_P_RIZADONEX.jpg",
+			"localizedRecord": "https://asia.pokemon-card.com/tw/card-search/detail/15894/"
+		},
+		"SV3-135": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44161",
+			"printed": "135/108",
+			"dexId": [
+				966
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV3-136": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44162",
+			"printed": "136/108",
+			"dexId": [
+				18
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV3-137": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44163",
+			"printed": "137/108",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV3-138": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44164",
+			"printed": "138/108",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV3-139": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44963",
+			"printed": "139/108",
+			"dexId": [
+				6
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3-140": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44964",
+			"printed": "140/108",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3-141": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44965",
+			"printed": "141/108",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44073",
+			"printed": "001/062",
+			"dexId": [
+				478
+			]
+		},
+		"SV3a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44078",
+			"printed": "006/062",
+			"dexId": [
+				445
+			]
+		},
+		"SV3a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44091",
+			"printed": "019/062",
+			"dexId": [
+				785
+			]
+		},
+		"SV3a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44101",
+			"printed": "029/062",
+			"dexId": [
+				720
+			]
+		},
+		"SV3a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44122",
+			"printed": "050/062",
+			"dexId": [
+				1000
+			]
+		},
+		"SV3a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44123",
+			"printed": "051/062",
+			"dexId": [
+				962
+			]
+		},
+		"SV3a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44379",
+			"printed": "063/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "1ab154cccc2a61bad8d5cd432f607ea9"
+		},
+		"SV3a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44380",
+			"printed": "064/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "e6d6b2a8afaffd3eb3f878b8928c866d"
+		},
+		"SV3a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44381",
+			"printed": "065/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "ceb72bb5ecb68cabe90bc67b05f5c322"
+		},
+		"SV3a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44382",
+			"printed": "066/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "71b4eeeede70b106750cf7e351dccd8a"
+		},
+		"SV3a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44383",
+			"printed": "067/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "ee66a0757b3c980ed9ba0360bef07e2a"
+		},
+		"SV3a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44384",
+			"printed": "068/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "57e236e57050b7bbce0b4887b3616c1b"
+		},
+		"SV3a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44385",
+			"printed": "069/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "932bc333622184342b689711ca9ad122"
+		},
+		"SV3a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44386",
+			"printed": "070/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "5522b2129e4ac52faab2ee211821e84f"
+		},
+		"SV3a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44387",
+			"printed": "071/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "b474fb7f078261216eac6d998525db02"
+		},
+		"SV3a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44388",
+			"printed": "072/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "54358d37c5daa3d9ed2231477125e339"
+		},
+		"SV3a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44389",
+			"printed": "073/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "bd12ea29c47840791b2be779e4e7fcf8"
+		},
+		"SV3a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44390",
+			"printed": "074/062",
+			"rarity": "Art Rare (AR)",
+			"sourceFront": "efb0fcd60d4f55be4801e05689489fce"
+		},
+		"SV3a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44391",
+			"printed": "075/062",
+			"dexId": [
+				478
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44392",
+			"printed": "076/062",
+			"dexId": [
+				445
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44393",
+			"printed": "077/062",
+			"dexId": [
+				785
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44394",
+			"printed": "078/062",
+			"dexId": [
+				720
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44395",
+			"printed": "079/062",
+			"dexId": [
+				1000
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44396",
+			"printed": "080/062",
+			"dexId": [
+				962
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44397",
+			"printed": "081/062",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44398",
+			"printed": "082/062",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44399",
+			"printed": "083/062",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44400",
+			"printed": "084/062",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV3a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44401",
+			"printed": "085/062",
+			"dexId": [
+				445
+			],
+			"rarity": "Special Art Rare (SAR)",
+			"sourceFront": "95222fe43612cf3300683f5dff3c634f"
+		},
+		"SV3a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44402",
+			"printed": "086/062",
+			"dexId": [
+				785
+			],
+			"rarity": "Special Art Rare (SAR)",
+			"sourceFront": "565ce29b9e656fb8691fbce8cfde4b85"
+		},
+		"SV3a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44403",
+			"printed": "087/062",
+			"dexId": [
+				1000
+			],
+			"rarity": "Special Art Rare (SAR)",
+			"sourceFront": "a792a8e768d0f75815a9a6fd4182fbda"
+		},
+		"SV3a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44404",
+			"printed": "088/062",
+			"rarity": "Special Art Rare (SAR)",
+			"sourceFront": "65e777b396668c6043882a715b0bad3a"
+		},
+		"SV3a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44405",
+			"printed": "089/062",
+			"rarity": "Special Art Rare (SAR)",
+			"sourceFront": "2891f4e70de204c4a50f78276ebc864d"
+		},
+		"SV3a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44966",
+			"printed": "090/062",
+			"dexId": [
+				445
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44967",
+			"printed": "091/062",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV3a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44968",
+			"printed": "092/062",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4K-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44261",
+			"printed": "015/066",
+			"dexId": [
+				936
+			]
+		},
+		"SV4K-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44266",
+			"printed": "020/066",
+			"dexId": [
+				763
+			]
+		},
+		"SV4K-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44268",
+			"printed": "022/066",
+			"dexId": [
+				768
+			]
+		},
+		"SV4K-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44277",
+			"printed": "031/066",
+			"dexId": [
+				563
+			]
+		},
+		"SV4K-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44288",
+			"printed": "042/066",
+			"dexId": [
+				989
+			]
+		},
+		"SV4K-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44300",
+			"printed": "054/066",
+			"dexId": [
+				1005
+			]
+		},
+		"SV4K-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44420",
+			"printed": "067/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44421",
+			"printed": "068/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44422",
+			"printed": "069/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44423",
+			"printed": "070/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44424",
+			"printed": "071/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44425",
+			"printed": "072/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44426",
+			"printed": "073/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44427",
+			"printed": "074/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44428",
+			"printed": "075/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44429",
+			"printed": "076/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44430",
+			"printed": "077/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44431",
+			"printed": "078/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4K-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44432",
+			"printed": "079/066",
+			"dexId": [
+				936
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44433",
+			"printed": "080/066",
+			"dexId": [
+				763
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44434",
+			"printed": "081/066",
+			"dexId": [
+				768
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44435",
+			"printed": "082/066",
+			"dexId": [
+				563
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44436",
+			"printed": "083/066",
+			"dexId": [
+				989
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44437",
+			"printed": "084/066",
+			"dexId": [
+				1005
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44438",
+			"printed": "085/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44439",
+			"printed": "086/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44440",
+			"printed": "087/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4K-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44441",
+			"printed": "088/066",
+			"dexId": [
+				768
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4K-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44442",
+			"printed": "089/066",
+			"dexId": [
+				989
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4K-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44443",
+			"printed": "090/066",
+			"dexId": [
+				1005
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4K-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44444",
+			"printed": "091/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4K-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44445",
+			"printed": "092/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4K-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44969",
+			"printed": "093/066",
+			"dexId": [
+				1005
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4K-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44970",
+			"printed": "094/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4K-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44971",
+			"printed": "095/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4M-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44339",
+			"printed": "027/066",
+			"dexId": [
+				992
+			]
+		},
+		"SV4M-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44350",
+			"printed": "038/066",
+			"dexId": [
+				1006
+			]
+		},
+		"SV4M-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44352",
+			"printed": "040/066",
+			"dexId": [
+				849
+			]
+		},
+		"SV4M-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44357",
+			"printed": "045/066",
+			"dexId": [
+				681
+			]
+		},
+		"SV4M-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44358",
+			"printed": "046/066",
+			"dexId": [
+				334
+			]
+		},
+		"SV4M-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44369",
+			"printed": "057/066",
+			"dexId": [
+				925
+			]
+		},
+		"SV4M-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44446",
+			"printed": "067/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44447",
+			"printed": "068/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44448",
+			"printed": "069/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44449",
+			"printed": "070/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44450",
+			"printed": "071/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44451",
+			"printed": "072/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44452",
+			"printed": "073/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44453",
+			"printed": "074/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44454",
+			"printed": "075/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44455",
+			"printed": "076/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44456",
+			"printed": "077/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44457",
+			"printed": "078/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV4M-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44458",
+			"printed": "079/066",
+			"dexId": [
+				992
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44459",
+			"printed": "080/066",
+			"dexId": [
+				1006
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44460",
+			"printed": "081/066",
+			"dexId": [
+				849
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44461",
+			"printed": "082/066",
+			"dexId": [
+				681
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44462",
+			"printed": "083/066",
+			"dexId": [
+				334
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44463",
+			"printed": "084/066",
+			"dexId": [
+				925
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44464",
+			"printed": "085/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44465",
+			"printed": "086/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44466",
+			"printed": "087/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV4M-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44467",
+			"printed": "088/066",
+			"dexId": [
+				992
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4M-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44468",
+			"printed": "089/066",
+			"dexId": [
+				1006
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4M-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44469",
+			"printed": "090/066",
+			"dexId": [
+				334
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4M-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44470",
+			"printed": "091/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4M-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44471",
+			"printed": "092/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV4M-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44972",
+			"printed": "093/066",
+			"dexId": [
+				1006
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4M-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44973",
+			"printed": "094/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV4M-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44974",
+			"printed": "095/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV5a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45585",
+			"printed": "009/066",
+			"dexId": [
+				1013
+			]
+		},
+		"SV5a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45589",
+			"printed": "013/066",
+			"dexId": [
+				219
+			]
+		},
+		"SV5a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45609",
+			"printed": "033/066",
+			"dexId": [
+				995
+			]
+		},
+		"SV5a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45616",
+			"printed": "040/066",
+			"dexId": [
+				985
+			]
+		},
+		"SV5a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45621",
+			"printed": "045/066",
+			"dexId": [
+				658
+			]
+		},
+		"SV5a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45628",
+			"printed": "052/066",
+			"dexId": [
+				901
+			]
+		},
+		"SV5a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45640",
+			"printed": "053/066",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "90cc3c13421dd3f75341eab43db7ed09"
+		},
+		"SV5a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45641",
+			"printed": "055/066",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "55bd90c2969a724c70b27a8bbe01754d"
+		},
+		"SV5a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45642",
+			"printed": "059/066",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "5d75cd97f04dc55957f7ec8330e3d9f9"
+		},
+		"SV5a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45662",
+			"printed": "067/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45663",
+			"printed": "068/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45664",
+			"printed": "069/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45665",
+			"printed": "070/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45666",
+			"printed": "071/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45667",
+			"printed": "072/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45668",
+			"printed": "073/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45669",
+			"printed": "074/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45670",
+			"printed": "075/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45671",
+			"printed": "076/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45672",
+			"printed": "077/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45673",
+			"printed": "078/066",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV5a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45674",
+			"printed": "079/066",
+			"dexId": [
+				1013
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45675",
+			"printed": "080/066",
+			"dexId": [
+				219
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45676",
+			"printed": "081/066",
+			"dexId": [
+				995
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45677",
+			"printed": "082/066",
+			"dexId": [
+				985
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45678",
+			"printed": "083/066",
+			"dexId": [
+				658
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45679",
+			"printed": "084/066",
+			"dexId": [
+				901
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45680",
+			"printed": "085/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45681",
+			"printed": "086/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45682",
+			"printed": "087/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45683",
+			"printed": "088/066",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV5a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45684",
+			"printed": "089/066",
+			"dexId": [
+				1013
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV5a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45685",
+			"printed": "090/066",
+			"dexId": [
+				658
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV5a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45686",
+			"printed": "091/066",
+			"dexId": [
+				901
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV5a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45687",
+			"printed": "092/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV5a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45688",
+			"printed": "093/066",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV5a-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45689",
+			"printed": "094/066",
+			"dexId": [
+				901
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV5a-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45690",
+			"printed": "095/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV5a-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45691",
+			"printed": "096/066",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45951",
+			"printed": "012/102",
+			"dexId": [
+				1019
+			]
+		},
+		"SV7-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45957",
+			"printed": "018/102",
+			"dexId": [
+				815
+			]
+		},
+		"SV7-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45958",
+			"printed": "019/102",
+			"dexId": [
+				131
+			]
+		},
+		"SV7-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45972",
+			"printed": "033/102",
+			"dexId": [
+				596
+			]
+		},
+		"SV7-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45985",
+			"printed": "046/102",
+			"dexId": [
+				927
+			]
+		},
+		"SV7-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45993",
+			"printed": "054/102",
+			"dexId": [
+				308
+			]
+		},
+		"SV7-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46013",
+			"printed": "074/102",
+			"dexId": [
+				968
+			]
+		},
+		"SV7-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46027",
+			"printed": "088/102",
+			"dexId": [
+				1024
+			]
+		},
+		"SV7-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46033",
+			"printed": "094/102",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "7e2eadd2d45562fb7b10581ef1b080a3"
+		},
+		"SV7-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46035",
+			"printed": "096/102",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "e1a5269d6357959ac3bfab6fc226f630"
+		},
+		"SV7-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46040",
+			"printed": "101/102",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "b732d762d82142ce745bb536b51b1e9b"
+		},
+		"SV7-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46151",
+			"printed": "103/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46152",
+			"printed": "104/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46153",
+			"printed": "105/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46154",
+			"printed": "106/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46155",
+			"printed": "107/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46156",
+			"printed": "108/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46157",
+			"printed": "109/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46158",
+			"printed": "110/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46159",
+			"printed": "111/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46160",
+			"printed": "112/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46161",
+			"printed": "113/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46162",
+			"printed": "114/102",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46163",
+			"printed": "115/102",
+			"dexId": [
+				1019
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46164",
+			"printed": "116/102",
+			"dexId": [
+				815
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46165",
+			"printed": "117/102",
+			"dexId": [
+				131
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46166",
+			"printed": "118/102",
+			"dexId": [
+				596
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46167",
+			"printed": "119/102",
+			"dexId": [
+				927
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46168",
+			"printed": "120/102",
+			"dexId": [
+				308
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46169",
+			"printed": "121/102",
+			"dexId": [
+				968
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46170",
+			"printed": "122/102",
+			"dexId": [
+				1024
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46171",
+			"printed": "123/102",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46172",
+			"printed": "124/102",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46173",
+			"printed": "125/102",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46174",
+			"printed": "126/102",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7-127": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46175",
+			"printed": "127/102",
+			"dexId": [
+				1019
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-128": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46176",
+			"printed": "128/102",
+			"dexId": [
+				596
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-129": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46177",
+			"printed": "129/102",
+			"dexId": [
+				927
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-130": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46178",
+			"printed": "130/102",
+			"dexId": [
+				1024
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-131": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46179",
+			"printed": "131/102",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-132": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46180",
+			"printed": "132/102",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7-133": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46181",
+			"printed": "133/102",
+			"dexId": [
+				1024
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7-134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46182",
+			"printed": "134/102",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7-135": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46183",
+			"printed": "135/102",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46240",
+			"printed": "011/064",
+			"dexId": [
+				646
+			]
+		},
+		"SV7a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46248",
+			"printed": "019/064",
+			"dexId": [
+				380
+			]
+		},
+		"SV7a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46256",
+			"printed": "027/064",
+			"dexId": [
+				330
+			]
+		},
+		"SV7a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46266",
+			"printed": "037/064",
+			"dexId": [
+				1018
+			]
+		},
+		"SV7a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46269",
+			"printed": "040/064",
+			"dexId": [
+				103
+			]
+		},
+		"SV7a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46280",
+			"printed": "051/064",
+			"dexId": [
+				967
+			]
+		},
+		"SV7a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46281",
+			"printed": "052/064",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "4e5b1d18cb5e2653750974af0caedb28"
+		},
+		"SV7a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46285",
+			"printed": "056/064",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "798171904e2e756c98a9ed0b12b67e7c"
+		},
+		"SV7a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46293",
+			"printed": "064/064",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "cc00c84313e3612cdc1788587e8d6d48"
+		},
+		"SV7a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46311",
+			"printed": "065/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46312",
+			"printed": "066/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46313",
+			"printed": "067/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46314",
+			"printed": "068/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46315",
+			"printed": "069/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46316",
+			"printed": "070/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46317",
+			"printed": "071/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46318",
+			"printed": "072/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46319",
+			"printed": "073/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46320",
+			"printed": "074/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46321",
+			"printed": "075/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46322",
+			"printed": "076/064",
+			"rarity": "Art Rare (AR)"
+		},
+		"SV7a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46323",
+			"printed": "077/064",
+			"dexId": [
+				646
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46324",
+			"printed": "078/064",
+			"dexId": [
+				380
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46325",
+			"printed": "079/064",
+			"dexId": [
+				330
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46326",
+			"printed": "080/064",
+			"dexId": [
+				1018
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46327",
+			"printed": "081/064",
+			"dexId": [
+				103
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46328",
+			"printed": "082/064",
+			"dexId": [
+				967
+			],
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46329",
+			"printed": "083/064",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46330",
+			"printed": "084/064",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46331",
+			"printed": "085/064",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46332",
+			"printed": "086/064",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV7a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46333",
+			"printed": "087/064",
+			"dexId": [
+				380
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46334",
+			"printed": "088/064",
+			"dexId": [
+				1018
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46335",
+			"printed": "089/064",
+			"dexId": [
+				103
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46336",
+			"printed": "090/064",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46337",
+			"printed": "091/064",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV7a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46338",
+			"printed": "092/064",
+			"dexId": [
+				103
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46339",
+			"printed": "093/064",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV7a-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46340",
+			"printed": "094/064",
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV8a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46664",
+			"printed": "003/187",
+			"dexId": [
+				470
+			]
+		},
+		"SV8a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46671",
+			"printed": "010/187",
+			"dexId": [
+				1019
+			]
+		},
+		"SV8a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46677",
+			"printed": "016/187",
+			"dexId": [
+				1010
+			]
+		},
+		"SV8a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46680",
+			"printed": "019/187",
+			"dexId": [
+				1013
+			]
+		},
+		"SV8a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46681",
+			"printed": "020/187",
+			"dexId": [
+				1017
+			]
+		},
+		"SV8a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46683",
+			"printed": "022/187",
+			"dexId": [
+				136
+			]
+		},
+		"SV8a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46687",
+			"printed": "026/187",
+			"dexId": [
+				1017
+			]
+		},
+		"SV8a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46688",
+			"printed": "027/187",
+			"dexId": [
+				1020
+			]
+		},
+		"SV8a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46692",
+			"printed": "031/187",
+			"dexId": [
+				134
+			]
+		},
+		"SV8a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46700",
+			"printed": "039/187",
+			"dexId": [
+				445
+			]
+		},
+		"SV8a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46702",
+			"printed": "041/187",
+			"dexId": [
+				471
+			]
+		},
+		"SV8a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46707",
+			"printed": "046/187",
+			"dexId": [
+				964
+			]
+		},
+		"SV8a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46710",
+			"printed": "049/187",
+			"dexId": [
+				1009
+			]
+		},
+		"SV8a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46711",
+			"printed": "050/187",
+			"dexId": [
+				1017
+			]
+		},
+		"SV8a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46713",
+			"printed": "052/187",
+			"dexId": [
+				135
+			]
+		},
+		"SV8a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46715",
+			"printed": "054/187",
+			"dexId": [
+				992
+			]
+		},
+		"SV8a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46717",
+			"printed": "056/187",
+			"dexId": [
+				995
+			]
+		},
+		"SV8a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46724",
+			"printed": "063/187",
+			"dexId": [
+				196
+			]
+		},
+		"SV8a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46730",
+			"printed": "069/187",
+			"dexId": [
+				700
+			]
+		},
+		"SV8a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46735",
+			"printed": "074/187",
+			"dexId": [
+				1006
+			]
+		},
+		"SV8a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46739",
+			"printed": "078/187",
+			"dexId": [
+				1023
+			]
+		},
+		"SV8a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46749",
+			"printed": "088/187",
+			"dexId": [
+				989
+			]
+		},
+		"SV8a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46752",
+			"printed": "091/187",
+			"dexId": [
+				1017
+			]
+		},
+		"SV8a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46754",
+			"printed": "093/187",
+			"dexId": [
+				197
+			]
+		},
+		"SV8a-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46762",
+			"printed": "101/187",
+			"dexId": [
+				1005
+			]
+		},
+		"SV8a-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46763",
+			"printed": "102/187",
+			"dexId": [
+				1014
+			]
+		},
+		"SV8a-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46764",
+			"printed": "103/187",
+			"dexId": [
+				1015
+			]
+		},
+		"SV8a-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46765",
+			"printed": "104/187",
+			"dexId": [
+				1016
+			]
+		},
+		"SV8a-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46766",
+			"printed": "105/187",
+			"dexId": [
+				1025
+			]
+		},
+		"SV8a-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46778",
+			"printed": "117/187",
+			"dexId": [
+				1000
+			]
+		},
+		"SV8a-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46781",
+			"printed": "120/187",
+			"dexId": [
+				887
+			]
+		},
+		"SV8a-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46785",
+			"printed": "124/187",
+			"dexId": [
+				1021
+			]
+		},
+		"SV8a-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46787",
+			"printed": "126/187",
+			"dexId": [
+				133
+			]
+		},
+		"SV8a-134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46795",
+			"printed": "134/187",
+			"dexId": [
+				901
+			]
+		},
+		"SV8a-136": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46797",
+			"printed": "136/187",
+			"dexId": [
+				1024
+			]
+		},
+		"SV8a-142": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46803",
+			"printed": "142/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "ba382ed90dd7c4bcb568c23172ed4aeb"
+		},
+		"SV8a-146": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46807",
+			"printed": "146/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "1e657dd5c80e9446e0bbf659409cdf10"
+		},
+		"SV8a-148": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46809",
+			"printed": "148/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "f522ed8ef9f8bf740efe688d92b7c704"
+		},
+		"SV8a-149": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46810",
+			"printed": "149/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "1c6cff98b8a799e2a60c5e6ac75e63a0"
+		},
+		"SV8a-152": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46813",
+			"printed": "152/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "2c919a7218c285550a4426fed19477f2"
+		},
+		"SV8a-159": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46820",
+			"printed": "159/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "d947127406a5e72df6558fe401652bbf"
+		},
+		"SV8a-184": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46845",
+			"printed": "184/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "a16868cfd5470e4f72601d1fa84843de"
+		},
+		"SV8a-187": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46848",
+			"printed": "187/187",
+			"rarity": "ACE SPEC Rare (ACE)",
+			"sourceFront": "4741b8ce6c13a0d5015b8b9f80afbe01"
+		},
+		"SV8a-188": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47109",
+			"printed": "188/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-189": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47110",
+			"printed": "189/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-190": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47111",
+			"printed": "190/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-191": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47112",
+			"printed": "191/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-192": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47113",
+			"printed": "192/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-193": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47114",
+			"printed": "193/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-194": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47115",
+			"printed": "194/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-195": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47116",
+			"printed": "195/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-196": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47117",
+			"printed": "196/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-197": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47118",
+			"printed": "197/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-198": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47119",
+			"printed": "198/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-199": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47120",
+			"printed": "199/187",
+			"rarity": "Super Rare (SR)"
+		},
+		"SV8a-200": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47121",
+			"printed": "200/187",
+			"dexId": [
+				470
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-201": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47122",
+			"printed": "201/187",
+			"dexId": [
+				1017
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-202": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47123",
+			"printed": "202/187",
+			"dexId": [
+				136
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-203": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47124",
+			"printed": "203/187",
+			"dexId": [
+				937
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-204": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47125",
+			"printed": "204/187",
+			"dexId": [
+				1017
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-205": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47126",
+			"printed": "205/187",
+			"dexId": [
+				134
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-206": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47127",
+			"printed": "206/187",
+			"dexId": [
+				471
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-207": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47128",
+			"printed": "207/187",
+			"dexId": [
+				964
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-208": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47129",
+			"printed": "208/187",
+			"dexId": [
+				1017
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-209": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47130",
+			"printed": "209/187",
+			"dexId": [
+				135
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-210": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47131",
+			"printed": "210/187",
+			"dexId": [
+				992
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-211": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47132",
+			"printed": "211/187",
+			"dexId": [
+				196
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-212": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47133",
+			"printed": "212/187",
+			"dexId": [
+				700
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-213": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47134",
+			"printed": "213/187",
+			"dexId": [
+				1006
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-214": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47135",
+			"printed": "214/187",
+			"dexId": [
+				1023
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-215": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47136",
+			"printed": "215/187",
+			"dexId": [
+				989
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-216": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47137",
+			"printed": "216/187",
+			"dexId": [
+				1017
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-217": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47138",
+			"printed": "217/187",
+			"dexId": [
+				197
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-218": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47139",
+			"printed": "218/187",
+			"dexId": [
+				1005
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-219": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47140",
+			"printed": "219/187",
+			"dexId": [
+				1025
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-220": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47141",
+			"printed": "220/187",
+			"dexId": [
+				1000
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-221": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47142",
+			"printed": "221/187",
+			"dexId": [
+				887
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-222": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47143",
+			"printed": "222/187",
+			"dexId": [
+				1021
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-223": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47144",
+			"printed": "223/187",
+			"dexId": [
+				133
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-224": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47145",
+			"printed": "224/187",
+			"dexId": [
+				133
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-225": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47146",
+			"printed": "225/187",
+			"dexId": [
+				901
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-226": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47147",
+			"printed": "226/187",
+			"dexId": [
+				1024
+			],
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-227": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47148",
+			"printed": "227/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-228": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47149",
+			"printed": "228/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-229": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47150",
+			"printed": "229/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-230": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47151",
+			"printed": "230/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-231": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47152",
+			"printed": "231/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-232": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47153",
+			"printed": "232/187",
+			"rarity": "Special Art Rare (SAR)"
+		},
+		"SV8a-233": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47154",
+			"printed": "233/187",
+			"dexId": [
+				1010
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV8a-234": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47155",
+			"printed": "234/187",
+			"dexId": [
+				1017
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV8a-235": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47156",
+			"printed": "235/187",
+			"dexId": [
+				1009
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV8a-236": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47157",
+			"printed": "236/187",
+			"dexId": [
+				25
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SV8a-237": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/47158",
+			"printed": "237/187",
+			"dexId": [
+				1024
+			],
+			"rarity": "Ultra Rare (UR)"
+		},
+		"SVK-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46072",
+			"printed": "001/044",
+			"dexId": [
+				6
+			]
+		},
+		"SVK-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46073",
+			"printed": "002/044",
+			"dexId": [
+				457
+			]
+		},
+		"SVK-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46075",
+			"printed": "004/044",
+			"dexId": [
+				658
+			]
+		},
+		"SVK-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46076",
+			"printed": "005/044",
+			"dexId": [
+				65
+			]
+		},
+		"SVK-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46077",
+			"printed": "006/044",
+			"dexId": [
+				151
+			]
+		},
+		"SVK-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46080",
+			"printed": "009/044",
+			"dexId": [
+				18
+			]
+		},
+		"SVK-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46083",
+			"printed": "012/044",
+			"dexId": [
+				931
+			]
+		},
+		"SVLN-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46210",
+			"printed": "005/022",
+			"dexId": [
+				700
+			]
+		},
+		"SVLS-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/46189",
+			"printed": "006/022",
+			"dexId": [
+				937
+			]
+		}
+	}
+}

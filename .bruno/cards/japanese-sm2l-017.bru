@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM2L-017
+  type: http
+  seq: 880
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM2L-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM2L-017
+  res.body.name: eq アローラゴローニャ
+  res.body.attacks[1].name: eq ヘビーボンバー
+  res.body.attacks[1].damage: eq 200-
+}

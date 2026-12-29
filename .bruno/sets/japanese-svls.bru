@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SVLS checklist
+  type: http
+  seq: 236
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVLS
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLS
+  res.body.name: eq スターターセット テラスタイプ：ステラ ソウブレイズex
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 25
+  res.body.cards.length: eq 25
+}
+
+tests {
+  test("Japanese SVLS has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 22 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIR", "MET", "PSY")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVLS-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ロコン")
+    expect(cards.find(card => card.localId === "PSY").name).to.equal("基本超エネルギー")
+    expect(cards.find(card => card.localId === "022").name).to.equal("ボスの指令")
+  })
+}

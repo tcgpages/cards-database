@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM9b-025
+  type: http
+  seq: 889
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM9b-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM9b-025
+  res.body.name: eq ゴローニャ
+  res.body.attacks[1].name: eq ヘビーボンバー
+  res.body.attacks[1].damage: eq 180-
+}

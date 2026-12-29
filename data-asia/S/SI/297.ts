@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "コドラ",
 		'zh-tw': "可多拉"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Metal", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "メタルクロー",
 			'zh-tw': "金屬爪"
 		},
 
@@ -41,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "鋼の よろいを 岩に ぶつけた ときに 出る 火花の 大きさで 強さを アピールする 習性。" },
+	evolveFrom: { ja: "ココドラ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588007,
+				tcgplayer: 595880,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [305]
 }
 
 export default card

@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Masa",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [324],
 	hp: 130,

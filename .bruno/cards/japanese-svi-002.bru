@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SVI-002 printing
+  type: http
+  seq: 232
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVI-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVI-002
+  res.body.name: eq ニャオハex
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 200
+  res.body.dexId[0]: eq 906
+  res.body.attacks[0].name: eq ひっかく
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 761022
+}

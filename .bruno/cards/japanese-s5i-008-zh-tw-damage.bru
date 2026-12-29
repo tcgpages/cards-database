@@ -1,0 +1,19 @@
+meta {
+  name: Damage on zh-tw S5I-008
+  type: http
+  seq: 900
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/S5I-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S5I-008
+  res.body.name: eq 蘋裹龍VMAX
+  res.body.attacks[0].name: eq 超極巨滾翻回轉
+  res.body.attacks[0].damage: eq 250-
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S9a-083 printed rarity
+  type: http
+  seq: 597
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9a-083
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9a-083
+  res.body.name: eq スターミーV
+  res.body.rarity: eq Character Super Rare
+  res.body.dexId[0]: eq 121
+}

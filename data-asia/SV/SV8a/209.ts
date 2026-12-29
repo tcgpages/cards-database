@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "kantaro",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [135],
 	hp: 260,
 	types: ["Lightning"],
 	stage: "Stage1",

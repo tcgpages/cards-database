@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SLD-001 printing
+  type: http
+  seq: 332
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SLD-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SLD-001
+  res.body.name: eq クロバットV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 180
+  res.body.dexId[0]: eq 169
+  res.body.attacks[0].name: eq どくのキバ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 609690
+}

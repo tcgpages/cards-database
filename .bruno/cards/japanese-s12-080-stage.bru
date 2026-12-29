@@ -1,0 +1,18 @@
+meta {
+  name: Japanese S12-080 stage
+  type: http
+  seq: 612
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12-080
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12-080
+  res.body.name: eq ルギアVSTAR
+  res.body.stage: eq VSTAR
+}

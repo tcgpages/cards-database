@@ -4,14 +4,14 @@ import Set from "../SM12a";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ホミカの演奏",
+		ja: "ホミカ",
 	},
 
 	illustrator: "Jumpei Akasaka",
 	category: "Trainer",
 
 	effect: {
-		ja: "次の相手の番、相手のどくのポケモンは、にげられない。（新しくどくにしたポケモンもふくむ。）",
+		ja: "自分の手札にあるポケモン（「ポケモンGX・EX」をのぞく）を2枚までトラッシュし、その枚数×3枚、自分の山札を引く。",
 	},
 
 	variants: [
@@ -24,7 +24,7 @@ const card: Card = {
 	],
 
 	trainerType: "Supporter",
-	regulationMark: "J",
+	regulationMark: "C",
 	rarity: "Ultra Rare",
 };
 

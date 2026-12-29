@@ -1,0 +1,23 @@
+meta {
+  name: Japanese M-P-169 printing
+  type: http
+  seq: 85
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-169
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-169
+  res.body.name: eq メガヒードランex
+  res.body.category: eq Pokemon
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq J
+  res.body.hp: eq 300
+  res.body.dexId[0]: eq 485
+  res.body.variants_detailed[0].type: eq holo
+}

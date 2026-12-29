@@ -1,0 +1,38 @@
+meta {
+  name: Japanese L-P checklist
+  type: http
+  seq: 371
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/L-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L-P
+  res.body.name: eq LEGEND プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 92
+  res.body.cards.length: eq 92
+}
+
+tests {
+  test("Japanese L-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 79 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(numbers).to.have.length(79)
+    numbers.push(
+      "unnumbered-26199", "unnumbered-26200", "unnumbered-26201", "unnumbered-26202",
+      "unnumbered-26203", "unnumbered-26204", "unnumbered-26205", "unnumbered-26206",
+      "unnumbered-26207", "unnumbered-26208", "unnumbered-26209", "unnumbered-26210",
+      "unnumbered-26211",
+    )
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "L-P-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("メガニウム")
+    expect(cards.find(card => card.localId === "039").name).to.equal("ヒメグマ")
+    expect(cards.find(card => card.localId === "079").name).to.equal("おかいものピカチュウ")
+  })
+}

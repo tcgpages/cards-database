@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SPD-002 printing
+  type: http
+  seq: 335
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SPD-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SPD-002
+  res.body.name: eq ネオラントV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 170
+  res.body.dexId[0]: eq 457
+  res.body.attacks[0].name: eq アクアリターン
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 667495
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 594038
+}

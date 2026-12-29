@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヤジロン",
 		'zh-tw': "天秤偶"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "じばく",
 			'zh-tw': "自爆"
 		},
 
 		effect: {
+			ja: "このポケモンにも60ダメージ。",
 			'zh-tw': "這隻寶可夢也受到60點傷害。"
 		},
 
@@ -38,7 +41,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "古代 遺跡で 発見された。 回転 しながら 移動。 夜 眠る ときも 一本足だ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587890,
+				tcgplayer: 595739,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [343]
 }
 
 export default card

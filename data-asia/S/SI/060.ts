@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ビクティニVMAX",
 		'zh-tw': "比克提尼VMAX"
 	},
 
@@ -16,20 +17,24 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひろがるほのお",
 			'zh-tw': "火焰鋪展"
 		},
 
 		effect: {
+			ja: "自分のトラッシュから炎エネルギーを3枚まで選び、自分のポケモンに好きなようにつける。",
 			'zh-tw': "從自己的棄牌區選擇最多3張【火】能量卡，以任意方式附於自己的寶可夢身上。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ダイビクトリー",
 			'zh-tw': "極巨勝利"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンが「ポケモンV」なら、120ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為「寶可夢【V】」，則增加120點傷害。"
 		},
 
@@ -43,7 +48,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ビクティニV" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587770,
+				tcgplayer: 595591,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [494]
 }
 
 export default card

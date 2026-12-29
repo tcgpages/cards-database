@@ -1,0 +1,46 @@
+import { Card } from "../../../interfaces"
+import Set from "../S1H"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "イエッサンV" },
+	illustrator: "5ban Graphics",
+	category: "Pokemon",
+	hp: 180,
+	types: ["Psychic"],
+	stage: "Basic",
+	suffix: "V",
+
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "こころくばり" },
+			effect: { ja: "自分の番に1回使える。自分のバトルポケモンのHPを「20」回復する。" },
+		},
+	],
+
+	attacks: [
+		{
+			name: { ja: "サイコキネシス" },
+			cost: ["Psychic", "Colorless", "Colorless"],
+			effect: { ja: "相手のバトルポケモンについているエネルギーの数×60ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Darkness", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-30" }],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 568462 },
+		},
+	],
+	regulationMark: "D",
+	rarity: "Ultra Rare",
+	dexId: [876],
+}
+
+export default card

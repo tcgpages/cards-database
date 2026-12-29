@@ -1,0 +1,22 @@
+meta {
+  name: Japanese S8b-GRA printing
+  type: http
+  seq: 144
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8b-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8b-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq None
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 577543
+  res.body.energyType: eq Normal
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メリープ",
 		'zh-tw': "咩利羊"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うしろげり",
 			'zh-tw': "後踢"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "エレキボール",
 			'zh-tw': "電球"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "綿毛が こすれ 電気が たまる。 かわいいからと 素手で 触ると バチッと 痺れて 痛いのだ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587843,
+				tcgplayer: 595680,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [179]
 }
 
 export default card

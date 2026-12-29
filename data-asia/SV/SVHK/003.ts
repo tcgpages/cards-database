@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "爆焰龜獸",
@@ -57,4 +58,45 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "バクガメス" },
+	illustrator: "Shigenori Negishi",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Fire"],
+
+	description: { ja: "爆薬で コーティングされた  甲羅を 背負う。 攻撃してきた  敵を 大爆発で 返り討ち。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "はきだしショット" },
+			cost: ["Fire", "Colorless"],
+			effect: { ja: "相手のベンチポケモン1匹に、40ダメージ。［ベンチは弱点・抵抗力を計算しない。］" },
+		},
+		{
+			name: { ja: "ばくねつほう" },
+			damage: 100,
+			cost: ["Fire", "Fire", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Water", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752226 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [776],
+}
+
+export const localized = { ja }
 export default card

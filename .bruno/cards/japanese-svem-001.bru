@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVEM-001 printing
+  type: http
+  seq: 258
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVEM-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVEM-001
+  res.body.name: eq ミュウツーex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 230
+  res.body.dexId[0]: eq 150
+  res.body.attacks[0].name: eq トランスチャージ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 734218
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 588998
+}

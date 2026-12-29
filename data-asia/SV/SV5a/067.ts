@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Yukihiro Tada",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [127],
 	hp: 110,

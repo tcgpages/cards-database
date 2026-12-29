@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "イーブイ",
 	},
 
-	illustrator: "UKUMO uiti",
+	illustrator: "HACCAN",
 	category: "Pokemon",
 	hp: 70,
 	types: ["Colorless"],
@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "ひとやすみ" },
+			effect: { ja: "このポケモンのHPを「20」回復する。" },
 			cost: ["Colorless"],
 		},
 		{
@@ -36,6 +37,7 @@ const card: Card = {
 	variants: [{ type: "normal" }],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [133],
 };

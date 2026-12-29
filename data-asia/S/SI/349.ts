@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ムーランドV",
 		'zh-tw': "長毛狗V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "おかわりファング",
 			'zh-tw': "再續獠牙"
 		},
 
 		effect: {
+			ja: "このワザのダメージで、相手のたねポケモンがきぜつしたなら、サイドを1枚多くとる。",
 			'zh-tw': "若這個招式的傷害將對手的【基礎】寶可夢【氣絕】，則多獲得1張獎賞卡。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ワイルドタックル",
 			'zh-tw': "狂野衝撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 588059 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [508]
 }
 
 export default card

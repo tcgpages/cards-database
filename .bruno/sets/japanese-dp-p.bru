@@ -1,0 +1,33 @@
+meta {
+  name: Japanese DP-P checklist
+  type: http
+  seq: 750
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DP-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP-P
+  res.body.name: eq DP プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 164
+  res.body.cards.length: eq 164
+}
+
+tests {
+  test("Japanese DP-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 127 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("unnumbered-18504", "unnumbered-18505", "unnumbered-20026", "unnumbered-20514", "unnumbered-7000", "unnumbered-7001", "unnumbered-7002", "unnumbered-7003", "unnumbered-7004", "unnumbered-7005", "unnumbered-7006", "unnumbered-7007", "unnumbered-7008", "unnumbered-7009", "unnumbered-7010", "unnumbered-7011", "unnumbered-7012", "unnumbered-7013", "unnumbered-7014", "unnumbered-7015", "unnumbered-7016", "unnumbered-7017", "unnumbered-7018", "unnumbered-7019", "unnumbered-7020", "unnumbered-7021", "unnumbered-7022", "unnumbered-7023", "unnumbered-7024", "unnumbered-9001", "unnumbered-9002", "unnumbered-9003", "unnumbered-9004", "unnumbered-9005", "unnumbered-9006", "unnumbered-9007", "unnumbered-9008")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DP-P-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("リオル")
+    expect(cards.find(card => card.localId === "127").name).to.equal("カビゴンLV.X")
+    expect(cards.find(card => card.localId === "unnumbered-7000").name).to.equal("バトルロードスタジアム")
+    expect(cards.find(card => card.localId === "unnumbered-20514").name).to.equal("トロピカルウインド")
+  })
+}

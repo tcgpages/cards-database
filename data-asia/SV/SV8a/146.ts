@@ -13,7 +13,7 @@ const card: Card = {
 	},
 
 	illustrator: "inose yukie",
-	rarity: "None",
+	rarity: "ACE SPEC Rare",
 	category: "Trainer",
 
 	effect: {

@@ -1,0 +1,32 @@
+meta {
+  name: Japanese PW checklist
+  type: http
+  seq: 733
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PW
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PW
+  res.body.name: eq ピカチュウ ワールド
+  res.body.cardCount.official: eq 2
+  res.body.cardCount.total: eq 2
+  res.body.cards.length: eq 2
+}
+
+tests {
+  test("Japanese PW has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = [
+      "unnumbered-26189", "unnumbered-26190",
+    ]
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PW-" + n))
+    expect(cards.find(card => card.localId === "unnumbered-26189").name).to.equal("ピカチュウ")
+    expect(cards.find(card => card.localId === "unnumbered-26190").name).to.equal("ピカチュウ")
+  })
+}

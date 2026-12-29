@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ズルズキン",
 		'zh-tw': "頭巾混混"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "おどしとる",
 			'zh-tw': "恐嚇掠奪"
 		},
 
 		effect: {
+			ja: "相手の手札からオモテを見ないで1枚選び、トラッシュする。",
 			'zh-tw': "在不看正面的情況下，選擇1張對手的手牌，將其丟棄。"
 		},
 
@@ -40,7 +44,27 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "とても 荒っぽい 性格だが 家族や 仲間や 縄張りは 大切にする ところがある。" },
+	evolveFrom: { ja: "ズルッグ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587988,
+				tcgplayer: 595856,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595857 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [560]
 }
 
 export default card

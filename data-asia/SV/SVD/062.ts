@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メグロコ",
 		'zh-tw': "黑眼鱷"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "砂の中に 潜り 泳ぐように 移動。 敵に みつからないためと 体温を 下げない 知恵 なのだ。",
 		'zh-tw': "潛藏在沙中像游泳一樣移動。這是種兼具不被敵人發現和 保持體溫效果的生存智慧。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かじる",
 			'zh-tw': "咬"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ぶつかる",
 			'zh-tw': "衝撞"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721114,
+				tcgplayer: 588835,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [551]
 }
 
 export default card

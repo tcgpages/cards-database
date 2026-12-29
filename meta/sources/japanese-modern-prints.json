@@ -1,0 +1,624 @@
+{
+	"description": "Restore Japanese printed regulation marks and three MEGA printing details.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"M1L": {
+			"official": 63,
+			"total": 92
+		},
+		"M1S": {
+			"official": 63,
+			"total": 92
+		},
+		"M3": {
+			"official": 80,
+			"total": 117
+		},
+		"M5": {
+			"official": 81,
+			"total": 118
+		},
+		"M6a": {
+			"official": 103,
+			"total": 176
+		},
+		"S10D": {
+			"official": 67,
+			"total": 88
+		},
+		"SV11B": {
+			"official": 86,
+			"total": 174
+		},
+		"SV5K": {
+			"official": 71,
+			"total": 100
+		},
+		"SV5M": {
+			"official": 71,
+			"total": 100
+		}
+	},
+	"method": [
+		"Checked the marks on all 117 M3 fronts. Keep I for 101, 102, 104 and 109. Use J on the other 113 cards, including the remaining secret prints. The four unchanged reprints are included for verification.",
+		"Ten individual reprints in seven other sets retain earlier marks on their own fronts. For SV5M 065 both the linked Traditional Chinese and Thai official pages also show G. All localized names stay in place.",
+		"The old-style Mega Gardevoir EX on M6a 156 uses the Japanese search title and existing XY 092 spelling. Keep the MEGA stage and EX suffix. The M1S fronts identify one retreat on Raikou and Tetsu Kayama on Ninjask.",
+		"Do not alter identifiers, set counts, artwork, rarity or product references."
+	],
+	"checklists": [
+		"https://asia.pokemon-card.com/tw/card-search/detail/9906/",
+		"https://asia.pokemon-card.com/th/card-search/detail/7961/"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"mega-brave": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mega-brave.json",
+				"sha256": "cf2e35c91ef02b60027972fa8c6f028940bca46db14909abfcdd7a4868f2a727"
+			},
+			"mega-symphonia": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mega-symphonia.json",
+				"sha256": "618c5d2f13cda24e6445964b58ab441a45ab1a53f6bddd48fda75c005607439d"
+			},
+			"nihil-zero": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/nihil-zero.json",
+				"sha256": "99bf9dbd9ff40a279e74536da0d8c4ed7277c34754da9380949b75cf4a9450c6"
+			},
+			"abyss-eye": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/abyss-eye.json",
+				"sha256": "176f823f99b459502fd9e22fa5f6b474c3cbbf3bab7438edd64bd1be11d1360b"
+			},
+			"30th-celebration": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/30th-celebration.json",
+				"sha256": "9619bb5eb9438d88874e0d6178315e969aded12bd059205c8683bd8c69013fd0"
+			},
+			"time-gazer": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/time-gazer.json",
+				"sha256": "e4169f99e1688354f1b24a4103656c60242633ece4063f5daec89aacaf1a69a7"
+			},
+			"black-bolt": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/black-bolt.json",
+				"sha256": "7828573d84e2a681e07f5ccc5847689d53cdb957fea522231349b7ebfcac532c"
+			},
+			"wild-force": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/wild-force.json",
+				"sha256": "acad93ab8ea8bacde6119a1d2e76a90593bdd76da85b051a3fef6d774c14953d"
+			},
+			"cyber-judge": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/cyber-judge.json",
+				"sha256": "9216c6ecc71e62de5a1000c91f7a8fed284490d72ef848d5e2824c523fc23660"
+			}
+		}
+	},
+	"cards": {
+		"M1L-083": {
+			"sourceFront": "1036f64e564b8c3cdc9ffd3ac5c0effc",
+			"regulationMark": "H"
+		},
+		"M1S-030": {
+			"sourceFront": "2b4752aa186ff457690d2ce8bbf6545a",
+			"official": "https://www.pokemon-card.com/card-search/details.php/card/47826/regu/all",
+			"retreat": 1
+		},
+		"M1S-065": {
+			"sourceFront": "1e5131efe3b82b037c610971a4078496",
+			"official": "https://www.pokemon-card.com/card-search/details.php/card/48451/regu/all",
+			"illustrator": "Tetsu Kayama"
+		},
+		"M1S-081": {
+			"sourceFront": "b872ca62813ac1973e4d81e07dd028f1",
+			"regulationMark": "H"
+		},
+		"M3-001": {
+			"sourceFront": "4ae06ed7f772b05906f96b4ed50e0c0c",
+			"regulationMark": "J"
+		},
+		"M3-002": {
+			"sourceFront": "ab89aebb38883635a9c4c944a5aa03c6",
+			"regulationMark": "J"
+		},
+		"M3-003": {
+			"sourceFront": "999bdc2743ed0815ea1bf3d478b9dc3b",
+			"regulationMark": "J"
+		},
+		"M3-004": {
+			"sourceFront": "a0db08b51eee6bfeca503ab755cf99c8",
+			"regulationMark": "J"
+		},
+		"M3-005": {
+			"sourceFront": "0e9b14a39613cbfc17eee3884d6a0681",
+			"regulationMark": "J"
+		},
+		"M3-006": {
+			"sourceFront": "d5770b7ae11eadab9a19cfeca8a49c2c",
+			"regulationMark": "J"
+		},
+		"M3-007": {
+			"sourceFront": "5d61cef5b4d64e31565179b8468ebc28",
+			"regulationMark": "J"
+		},
+		"M3-008": {
+			"sourceFront": "3eefac836bbfbe29b2bbe95dcc228a77",
+			"regulationMark": "J"
+		},
+		"M3-009": {
+			"sourceFront": "ecc5ec775f295b2aa879582af17d5a12",
+			"regulationMark": "J"
+		},
+		"M3-010": {
+			"sourceFront": "6b7e6af85d3c47cfc565cb800c8b8d89",
+			"regulationMark": "J"
+		},
+		"M3-011": {
+			"sourceFront": "e84ea85466854208e6220c452ca3296a",
+			"regulationMark": "J"
+		},
+		"M3-012": {
+			"sourceFront": "3822fd9300a4f885ac63ccf12b547fc2",
+			"regulationMark": "J"
+		},
+		"M3-013": {
+			"sourceFront": "864b180ffaec9bc802ceb1322af76b2d",
+			"regulationMark": "J"
+		},
+		"M3-014": {
+			"sourceFront": "af57a0891989d1db9d6009b52a1b225c",
+			"regulationMark": "J"
+		},
+		"M3-015": {
+			"sourceFront": "c540ac14761bc7588d49285ca877611f",
+			"regulationMark": "J"
+		},
+		"M3-016": {
+			"sourceFront": "fc6a6224bfdbd49e4d06058237c4c7b3",
+			"regulationMark": "J"
+		},
+		"M3-017": {
+			"sourceFront": "27ae44ae48d3ae1903dd9cb2c033a27f",
+			"regulationMark": "J"
+		},
+		"M3-018": {
+			"sourceFront": "96521fc7b8a0be2250a612aae2e977fc",
+			"regulationMark": "J"
+		},
+		"M3-019": {
+			"sourceFront": "a7f2420771f6ffcfe4e75e2ba13fac43",
+			"regulationMark": "J"
+		},
+		"M3-020": {
+			"sourceFront": "afcea1c91040f52ae5e7a4bf4aaae88e",
+			"regulationMark": "J"
+		},
+		"M3-021": {
+			"sourceFront": "85e89cf21c9b95dcbe74d1779b208821",
+			"regulationMark": "J"
+		},
+		"M3-022": {
+			"sourceFront": "9f9173838c73908951cc5b815d5091ea",
+			"regulationMark": "J"
+		},
+		"M3-023": {
+			"sourceFront": "ac440c50a6742241fefa620d32e3d590",
+			"regulationMark": "J"
+		},
+		"M3-024": {
+			"sourceFront": "9259fac5ab51da9ace07887e8457fff9",
+			"regulationMark": "J"
+		},
+		"M3-025": {
+			"sourceFront": "6c03a651d1882f083eec75bf7f897e36",
+			"regulationMark": "J"
+		},
+		"M3-026": {
+			"sourceFront": "024b9191c66ead798f8375029b66f1f3",
+			"regulationMark": "J"
+		},
+		"M3-027": {
+			"sourceFront": "b48eabc0ba4d8181c5c691992b345c55",
+			"regulationMark": "J"
+		},
+		"M3-028": {
+			"sourceFront": "f6b172102c7eba7e1e9260ff9f966b9b",
+			"regulationMark": "J"
+		},
+		"M3-029": {
+			"sourceFront": "bb8e31847bc2476da899ddb3632a56ec",
+			"regulationMark": "J"
+		},
+		"M3-030": {
+			"sourceFront": "ebe49a1599ef886e4b82c373032b4062",
+			"regulationMark": "J"
+		},
+		"M3-031": {
+			"sourceFront": "f10ff0c911f274635cbc99462cc98958",
+			"regulationMark": "J"
+		},
+		"M3-032": {
+			"sourceFront": "8f89d4fa4f9f21bbd0d0f58259a9e727",
+			"regulationMark": "J"
+		},
+		"M3-033": {
+			"sourceFront": "6e67592b633e2552bdcc248329d117a0",
+			"regulationMark": "J"
+		},
+		"M3-034": {
+			"sourceFront": "2a0b3c5075b6e468a80496dc90dc53a1",
+			"regulationMark": "J"
+		},
+		"M3-035": {
+			"sourceFront": "4e4567972e7f6d9c4aa66abbe9c67c39",
+			"regulationMark": "J"
+		},
+		"M3-036": {
+			"sourceFront": "7aa8485af23a741ec984206224979847",
+			"regulationMark": "J"
+		},
+		"M3-037": {
+			"sourceFront": "ceff3e32800797f9aaf5adc3054c6ca4",
+			"regulationMark": "J"
+		},
+		"M3-038": {
+			"sourceFront": "70d97f4e3ad27c6fae91004a360b4961",
+			"regulationMark": "J"
+		},
+		"M3-039": {
+			"sourceFront": "e1fc4add8539b2710f1a10e6fb19b35c",
+			"regulationMark": "J"
+		},
+		"M3-040": {
+			"sourceFront": "a85800495bb31dcea37c9c508d7b521e",
+			"regulationMark": "J"
+		},
+		"M3-041": {
+			"sourceFront": "69f3708e6e0d1ca6131c2bc80394c85e",
+			"regulationMark": "J"
+		},
+		"M3-042": {
+			"sourceFront": "5b01d6b3320059102257a37448c35487",
+			"regulationMark": "J"
+		},
+		"M3-043": {
+			"sourceFront": "2dfc78a7f3c2d07a6a69bec042242594",
+			"regulationMark": "J"
+		},
+		"M3-044": {
+			"sourceFront": "8f2721a0c35964f4977958a4e4221c78",
+			"regulationMark": "J"
+		},
+		"M3-045": {
+			"sourceFront": "b8ade4537da34e8571cd018c961a5bd2",
+			"regulationMark": "J"
+		},
+		"M3-046": {
+			"sourceFront": "1bdc539068f9a581897214d45d7dd394",
+			"regulationMark": "J"
+		},
+		"M3-047": {
+			"sourceFront": "a044cb82e89ecf7c6f23e877afb676b8",
+			"regulationMark": "J"
+		},
+		"M3-048": {
+			"sourceFront": "c10bd8e5d78e641d71131c6bc70291e2",
+			"regulationMark": "J"
+		},
+		"M3-049": {
+			"sourceFront": "145ae94cc7bfd99232ad4d38bcaff127",
+			"regulationMark": "J"
+		},
+		"M3-050": {
+			"sourceFront": "19658c354062a4f4f2e0096b5611298c",
+			"regulationMark": "J"
+		},
+		"M3-051": {
+			"sourceFront": "5d2ea8dd5dd347bc3c2da15c9cb64f80",
+			"regulationMark": "J"
+		},
+		"M3-052": {
+			"sourceFront": "b75764741886de75cec4196a49fb2ebc",
+			"regulationMark": "J"
+		},
+		"M3-053": {
+			"sourceFront": "b2350f44620867cccdacdc9451bb7ecf",
+			"regulationMark": "J"
+		},
+		"M3-054": {
+			"sourceFront": "7559580e1d4fa7e38844b30285d45c81",
+			"regulationMark": "J"
+		},
+		"M3-055": {
+			"sourceFront": "8fd775567bd6d8ac150ba9435434c276",
+			"regulationMark": "J"
+		},
+		"M3-056": {
+			"sourceFront": "8c299ca4318334c59464947105be4c39",
+			"regulationMark": "J"
+		},
+		"M3-057": {
+			"sourceFront": "03d1accedc9284c1df34a2efe1894dc0",
+			"regulationMark": "J"
+		},
+		"M3-058": {
+			"sourceFront": "568fb315113be7e060d7d78921b4de89",
+			"regulationMark": "J"
+		},
+		"M3-059": {
+			"sourceFront": "345b35ec4a5adf18a61ddbe61fec571f",
+			"regulationMark": "J"
+		},
+		"M3-060": {
+			"sourceFront": "e1a7d4497c5f1f40e776ecd7f134a145",
+			"regulationMark": "J"
+		},
+		"M3-061": {
+			"sourceFront": "43cd7cb778469f967a1e1c8ff2da8195",
+			"regulationMark": "J"
+		},
+		"M3-062": {
+			"sourceFront": "342c37094bacdec13b008a5cbba168ed",
+			"regulationMark": "J"
+		},
+		"M3-063": {
+			"sourceFront": "1e9f9c14a47649f1fa18c6cc70931471",
+			"regulationMark": "J"
+		},
+		"M3-064": {
+			"sourceFront": "e8c82abbe474fd23cb68fe6b29cfb7b9",
+			"regulationMark": "J"
+		},
+		"M3-065": {
+			"sourceFront": "d374465d16508efde10cc0ae4c43bc69",
+			"regulationMark": "J"
+		},
+		"M3-066": {
+			"sourceFront": "c449127b34ff4096162382ef5c902a32",
+			"regulationMark": "J"
+		},
+		"M3-067": {
+			"sourceFront": "ff725d4b6b7fbbc418b46778208e414c",
+			"regulationMark": "J"
+		},
+		"M3-068": {
+			"sourceFront": "06bbf2980285be5e5867b928b18eda68",
+			"regulationMark": "J"
+		},
+		"M3-069": {
+			"sourceFront": "4ff489a26a8b9f290af3f70543952a61",
+			"regulationMark": "J"
+		},
+		"M3-070": {
+			"sourceFront": "f22c20af046e15478ce326df259b2632",
+			"regulationMark": "J"
+		},
+		"M3-071": {
+			"sourceFront": "35680433ecca2208e53caee319c184e4",
+			"regulationMark": "J"
+		},
+		"M3-072": {
+			"sourceFront": "501dd38981acfa3b82cc530bbb9cd20d",
+			"regulationMark": "J"
+		},
+		"M3-073": {
+			"sourceFront": "4a8d72e67991a064cd3f12903688d6d3",
+			"regulationMark": "J"
+		},
+		"M3-074": {
+			"sourceFront": "bfcf93eea14b6c3734489c3a4ebc1494",
+			"regulationMark": "J"
+		},
+		"M3-075": {
+			"sourceFront": "fb140f6861ffa9726a8f9d8462396761",
+			"regulationMark": "J"
+		},
+		"M3-076": {
+			"sourceFront": "db2c57440475d7e5d6fb290d918fe3e2",
+			"regulationMark": "J"
+		},
+		"M3-077": {
+			"sourceFront": "b8dbb90a9f61a86fe4d8c84212bfabff",
+			"regulationMark": "J"
+		},
+		"M3-078": {
+			"sourceFront": "e4cb0177e5ffef4b34394e1a5878553b",
+			"regulationMark": "J"
+		},
+		"M3-079": {
+			"sourceFront": "a12469f27952f4e94ef10d94826d08c4",
+			"regulationMark": "J"
+		},
+		"M3-080": {
+			"sourceFront": "cfecc6de47c782e705eb6c62039f7422",
+			"regulationMark": "J"
+		},
+		"M3-081": {
+			"sourceFront": "21c57ee1402d1db1bb7e3a3c4c5f8a76",
+			"regulationMark": "J"
+		},
+		"M3-082": {
+			"sourceFront": "31cab4e2f27fd045065971eaca894e74",
+			"regulationMark": "J"
+		},
+		"M3-083": {
+			"sourceFront": "4eca9e7d27180e64ea1c79c4923a922f",
+			"regulationMark": "J"
+		},
+		"M3-084": {
+			"sourceFront": "34891af04538165b4aa796de9dec929a",
+			"regulationMark": "J"
+		},
+		"M3-085": {
+			"sourceFront": "a4a42e9795bd69f1635f2fcf55487096",
+			"regulationMark": "J"
+		},
+		"M3-086": {
+			"sourceFront": "8a27697c1d3e1c857d898f1eb75e19d0",
+			"regulationMark": "J"
+		},
+		"M3-087": {
+			"sourceFront": "d1c1f304c3d9ec984437ff80a95fabff",
+			"regulationMark": "J"
+		},
+		"M3-088": {
+			"sourceFront": "d8c511a7fa9bc4701b5237da97f76674",
+			"regulationMark": "J"
+		},
+		"M3-089": {
+			"sourceFront": "16b47c9eec893b03004d093daf798e8f",
+			"regulationMark": "J"
+		},
+		"M3-090": {
+			"sourceFront": "f109b511b00649baea7cfd651abfb730",
+			"regulationMark": "J"
+		},
+		"M3-091": {
+			"sourceFront": "d3225cd39666b1dbfc76f11ee97a2c18",
+			"regulationMark": "J"
+		},
+		"M3-092": {
+			"sourceFront": "26de7f46f010be56064c1ec3e70830fc",
+			"regulationMark": "J"
+		},
+		"M3-093": {
+			"sourceFront": "4a8988cb67d2ca50635ed6c31b35e8cb",
+			"regulationMark": "J"
+		},
+		"M3-094": {
+			"sourceFront": "ccfdd0b385bb5ea5e4f72b5ab1acf670",
+			"regulationMark": "J"
+		},
+		"M3-095": {
+			"sourceFront": "c9e7127dd1924f7820cb332712f2d584",
+			"regulationMark": "J"
+		},
+		"M3-096": {
+			"sourceFront": "29752411595c32a4a6b65355eb720082",
+			"regulationMark": "J"
+		},
+		"M3-097": {
+			"sourceFront": "562ded9f481a8e8b346404acf3d7e2b2",
+			"regulationMark": "J"
+		},
+		"M3-098": {
+			"sourceFront": "d69b119fe15004711243f977f3d899e8",
+			"regulationMark": "J"
+		},
+		"M3-099": {
+			"sourceFront": "6ef0ae46607e151c1f8d06186ca5e3f8",
+			"regulationMark": "J"
+		},
+		"M3-100": {
+			"sourceFront": "3efde4832f618e389ecb84be0b17c95f",
+			"regulationMark": "J"
+		},
+		"M3-103": {
+			"sourceFront": "1cfe5267fa3d36ea8792d07aeb1e53d8",
+			"regulationMark": "J"
+		},
+		"M3-105": {
+			"sourceFront": "60481ae499171f9c3802b38ba0b15395",
+			"regulationMark": "J"
+		},
+		"M3-106": {
+			"sourceFront": "0d1fd8908e66a7215bfb30cf04b543a8",
+			"regulationMark": "J"
+		},
+		"M3-107": {
+			"sourceFront": "c783c02bb37cf6faf9f3d3bb1f9c4047",
+			"regulationMark": "J"
+		},
+		"M3-108": {
+			"sourceFront": "7cf2888adeb3e07e1cf6d1222d5c499f",
+			"regulationMark": "J"
+		},
+		"M3-110": {
+			"sourceFront": "6553891589939c04e352b0b8f888ddd7",
+			"regulationMark": "J"
+		},
+		"M3-111": {
+			"sourceFront": "5e6c4f375549d3cc4f9a901989b947d2",
+			"regulationMark": "J"
+		},
+		"M3-112": {
+			"sourceFront": "93ad164f0384359459108f331ae48094",
+			"regulationMark": "J"
+		},
+		"M3-113": {
+			"sourceFront": "b1f1109f933b674793dd822c9277f2f3",
+			"regulationMark": "J"
+		},
+		"M3-114": {
+			"sourceFront": "4762b71708f74e425bc6479b290ee003",
+			"regulationMark": "J"
+		},
+		"M3-115": {
+			"sourceFront": "1abca522718d008febbf8389e2b7727f",
+			"regulationMark": "J"
+		},
+		"M3-116": {
+			"sourceFront": "4f79f70ff161f887bc4f9c4421f46317",
+			"regulationMark": "J"
+		},
+		"M3-117": {
+			"sourceFront": "558da64b694c2288bc9eeb760fc8c01b",
+			"regulationMark": "J"
+		},
+		"M5-102": {
+			"sourceFront": "72b34c881676cb5f07d870abdc3e34fa",
+			"regulationMark": "I"
+		},
+		"M5-103": {
+			"sourceFront": "cdd402f9d0926c3ac046e2773d4a8581",
+			"regulationMark": "I"
+		},
+		"M5-107": {
+			"sourceFront": "cfd4ce90d9515f930540552ea3422826",
+			"regulationMark": "I"
+		},
+		"M6a-156": {
+			"sourceFront": "8179f237da11f2d5381e9a4c2e3499aa",
+			"official": "https://www.pokemon-card.com/card-search/details.php/card/50732/regu/all",
+			"name": "メガサーナイトEX"
+		},
+		"S10D-088": {
+			"sourceFront": "d29f85f178468948082f89581627b851",
+			"regulationMark": "E"
+		},
+		"SV11B-080": {
+			"sourceFront": "dfe747afa892ef148471acf53a73fa02",
+			"regulationMark": "H"
+		},
+		"SV11B-084": {
+			"sourceFront": "d6837f84e93bc9fc8da6eb263a549830",
+			"regulationMark": "G"
+		},
+		"SV5K-065": {
+			"sourceFront": "61e049cef2465bf2086c389c5e993d11",
+			"regulationMark": "G"
+		},
+		"SV5M-065": {
+			"sourceFront": "1bef8c1e62baad9b7ad9f9a5ea263fe8",
+			"regulationMark": "G"
+		}
+	},
+	"verifiedUnchanged": {
+		"M3-101": {
+			"sourceFront": "53151814bbd5c29d33d7da873379cc7c",
+			"regulationMark": "I"
+		},
+		"M3-102": {
+			"sourceFront": "ab5529526acc9509d74015074b05770c",
+			"regulationMark": "I"
+		},
+		"M3-104": {
+			"sourceFront": "b0dadcc1c1bbbaed496fcd2f718822a9",
+			"regulationMark": "I"
+		},
+		"M3-109": {
+			"sourceFront": "e7380c3f0b7d67771d8911aa4444b7a5",
+			"regulationMark": "I"
+		}
+	}
+}

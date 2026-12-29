@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "霓虹魚V",
@@ -59,4 +60,48 @@ const card: Card = {
 	regulationMark: "F"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ネオラントV" },
+	illustrator: "takuyoa",
+	category: "Pokemon",
+	hp: 170,
+	types: ["Water"],
+	stage: "Basic",
+	suffix: "V",
+
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "ルミナスサイン" },
+			effect: { ja: "自分の番に、このカードを手札からベンチに出したとき、1回使える。自分の山札からサポートを1枚選び、相手に見せて、手札に加える。そして山札を切る。" },
+		},
+	],
+
+	attacks: [
+		{
+			name: { ja: "アクアリターン" },
+			damage: 120,
+			cost: ["Water", "Colorless", "Colorless"],
+			effect: { ja: "このポケモンと、ついているすべてのカードを、自分の山札にもどして切る。" },
+		},
+	],
+
+	weaknesses: [{ type: "Lightning", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752255 },
+		},
+	],
+	regulationMark: "F",
+	rarity: "None",
+	dexId: [457],
+}
+
+export const localized = { ja }
 export default card

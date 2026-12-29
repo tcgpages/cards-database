@@ -1,0 +1,4016 @@
+{
+	"description": "Japanese Diamond & Pearl expansion printings.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"DP1a": {
+			"official": 117,
+			"total": 117
+		},
+		"DP1b": {
+			"official": 118,
+			"total": 118
+		},
+		"DP2": {
+			"official": 123,
+			"total": 123
+		},
+		"DP3": {
+			"official": 119,
+			"total": 119
+		},
+		"DP4a": {
+			"official": 70,
+			"total": 70
+		},
+		"DP4b": {
+			"official": 70,
+			"total": 70
+		},
+		"DP5a": {
+			"official": 65,
+			"total": 65
+		},
+		"DP5b": {
+			"official": 65,
+			"total": 65
+		},
+		"DP6": {
+			"official": 92,
+			"total": 92
+		}
+	},
+	"method": [
+		"Keep all nine upstream IDs, titles, release dates and the DP series path. DP6 uses its printed three-digit numbers. The earlier expansions do not have set-local numbers. Following upstream PMCG practice, use three-digit Japanese set checklist positions. DPBP species numbers can repeat or be absent and are not used as IDs.",
+		"The original Space-Time Creation release is split across two upstream sets. Match Japanese product membership for every card. The 113 common printings retain distinct set IDs. Do not reuse the same marketplace product across both sets.",
+		"The 119-position Pearl reference includes Mime Jr. at 049. Pokémon Japan 1048 attributes it to Diamond only, and the independent Japanese list corroborates 118 Pearl entries. Leave 049 unassigned to preserve every later position through 119. Set the Pearl count to 118.",
+		"Five cards share an official Japanese reference across Moonlit Pursuit and Dawn Dash. Unlike the shared DP1 listings, their market groups are separate. Keep only explicit group-specific matches.",
+		"For Shining Darkness use the 119 expansion entries identified in Japanese search, the set checklist and matching product group. Include Palkia LV.X. Exclude the extra unnumbered regular Palkia in one dataset without a matching expansion record.",
+		"Use the DP-P LV.X convention and the matching Pokémon as the prerequisite for level-up. Retain the plus signs printed on DP6 cards 083 to 085. Match variant references by group, name and printed collector number where available. No images are included."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/card-search/details.php/card/1048/regu/all",
+		"https://hakuu.client.jp/dragon-scales-/DP-jikuu-no-souzou-p/menu.html",
+		"https://www.dittobase.com/tcg/sets/ja/dp1b",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"space-time-creation": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/space-time-creation.json",
+				"sha256": "c542c210b28a8bf30b4237b0ce429b8eb51c89789df86e2d500252b229b5d88b"
+			},
+			"secret-of-the-lakes": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/secret-of-the-lakes.json",
+				"sha256": "a89fa49c96e986f3f4c78f6aaffc3ecb9a7d25e59d98c4121f8a46d66847406c"
+			},
+			"shining-darkness": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/shining-darkness.json",
+				"sha256": "9260475fc9777477ebe086cc3b8068e6aaf9f79b9f9bf9f22d1742fa1d85170e"
+			},
+			"dawn-dash": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dawn-dash.json",
+				"sha256": "082df6413f857b3b36dd34c65c12c9763067f904bc284d320a60dc95903b6dc4"
+			},
+			"moonlit-pursuit": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/moonlit-pursuit.json",
+				"sha256": "bbf1c95aee88bcad4fac27175537a0a8bd14151d020ee84c09f206ca81ae05e8"
+			},
+			"cry-from-the-mysterious": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/cry-from-the-mysterious.json",
+				"sha256": "ab59ab8c6b5f783e3020e46ede704659901eff6a765ea5dcb718b7c5d490c48d"
+			},
+			"temple-of-anger": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/temple-of-anger.json",
+				"sha256": "bb2631e34bfe7cb11f8f561d41369fc431dab2319998b7da6ccd7f49cab9e571"
+			},
+			"intense-fight-in-the-destroyed-sky": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/intense-fight-in-the-destroyed-sky.json",
+				"sha256": "87beaf8e765d8f2755956046f00ebd7de7b478984b03748ae25d483bd6c316fb"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseChecklistOrder": {
+		"DP1a": "https://bulbapedia.bulbagarden.net/wiki/Diamond_%26_Pearl_(TCG)",
+		"DP1b": "https://bulbapedia.bulbagarden.net/wiki/Diamond_%26_Pearl_(TCG)",
+		"DP2": "https://bulbapedia.bulbagarden.net/wiki/Mysterious_Treasures_(TCG)",
+		"DP3": "https://bulbapedia.bulbagarden.net/wiki/Secret_Wonders_(TCG)",
+		"DP4a": "https://bulbapedia.bulbagarden.net/wiki/Moonlit_Pursuit",
+		"DP4b": "https://bulbapedia.bulbagarden.net/wiki/Moonlit_Pursuit",
+		"DP5a": "https://bulbapedia.bulbagarden.net/wiki/Legends_Awakened_(TCG)",
+		"DP5b": "https://bulbapedia.bulbagarden.net/wiki/Legends_Awakened_(TCG)"
+	},
+	"japaneseProductGroups": {
+		"DP1a": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23973/products",
+			"cardmarketExpansion": 4318
+		},
+		"DP1b": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23973/products",
+			"cardmarketExpansion": 4318
+		},
+		"DP2": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23974/products",
+			"cardmarketExpansion": 4317
+		},
+		"DP3": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23975/products",
+			"cardmarketExpansion": 4313
+		},
+		"DP4a": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23977/products",
+			"cardmarketExpansion": 4309
+		},
+		"DP4b": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23976/products",
+			"cardmarketExpansion": 4308
+		},
+		"DP5a": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23979/products",
+			"cardmarketExpansion": 4305
+		},
+		"DP5b": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/23978/products",
+			"cardmarketExpansion": 4304
+		},
+		"DP6": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24027/products",
+			"cardmarketExpansion": 4302
+		}
+	},
+	"cards": {
+		"DP1a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1000",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#269"
+		},
+		"DP1a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1001",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#315"
+		},
+		"DP1a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1002",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#316"
+		},
+		"DP1a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1003",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#317"
+		},
+		"DP1a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1004",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#318"
+		},
+		"DP1a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1005",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#319"
+		},
+		"DP1a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1006",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#323"
+		},
+		"DP1a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1007",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#366"
+		},
+		"DP1a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1008",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#367"
+		},
+		"DP1a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1009",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#368"
+		},
+		"DP1a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1010",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#448"
+		},
+		"DP1a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1011",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#449"
+		},
+		"DP1a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1012",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#450"
+		},
+		"DP1a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1014",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#478"
+		},
+		"DP1a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1015",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#479"
+		},
+		"DP1a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1016",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#483"
+		},
+		"DP1a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1017",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#484"
+		},
+		"DP1a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1018",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#513"
+		},
+		"DP1a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1013",
+			"checklistPosition": 19
+		},
+		"DP1a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1019",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#083"
+		},
+		"DP1a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1020",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#084"
+		},
+		"DP1a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1021",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#451"
+		},
+		"DP1a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1022",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#452"
+		},
+		"DP1a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1023",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#453"
+		},
+		"DP1a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1024",
+			"checklistPosition": 25
+		},
+		"DP1a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1025",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#135"
+		},
+		"DP1a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1026",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#136"
+		},
+		"DP1a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1027",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#211"
+		},
+		"DP1a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1028",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#212"
+		},
+		"DP1a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1029",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#283"
+		},
+		"DP1a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1030",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#454"
+		},
+		"DP1a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1031",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#455"
+		},
+		"DP1a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1032",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#456"
+		},
+		"DP1a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1034",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#481"
+		},
+		"DP1a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1035",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#482"
+		},
+		"DP1a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1037",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#529"
+		},
+		"DP1a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1033",
+			"checklistPosition": 37
+		},
+		"DP1a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1041",
+			"checklistPosition": 38,
+			"dpbp": "DPBP#145"
+		},
+		"DP1a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1042",
+			"checklistPosition": 39,
+			"dpbp": "DPBP#146"
+		},
+		"DP1a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1043",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#147"
+		},
+		"DP1a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1038",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#464"
+		},
+		"DP1a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1039",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#465"
+		},
+		"DP1a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1040",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#466"
+		},
+		"DP1a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1044",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#480"
+		},
+		"DP1a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1045",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#100"
+		},
+		"DP1a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1046",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#101"
+		},
+		"DP1a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1047",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#102"
+		},
+		"DP1a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1048",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#139"
+		},
+		"DP1a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1049",
+			"checklistPosition": 49,
+			"dpbp": "DPBP#227"
+		},
+		"DP1a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1051",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#229"
+		},
+		"DP1a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1052",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#230"
+		},
+		"DP1a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1053",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#231"
+		},
+		"DP1a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1054",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#232"
+		},
+		"DP1a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1055",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#257"
+		},
+		"DP1a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1056",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#258"
+		},
+		"DP1a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1057",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#411"
+		},
+		"DP1a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1058",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#412"
+		},
+		"DP1a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1059",
+			"checklistPosition": 58
+		},
+		"DP1a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1060",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#490"
+		},
+		"DP1a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1061",
+			"checklistPosition": 60,
+			"dpbp": "DPBP#491"
+		},
+		"DP1a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1062",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#509"
+		},
+		"DP1a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1063",
+			"checklistPosition": 62,
+			"dpbp": "DPBP#510"
+		},
+		"DP1a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1064",
+			"checklistPosition": 63,
+			"dpbp": "DPBP#072"
+		},
+		"DP1a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1065",
+			"checklistPosition": 64,
+			"dpbp": "DPBP#073"
+		},
+		"DP1a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1066",
+			"checklistPosition": 65,
+			"dpbp": "DPBP#074"
+		},
+		"DP1a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1067",
+			"checklistPosition": 66,
+			"dpbp": "DPBP#103"
+		},
+		"DP1a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1068",
+			"checklistPosition": 67,
+			"dpbp": "DPBP#123"
+		},
+		"DP1a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1069",
+			"checklistPosition": 68,
+			"dpbp": "DPBP#124"
+		},
+		"DP1a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1070",
+			"checklistPosition": 69,
+			"dpbp": "DPBP#125"
+		},
+		"DP1a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1072",
+			"checklistPosition": 70,
+			"dpbp": "DPBP#358"
+		},
+		"DP1a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1073",
+			"checklistPosition": 71,
+			"dpbp": "DPBP#359"
+		},
+		"DP1a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1074",
+			"checklistPosition": 72,
+			"dpbp": "DPBP#505"
+		},
+		"DP1a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1075",
+			"checklistPosition": 73,
+			"dpbp": "DPBP#506"
+		},
+		"DP1a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1076",
+			"checklistPosition": 74,
+			"dpbp": "DPBP#507"
+		},
+		"DP1a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1077",
+			"checklistPosition": 75,
+			"dpbp": "DPBP#508"
+		},
+		"DP1a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1096",
+			"checklistPosition": 76,
+			"dpbp": "DPBP#270"
+		},
+		"DP1a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1097",
+			"checklistPosition": 77,
+			"dpbp": "DPBP#271"
+		},
+		"DP1a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1098",
+			"checklistPosition": 78,
+			"dpbp": "DPBP#324"
+		},
+		"DP1a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1099",
+			"checklistPosition": 79,
+			"dpbp": "DPBP#325"
+		},
+		"DP1a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1100",
+			"checklistPosition": 80,
+			"dpbp": "DPBP#496"
+		},
+		"DP1a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1101",
+			"checklistPosition": 81,
+			"dpbp": "DPBP#497"
+		},
+		"DP1a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1102",
+			"checklistPosition": 82,
+			"dpbp": "DPBP#088"
+		},
+		"DP1a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1103",
+			"checklistPosition": 83,
+			"dpbp": "DPBP#089"
+		},
+		"DP1a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1104",
+			"checklistPosition": 84,
+			"dpbp": "DPBP#090"
+		},
+		"DP1a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1105",
+			"checklistPosition": 85,
+			"dpbp": "DPBP#104"
+		},
+		"DP1a-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1106",
+			"checklistPosition": 86,
+			"dpbp": "DPBP#522"
+		},
+		"DP1a-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1078",
+			"checklistPosition": 87,
+			"dpbp": "DPBP#036"
+		},
+		"DP1a-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1079",
+			"checklistPosition": 88,
+			"dpbp": "DPBP#037"
+		},
+		"DP1a-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1080",
+			"checklistPosition": 89,
+			"dpbp": "DPBP#038"
+		},
+		"DP1a-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1081",
+			"checklistPosition": 90,
+			"dpbp": "DPBP#173"
+		},
+		"DP1a-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1082",
+			"checklistPosition": 91,
+			"dpbp": "DPBP#174"
+		},
+		"DP1a-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1083",
+			"checklistPosition": 92,
+			"dpbp": "DPBP#194"
+		},
+		"DP1a-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1084",
+			"checklistPosition": 93,
+			"dpbp": "DPBP#195"
+		},
+		"DP1a-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1085",
+			"checklistPosition": 94,
+			"dpbp": "DPBP#210"
+		},
+		"DP1a-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1086",
+			"checklistPosition": 95,
+			"dpbp": "DPBP#457"
+		},
+		"DP1a-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1087",
+			"checklistPosition": 96,
+			"dpbp": "DPBP#458"
+		},
+		"DP1a-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1088",
+			"checklistPosition": 97,
+			"dpbp": "DPBP#459"
+		},
+		"DP1a-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1089",
+			"checklistPosition": 98,
+			"dpbp": "DPBP#460"
+		},
+		"DP1a-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1090",
+			"checklistPosition": 99,
+			"dpbp": "DPBP#461"
+		},
+		"DP1a-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1091",
+			"checklistPosition": 100,
+			"dpbp": "DPBP#492"
+		},
+		"DP1a-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1092",
+			"checklistPosition": 101,
+			"dpbp": "DPBP#493"
+		},
+		"DP1a-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1095",
+			"checklistPosition": 102,
+			"dpbp": "DPBP#500"
+		},
+		"DP1a-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1107",
+			"checklistPosition": 103
+		},
+		"DP1a-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1108",
+			"checklistPosition": 104
+		},
+		"DP1a-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1109",
+			"checklistPosition": 105
+		},
+		"DP1a-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1110",
+			"checklistPosition": 106
+		},
+		"DP1a-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1111",
+			"checklistPosition": 107
+		},
+		"DP1a-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1112",
+			"checklistPosition": 108
+		},
+		"DP1a-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1113",
+			"checklistPosition": 109
+		},
+		"DP1a-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1114",
+			"checklistPosition": 110
+		},
+		"DP1a-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1115",
+			"checklistPosition": 111
+		},
+		"DP1a-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1116",
+			"checklistPosition": 112
+		},
+		"DP1a-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1117",
+			"checklistPosition": 113
+		},
+		"DP1a-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1118",
+			"checklistPosition": 114
+		},
+		"DP1a-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1119",
+			"checklistPosition": 115
+		},
+		"DP1a-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1120",
+			"checklistPosition": 116
+		},
+		"DP1a-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1121",
+			"checklistPosition": 117
+		},
+		"DP1b-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1000",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#269"
+		},
+		"DP1b-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1001",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#315"
+		},
+		"DP1b-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1002",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#316"
+		},
+		"DP1b-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1003",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#317"
+		},
+		"DP1b-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1004",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#318"
+		},
+		"DP1b-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1005",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#319"
+		},
+		"DP1b-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1006",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#323"
+		},
+		"DP1b-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1007",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#366"
+		},
+		"DP1b-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1008",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#367"
+		},
+		"DP1b-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1009",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#368"
+		},
+		"DP1b-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1010",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#448"
+		},
+		"DP1b-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1011",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#449"
+		},
+		"DP1b-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1012",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#450"
+		},
+		"DP1b-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1014",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#478"
+		},
+		"DP1b-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1015",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#479"
+		},
+		"DP1b-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1016",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#483"
+		},
+		"DP1b-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1017",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#484"
+		},
+		"DP1b-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1018",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#513"
+		},
+		"DP1b-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1013",
+			"checklistPosition": 19
+		},
+		"DP1b-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1019",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#083"
+		},
+		"DP1b-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1020",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#084"
+		},
+		"DP1b-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1021",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#451"
+		},
+		"DP1b-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1022",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#452"
+		},
+		"DP1b-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1023",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#453"
+		},
+		"DP1b-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1024",
+			"checklistPosition": 25
+		},
+		"DP1b-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1025",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#135"
+		},
+		"DP1b-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1026",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#136"
+		},
+		"DP1b-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1027",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#211"
+		},
+		"DP1b-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1028",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#212"
+		},
+		"DP1b-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1029",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#283"
+		},
+		"DP1b-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1030",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#454"
+		},
+		"DP1b-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1031",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#455"
+		},
+		"DP1b-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1032",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#456"
+		},
+		"DP1b-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1034",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#481"
+		},
+		"DP1b-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1035",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#482"
+		},
+		"DP1b-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1036",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#523"
+		},
+		"DP1b-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1037",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#529"
+		},
+		"DP1b-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1033",
+			"checklistPosition": 38
+		},
+		"DP1b-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1041",
+			"checklistPosition": 39,
+			"dpbp": "DPBP#145"
+		},
+		"DP1b-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1042",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#146"
+		},
+		"DP1b-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1043",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#147"
+		},
+		"DP1b-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1038",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#464"
+		},
+		"DP1b-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1039",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#465"
+		},
+		"DP1b-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1040",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#466"
+		},
+		"DP1b-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1044",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#480"
+		},
+		"DP1b-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1045",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#100"
+		},
+		"DP1b-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1046",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#101"
+		},
+		"DP1b-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1047",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#102"
+		},
+		"DP1b-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1049",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#227"
+		},
+		"DP1b-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1050",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#228"
+		},
+		"DP1b-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1051",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#229"
+		},
+		"DP1b-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1052",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#230"
+		},
+		"DP1b-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1053",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#231"
+		},
+		"DP1b-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1054",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#232"
+		},
+		"DP1b-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1055",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#257"
+		},
+		"DP1b-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1056",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#258"
+		},
+		"DP1b-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1057",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#411"
+		},
+		"DP1b-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1058",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#412"
+		},
+		"DP1b-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1059",
+			"checklistPosition": 60
+		},
+		"DP1b-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1060",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#490"
+		},
+		"DP1b-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1061",
+			"checklistPosition": 62,
+			"dpbp": "DPBP#491"
+		},
+		"DP1b-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1062",
+			"checklistPosition": 63,
+			"dpbp": "DPBP#509"
+		},
+		"DP1b-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1063",
+			"checklistPosition": 64,
+			"dpbp": "DPBP#510"
+		},
+		"DP1b-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1064",
+			"checklistPosition": 65,
+			"dpbp": "DPBP#072"
+		},
+		"DP1b-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1065",
+			"checklistPosition": 66,
+			"dpbp": "DPBP#073"
+		},
+		"DP1b-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1066",
+			"checklistPosition": 67,
+			"dpbp": "DPBP#074"
+		},
+		"DP1b-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1067",
+			"checklistPosition": 68,
+			"dpbp": "DPBP#103"
+		},
+		"DP1b-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1068",
+			"checklistPosition": 69,
+			"dpbp": "DPBP#123"
+		},
+		"DP1b-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1069",
+			"checklistPosition": 70,
+			"dpbp": "DPBP#124"
+		},
+		"DP1b-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1070",
+			"checklistPosition": 71,
+			"dpbp": "DPBP#125"
+		},
+		"DP1b-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1071",
+			"checklistPosition": 72,
+			"dpbp": "DPBP#213"
+		},
+		"DP1b-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1072",
+			"checklistPosition": 73,
+			"dpbp": "DPBP#358"
+		},
+		"DP1b-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1073",
+			"checklistPosition": 74,
+			"dpbp": "DPBP#359"
+		},
+		"DP1b-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1074",
+			"checklistPosition": 75,
+			"dpbp": "DPBP#505"
+		},
+		"DP1b-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1075",
+			"checklistPosition": 76,
+			"dpbp": "DPBP#506"
+		},
+		"DP1b-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1076",
+			"checklistPosition": 77,
+			"dpbp": "DPBP#507"
+		},
+		"DP1b-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1077",
+			"checklistPosition": 78,
+			"dpbp": "DPBP#508"
+		},
+		"DP1b-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1096",
+			"checklistPosition": 79,
+			"dpbp": "DPBP#270"
+		},
+		"DP1b-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1097",
+			"checklistPosition": 80,
+			"dpbp": "DPBP#271"
+		},
+		"DP1b-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1098",
+			"checklistPosition": 81,
+			"dpbp": "DPBP#324"
+		},
+		"DP1b-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1099",
+			"checklistPosition": 82,
+			"dpbp": "DPBP#325"
+		},
+		"DP1b-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1102",
+			"checklistPosition": 83,
+			"dpbp": "DPBP#088"
+		},
+		"DP1b-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1103",
+			"checklistPosition": 84,
+			"dpbp": "DPBP#089"
+		},
+		"DP1b-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1104",
+			"checklistPosition": 85,
+			"dpbp": "DPBP#090"
+		},
+		"DP1b-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1105",
+			"checklistPosition": 86,
+			"dpbp": "DPBP#104"
+		},
+		"DP1b-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1078",
+			"checklistPosition": 87,
+			"dpbp": "DPBP#036"
+		},
+		"DP1b-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1079",
+			"checklistPosition": 88,
+			"dpbp": "DPBP#037"
+		},
+		"DP1b-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1080",
+			"checklistPosition": 89,
+			"dpbp": "DPBP#038"
+		},
+		"DP1b-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1081",
+			"checklistPosition": 90,
+			"dpbp": "DPBP#173"
+		},
+		"DP1b-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1082",
+			"checklistPosition": 91,
+			"dpbp": "DPBP#174"
+		},
+		"DP1b-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1083",
+			"checklistPosition": 92,
+			"dpbp": "DPBP#194"
+		},
+		"DP1b-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1084",
+			"checklistPosition": 93,
+			"dpbp": "DPBP#195"
+		},
+		"DP1b-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1085",
+			"checklistPosition": 94,
+			"dpbp": "DPBP#210"
+		},
+		"DP1b-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1086",
+			"checklistPosition": 95,
+			"dpbp": "DPBP#457"
+		},
+		"DP1b-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1087",
+			"checklistPosition": 96,
+			"dpbp": "DPBP#458"
+		},
+		"DP1b-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1088",
+			"checklistPosition": 97,
+			"dpbp": "DPBP#459"
+		},
+		"DP1b-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1089",
+			"checklistPosition": 98,
+			"dpbp": "DPBP#460"
+		},
+		"DP1b-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1090",
+			"checklistPosition": 99,
+			"dpbp": "DPBP#461"
+		},
+		"DP1b-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1091",
+			"checklistPosition": 100,
+			"dpbp": "DPBP#492"
+		},
+		"DP1b-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1092",
+			"checklistPosition": 101,
+			"dpbp": "DPBP#493"
+		},
+		"DP1b-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1093",
+			"checklistPosition": 102,
+			"dpbp": "DPBP#494"
+		},
+		"DP1b-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1094",
+			"checklistPosition": 103,
+			"dpbp": "DPBP#495"
+		},
+		"DP1b-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1095",
+			"checklistPosition": 104,
+			"dpbp": "DPBP#500"
+		},
+		"DP1b-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1107",
+			"checklistPosition": 105
+		},
+		"DP1b-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1108",
+			"checklistPosition": 106
+		},
+		"DP1b-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1109",
+			"checklistPosition": 107
+		},
+		"DP1b-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1110",
+			"checklistPosition": 108
+		},
+		"DP1b-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1111",
+			"checklistPosition": 109
+		},
+		"DP1b-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1112",
+			"checklistPosition": 110
+		},
+		"DP1b-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1113",
+			"checklistPosition": 111
+		},
+		"DP1b-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1114",
+			"checklistPosition": 112
+		},
+		"DP1b-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1115",
+			"checklistPosition": 113
+		},
+		"DP1b-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1116",
+			"checklistPosition": 114
+		},
+		"DP1b-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1117",
+			"checklistPosition": 115
+		},
+		"DP1b-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1118",
+			"checklistPosition": 116
+		},
+		"DP1b-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1119",
+			"checklistPosition": 117
+		},
+		"DP1b-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1120",
+			"checklistPosition": 118
+		},
+		"DP1b-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/1121",
+			"checklistPosition": 119
+		},
+		"DP2-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2000",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#051"
+		},
+		"DP2-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2001",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#052"
+		},
+		"DP2-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2002",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#111"
+		},
+		"DP2-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2003",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#112"
+		},
+		"DP2-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2004",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#183"
+		},
+		"DP2-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2005",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#184"
+		},
+		"DP2-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2006",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#185"
+		},
+		"DP2-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2007",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#198"
+		},
+		"DP2-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2008",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#199"
+		},
+		"DP2-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2009",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#301"
+		},
+		"DP2-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2010",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#334"
+		},
+		"DP2-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2011",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#335"
+		},
+		"DP2-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2012",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#414"
+		},
+		"DP2-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2013",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#462"
+		},
+		"DP2-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2014",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#463"
+		},
+		"DP2-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2015",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#516"
+		},
+		"DP2-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2016",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#517"
+		},
+		"DP2-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2017",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#039"
+		},
+		"DP2-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2018",
+			"checklistPosition": 19,
+			"dpbp": "DPBP#040"
+		},
+		"DP2-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2019",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#148"
+		},
+		"DP2-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2020",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#149"
+		},
+		"DP2-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2021",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#150"
+		},
+		"DP2-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2023",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#186"
+		},
+		"DP2-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2024",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#187"
+		},
+		"DP2-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2025",
+			"checklistPosition": 25,
+			"dpbp": "DPBP#188"
+		},
+		"DP2-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2022",
+			"checklistPosition": 26
+		},
+		"DP2-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2026",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#094"
+		},
+		"DP2-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2027",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#095"
+		},
+		"DP2-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2028",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#153"
+		},
+		"DP2-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2029",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#154"
+		},
+		"DP2-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2030",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#189",
+			"hpCheck": "Verified on card and in Japanese search. A marketplace HP value disagrees."
+		},
+		"DP2-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2031",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#190"
+		},
+		"DP2-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2032",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#191"
+		},
+		"DP2-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2033",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#280"
+		},
+		"DP2-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2034",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#281"
+		},
+		"DP2-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2035",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#284"
+		},
+		"DP2-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2036",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#392"
+		},
+		"DP2-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2037",
+			"checklistPosition": 38,
+			"dpbp": "DPBP#393"
+		},
+		"DP2-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2038",
+			"checklistPosition": 39,
+			"dpbp": "DPBP#418"
+		},
+		"DP2-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2039",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#419"
+		},
+		"DP2-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2040",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#421"
+		},
+		"DP2-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2041",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#422"
+		},
+		"DP2-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2042",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#423"
+		},
+		"DP2-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2043",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#514"
+		},
+		"DP2-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2044",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#515"
+		},
+		"DP2-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2045",
+			"checklistPosition": 46
+		},
+		"DP2-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2046",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#025"
+		},
+		"DP2-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2047",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#026"
+		},
+		"DP2-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2048",
+			"checklistPosition": 49,
+			"dpbp": "DPBP#027"
+		},
+		"DP2-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2049",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#360"
+		},
+		"DP2-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2050",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#361"
+		},
+		"DP2-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2051",
+			"checklistPosition": 52
+		},
+		"DP2-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2052",
+			"checklistPosition": 53
+		},
+		"DP2-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2053",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#030"
+		},
+		"DP2-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2054",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#031"
+		},
+		"DP2-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2055",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#032"
+		},
+		"DP2-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2056",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#044"
+		},
+		"DP2-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2057",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#045"
+		},
+		"DP2-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2058",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#046"
+		},
+		"DP2-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2059",
+			"checklistPosition": 60,
+			"dpbp": "DPBP#069"
+		},
+		"DP2-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2060",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#071"
+		},
+		"DP2-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2061",
+			"checklistPosition": 62,
+			"dpbp": "DPBP#140"
+		},
+		"DP2-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2062",
+			"checklistPosition": 63,
+			"dpbp": "DPBP#233"
+		},
+		"DP2-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2063",
+			"checklistPosition": 64,
+			"dpbp": "DPBP#237"
+		},
+		"DP2-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2064",
+			"checklistPosition": 65,
+			"dpbp": "DPBP#241"
+		},
+		"DP2-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2065",
+			"checklistPosition": 66,
+			"dpbp": "DPBP#248"
+		},
+		"DP2-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2066",
+			"checklistPosition": 67,
+			"dpbp": "DPBP#415"
+		},
+		"DP2-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2067",
+			"checklistPosition": 68,
+			"dpbp": "DPBP#416"
+		},
+		"DP2-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2068",
+			"checklistPosition": 69,
+			"dpbp": "DPBP#511"
+		},
+		"DP2-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2069",
+			"checklistPosition": 70,
+			"dpbp": "DPBP#512"
+		},
+		"DP2-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2070",
+			"checklistPosition": 71,
+			"dpbp": "DPBP#519"
+		},
+		"DP2-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2071",
+			"checklistPosition": 72,
+			"dpbp": "DPBP#520"
+		},
+		"DP2-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2072",
+			"checklistPosition": 73,
+			"dpbp": "DPBP#521"
+		},
+		"DP2-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2073",
+			"checklistPosition": 74,
+			"dpbp": "DPBP#028"
+		},
+		"DP2-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2074",
+			"checklistPosition": 75,
+			"dpbp": "DPBP#029"
+		},
+		"DP2-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2075",
+			"checklistPosition": 76,
+			"dpbp": "DPBP#080"
+		},
+		"DP2-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2076",
+			"checklistPosition": 77,
+			"dpbp": "DPBP#081"
+		},
+		"DP2-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2077",
+			"checklistPosition": 78,
+			"dpbp": "DPBP#214"
+		},
+		"DP2-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2078",
+			"checklistPosition": 79,
+			"dpbp": "DPBP#296"
+		},
+		"DP2-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2079",
+			"checklistPosition": 80,
+			"dpbp": "DPBP#297"
+		},
+		"DP2-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2080",
+			"checklistPosition": 81,
+			"dpbp": "DPBP#467"
+		},
+		"DP2-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2081",
+			"checklistPosition": 82,
+			"dpbp": "DPBP#468"
+		},
+		"DP2-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2082",
+			"checklistPosition": 83
+		},
+		"DP2-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2093",
+			"checklistPosition": 84,
+			"dpbp": "DPBP#092"
+		},
+		"DP2-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2094",
+			"checklistPosition": 85,
+			"dpbp": "DPBP#093"
+		},
+		"DP2-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2095",
+			"checklistPosition": 86,
+			"dpbp": "DPBP#126"
+		},
+		"DP2-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2096",
+			"checklistPosition": 87,
+			"dpbp": "DPBP#127"
+		},
+		"DP2-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2097",
+			"checklistPosition": 88,
+			"dpbp": "DPBP#128"
+		},
+		"DP2-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2098",
+			"checklistPosition": 89,
+			"dpbp": "DPBP#262"
+		},
+		"DP2-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2099",
+			"checklistPosition": 90,
+			"dpbp": "DPBP#267"
+		},
+		"DP2-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2100",
+			"checklistPosition": 91,
+			"dpbp": "DPBP#268"
+		},
+		"DP2-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2101",
+			"checklistPosition": 92,
+			"dpbp": "DPBP#272"
+		},
+		"DP2-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2102",
+			"checklistPosition": 93,
+			"dpbp": "DPBP#273"
+		},
+		"DP2-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2103",
+			"checklistPosition": 94,
+			"dpbp": "DPBP#338"
+		},
+		"DP2-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2104",
+			"checklistPosition": 95,
+			"dpbp": "DPBP#339"
+		},
+		"DP2-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2105",
+			"checklistPosition": 96,
+			"dpbp": "DPBP#340"
+		},
+		"DP2-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2106",
+			"checklistPosition": 97,
+			"dpbp": "DPBP#489"
+		},
+		"DP2-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2107",
+			"checklistPosition": 98,
+			"dpbp": "DPBP#502"
+		},
+		"DP2-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2108",
+			"checklistPosition": 99,
+			"dpbp": "DPBP#503"
+		},
+		"DP2-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2109",
+			"checklistPosition": 100,
+			"dpbp": "DPBP#504"
+		},
+		"DP2-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2110",
+			"checklistPosition": 101
+		},
+		"DP2-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2083",
+			"checklistPosition": 102,
+			"dpbp": "DPBP#225"
+		},
+		"DP2-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2084",
+			"checklistPosition": 103,
+			"dpbp": "DPBP#226"
+		},
+		"DP2-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2085",
+			"checklistPosition": 104,
+			"dpbp": "DPBP#298"
+		},
+		"DP2-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2086",
+			"checklistPosition": 105,
+			"dpbp": "DPBP#355"
+		},
+		"DP2-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2087",
+			"checklistPosition": 106,
+			"dpbp": "DPBP#356"
+		},
+		"DP2-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2088",
+			"checklistPosition": 107,
+			"dpbp": "DPBP#357"
+		},
+		"DP2-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2089",
+			"checklistPosition": 108,
+			"dpbp": "DPBP#469"
+		},
+		"DP2-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2090",
+			"checklistPosition": 109,
+			"dpbp": "DPBP#470"
+		},
+		"DP2-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2091",
+			"checklistPosition": 110,
+			"dpbp": "DPBP#498"
+		},
+		"DP2-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2092",
+			"checklistPosition": 111,
+			"dpbp": "DPBP#499"
+		},
+		"DP2-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2111",
+			"checklistPosition": 112
+		},
+		"DP2-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2114",
+			"checklistPosition": 113
+		},
+		"DP2-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2115",
+			"checklistPosition": 114
+		},
+		"DP2-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2116",
+			"checklistPosition": 115
+		},
+		"DP2-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2117",
+			"checklistPosition": 116
+		},
+		"DP2-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2118",
+			"checklistPosition": 117
+		},
+		"DP2-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2119",
+			"checklistPosition": 118
+		},
+		"DP2-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2112",
+			"checklistPosition": 119
+		},
+		"DP2-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2113",
+			"checklistPosition": 120
+		},
+		"DP2-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2120",
+			"checklistPosition": 121
+		},
+		"DP2-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2121",
+			"checklistPosition": 122
+		},
+		"DP2-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/2122",
+			"checklistPosition": 123
+		},
+		"DP3-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3000",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#001"
+		},
+		"DP3-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3001",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#002"
+		},
+		"DP3-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3002",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#003"
+		},
+		"DP3-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3003",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#053"
+		},
+		"DP3-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3004",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#054"
+		},
+		"DP3-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3005",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#151"
+		},
+		"DP3-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3006",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#215"
+		},
+		"DP3-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3007",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#216"
+		},
+		"DP3-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3008",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#217"
+		},
+		"DP3-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3009",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#219"
+		},
+		"DP3-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3010",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#220"
+		},
+		"DP3-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3011",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#259"
+		},
+		"DP3-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3012",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#336"
+		},
+		"DP3-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3013",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#337"
+		},
+		"DP3-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3014",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#471"
+		},
+		"DP3-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3015",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#472"
+		},
+		"DP3-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3016",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#473"
+		},
+		"DP3-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3017",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#474"
+		},
+		"DP3-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3018",
+			"checklistPosition": 19,
+			"dpbp": "DPBP#477"
+		},
+		"DP3-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3019",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#004"
+		},
+		"DP3-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3020",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#005"
+		},
+		"DP3-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3021",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#006"
+		},
+		"DP3-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3022",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#063"
+		},
+		"DP3-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3023",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#064"
+		},
+		"DP3-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3024",
+			"checklistPosition": 25,
+			"dpbp": "DPBP#294"
+		},
+		"DP3-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3025",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#300"
+		},
+		"DP3-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3026",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#007"
+		},
+		"DP3-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3027",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#008"
+		},
+		"DP3-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3028",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#009"
+		},
+		"DP3-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3029",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#059"
+		},
+		"DP3-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3030",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#060"
+		},
+		"DP3-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3031",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#098"
+		},
+		"DP3-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3032",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#099"
+		},
+		"DP3-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3034",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#218"
+		},
+		"DP3-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3035",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#223"
+		},
+		"DP3-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3036",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#224"
+		},
+		"DP3-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3037",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#279"
+		},
+		"DP3-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3033",
+			"checklistPosition": 38,
+			"dpbp": "DPBP#295"
+		},
+		"DP3-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3038",
+			"checklistPosition": 39,
+			"dpbp": "DPBP#320"
+		},
+		"DP3-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3039",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#321"
+		},
+		"DP3-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3040",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#322"
+		},
+		"DP3-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3041",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#485"
+		},
+		"DP3-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3042",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#486"
+		},
+		"DP3-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3043",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#488"
+		},
+		"DP3-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3144",
+			"checklistPosition": 45
+		},
+		"DP3-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3045",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#109"
+		},
+		"DP3-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3046",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#110"
+		},
+		"DP3-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3047",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#207"
+		},
+		"DP3-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3048",
+			"checklistPosition": 49,
+			"dpbp": "DPBP#208"
+		},
+		"DP3-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3049",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#209"
+		},
+		"DP3-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3050",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#293"
+		},
+		"DP3-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3051",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#362"
+		},
+		"DP3-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3052",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#363"
+		},
+		"DP3-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3053",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#033"
+		},
+		"DP3-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3054",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#034"
+		},
+		"DP3-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3055",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#035"
+		},
+		"DP3-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3056",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#096"
+		},
+		"DP3-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3057",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#097"
+		},
+		"DP3-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3058",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#143"
+		},
+		"DP3-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3059",
+			"checklistPosition": 60,
+			"dpbp": "DPBP#144"
+		},
+		"DP3-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3060",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#182"
+		},
+		"DP3-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3061",
+			"checklistPosition": 62,
+			"dpbp": "DPBP#205"
+		},
+		"DP3-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3062",
+			"checklistPosition": 63,
+			"dpbp": "DPBP#206"
+		},
+		"DP3-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3063",
+			"checklistPosition": 64,
+			"dpbp": "DPBP#239"
+		},
+		"DP3-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3064",
+			"checklistPosition": 65,
+			"dpbp": "DPBP#242"
+		},
+		"DP3-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3065",
+			"checklistPosition": 66,
+			"dpbp": "DPBP#243"
+		},
+		"DP3-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3066",
+			"checklistPosition": 67,
+			"dpbp": "DPBP#247"
+		},
+		"DP3-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3067",
+			"checklistPosition": 68,
+			"dpbp": "DPBP#252"
+		},
+		"DP3-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3068",
+			"checklistPosition": 69,
+			"dpbp": "DPBP#254"
+		},
+		"DP3-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3069",
+			"checklistPosition": 70,
+			"dpbp": "DPBP#330"
+		},
+		"DP3-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3070",
+			"checklistPosition": 71,
+			"dpbp": "DPBP#331"
+		},
+		"DP3-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3071",
+			"checklistPosition": 72,
+			"dpbp": "DPBP#409"
+		},
+		"DP3-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3072",
+			"checklistPosition": 73,
+			"dpbp": "DPBP#410"
+		},
+		"DP3-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3073",
+			"checklistPosition": 74
+		},
+		"DP3-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3074",
+			"checklistPosition": 75,
+			"dpbp": "DPBP#055"
+		},
+		"DP3-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3075",
+			"checklistPosition": 76,
+			"dpbp": "DPBP#056"
+		},
+		"DP3-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3076",
+			"checklistPosition": 77,
+			"dpbp": "DPBP#082"
+		},
+		"DP3-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3077",
+			"checklistPosition": 78,
+			"dpbp": "DPBP#288"
+		},
+		"DP3-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3078",
+			"checklistPosition": 79,
+			"dpbp": "DPBP#289"
+		},
+		"DP3-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3079",
+			"checklistPosition": 80,
+			"dpbp": "DPBP#333"
+		},
+		"DP3-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3080",
+			"checklistPosition": 81,
+			"dpbp": "DPBP#381"
+		},
+		"DP3-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3081",
+			"checklistPosition": 82,
+			"dpbp": "DPBP#382"
+		},
+		"DP3-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3082",
+			"checklistPosition": 83,
+			"dpbp": "DPBP#383"
+		},
+		"DP3-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3083",
+			"checklistPosition": 84,
+			"dpbp": "DPBP#475"
+		},
+		"DP3-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3084",
+			"checklistPosition": 85,
+			"dpbp": "DPBP#487"
+		},
+		"DP3-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3094",
+			"checklistPosition": 86,
+			"dpbp": "DPBP#016"
+		},
+		"DP3-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3095",
+			"checklistPosition": 87,
+			"dpbp": "DPBP#017"
+		},
+		"DP3-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3096",
+			"checklistPosition": 88,
+			"dpbp": "DPBP#018"
+		},
+		"DP3-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3097",
+			"checklistPosition": 89,
+			"dpbp": "DPBP#019"
+		},
+		"DP3-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3098",
+			"checklistPosition": 90,
+			"dpbp": "DPBP#020"
+		},
+		"DP3-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3100",
+			"checklistPosition": 91,
+			"dpbp": "DPBP#091"
+		},
+		"DP3-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3101",
+			"checklistPosition": 92,
+			"dpbp": "DPBP#119"
+		},
+		"DP3-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3102",
+			"checklistPosition": 93,
+			"dpbp": "DPBP#120"
+		},
+		"DP3-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3103",
+			"checklistPosition": 94,
+			"dpbp": "DPBP#192"
+		},
+		"DP3-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3104",
+			"checklistPosition": 95,
+			"dpbp": "DPBP#193"
+		},
+		"DP3-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3105",
+			"checklistPosition": 96,
+			"dpbp": "DPBP#290"
+		},
+		"DP3-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3106",
+			"checklistPosition": 97,
+			"dpbp": "DPBP#291"
+		},
+		"DP3-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3107",
+			"checklistPosition": 98,
+			"dpbp": "DPBP#292"
+		},
+		"DP3-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3108",
+			"checklistPosition": 99,
+			"dpbp": "DPBP#299"
+		},
+		"DP3-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3109",
+			"checklistPosition": 100,
+			"dpbp": "DPBP#380"
+		},
+		"DP3-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3110",
+			"checklistPosition": 101,
+			"dpbp": "DPBP#408"
+		},
+		"DP3-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3111",
+			"checklistPosition": 102,
+			"dpbp": "DPBP#429"
+		},
+		"DP3-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3112",
+			"checklistPosition": 103,
+			"dpbp": "DPBP#430"
+		},
+		"DP3-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3113",
+			"checklistPosition": 104,
+			"dpbp": "DPBP#431"
+		},
+		"DP3-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3099",
+			"checklistPosition": 105
+		},
+		"DP3-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3086",
+			"checklistPosition": 106,
+			"dpbp": "DPBP#353"
+		},
+		"DP3-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3087",
+			"checklistPosition": 107,
+			"dpbp": "DPBP#371"
+		},
+		"DP3-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3088",
+			"checklistPosition": 108,
+			"dpbp": "DPBP#372"
+		},
+		"DP3-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3089",
+			"checklistPosition": 109,
+			"dpbp": "DPBP#417"
+		},
+		"DP3-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3090",
+			"checklistPosition": 110,
+			"dpbp": "DPBP#530"
+		},
+		"DP3-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3085",
+			"checklistPosition": 111
+		},
+		"DP3-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3091",
+			"checklistPosition": 112
+		},
+		"DP3-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3092",
+			"checklistPosition": 113,
+			"dpbp": "DPBP#476"
+		},
+		"DP3-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3143",
+			"checklistPosition": 114,
+			"hpCheck": "Verified on card and in Japanese search. A marketplace HP value disagrees."
+		},
+		"DP3-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3114",
+			"checklistPosition": 115
+		},
+		"DP3-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3115",
+			"checklistPosition": 116
+		},
+		"DP3-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3116",
+			"checklistPosition": 117
+		},
+		"DP3-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3117",
+			"checklistPosition": 118
+		},
+		"DP3-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/3118",
+			"checklistPosition": 119
+		},
+		"DP4a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10004",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#013"
+		},
+		"DP4a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10005",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#014"
+		},
+		"DP4a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10006",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#015"
+		},
+		"DP4a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10007",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#129"
+		},
+		"DP4a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10008",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#130"
+		},
+		"DP4a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10009",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#141"
+		},
+		"DP4a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10015",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#364"
+		},
+		"DP4a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10022",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#286"
+		},
+		"DP4a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10023",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#305"
+		},
+		"DP4a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10024",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#306"
+		},
+		"DP4a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10025",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#307"
+		},
+		"DP4a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10026",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#085"
+		},
+		"DP4a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10027",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#086"
+		},
+		"DP4a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10031",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#160"
+		},
+		"DP4a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10034",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#168"
+		},
+		"DP4a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10035",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#169"
+		},
+		"DP4a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10038",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#308"
+		},
+		"DP4a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10039",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#309"
+		},
+		"DP4a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10040",
+			"checklistPosition": 19,
+			"dpbp": "DPBP#310"
+		},
+		"DP4a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10043",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#373"
+		},
+		"DP4a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10044",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#374"
+		},
+		"DP4a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10045",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#402"
+		},
+		"DP4a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10046",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#403"
+		},
+		"DP4a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10050",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#427"
+		},
+		"DP4a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10053",
+			"checklistPosition": 25
+		},
+		"DP4a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10055",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#176"
+		},
+		"DP4a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10056",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#518"
+		},
+		"DP4a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10060",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#087"
+		},
+		"DP4a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10061",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#105"
+		},
+		"DP4a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10062",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#106"
+		},
+		"DP4a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10063",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#121"
+		},
+		"DP4a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10064",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#122"
+		},
+		"DP4a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10066",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#181"
+		},
+		"DP4a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10067",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#234"
+		},
+		"DP4a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10068",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#235"
+		},
+		"DP4a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10069",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#236"
+		},
+		"DP4a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10075",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#389"
+		},
+		"DP4a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10076",
+			"checklistPosition": 38,
+			"dpbp": "DPBP#527"
+		},
+		"DP4a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10077",
+			"checklistPosition": 39
+		},
+		"DP4a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10082",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#347"
+		},
+		"DP4a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10083",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#348"
+		},
+		"DP4a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10084",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#390"
+		},
+		"DP4a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10096",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#021"
+		},
+		"DP4a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10097",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#022"
+		},
+		"DP4a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10101",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#131"
+		},
+		"DP4a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10102",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#157"
+		},
+		"DP4a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10103",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#165"
+		},
+		"DP4a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10104",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#166"
+		},
+		"DP4a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10105",
+			"checklistPosition": 49,
+			"dpbp": "DPBP#167"
+		},
+		"DP4a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10110",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#265"
+		},
+		"DP4a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10111",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#266"
+		},
+		"DP4a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10114",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#344"
+		},
+		"DP4a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10115",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#345"
+		},
+		"DP4a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10116",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#346"
+		},
+		"DP4a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10121",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#439"
+		},
+		"DP4a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10122",
+			"checklistPosition": 56
+		},
+		"DP4a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10088",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#164"
+		},
+		"DP4a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10089",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#287"
+		},
+		"DP4a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10091",
+			"checklistPosition": 59
+		},
+		"DP4a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10092",
+			"checklistPosition": 60
+		},
+		"DP4a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10093",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#142"
+		},
+		"DP4a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10094",
+			"checklistPosition": 62,
+			"dpbp": "DPBP#285"
+		},
+		"DP4a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10126",
+			"checklistPosition": 63
+		},
+		"DP4a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10127",
+			"checklistPosition": 64
+		},
+		"DP4a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10128",
+			"checklistPosition": 65
+		},
+		"DP4a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10130",
+			"checklistPosition": 66
+		},
+		"DP4a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10131",
+			"checklistPosition": 67
+		},
+		"DP4a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10123",
+			"checklistPosition": 68
+		},
+		"DP4a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10133",
+			"checklistPosition": 69
+		},
+		"DP4a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10135",
+			"checklistPosition": 70
+		},
+		"DP4b-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10001",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#010"
+		},
+		"DP4b-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10002",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#011"
+		},
+		"DP4b-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10003",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#012"
+		},
+		"DP4b-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10010",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#158"
+		},
+		"DP4b-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10012",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#302"
+		},
+		"DP4b-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10013",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#303"
+		},
+		"DP4b-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10014",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#304"
+		},
+		"DP4b-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10016",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#365"
+		},
+		"DP4b-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10017",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#384"
+		},
+		"DP4b-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10011",
+			"checklistPosition": 10
+		},
+		"DP4b-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10018",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#159"
+		},
+		"DP4b-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10019",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#177"
+		},
+		"DP4b-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10020",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#274"
+		},
+		"DP4b-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10021",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#275"
+		},
+		"DP4b-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10028",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#107"
+		},
+		"DP4b-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10029",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#108"
+		},
+		"DP4b-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10030",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#155"
+		},
+		"DP4b-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10032",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#161"
+		},
+		"DP4b-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10036",
+			"checklistPosition": 19,
+			"dpbp": "DPBP#175"
+		},
+		"DP4b-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10037",
+			"checklistPosition": 20
+		},
+		"DP4b-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10041",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#328"
+		},
+		"DP4b-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10042",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#329"
+		},
+		"DP4b-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10047",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#424"
+		},
+		"DP4b-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10048",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#425"
+		},
+		"DP4b-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10049",
+			"checklistPosition": 25,
+			"dpbp": "DPBP#426"
+		},
+		"DP4b-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10051",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#428"
+		},
+		"DP4b-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10052",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#528"
+		},
+		"DP4b-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10033",
+			"checklistPosition": 28
+		},
+		"DP4b-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10054",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#162"
+		},
+		"DP4b-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10057",
+			"checklistPosition": 30
+		},
+		"DP4b-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10058",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#023"
+		},
+		"DP4b-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10059",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#024"
+		},
+		"DP4b-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10065",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#163"
+		},
+		"DP4b-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10070",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#240"
+		},
+		"DP4b-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10071",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#244"
+		},
+		"DP4b-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10072",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#245"
+		},
+		"DP4b-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10073",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#332"
+		},
+		"DP4b-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10074",
+			"checklistPosition": 38
+		},
+		"DP4b-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10078",
+			"checklistPosition": 39,
+			"dpbp": "DPBP#061"
+		},
+		"DP4b-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10079",
+			"checklistPosition": 40,
+			"dpbp": "DPBP#062"
+		},
+		"DP4b-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10080",
+			"checklistPosition": 41,
+			"dpbp": "DPBP#170"
+		},
+		"DP4b-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10081",
+			"checklistPosition": 42,
+			"dpbp": "DPBP#171"
+		},
+		"DP4b-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10085",
+			"checklistPosition": 43,
+			"dpbp": "DPBP#391"
+		},
+		"DP4b-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10086",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#396"
+		},
+		"DP4b-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10087",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#397"
+		},
+		"DP4b-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10098",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#041"
+		},
+		"DP4b-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10099",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#042"
+		},
+		"DP4b-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10100",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#043"
+		},
+		"DP4b-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10102",
+			"checklistPosition": 49,
+			"dpbp": "DPBP#157"
+		},
+		"DP4b-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10106",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#172"
+		},
+		"DP4b-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10107",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#202"
+		},
+		"DP4b-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10108",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#203"
+		},
+		"DP4b-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10109",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#204"
+		},
+		"DP4b-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10112",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#313"
+		},
+		"DP4b-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10113",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#314"
+		},
+		"DP4b-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10117",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#386"
+		},
+		"DP4b-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10118",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#387"
+		},
+		"DP4b-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10119",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#388"
+		},
+		"DP4b-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10120",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#438"
+		},
+		"DP4b-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10090",
+			"checklistPosition": 60,
+			"dpbp": "DPBP#385"
+		},
+		"DP4b-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10095",
+			"checklistPosition": 61,
+			"dpbp": "DPBP#354"
+		},
+		"DP4b-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10126",
+			"checklistPosition": 62
+		},
+		"DP4b-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10127",
+			"checklistPosition": 63
+		},
+		"DP4b-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10129",
+			"checklistPosition": 64
+		},
+		"DP4b-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10130",
+			"checklistPosition": 65
+		},
+		"DP4b-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10132",
+			"checklistPosition": 66
+		},
+		"DP4b-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10124",
+			"checklistPosition": 67
+		},
+		"DP4b-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10125",
+			"checklistPosition": 68
+		},
+		"DP4b-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10133",
+			"checklistPosition": 69
+		},
+		"DP4b-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/10134",
+			"checklistPosition": 70
+		},
+		"DP5a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17026",
+			"checklistPosition": 1,
+			"dpbp": "DPBP#049"
+		},
+		"DP5a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17028",
+			"checklistPosition": 2,
+			"dpbp": "DPBP#075"
+		},
+		"DP5a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17029",
+			"checklistPosition": 3,
+			"dpbp": "DPBP#076"
+		},
+		"DP5a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17030",
+			"checklistPosition": 4,
+			"dpbp": "DPBP#077"
+		},
+		"DP5a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17031",
+			"checklistPosition": 5,
+			"dpbp": "DPBP#196"
+		},
+		"DP5a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17032",
+			"checklistPosition": 6,
+			"dpbp": "DPBP#197"
+		},
+		"DP5a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17033",
+			"checklistPosition": 7,
+			"dpbp": "DPBP#221"
+		},
+		"DP5a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17034",
+			"checklistPosition": 8,
+			"dpbp": "DPBP#222"
+		},
+		"DP5a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17035",
+			"checklistPosition": 9,
+			"dpbp": "DPBP#260"
+		},
+		"DP5a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17039",
+			"checklistPosition": 10,
+			"dpbp": "DPBP#398"
+		},
+		"DP5a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17040",
+			"checklistPosition": 11,
+			"dpbp": "DPBP#399"
+		},
+		"DP5a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17041",
+			"checklistPosition": 12,
+			"dpbp": "DPBP#375"
+		},
+		"DP5a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17042",
+			"checklistPosition": 13,
+			"dpbp": "DPBP#376"
+		},
+		"DP5a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17043",
+			"checklistPosition": 14,
+			"dpbp": "DPBP#377"
+		},
+		"DP5a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17044",
+			"checklistPosition": 15,
+			"dpbp": "DPBP#404"
+		},
+		"DP5a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17045",
+			"checklistPosition": 16,
+			"dpbp": "DPBP#524"
+		},
+		"DP5a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17047",
+			"checklistPosition": 17,
+			"dpbp": "DPBP#065"
+		},
+		"DP5a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17048",
+			"checklistPosition": 18,
+			"dpbp": "DPBP#066"
+		},
+		"DP5a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17049",
+			"checklistPosition": 19,
+			"dpbp": "DPBP#067"
+		},
+		"DP5a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17050",
+			"checklistPosition": 20,
+			"dpbp": "DPBP#068"
+		},
+		"DP5a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17051",
+			"checklistPosition": 21,
+			"dpbp": "DPBP#078"
+		},
+		"DP5a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17052",
+			"checklistPosition": 22,
+			"dpbp": "DPBP#079"
+		},
+		"DP5a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17061",
+			"checklistPosition": 23,
+			"dpbp": "DPBP#394"
+		},
+		"DP5a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17062",
+			"checklistPosition": 24,
+			"dpbp": "DPBP#395"
+		},
+		"DP5a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17063",
+			"checklistPosition": 25,
+			"dpbp": "DPBP#405"
+		},
+		"DP5a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17064",
+			"checklistPosition": 26,
+			"dpbp": "DPBP#406"
+		},
+		"DP5a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17067",
+			"checklistPosition": 27,
+			"dpbp": "DPBP#440"
+		},
+		"DP5a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17070",
+			"checklistPosition": 28,
+			"dpbp": "DPBP#200"
+		},
+		"DP5a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17071",
+			"checklistPosition": 29,
+			"dpbp": "DPBP#201"
+		},
+		"DP5a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17076",
+			"checklistPosition": 30,
+			"dpbp": "DPBP#250"
+		},
+		"DP5a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17077",
+			"checklistPosition": 31,
+			"dpbp": "DPBP#251"
+		},
+		"DP5a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17078",
+			"checklistPosition": 32,
+			"dpbp": "DPBP#253"
+		},
+		"DP5a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17080",
+			"checklistPosition": 33,
+			"dpbp": "DPBP#256"
+		},
+		"DP5a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17083",
+			"checklistPosition": 34,
+			"dpbp": "DPBP#378"
+		},
+		"DP5a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17084",
+			"checklistPosition": 35,
+			"dpbp": "DPBP#379"
+		},
+		"DP5a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17089",
+			"checklistPosition": 36,
+			"dpbp": "DPBP#501"
+		},
+		"DP5a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17090",
+			"checklistPosition": 37,
+			"dpbp": "DPBP#526"
+		},
+		"DP5a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17091",
+			"checklistPosition": 38
+		},
+		"DP5a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17092",
+			"checklistPosition": 39
+		},
+		"DP5a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17095",
+			"checklistPosition": 40
+		},
+		"DP5a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17096",
+			"checklistPosition": 41
+		},
+		"DP5a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17098",
+			"checklistPosition": 42
+		},
+		"DP5a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17099",
+			"checklistPosition": 43
+		},
+		"DP5a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17101",
+			"checklistPosition": 44,
+			"dpbp": "DPBP#113"
+		},
+		"DP5a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17102",
+			"checklistPosition": 45,
+			"dpbp": "DPBP#114"
+		},
+		"DP5a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17107",
+			"checklistPosition": 46,
+			"dpbp": "DPBP#263"
+		},
+		"DP5a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17108",
+			"checklistPosition": 47,
+			"dpbp": "DPBP#264"
+		},
+		"DP5a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17114",
+			"checklistPosition": 48,
+			"dpbp": "DPBP#441"
+		},
+		"DP5a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17115",
+			"checklistPosition": 49
+		},
+		"DP5a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17116",
+			"checklistPosition": 50,
+			"dpbp": "DPBP#311"
+		},
+		"DP5a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17117",
+			"checklistPosition": 51,
+			"dpbp": "DPBP#312"
+		},
+		"DP5a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17120",
+			"checklistPosition": 52,
+			"dpbp": "DPBP#261"
+		},
+		"DP5a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17129",
+			"checklistPosition": 53,
+			"dpbp": "DPBP#152"
+		},
+		"DP5a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17131",
+			"checklistPosition": 54,
+			"dpbp": "DPBP#178"
+		},
+		"DP5a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17132",
+			"checklistPosition": 55,
+			"dpbp": "DPBP#179"
+		},
+		"DP5a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17133",
+			"checklistPosition": 56,
+			"dpbp": "DPBP#180"
+		},
+		"DP5a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17134",
+			"checklistPosition": 57,
+			"dpbp": "DPBP#326"
+		},
+		"DP5a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17135",
+			"checklistPosition": 58,
+			"dpbp": "DPBP#327"
+		},
+		"DP5a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17138",
+			"checklistPosition": 59,
+			"dpbp": "DPBP#407"
+		},
+		"DP5a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17139",
+			"checklistPosition": 60,
+			"dpbp": "DPBP#442"
+		},
+		"DP5a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17144",
+			"checklistPosition": 61
+		},
+		"DP5a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17146",
+			"checklistPosition": 62
+		},
+		"DP5a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17147",
+			"checklistPosition": 63
+		},
+		"DP5a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17013",
+			"checklistPosition": 64
+		},
+		"DP5a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17151",
+			"checklistPosition": 65
+		},
+		"DP5b-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17024",
+			"checklistPosition": 1
+		},
+		"DP5b-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17025",
+			"checklistPosition": 2
+		},
+		"DP5b-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17027",
+			"checklistPosition": 3
+		},
+		"DP5b-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17036",
+			"checklistPosition": 4
+		},
+		"DP5b-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17037",
+			"checklistPosition": 5
+		},
+		"DP5b-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17038",
+			"checklistPosition": 6
+		},
+		"DP5b-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17046",
+			"checklistPosition": 7
+		},
+		"DP5b-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17053",
+			"checklistPosition": 8
+		},
+		"DP5b-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17054",
+			"checklistPosition": 9
+		},
+		"DP5b-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17055",
+			"checklistPosition": 10
+		},
+		"DP5b-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17056",
+			"checklistPosition": 11
+		},
+		"DP5b-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17057",
+			"checklistPosition": 12
+		},
+		"DP5b-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17058",
+			"checklistPosition": 13
+		},
+		"DP5b-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17059",
+			"checklistPosition": 14
+		},
+		"DP5b-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17060",
+			"checklistPosition": 15
+		},
+		"DP5b-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17065",
+			"checklistPosition": 16
+		},
+		"DP5b-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17066",
+			"checklistPosition": 17
+		},
+		"DP5b-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17068",
+			"checklistPosition": 18
+		},
+		"DP5b-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17069",
+			"checklistPosition": 19
+		},
+		"DP5b-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17072",
+			"checklistPosition": 20
+		},
+		"DP5b-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17073",
+			"checklistPosition": 21
+		},
+		"DP5b-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17074",
+			"checklistPosition": 22
+		},
+		"DP5b-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17075",
+			"checklistPosition": 23
+		},
+		"DP5b-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17079",
+			"checklistPosition": 24
+		},
+		"DP5b-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17081",
+			"checklistPosition": 25
+		},
+		"DP5b-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17082",
+			"checklistPosition": 26
+		},
+		"DP5b-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17085",
+			"checklistPosition": 27
+		},
+		"DP5b-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17086",
+			"checklistPosition": 28
+		},
+		"DP5b-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17087",
+			"checklistPosition": 29
+		},
+		"DP5b-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17088",
+			"checklistPosition": 30
+		},
+		"DP5b-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17093",
+			"checklistPosition": 31
+		},
+		"DP5b-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17094",
+			"checklistPosition": 32
+		},
+		"DP5b-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17097",
+			"checklistPosition": 33
+		},
+		"DP5b-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17100",
+			"checklistPosition": 34
+		},
+		"DP5b-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17103",
+			"checklistPosition": 35
+		},
+		"DP5b-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17104",
+			"checklistPosition": 36
+		},
+		"DP5b-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17105",
+			"checklistPosition": 37
+		},
+		"DP5b-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17106",
+			"checklistPosition": 38
+		},
+		"DP5b-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17109",
+			"checklistPosition": 39
+		},
+		"DP5b-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17110",
+			"checklistPosition": 40
+		},
+		"DP5b-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17111",
+			"checklistPosition": 41
+		},
+		"DP5b-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17112",
+			"checklistPosition": 42
+		},
+		"DP5b-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17113",
+			"checklistPosition": 43
+		},
+		"DP5b-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17118",
+			"checklistPosition": 44
+		},
+		"DP5b-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17119",
+			"checklistPosition": 45
+		},
+		"DP5b-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17121",
+			"checklistPosition": 46
+		},
+		"DP5b-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17122",
+			"checklistPosition": 47
+		},
+		"DP5b-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17123",
+			"checklistPosition": 48
+		},
+		"DP5b-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17124",
+			"checklistPosition": 49
+		},
+		"DP5b-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17125",
+			"checklistPosition": 50
+		},
+		"DP5b-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17126",
+			"checklistPosition": 51
+		},
+		"DP5b-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17127",
+			"checklistPosition": 52
+		},
+		"DP5b-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17128",
+			"checklistPosition": 53
+		},
+		"DP5b-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17130",
+			"checklistPosition": 54
+		},
+		"DP5b-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17136",
+			"checklistPosition": 55
+		},
+		"DP5b-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17137",
+			"checklistPosition": 56
+		},
+		"DP5b-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17140",
+			"checklistPosition": 57
+		},
+		"DP5b-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17141",
+			"checklistPosition": 58
+		},
+		"DP5b-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17142",
+			"checklistPosition": 59
+		},
+		"DP5b-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17143",
+			"checklistPosition": 60
+		},
+		"DP5b-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17009",
+			"checklistPosition": 61
+		},
+		"DP5b-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17145",
+			"checklistPosition": 62
+		},
+		"DP5b-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17148",
+			"checklistPosition": 63
+		},
+		"DP5b-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17149",
+			"checklistPosition": 64
+		},
+		"DP5b-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/17150",
+			"checklistPosition": 65
+		},
+		"DP6-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19049"
+		},
+		"DP6-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19051"
+		},
+		"DP6-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19054"
+		},
+		"DP6-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19056"
+		},
+		"DP6-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19059"
+		},
+		"DP6-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19062"
+		},
+		"DP6-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19064"
+		},
+		"DP6-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19067"
+		},
+		"DP6-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19069"
+		},
+		"DP6-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19072"
+		},
+		"DP6-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19074"
+		},
+		"DP6-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19076"
+		},
+		"DP6-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19079"
+		},
+		"DP6-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19081"
+		},
+		"DP6-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19084"
+		},
+		"DP6-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19087"
+		},
+		"DP6-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19089"
+		},
+		"DP6-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19092"
+		},
+		"DP6-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19095"
+		},
+		"DP6-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19097"
+		},
+		"DP6-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19100"
+		},
+		"DP6-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19102"
+		},
+		"DP6-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19105"
+		},
+		"DP6-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19107"
+		},
+		"DP6-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19109"
+		},
+		"DP6-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19112"
+		},
+		"DP6-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19115"
+		},
+		"DP6-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19117"
+		},
+		"DP6-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19120"
+		},
+		"DP6-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19123"
+		},
+		"DP6-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19125"
+		},
+		"DP6-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19127"
+		},
+		"DP6-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19130"
+		},
+		"DP6-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19132"
+		},
+		"DP6-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19134"
+		},
+		"DP6-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19137"
+		},
+		"DP6-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19139"
+		},
+		"DP6-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19142"
+		},
+		"DP6-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19144"
+		},
+		"DP6-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19147"
+		},
+		"DP6-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19149"
+		},
+		"DP6-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19152"
+		},
+		"DP6-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19154"
+		},
+		"DP6-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19156"
+		},
+		"DP6-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19159"
+		},
+		"DP6-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19162"
+		},
+		"DP6-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19164"
+		},
+		"DP6-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19167"
+		},
+		"DP6-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19169"
+		},
+		"DP6-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19171"
+		},
+		"DP6-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19173"
+		},
+		"DP6-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19176"
+		},
+		"DP6-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19179"
+		},
+		"DP6-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19181"
+		},
+		"DP6-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19183"
+		},
+		"DP6-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19185"
+		},
+		"DP6-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19187"
+		},
+		"DP6-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19189"
+		},
+		"DP6-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19191"
+		},
+		"DP6-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19194"
+		},
+		"DP6-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19197"
+		},
+		"DP6-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19200"
+		},
+		"DP6-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19203"
+		},
+		"DP6-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19205"
+		},
+		"DP6-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19208"
+		},
+		"DP6-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19211"
+		},
+		"DP6-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19213"
+		},
+		"DP6-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19215"
+		},
+		"DP6-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19218"
+		},
+		"DP6-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19220"
+		},
+		"DP6-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19223"
+		},
+		"DP6-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19225"
+		},
+		"DP6-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19227"
+		},
+		"DP6-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19229"
+		},
+		"DP6-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19232"
+		},
+		"DP6-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19234"
+		},
+		"DP6-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19236"
+		},
+		"DP6-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19239"
+		},
+		"DP6-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19241"
+		},
+		"DP6-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19244"
+		},
+		"DP6-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19247"
+		},
+		"DP6-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19248"
+		},
+		"DP6-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19249"
+		},
+		"DP6-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19250"
+		},
+		"DP6-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19251"
+		},
+		"DP6-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19252"
+		},
+		"DP6-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19254"
+		},
+		"DP6-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19256"
+		},
+		"DP6-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19257"
+		},
+		"DP6-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19258"
+		},
+		"DP6-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19260"
+		},
+		"DP6-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19262"
+		}
+	}
+}

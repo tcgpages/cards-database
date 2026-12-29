@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "サボネア",
 		'zh-tw': "刺球仙人掌"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "チクッ",
 			'zh-tw': "刺痛"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "砂漠などの 過酷な 環境を 好む。 体の 中に たくわえた 水で ３０日間 生きられる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587720,
+				tcgplayer: 595535,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [331]
 }
 
 export default card

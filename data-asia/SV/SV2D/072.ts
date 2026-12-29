@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Kurata So",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [214],
 	hp: 130,

@@ -9,10 +9,12 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
+	rarity: "Secret Rare",
 	category: "Pokemon",
+	dexId: [493],
 	hp: 280,
 	types: ["Colorless"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		cost: ["Colorless", "Colorless", "Colorless"],

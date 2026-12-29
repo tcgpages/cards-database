@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Souichirou Gunjima",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [966],
 	hp: 280,
 	types: ["Metal"],
 	stage: "Stage1",

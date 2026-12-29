@@ -1,0 +1,23 @@
+meta {
+  name: Japanese S12a-251 printing
+  type: http
+  seq: 145
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12a-251
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12a-251
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 577526
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 687813
+}

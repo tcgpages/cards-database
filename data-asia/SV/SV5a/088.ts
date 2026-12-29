@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Atsushi Furusawa",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

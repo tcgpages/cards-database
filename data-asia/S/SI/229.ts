@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "モグリュー",
 		'zh-tw': "螺釘地鼠"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひっかく",
 			'zh-tw': "抓"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "ツメで 地中を 掘り進むので 育てた 野菜が 傷むと 農業関係者は 嫌う。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587939,
+				tcgplayer: 595795,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [529]
 }
 
 export default card

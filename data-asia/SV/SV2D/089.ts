@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Eske Yoshinob",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [715],
 	hp: 260,
 	types: ["Dragon"],
 	stage: "Stage1",

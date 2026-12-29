@@ -56,7 +56,19 @@ const card: Card = {
 
 	retreat: 2,
 	regulationMark: "F",
-	dexId: [900]
+	dexId: [900],
+	evolveFrom: { ja: "ストライク" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609676,
+				tcgplayer: 594132,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

@@ -1,0 +1,20 @@
+meta {
+  name: Japanese XY-P-unnumbered-32379 printing
+  type: http
+  seq: 829
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-unnumbered-32379
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-unnumbered-32379
+  res.body.name: eq ジムバッジ
+  res.body.rarity: eq Promo
+  res.body.variants_detailed[0].foil: eq cosmos
+  res.body.trainerType: eq Item
+}

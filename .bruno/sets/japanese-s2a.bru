@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S2a checklist
+  type: http
+  seq: 93
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S2a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S2a
+  res.body.name: eq 爆炎ウォーカー
+  res.body.cardCount.official: eq 70
+  res.body.cardCount.total: eq 86
+  res.body.cards.length: eq 86
+}
+
+tests {
+  test("Japanese S2a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 86 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S2a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("バタフリーV")
+    expect(cards.find(card => card.localId === "070").name).to.equal("ヒート炎エネルギー")
+    expect(cards.find(card => card.localId === "086").name).to.equal("ビッグパラソル")
+  })
+}

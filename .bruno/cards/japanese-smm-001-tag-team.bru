@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SMM TAG TEAM species
+  type: http
+  seq: 405
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMM-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMM-001
+  res.body.name: eq エーフィ&デオキシスGX
+  res.body.dexId[0]: eq 196
+  res.body.dexId[1]: eq 386
+  res.body.attacks[1].cost.length: eq 3
+}

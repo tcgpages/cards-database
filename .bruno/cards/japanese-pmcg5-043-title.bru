@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG5-043 title
+  type: http
+  seq: 624
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG5-043
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG5-043
+  res.body.name: eq タケシのサンド
+}

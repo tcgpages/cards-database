@@ -9,24 +9,24 @@ const card: Card = {
 
 	illustrator: "Eske Yoshinob",
 	category: "Pokemon",
-	hp: 130,
+	hp: 110,
 	types: ["Metal"],
 
 	stage: "Stage1",
 
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "メタルトランス" },
+			effect: { ja: "自分の番に何回でも使える。自分の場のポケモンについている[鋼]エネルギーを1個選び、自分の別のポケモンにつけ替える。" },
+		},
+	],
+
 	attacks: [
 		{
-			name: { ja: "ひっぱたく" },
-			damage: 40,
-			cost: ["Metal"],
-		},
-		{
-			name: { ja: "メタルブロック" },
-			damage: 120,
-			cost: ["Metal", "Metal", "Colorless"],
-			effect: {
-				ja: "次の相手の番、このポケモンが進化ポケモンから受けるワザのダメージは「-100」される。",
-			},
+			cost: ["Metal", "Colorless", "Colorless"],
+			name: { ja: "しねんのずつき" },
+			damage: 70,
 		},
 	],
 
@@ -48,7 +48,7 @@ const card: Card = {
 	},
 
 	retreat: 3,
-	regulationMark: "J",
+	regulationMark: "E",
 	rarity: "Secret Rare",
 	dexId: [437],
 };

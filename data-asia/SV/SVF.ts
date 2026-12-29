@@ -4,6 +4,7 @@ import serie from '../SV'
 const set: Set = {
 	id: 'SVF',
 	name: {
+		ja: "デッキビルドBOX 黒炎の支配者",
 		'zh-tw': '黯焰支配者'
 	},
 
@@ -13,6 +14,7 @@ const set: Set = {
 		official: 38
 	},
 	releaseDate: {
+		ja: "2023-07-28",
 		'zh-tw': '2023-08-11'
 	}
 }

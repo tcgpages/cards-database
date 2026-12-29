@@ -1,0 +1,27 @@
+meta {
+  name: Japanese DP2-111 printing
+  type: http
+  seq: 202
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP2-111
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP2-111
+  res.body.name: eq ドータクン
+  res.body.dexId[0]: eq 437
+  res.body.hp: eq 90
+  res.body.rarity: eq Holo Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 699105
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605803
+  res.body.abilities[0].name: eq ミラクルオラクル
+  res.body.attacks[0].name: eq あやしいこくいん
+}

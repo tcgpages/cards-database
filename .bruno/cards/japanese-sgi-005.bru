@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SGI-005 printing
+  type: http
+  seq: 321
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SGI-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SGI-005
+  res.body.name: eq インテレオンV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 200
+  res.body.dexId[0]: eq 818
+  res.body.attacks[0].name: eq なみのり
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564262
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 593936
+}

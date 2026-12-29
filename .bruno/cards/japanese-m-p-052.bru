@@ -1,0 +1,24 @@
+meta {
+  name: Japanese M-P-052 printing
+  type: http
+  seq: 80
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-052
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-052
+  res.body.name: eq ポケパッド
+  res.body.category: eq Trainer
+  res.body.rarity: eq Promo
+  res.body.trainerType: eq Item
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq reverse
+  res.body.variants_detailed[0].foil: eq mirror
+  res.body.variants_detailed[0].stamp[0]: eq set-logo
+}

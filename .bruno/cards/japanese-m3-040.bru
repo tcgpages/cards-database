@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-040 printing
+  type: http
+  seq: 925
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-040
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-040
+  res.body.name: eq ランドロス
+  res.body.rarity: eq Rare
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+}

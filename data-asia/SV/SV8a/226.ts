@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "mashu",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1024],
 	hp: 230,
 	types: ["Colorless"],
 	stage: "Basic",

@@ -20,7 +20,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "からてチョップ 60-" },
+			name: { ja: "からてチョップ" },
+			damage: "60-",
 			cost: ["Fighting", "Fighting"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数x10ダメージぶん、このワザのダメージは小さくなる。",

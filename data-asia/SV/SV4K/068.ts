@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Mina Nakai",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [240],
 	hp: 30,

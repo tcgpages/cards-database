@@ -1,0 +1,31 @@
+meta {
+  name: Japanese BW6b checklist
+  type: http
+  seq: 156
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/BW6b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW6b
+  res.body.name: eq コールドフレア
+  res.body.cardCount.official: eq 59
+  res.body.cardCount.total: eq 65
+  res.body.cards.length: eq 65
+}
+
+tests {
+  test("Japanese BW6b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 65 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "BW6b-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("モンジャラ")
+    expect(cards.find(card => card.localId === "059").name).to.equal("クリスタルエッジ")
+    expect(cards.find(card => card.localId === "065").name).to.equal("チルタリス")
+  })
+}

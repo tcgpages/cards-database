@@ -4,7 +4,7 @@ import Set from "../PMCG6"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "_____のチャンシー",
+		ja: "_____のラッキー",
 	},
 	illustrator: "Kagemaru Himeno",
 

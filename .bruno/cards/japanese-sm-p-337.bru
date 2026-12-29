@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-337 printing
+  type: http
+  seq: 367
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-337
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-337
+  res.body.name: eq 名探偵ピカチュウ
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[1].foil: eq mirror
+}

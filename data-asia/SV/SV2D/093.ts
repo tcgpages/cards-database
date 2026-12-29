@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Tika Matsuno",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [959],
 	hp: 300,
 	types: ["Psychic"],
 	stage: "Stage2",

@@ -1,0 +1,28 @@
+meta {
+  name: Japanese S7D-087 printing
+  type: http
+  seq: 912
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S7D-087
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S7D-087
+  res.body.name: eq クレセリア
+  res.body.regulationMark: eq E
+  res.body.legal.standard: eq false
+  res.body.illustrator: eq Toyste Beach
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 572069
+  res.body.attacks[0].name: eq クレセントグロウ
+  res.body.attacks[1].name: eq フォトンレーザー
+  res.body.attacks[1].damage: eq 30+
+  res.body.hp: eq 120
+  res.body.retreat: eq 1
+  res.body.attacks.length: eq 2
+}

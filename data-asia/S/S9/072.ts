@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "PLANETA Mochizuki",
 	category: "Pokemon",
+	dexId: [330],
 	hp: 220,
 	types: ["Dragon"],
 	stage: "Basic",

@@ -13,6 +13,7 @@ const card: Card = {
 	illustrator: "PLANETA Mochizuki",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [219],
 	hp: 270,
 	types: ["Fire"],
 	stage: "Stage1",

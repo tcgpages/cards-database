@@ -13,7 +13,10 @@ const set: Set = {
 	cardCount: {
 		official: 150
 	},
-	releaseDate: '2018-10-05',
+	releaseDate: {
+		ja: '2018-11-02',
+		ko: '2019-08-23'
+	},
 
 	thirdParty: {
 		cardmarket: 3856

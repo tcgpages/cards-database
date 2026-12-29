@@ -1,0 +1,36 @@
+meta {
+  name: Japanese M7 checklist
+  type: http
+  seq: 61
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/M7
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7
+  res.body.name: eq ハドウシーカー
+  res.body.cardCount.official: eq 78
+  res.body.cardCount.total: eq 114
+  res.body.cards.length: eq 114
+}
+
+tests {
+  test("Japanese M7 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 114 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "M7-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("マダツボミ")
+    expect(cards.find(card => card.localId === "078").name).to.equal("ファイトアリーナ")
+    expect(cards.find(card => card.localId === "079").name).to.equal("マダツボミ")
+    expect(cards.find(card => card.localId === "091").name).to.equal("ジュカインex")
+    expect(cards.find(card => card.localId === "099").name).to.equal("ポケギア3.0")
+    expect(cards.find(card => card.localId === "105").name).to.equal("テレパス超エネルギー")
+    expect(cards.find(card => card.localId === "113").name).to.equal("マキシの熱血")
+    expect(cards.find(card => card.localId === "114").name).to.equal("メガルカリオZex")
+  })
+}

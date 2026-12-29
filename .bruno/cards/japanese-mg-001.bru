@@ -1,0 +1,24 @@
+meta {
+  name: Japanese MG-001 printing
+  type: http
+  seq: 70
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MG-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MG-001
+  res.body.name: eq ワニノコ
+  res.body.dexId[0]: eq 158
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 732885
+  res.body.variants_detailed[1].type: eq reverse
+  res.body.variants_detailed[1].foil: eq mirror
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 732886
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Japanese S12a-254 printing
+  type: http
+  seq: 146
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12a-254
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12a-254
+  res.body.name: eq 基本雷エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 577529
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 687816
+}

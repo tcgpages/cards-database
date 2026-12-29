@@ -1,0 +1,31 @@
+meta {
+  name: Japanese SVC checklist
+  type: http
+  seq: 254
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVC
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVC
+  res.body.name: eq スターターセットex ピカチュウex&パーモット
+  res.body.cardCount.official: eq 21
+  res.body.cardCount.total: eq 21
+  res.body.cards.length: eq 21
+}
+
+tests {
+  test("Japanese SVC has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 21 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVC-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ピカチュウex")
+    expect(cards.find(card => card.localId === "021").name).to.equal("博士の研究（フトゥー博士）")
+    expect(cards.find(card => card.localId === "003").name).to.equal("ビリリダマ")
+  })
+}

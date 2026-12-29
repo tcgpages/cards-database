@@ -1,0 +1,21 @@
+meta {
+  name: Japanese MBD-022 printing
+  type: http
+  seq: 71
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MBD-022
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MBD-022
+  res.body.name: eq メロエッタ
+  res.body.rarity: eq None
+  res.body.illustrator: eq Keisin
+  res.body.variants_detailed[0].type: eq holo
+  res.body.dexId[0]: eq 648
+}

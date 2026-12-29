@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ハブネーク",
 		'zh-tw': "飯匙蛇"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "硬い 岩で 刀の 尻尾を 研ぐ。 しげみに 隠れて 獲物に 近寄り 毒の キバで 襲う。",
 		'zh-tw': "平時都用堅硬的岩石來打磨刀刃般的尾巴。會躲在樹叢裡， 然後趁獵物靠近時用毒牙襲擊。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "するどいキバ",
 			'zh-tw': "銳利之牙"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ふりおろす",
 			'zh-tw': "揮擊"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンが進化ポケモンなら、50ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為進化寶可夢，則增加50點傷害。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721130,
+				tcgplayer: 588869,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [336]
 }
 
 export default card

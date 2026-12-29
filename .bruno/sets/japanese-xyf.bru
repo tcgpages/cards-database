@@ -1,0 +1,32 @@
+meta {
+  name: Japanese XYF checklist
+  type: http
+  seq: 432
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XYF
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XYF
+  res.body.name: eq コンボデッキ60「ゴルダックBREAK+パルキアEX」
+  res.body.cardCount.official: eq 16
+  res.body.cardCount.total: eq 17
+  res.body.cards.length: eq 17
+}
+
+tests {
+  test("Japanese XYF has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 16 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XYF-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("コダック")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "016").name).to.equal("プラターヌ博士")
+  })
+}

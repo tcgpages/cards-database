@@ -16,7 +16,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "キョダイローリング 250-" },
+			name: { ja: "キョダイローリング" },
+			damage: "250-",
 			cost: ["Grass", "Colorless", "Colorless"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Yuu Nishida",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

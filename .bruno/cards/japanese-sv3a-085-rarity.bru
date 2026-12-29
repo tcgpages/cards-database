@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV3a-085 printed rarity
+  type: http
+  seq: 604
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV3a-085
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV3a-085
+  res.body.name: eq ガブリアスex
+  res.body.rarity: eq Special illustration rare
+  res.body.dexId[0]: eq 445
+}

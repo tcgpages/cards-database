@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "エアームド",
 		'zh-tw': "盔甲鳥"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はがねのつばさ",
 			'zh-tw': "鋼翼"
 		},
 
 		effect: {
+			ja: "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
 			'zh-tw': "在下個對手的回合，這隻寶可夢受到招式的傷害「-30」點。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "スライスブレード",
 			'zh-tw': "利刃切割"
 		},
 
@@ -45,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "鋼の 鎧を 身に まとう。 重そうに 見えるが 最大 ３００キロの 速度で 飛べるぞ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588004,
+				tcgplayer: 595877,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [227]
 }
 
 export default card

@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "OKUBO",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [558],
 	hp: 130,

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドリュウズ",
 		'zh-tw': "龍頭地鼠"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "別名 ドリルキング。 地中を 掘り進む 速度は 時速１５０キロに 達する。",
 		'zh-tw': "別名鑽頭王。在地底下挖掘前進的速度 高達每小時１５０公里。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つきさす",
 			'zh-tw': "突刺"
 		},
 
@@ -39,7 +42,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "モグリュー" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721140,
+				tcgplayer: 588934,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [530]
 }
 
 export default card

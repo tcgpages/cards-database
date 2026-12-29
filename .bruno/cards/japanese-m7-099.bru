@@ -1,0 +1,24 @@
+meta {
+  name: Japanese M7-099 printing
+  type: http
+  seq: 64
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M7-099
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7-099
+  res.body.name: eq ポケギア3.0
+  res.body.category: eq Trainer
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq I
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 735485
+  res.body.trainerType: eq Item
+  res.body.illustrator: eq Toyste Beach
+}

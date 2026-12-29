@@ -1,0 +1,24 @@
+meta {
+  name: Japanese MPS-001 printing
+  type: http
+  seq: 730
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MPS-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MPS-001
+  res.body.name: eq 逆襲のミュウツー
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 90
+  res.body.dexId[0]: eq 150
+  res.body.attacks[0].name: eq バリアー
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 566541
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 613775
+}

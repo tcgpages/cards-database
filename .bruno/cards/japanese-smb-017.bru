@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SMB-017 printing
+  type: http
+  seq: 407
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMB-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMB-017
+  res.body.illustrator: eq 5ban Graphics
+  res.body.name: eq ストロングエネルギー
+  res.body.energyType: eq Special
+}

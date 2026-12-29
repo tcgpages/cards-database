@@ -10,6 +10,7 @@ const card: Card = {
 
 	illustrator: "N-DESIGN Inc.",
 	category: "Pokemon",
+	dexId: [646],
 	hp: 230,
 	types: ["Water"],
 	stage: "Basic",
@@ -57,7 +58,7 @@ const card: Card = {
 	],
 
 	retreat: 3,
-	rarity: "None"
+	rarity: "Ultra Rare"
 }
 
 export default card

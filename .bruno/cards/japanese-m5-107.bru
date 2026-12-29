@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M5-107 printing
+  type: http
+  seq: 937
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M5-107
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M5-107
+  res.body.name: eq ブレイブバングル
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq I
+  res.body.legal.standard: eq true
+}

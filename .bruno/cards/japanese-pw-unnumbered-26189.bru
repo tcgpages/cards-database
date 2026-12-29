@@ -1,0 +1,22 @@
+meta {
+  name: Japanese PW-unnumbered-26189 printing
+  type: http
+  seq: 733
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PW-unnumbered-26189
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PW-unnumbered-26189
+  res.body.name: eq ピカチュウ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 25
+  res.body.attacks[0].name: eq こんにちは！
+}

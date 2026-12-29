@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV5-035 evolution
+  type: http
+  seq: 1029
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV5-035
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV5-035
+  res.body.name: eq サクラビス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq パールル
+}

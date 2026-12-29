@@ -1,0 +1,24 @@
+meta {
+  name: Japanese S10b-091 printing
+  type: http
+  seq: 103
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S10b-091
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S10b-091
+  res.body.name: eq ミュウツーVSTAR
+  res.body.dexId[0]: eq 150
+  res.body.hp: eq 280
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq F
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 576712
+  res.body.attacks[0].name: eq サイコパージ
+}

@@ -1,0 +1,32 @@
+meta {
+  name: Japanese CP6 checklist
+  type: http
+  seq: 177
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/CP6
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP6
+  res.body.name: eq ポケットモンスターカードゲーム 拡張パック 20th Anniversary
+  res.body.cardCount.official: eq 87
+  res.body.cardCount.total: eq 103
+  res.body.cards.length: eq 103
+}
+
+tests {
+  test("Japanese CP6 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 103 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "CP6-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギバナEX")
+    expect(cards.find(card => card.localId === "087").name).to.equal("ダブル無色エネルギー")
+    expect(cards.find(card => card.localId === "103").name).to.equal("ロケット団参上!")
+    expect(cards.find(card => card.localId === "020").name).to.equal("ブーバー")
+  })
+}

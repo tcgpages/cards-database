@@ -1,0 +1,25 @@
+meta {
+  name: Japanese SV-P-198 printing
+  type: http
+  seq: 791
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-198
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-198
+  res.body.name: eq イーブイ
+  res.body.illustrator: eq Kariya
+  res.body.hp: eq 60
+  res.body.attacks[0].name: eq なかまをよぶ
+  res.body.attacks[1].name: eq かじる
+  res.body.attacks[1].damage: eq 20
+  res.body.attacks[1].cost.length: eq 2
+  res.body.regulationMark: eq H
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 687693
+}

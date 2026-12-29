@@ -1,0 +1,18 @@
+meta {
+  name: Japanese XY-P-294 printing
+  type: http
+  seq: 374
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-294
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-294
+  res.body.name: eq マリオピカチュウ
+  res.body.dexId[0]: eq 25
+}

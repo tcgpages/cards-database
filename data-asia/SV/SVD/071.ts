@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "デルビル",
 		'zh-tw': "戴魯比"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "様々な 鳴き声を 使い分け 仲間と コミュニケーションしながら 狩りを おこなう 賢さを持つ。",
 		'zh-tw': "擁有在狩獵的時候能使用各式各樣的叫聲 來與夥伴溝通的智慧。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かみつく",
 			'zh-tw': "咬住"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "やみのキバ",
 			'zh-tw': "暗之牙"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721125,
+				tcgplayer: 588892,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [228]
 }
 
 export default card

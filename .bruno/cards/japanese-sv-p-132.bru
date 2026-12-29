@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV-P-132 printing
+  type: http
+  seq: 53
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-132
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-132
+  res.body.name: eq ダストダス
+  res.body.dexId[0]: eq 569
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 587881
+}

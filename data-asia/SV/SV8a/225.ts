@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Yano Keiji",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [901],
 	hp: 260,
 	types: ["Colorless"],
 	stage: "Basic",

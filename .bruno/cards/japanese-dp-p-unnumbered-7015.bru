@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP-P-unnumbered-7015 printing
+  type: http
+  seq: 757
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP-P-unnumbered-7015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP-P-unnumbered-7015
+  res.body.name: eq ポケモンパルシティ
+  res.body.trainerType: eq Stadium
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 617277
+}

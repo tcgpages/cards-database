@@ -1,0 +1,21 @@
+meta {
+  name: Japanese XY-P-unnumbered-30658 printing
+  type: http
+  seq: 823
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-unnumbered-30658
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-unnumbered-30658
+  res.body.name: eq メガアブソルEX
+  res.body.rarity: eq Promo
+  res.body.stage: eq MEGA
+  res.body.evolveFrom: eq アブソルEX
+  res.body.dexId[0]: eq 359
+}

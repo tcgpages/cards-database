@@ -1,0 +1,19 @@
+meta {
+  name: Japanese HS+-003 printing
+  type: http
+  seq: 487
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HS+-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS+-003
+  res.body.name: eq ジャローダ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Japanese CP3-030 printing
+  type: http
+  seq: 174
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CP3-030
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP3-030
+  res.body.name: eq ヤヤコマ
+  res.body.dexId[0]: eq 661
+  res.body.hp: eq 40
+  res.body.rarity: eq Common
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 563145
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605463
+  res.body.attacks[0].name: eq さえずる
+}

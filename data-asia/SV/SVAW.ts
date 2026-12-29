@@ -4,6 +4,7 @@ import serie from '../SV'
 const set: Set = {
 	id: 'SVAW',
 	name: {
+		ja: "スターターセットex クワッス＆ミミッキュex",
 		'zh-tw': '起始組合ex 潤水鴨&謎擬Ｑ ex',
 		id: 'Quaxly & Mimikyu ex'
 	},
@@ -14,6 +15,7 @@ const set: Set = {
 		official: 23
 	},
 	releaseDate: {
+		ja: "2023-01-20",
 		'zh-tw': '2023-08-11',
 		id: '2023-03-03',
 		th: '2023-02-24'

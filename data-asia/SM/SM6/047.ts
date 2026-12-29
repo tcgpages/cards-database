@@ -25,7 +25,8 @@ const card: Card = {
 			cost: ["Fighting"],
 		},
 		{
-			name: { ja: "フリーフォール 80-" },
+			name: { ja: "フリーフォール" },
+			damage: "80-",
 			cost: ["Colorless", "Colorless", "Colorless"],
 			effect: {
 				ja: "相手のバトルポケモンのにげるためのエネルギーの数x20ダメージぶん、このワザのダメージは小さくなる。",

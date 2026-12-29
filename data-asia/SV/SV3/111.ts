@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Akira Komayama",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [964],
 	hp: 150,

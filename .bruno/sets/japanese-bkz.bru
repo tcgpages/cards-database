@@ -1,0 +1,32 @@
+meta {
+  name: Japanese BKZ checklist
+  type: http
+  seq: 468
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/BKZ
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKZ
+  res.body.name: eq バトル強化デッキ60「ゼクロムEX」
+  res.body.cardCount.official: eq 18
+  res.body.cardCount.total: eq 20
+  res.body.cards.length: eq 20
+}
+
+tests {
+  test("Japanese BKZ has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 18 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("GRA", "LIG")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "BKZ-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ストライク")
+    expect(cards.find(card => card.localId === "LIG").name).to.equal("基本雷エネルギー")
+    expect(cards.find(card => card.localId === "018").name).to.equal("ダブル無色エネルギー")
+  })
+}

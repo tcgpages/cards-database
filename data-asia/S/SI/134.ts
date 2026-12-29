@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "モココ",
 		'zh-tw': "茸茸羊"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "エレキボール",
 			'zh-tw': "電球"
 		},
 
@@ -29,7 +31,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "ふかふかの 毛に 電気を ためこむ。 蓄えすぎて ところどころ つるつるに 禿げあがって しまった。" },
+	evolveFrom: { ja: "メリープ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587844,
+				tcgplayer: 595681,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [180]
 }
 
 export default card

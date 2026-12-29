@@ -1,0 +1,31 @@
+meta {
+  name: Japanese MEE checklist
+  type: http
+  seq: 73
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/MEE
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MEE
+  res.body.name: eq スターターセットex イーブイex
+  res.body.cardCount.official: eq 19
+  res.body.cardCount.total: eq 20
+  res.body.cards.length: eq 20
+}
+
+tests {
+  test("Japanese MEE has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "MEE-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("サンダース")
+    expect(cards.find(card => card.localId === "019").name).to.equal("リーリエの決心")
+    expect(cards.find(card => card.localId === "020").name).to.equal("イーブイ")
+  })
+}

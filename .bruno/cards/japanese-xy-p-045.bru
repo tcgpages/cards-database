@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-045 evolution
+  type: http
+  seq: 1052
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-045
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-045
+  res.body.name: eq ヌメイル
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ヌメラ
+}

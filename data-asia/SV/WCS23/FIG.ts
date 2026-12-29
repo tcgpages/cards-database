@@ -1,0 +1,20 @@
+import { Card } from "../../../interfaces"
+import Set from "../WCS23"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "基本闘エネルギー" },
+	illustrator: "Keiji Kinebuchi",
+	category: "Energy",
+	energyType: "Normal",
+
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 723901 },
+		},
+	],
+	rarity: "None",
+}
+
+export default card

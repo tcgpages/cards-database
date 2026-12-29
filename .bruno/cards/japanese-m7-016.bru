@@ -1,0 +1,27 @@
+meta {
+  name: Japanese M7-016 printing
+  type: http
+  seq: 62
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M7-016
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7-016
+  res.body.name: eq カメックス
+  res.body.category: eq Pokemon
+  res.body.rarity: eq Rare
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 735181
+  res.body.hp: eq 170
+  res.body.illustrator: eq Tonji Matsuno
+  res.body.stage: eq Stage2
+  res.body.dexId[0]: eq 9
+  res.body.evolveFrom: eq カメール
+}

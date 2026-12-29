@@ -1,0 +1,18 @@
+meta {
+  name: Japanese neo3-010 printing
+  type: http
+  seq: 661
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo3-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo3-010
+  res.body.abilities[0].type: eq Pokemon Power
+  res.body.abilities[0].name: eq おたけび
+}

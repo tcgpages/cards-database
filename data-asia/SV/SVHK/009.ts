@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "沙鐵皮",
@@ -58,4 +59,42 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ルガルガン" },
+	illustrator: "Yoshioka",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Fighting"],
+
+	description: { ja: "鋭い ツメや キバで 獲物を 襲う。 信頼する トレーナーの 指示には 忠実に 従う。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "イワンコ" },
+
+	attacks: [
+		{
+			name: { ja: "ターボエッジ" },
+			damage: 50,
+			cost: ["Colorless"],
+			effect: { ja: "自分のトラッシュから「基本闘エネルギー」を2枚まで選び、ベンチポケモンに好きなようにつける。" },
+		},
+	],
+
+	weaknesses: [{ type: "Grass", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752260 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [745],
+}
+
+export const localized = { ja }
 export default card

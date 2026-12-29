@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "驅勁能量 未來",
@@ -23,4 +24,53 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ビーダル" },
+	illustrator: "OKACHEKE",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Colorless"],
+
+	description: { ja: "川を 木の幹や 泥の ダムで  せき止めて 住処を 作る。  働き者として 知られている。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "ビッパ" },
+
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "はたらくまえば" },
+			effect: { ja: "自分の番に1回使える。自分の手札が5枚になるように、山札を引く。" },
+		},
+	],
+
+	attacks: [
+		{
+			name: { ja: "テールスマッシュ" },
+			damage: 100,
+			cost: ["Colorless", "Colorless", "Colorless"],
+			effect: { ja: "コインを1回投げウラなら、このワザは失敗。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fighting", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752334,
+				tcgplayer: 588765,
+			},
+		},
+	],
+	regulationMark: "F",
+	rarity: "None",
+	dexId: [400],
+}
+
+export const localized = { ja }
 export default card

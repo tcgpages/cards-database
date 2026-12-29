@@ -1,0 +1,30 @@
+meta {
+  name: Japanese LL checklist
+  type: http
+  seq: 189
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/LL
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq LL
+  res.body.name: eq 強化パック ロストリンク
+  res.body.cardCount.official: eq 40
+  res.body.cardCount.total: eq 40
+  res.body.cards.length: eq 40
+}
+
+tests {
+  test("Japanese LL has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 40 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "LL-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("コンパン")
+    expect(cards.find(card => card.localId === "040").name).to.equal("ロストワールド")
+  })
+}

@@ -1,0 +1,32 @@
+meta {
+  name: Japanese DPt-MRP09 checklist
+  type: http
+  seq: 699
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DPt-MRP09
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-MRP09
+  res.body.name: eq 映画公開記念ランダムパック2009
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 30
+  res.body.cards.length: eq 30
+}
+
+tests {
+  test("Japanese DPt-MRP09 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 22 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DPt-MRP09-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("チコリータM")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "022").name).to.equal("アルセウス")
+  })
+}

@@ -1,0 +1,43 @@
+meta {
+  name: Japanese SM-P checklist
+  type: http
+  seq: 360
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P
+  res.body.name: eq サン&ムーン プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 444
+  res.body.cards.length: eq 444
+}
+
+tests {
+  test("Japanese SM-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 408 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(numbers).to.have.length(408)
+    numbers.push(
+      "unnumbered-33300", "unnumbered-33301", "unnumbered-33302", "unnumbered-33404",
+      "unnumbered-33405", "unnumbered-33467", "unnumbered-33855", "unnumbered-33856",
+      "unnumbered-33857", "unnumbered-33975", "unnumbered-33976", "unnumbered-33977",
+      "unnumbered-33978", "unnumbered-33979", "unnumbered-33980", "unnumbered-33981",
+      "unnumbered-33982", "unnumbered-33983", "unnumbered-33995", "unnumbered-33996",
+      "unnumbered-34205", "unnumbered-34209", "unnumbered-34210", "unnumbered-34211",
+      "unnumbered-34382", "unnumbered-34535", "unnumbered-34536", "unnumbered-34537",
+      "unnumbered-34846", "unnumbered-34847", "unnumbered-34848", "unnumbered-34853",
+      "unnumbered-34854", "unnumbered-34855", "unnumbered-35389", "unnumbered-37179",
+    )
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM-P-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("カビゴンGX")
+    expect(cards.find(card => card.localId === "204").name).to.equal("モクロー")
+    expect(cards.find(card => card.localId === "408").name).to.equal("サーナイト")
+  })
+}

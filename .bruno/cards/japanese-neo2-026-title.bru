@@ -1,0 +1,17 @@
+meta {
+  name: Japanese neo2-026 title
+  type: http
+  seq: 630
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo2-026
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo2-026
+  res.body.name: eq アンノーン[F]
+}

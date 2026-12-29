@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ラッキー",
 		'zh-tw': "吉利蛋"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "お腹の タマゴを 狙い 乱獲 されてきた 歴史から 生息数は とても 少ない。",
 		'zh-tw': "由於曾有過以奪取牠腹部的蛋為目的而加以濫捕的歷史，所以牠的數量非常稀少。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ドレインビンタ",
 			'zh-tw': "吸取巴掌"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ひっぱたく",
 			'zh-tw': "重摑"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569465 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [113]
 }
 
 export default card

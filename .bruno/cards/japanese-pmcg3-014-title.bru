@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG3-014 title
+  type: http
+  seq: 622
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG3-014
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG3-014
+  res.body.name: eq タッツー
+}

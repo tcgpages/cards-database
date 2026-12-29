@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "danciao",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1006],
 	hp: 220,
 	types: ["Psychic"],
 	stage: "Basic",

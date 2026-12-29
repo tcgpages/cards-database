@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SI-313 printing
+  type: http
+  seq: 354
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-313
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-313
+  res.body.name: eq ザマゼンタV
+  res.body.types[0]: eq Metal
+  res.body.regulationMark: eq F
+  res.body.weaknesses[0].type: eq Fire
+}

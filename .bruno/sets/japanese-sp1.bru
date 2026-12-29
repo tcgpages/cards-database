@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SP1 checklist
+  type: http
+  seq: 311
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SP1
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP1
+  res.body.name: eq ザシアン＋ザマゼンタBOX
+  res.body.cardCount.official: eq 7
+  res.body.cardCount.total: eq 7
+  res.body.cards.length: eq 7
+}
+
+tests {
+  test("Japanese SP1 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 7 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SP1-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ガラル ニャース")
+    expect(cards.find(card => card.localId === "007").name).to.equal("ホップ")
+  })
+}

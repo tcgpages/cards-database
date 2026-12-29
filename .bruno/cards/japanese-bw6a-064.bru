@@ -1,0 +1,26 @@
+meta {
+  name: Japanese BW6a-064 printing
+  type: http
+  seq: 155
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW6a-064
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW6a-064
+  res.body.name: eq ゴルーグ
+  res.body.dexId[0]: eq 623
+  res.body.hp: eq 130
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 568762
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 601591
+  res.body.attacks[0].name: eq たいかパンチ
+}

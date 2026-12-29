@@ -1,0 +1,32 @@
+meta {
+  name: Japanese Pt3 checklist
+  type: http
+  seq: 183
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/Pt3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt3
+  res.body.name: eq フロンティアの鼓動
+  res.body.cardCount.official: eq 100
+  res.body.cardCount.total: eq 108
+  res.body.cards.length: eq 108
+}
+
+tests {
+  test("Japanese Pt3 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 100 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "Pt3-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギダネ")
+    expect(cards.find(card => card.localId === "100").name).to.equal("サンダー")
+    expect(cards.find(card => card.localId === "MET").name).to.equal("基本鋼エネルギー")
+  })
+}

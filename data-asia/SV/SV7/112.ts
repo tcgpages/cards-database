@@ -67,7 +67,7 @@ const card: Card = {
 	retreat: 2,
 	regulationMark: "H",
 	dexId: [316],
-	rarity: "None",
+	rarity: "Illustration rare",
 }
 
 export default card

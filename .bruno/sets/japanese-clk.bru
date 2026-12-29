@@ -1,0 +1,32 @@
+meta {
+  name: Japanese CLK checklist
+  type: http
+  seq: 282
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/CLK
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLK
+  res.body.name: eq ポケモンカードゲーム Classic カメックス＆スイクンexデッキ
+  res.body.cardCount.official: eq 32
+  res.body.cardCount.total: eq 34
+  res.body.cards.length: eq 34
+}
+
+tests {
+  test("Japanese CLK has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 32 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "CLK-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ゼニガメ")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "032").name).to.equal("無色2個エネルギー")
+  })
+}

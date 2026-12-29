@@ -12,7 +12,7 @@ const card: Card = {
 	},
 
 	illustrator: "kantaro",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

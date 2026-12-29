@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ビクティニV",
 		'zh-tw': "比克提尼V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "Vバレット",
 			'zh-tw': "V子彈"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンが「ポケモンV」なら、50ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為「寶可夢【V】」，則增加50點傷害。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fire"]
 	}, {
 		name: {
+			ja: "フレアシュート",
 			'zh-tw': "閃焰射擊"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを、すべてトラッシュする。",
 			'zh-tw': "將這隻寶可夢身上附加的能量全部丟棄。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587769,
+				tcgplayer: 595590,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [494]
 }
 
 export default card

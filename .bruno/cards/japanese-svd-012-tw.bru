@@ -1,0 +1,19 @@
+meta {
+  name: Traditional Chinese SVD-012
+  type: http
+  seq: 267
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SVD-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVD-012
+  res.body.name: eq 帕底亞 肯泰羅
+  res.body.types[0]: eq Fire
+  res.body.weaknesses[0].type: eq Water
+}

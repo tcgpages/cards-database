@@ -1,0 +1,20 @@
+meta {
+  name: Japanese S10b-031 printing
+  type: http
+  seq: 107
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S10b-031
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S10b-031
+  res.body.name: eq ミュウツーVSTAR
+  res.body.attacks[1].name: eq スターレイド
+  res.body.stage: eq VSTAR
+  res.body.dexId[0]: eq 150
+}

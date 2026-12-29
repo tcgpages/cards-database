@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ラルトス",
 		'zh-tw': "拉魯拉絲"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "あやしいひかり",
 			'zh-tw': "奇異之光"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをこんらんにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【混亂】。"
 		},
 
@@ -32,7 +35,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "赤いツノで 人や ポケモンの 温かな 気持ちを キャッチすると 全身が ほのかに 熱くなる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587885,
+				tcgplayer: 595734,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [280]
 }
 
 export default card

@@ -1,0 +1,28 @@
+meta {
+  name: Japanese S6K-092 printing
+  type: http
+  seq: 911
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S6K-092
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S6K-092
+  res.body.name: eq マルマイン
+  res.body.regulationMark: eq D
+  res.body.legal.standard: eq false
+  res.body.illustrator: eq Ryo Ueda
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 560992
+  res.body.abilities[0].name: eq エネエネはつでん
+  res.body.attacks[0].name: eq ライトニングボール
+  res.body.attacks[0].damage: eq 100
+  res.body.hp: eq 90
+  res.body.retreat: eq 1
+  res.body.attacks.length: eq 1
+}

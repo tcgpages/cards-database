@@ -8,6 +8,7 @@ const card: Card = {
 		ja: "リバーサルエネルギー"
 	},
 
+	rarity: "Secret Rare",
 	category: "Energy",
 
 	effect: {

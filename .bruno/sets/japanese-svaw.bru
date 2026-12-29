@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SVAW checklist
+  type: http
+  seq: 252
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVAW
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVAW
+  res.body.name: eq スターターセットex クワッス＆ミミッキュex
+  res.body.cardCount.official: eq 23
+  res.body.cardCount.total: eq 23
+  res.body.cards.length: eq 23
+}
+
+tests {
+  test("Japanese SVAW has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 23 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVAW-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ママンボウ")
+    expect(cards.find(card => card.localId === "023").name).to.equal("博士の研究（オーリム博士）")
+  })
+}

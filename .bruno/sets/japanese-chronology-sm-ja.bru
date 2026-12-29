@@ -1,0 +1,25 @@
+meta {
+  name: Release chronology for SM in ja
+  type: http
+  seq: 1020
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/series/SM
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM
+  res.body.lastSet.id: eq SM12a
+}
+
+tests {
+  test("Orders the releases by their dates in ja", function () {
+    const ids = res.getBody().sets.map(set => set.id)
+    const expected = ["SM6b", "SM7", "SM7a", "SM7b", "SM8b", "SM9", "SM12a"]
+    expect(ids.filter(id => expected.includes(id))).to.deep.equal(expected)
+  })
+}

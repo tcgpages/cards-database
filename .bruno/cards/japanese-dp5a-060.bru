@@ -1,0 +1,27 @@
+meta {
+  name: Japanese DP5a-060 printing
+  type: http
+  seq: 206
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP5a-060
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP5a-060
+  res.body.name: eq レックウザ
+  res.body.dexId[0]: eq 384
+  res.body.hp: eq 100
+  res.body.rarity: eq Holo Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 698506
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 606924
+  res.body.abilities[0].name: eq アクセルグロウ
+  res.body.attacks[0].name: eq てんくうのさばき
+}

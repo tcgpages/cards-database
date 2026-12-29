@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Ligton",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [457],
 	hp: 170,
 	types: ["Water"],
 	stage: "Basic",

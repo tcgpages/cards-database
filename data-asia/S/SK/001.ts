@@ -38,7 +38,15 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "E",
-	dexId: [420]
+	dexId: [420],
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 606504 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

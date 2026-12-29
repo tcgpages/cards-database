@@ -4,7 +4,7 @@ import Set from "../neo4"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "奇跡のエネルギー",
+		ja: "ミラクルエネルギー",
 	},
 
 	rarity: "Holo Rare",
@@ -15,6 +15,7 @@ const card: Card = {
 			type: "holo",
 		},
 	],
+	energyType: "Special",
 };
 
 export default card

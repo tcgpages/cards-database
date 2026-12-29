@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カイロス",
 		'zh-tw': "凱羅斯"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "たくましいが 寒さが 弱点。 夜に なると 木の葉の 中に 身体を 埋めて 眠る。",
 		'zh-tw': "雖然很強壯，但弱點是怕冷。到了晚上就會把身體埋在樹葉堆裡睡覺。"
 	},
 
@@ -23,16 +25,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "まんりきコーチ",
 			'zh-tw': "虎鉗特訓"
 		},
 
 		effect: {
+			ja: "このポケモンがいるかぎり、自分の「いちげき」のポケモンが使うワザのダメージは、相手のバトルポケモンの抵抗力を計算しない。",
 			'zh-tw': "只要這隻寶可夢在場上，自己的「一擊」寶可夢使用招式的傷害，不計算對手的戰鬥寶可夢的抵抗力。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "ちきゅうなげ",
 			'zh-tw': "地球上投"
 		},
 
@@ -46,7 +51,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570464 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [127]
 }
 
 export default card

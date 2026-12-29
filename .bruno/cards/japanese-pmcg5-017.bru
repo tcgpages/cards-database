@@ -1,0 +1,20 @@
+meta {
+  name: Japanese PMCG5-017 printing
+  type: http
+  seq: 788
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG5-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG5-017
+  res.body.name: eq タケシのロコン
+  res.body.hp: eq 50
+  res.body.rarity: eq Uncommon
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 576769
+}

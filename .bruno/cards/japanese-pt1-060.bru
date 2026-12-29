@@ -1,0 +1,20 @@
+meta {
+  name: Japanese Pt1-060 printing
+  type: http
+  seq: 193
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-060
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-060
+  res.body.name: eq ドラピオンLV.X
+  res.body.stage: eq LEVEL-UP
+  res.body.evolveFrom: eq ドラピオン
+  res.body.dexId[0]: eq 452
+}

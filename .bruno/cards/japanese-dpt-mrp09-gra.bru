@@ -1,0 +1,18 @@
+meta {
+  name: Japanese DPt-MRP09-GRA printing
+  type: http
+  seq: 713
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-MRP09-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-MRP09-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.energyType: eq Normal
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブラッキーVMAX",
 		'zh-tw': "月亮伊布VMAX"
 	},
 
@@ -18,16 +19,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "ダークシグナル",
 			'zh-tw': "黑暗信號"
 		},
 
 		effect: {
+			ja: "自分の番に、このカードを手札から出して進化させたとき、1回使える。相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。",
 			'zh-tw': "在自己的回合，當從手牌使出這張卡並完成進化時，可使用1次。選擇1隻對手的備戰寶可夢，與戰鬥寶可夢互換。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "ダイアーク",
 			'zh-tw': "極巨惡霸"
 		},
 
@@ -41,7 +45,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ブラッキーV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570511 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare VMAX",
+	dexId: [197]
 }
 
 export default card

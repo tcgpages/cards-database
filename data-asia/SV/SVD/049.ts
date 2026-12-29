@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ブルー",
 		'zh-tw': "布魯"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "見た目と 違って 臆病なので 他の こいぬポケモンと 一緒に すると いじめられることも ある。",
 		'zh-tw': "個性與外表相反，其實很膽小。要是把牠和其他小狗寶可夢 放在一起，牠有可能會被欺負。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かじる",
 			'zh-tw': "咬"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "すてみタックル",
 			'zh-tw': "捨身衝撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721068,
+				tcgplayer: 588927,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [209]
 }
 
 export default card

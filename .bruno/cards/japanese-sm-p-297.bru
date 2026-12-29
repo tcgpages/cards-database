@@ -1,0 +1,20 @@
+meta {
+  name: Japanese SM-P-297 printing
+  type: http
+  seq: 362
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-297
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-297
+  res.body.name: eq イーブイ&カビゴンGX
+  res.body.dexId[0]: eq 133
+  res.body.dexId[1]: eq 143
+  res.body.attacks[2].cost.length: eq 4
+}

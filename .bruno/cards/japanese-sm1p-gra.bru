@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SM1p-GRA printing
+  type: http
+  seq: 128
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM1p-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM1p-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq None
+  res.body.variants_detailed[0].type: eq reverse
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 597807
+  res.body.energyType: eq Normal
+}

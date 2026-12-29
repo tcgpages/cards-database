@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "シェルダー",
 		'zh-tw': "大舌貝"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "硬い 殻は どんな 攻撃も 跳ねかえす。 開いたときに 中を 攻撃されると 弱い。",
 		'zh-tw': "堅硬的殼能反彈任何攻擊。 如果在殼張開時被攻擊到內部， 就會變得十分脆弱。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ベロではたく",
 			'zh-tw': "舌擊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "スプラッシュ",
 			'zh-tw': "飛濺"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587788,
+				tcgplayer: 595612,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [90]
 }
 
 export default card

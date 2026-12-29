@@ -1,0 +1,31 @@
+meta {
+  name: Japanese XY8a checklist
+  type: http
+  seq: 169
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY8a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY8a
+  res.body.name: eq 青い衝撃
+  res.body.cardCount.official: eq 59
+  res.body.cardCount.total: eq 65
+  res.body.cards.length: eq 65
+}
+
+tests {
+  test("Japanese XY8a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 65 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY8a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("カイロス")
+    expect(cards.find(card => card.localId === "059").name).to.equal("レインボーエネルギー")
+    expect(cards.find(card => card.localId === "065").name).to.equal("ミュウツーEX")
+  })
+}

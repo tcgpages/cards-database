@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SVM checklist
+  type: http
+  seq: 238
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVM
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVM
+  res.body.name: eq スタートデッキ Generations
+  res.body.cardCount.official: eq 175
+  res.body.cardCount.total: eq 175
+  res.body.cards.length: eq 175
+}
+
+tests {
+  test("Japanese SVM has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 175 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVM-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ナゾノクサ")
+    expect(cards.find(card => card.localId === "175").name).to.equal("セラピーエネルギー")
+    expect(cards.find(card => card.localId === "042").name).to.equal("ビリリダマ")
+    expect(cards.find(card => card.localId === "043").name).to.equal("マルマイン")
+  })
+}

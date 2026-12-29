@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP-P-unnumbered-7002 printing
+  type: http
+  seq: 755
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP-P-unnumbered-7002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP-P-unnumbered-7002
+  res.body.name: eq 悪エネルギー
+  res.body.energyType: eq Special
+  res.body.variants_detailed[0].stamp[0]: eq gym-challenge
+}

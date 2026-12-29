@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドンメル",
 		'zh-tw': "呆火駝"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "１２００度の マグマを 体内に ためこんでいる。 炎の 技を 使うと コブは 小さく しぼむ。",
 		'zh-tw': "體內儲存著１２００度的熔岩。使用火屬性的招式後，駝峰就會縮小。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fire", "Colorless"]
 	}, {
 		name: {
+			ja: "ふみつけ",
 			'zh-tw': "踩踏"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、50ダメージ追加。",
 			'zh-tw': "擲1次硬幣若為正面，則增加50點傷害。"
 		},
 
@@ -45,7 +50,22 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576715 },
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			subtype: "peelable-ditto",
+			thirdParty: { tcgplayer: 618168 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [322]
 }
 
 export default card

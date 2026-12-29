@@ -14,6 +14,7 @@ const card: Card = {
 	illustrator: "Nisota Niso",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [715],
 	hp: 260,
 	types: ["Dragon"],
 	stage: "Stage1",

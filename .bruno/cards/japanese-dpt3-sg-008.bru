@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DPt3-Sg-008 printing
+  type: http
+  seq: 710
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt3-Sg-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt3-Sg-008
+  res.body.name: eq トゲキッスC
+  res.body.hp: eq 70
+  res.body.dexId[0]: eq 468
+}

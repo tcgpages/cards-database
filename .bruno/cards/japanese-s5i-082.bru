@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details S5I-082
+  type: http
+  seq: 869
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S5I-082
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S5I-082
+  res.body.name: eq アップリューVMAX
+  res.body.attacks[0].name: eq キョダイローリング
+  res.body.attacks[0].damage: eq 250-
+}

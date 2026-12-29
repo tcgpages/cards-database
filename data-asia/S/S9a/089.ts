@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Sanosuke Sakuma",
+	rarity: "Hyper rare",
 	category: "Trainer",
 
 	effect: {

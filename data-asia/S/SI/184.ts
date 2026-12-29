@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ココロモリ",
 		'zh-tw': "心蝙蝠"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "シンクロウーハー",
 			'zh-tw': "同步低吼"
 		},
 
 		effect: {
+			ja: "自分の手札と相手の手札が同じ枚数なら、80ダメージ追加。",
 			'zh-tw': "若自己的手牌的張數與對手的手牌的張數相同，則增加80點傷害。"
 		},
 
@@ -38,7 +41,21 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "鼻の 形が おめでたいと 幸福を 呼ぶ シンボルとして 祭る 地域も あるという。" },
+	evolveFrom: { ja: "コロモリ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587894,
+				tcgplayer: 595743,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [528]
 }
 
 export default card

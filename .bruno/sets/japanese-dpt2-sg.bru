@@ -1,0 +1,30 @@
+meta {
+  name: Japanese DPt2-Sg checklist
+  type: http
+  seq: 690
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DPt2-Sg
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt2-Sg
+  res.body.name: eq 対戦スターターパックSP「ゴウカザルVSエルレイド」（ゴウカザルデッキ）
+  res.body.cardCount.official: eq 18
+  res.body.cardCount.total: eq 18
+  res.body.cards.length: eq 18
+}
+
+tests {
+  test("Japanese DPt2-Sg has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 18 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DPt2-Sg-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ギャロップ四")
+    expect(cards.find(card => card.localId === "018").name).to.equal("SPエネルギー")
+  })
+}

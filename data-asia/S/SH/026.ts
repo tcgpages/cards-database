@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "火爆猴"
@@ -41,4 +42,42 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "オコリザル" },
+	illustrator: "Yuya Oka",
+	category: "Pokemon",
+	hp: 100,
+	types: ["Fighting"],
+
+	description: { ja: "他の ポケモンよりも 脳内の 血管が 丈夫なので 怒り 続けても 元気で いられるのだ。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "マンキー" },
+
+	attacks: [
+		{
+			name: { ja: "こんじょうパンチ" },
+			damage: "30+",
+			cost: ["Fighting"],
+			effect: { ja: "相手のバトルポケモンが「ポケモンV」なら、60ダメージ追加。" },
+		},
+	],
+
+	weaknesses: [{ type: "Psychic", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564210 },
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [57],
+}
+
+export const localized = { ja }
 export default card

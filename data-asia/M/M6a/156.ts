@@ -4,7 +4,7 @@ import Set from "../M6a";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "サーナイトEX",
+		ja: "メガサーナイトEX",
 	},
 
 	illustrator: "5ban Graphics",

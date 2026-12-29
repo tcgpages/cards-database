@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "AKIRA EGAWA",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

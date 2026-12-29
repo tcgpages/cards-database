@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SZD-001 printing
+  type: http
+  seq: 472
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SZD-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SZD-001
+  res.body.name: eq ロゼリア
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 70
+  res.body.dexId[0]: eq 315
+  res.body.attacks[0].name: eq ちくりとさす
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 604877
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 568976
+}

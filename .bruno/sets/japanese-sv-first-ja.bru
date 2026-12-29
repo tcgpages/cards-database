@@ -1,0 +1,18 @@
+meta {
+  name: Japanese Scarlet and Violet start
+  type: http
+  seq: 1032
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/series/SV
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV
+  res.body.firstSet.id: eq SV-P
+  res.body.releaseDate: eq 2022-11-18
+}

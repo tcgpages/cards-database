@@ -24,7 +24,8 @@ const card: Card = {
 			},
 		},
 		{
-			name: { ja: "ビッグバンファイヤー 290-" },
+			name: { ja: "ビッグバンファイヤー" },
+			damage: "290-",
 			cost: ["Fire", "Fire", "Colorless"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

@@ -1,0 +1,21 @@
+meta {
+  name: Japanese XY-P-unnumbered-33318 printing
+  type: http
+  seq: 830
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-unnumbered-33318
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-unnumbered-33318
+  res.body.name: eq ピッチのピカチュウ
+  res.body.rarity: eq Promo
+  res.body.dexId[0]: eq 25
+  res.body.hp: eq 70
+  res.body.attacks[0].name: eq ピカシュート
+}

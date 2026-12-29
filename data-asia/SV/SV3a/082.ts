@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "En Morikura",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

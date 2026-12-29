@@ -1,0 +1,25 @@
+meta {
+  name: Japanese XY1b-063 printing
+  type: http
+  seq: 161
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY1b-063
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY1b-063
+  res.body.name: eq イベルタルEX
+  res.body.dexId[0]: eq 717
+  res.body.hp: eq 170
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564490
+  res.body.attacks[0].name: eq イビルボール
+}

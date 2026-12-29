@@ -1,0 +1,22 @@
+import { Card } from "../../../interfaces"
+import Set from "../BTV"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ポケモンキャッチャー" },
+	illustrator: "5ban Graphics",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "相手のベンチポケモンを1匹選び、バトルポケモンと入れ替える。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 604674 },
+		},
+	],
+	rarity: "None",
+}
+
+export default card

@@ -1,0 +1,25 @@
+meta {
+  name: Japanese miscp-001 printing
+  type: http
+  seq: 847
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/miscp-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq miscp-001
+  res.body.name: eq エンシェントミュウ
+  res.body.stage: eq Basic
+  res.body.dexId[0]: eq 151
+  res.body.hp: eq 30
+  res.body.regulationMark: eq C
+  res.body.attacks[0].name: eq PSYCHE
+  res.body.variants_detailed.length: eq 4
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 674624
+  res.body.variants_detailed[3].thirdParty.tcgplayer: eq 617407
+}

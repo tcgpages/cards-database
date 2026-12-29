@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ミュウツー",
 		'zh-tw': "超夢"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ライフサッカー",
 			'zh-tw': "生命之紗"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「20」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「20」HP。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "サイコバーン",
 			'zh-tw': "精神灼燒"
 		},
 
@@ -45,7 +49,26 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	description: { ja: "ミュウの 遺伝子を 組み替えて 生み出された。 ポケモンで 一番 凶暴な 心を 持つという。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587880,
+				tcgplayer: 595728,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595729 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [150]
 }
 
 export default card

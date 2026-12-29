@@ -1,0 +1,18 @@
+meta {
+  name: Traditional Chinese SK-018
+  type: http
+  seq: 346
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SK-018
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SK-018
+  res.body.name: eq 寶可夢交替
+  res.body.regulationMark: eq F
+}

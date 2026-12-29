@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Porygon2",
+		ja: "ポリゴン2",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "エネルギーコンバーター",
+				ja: "エナジーコンバーター",
 			},
 			effect: {
 				ja: "ターン中に（攻撃の前）</em> </em>、ポケモンの1つに1つの基本エネルギーカードを選択し、エネルギータイプを選択できます。そのエネルギーカードをターンの終わりまでそのタイプとして扱います。 Porygon2が眠ったり、混乱したり、麻痺している場合、このパワーは使用できません。 Porygon2が眠り、混乱、または麻痺した場合、エネルギーカードは元のタイプに戻ります。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

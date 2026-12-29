@@ -1,0 +1,486 @@
+{
+	"description": "Japanese Pokémon Card Game Classic decks.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"CLF": {
+			"official": 32,
+			"total": 34
+		},
+		"CLL": {
+			"official": 32,
+			"total": 34
+		},
+		"CLK": {
+			"official": 32,
+			"total": 34
+		}
+	},
+	"method": [
+		"Keep the Japanese product marks CLF, CLL and CLK in the SV release era, with the official Japanese deck names. Each contains 32 numbered cards and two unnumbered Basic Energy, using Asian type IDs.",
+		"Pokémon Japan announced shipping in late October 2023 without a precise day. Use the CardCorpus catalog date of October 31 for all three. This is a catalog convention, not a confirmed shipping day.",
+		"Checked the Japanese printings, including names, HP, attack names, damage and costs. No translated Computer Search titles. CLK 014 has 130 HP, two retreat and two Colorless for Psychic. Omit its conflicting TCGplayer listing. Gameplay text, abilities and full rules are outside this catalog pass.",
+		"The front fields identify the source scans by their CardCorpus reference. No scans are included. Use the Japanese card search entries for all six Basic Energy cards."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/ex/classic/",
+		"https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Card_Game_Classic_(TCG)",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"pokemon-tcg-classic-venusaur": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pokemon-tcg-classic-venusaur.json",
+				"sha256": "dfce953e4705bc845f186c023471f5e37893e3eeb40bea7fd0624ffd31009b58"
+			},
+			"pokemon-tcg-classic-charizard": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pokemon-tcg-classic-charizard.json",
+				"sha256": "ba5b23691da5d86bd44b8aa54d8116b41d8d6d6dc8c71a152b68949add3c6171"
+			},
+			"pokemon-tcg-classic-blastoise": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pokemon-tcg-classic-blastoise.json",
+				"sha256": "9eaf875f91e8bc21e07d7665af6a59577e38167e366bffe3435ec022408a372f"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"CLF": "https://tcgcsv.com/tcgplayer/85/23819/products",
+		"CLL": "https://tcgcsv.com/tcgplayer/85/23818/products",
+		"CLK": "https://tcgcsv.com/tcgplayer/85/23817/products"
+	},
+	"cards": {
+		"CLF-001": {
+			"printed": "001/032",
+			"front": "89b4e8a68fb3a4e01f79242dff7b96b1"
+		},
+		"CLF-002": {
+			"printed": "002/032",
+			"front": "acdf2a30d5ceaba6484872861780f68b"
+		},
+		"CLF-003": {
+			"printed": "003/032",
+			"front": "2d9e64b44ece18c5cf549c3af0e4ec7d"
+		},
+		"CLF-004": {
+			"printed": "004/032",
+			"front": "f8e1a29c59e5f317fe68877ce9b33cf5"
+		},
+		"CLF-005": {
+			"printed": "005/032",
+			"front": "212eadb0b76f2524eac796eb67e1129c"
+		},
+		"CLF-006": {
+			"printed": "006/032",
+			"front": "da2b0d2387211912bcc310246d665c58"
+		},
+		"CLF-007": {
+			"printed": "007/032",
+			"front": "69e8e2363054e997ab17a89d5b77f5f2"
+		},
+		"CLF-008": {
+			"printed": "008/032",
+			"front": "e0428297d95d0c38fc5c750d5b19fff0"
+		},
+		"CLF-009": {
+			"printed": "009/032",
+			"front": "ea381ce5312458018169932ccbe4f303"
+		},
+		"CLF-010": {
+			"printed": "010/032",
+			"front": "25c5eaf98d1e48334e91f3351e4dca3b"
+		},
+		"CLF-011": {
+			"printed": "011/032",
+			"front": "f36342b9798ab09059c75f8890204751"
+		},
+		"CLF-012": {
+			"printed": "012/032",
+			"front": "f136cab5031a9313902911546f2dea9c"
+		},
+		"CLF-013": {
+			"printed": "013/032",
+			"front": "a4948948ca6d84abf525d1d57c5578b7"
+		},
+		"CLF-014": {
+			"printed": "014/032",
+			"front": "dfa44e6528133af2e15f5c7a1bb7261b"
+		},
+		"CLF-015": {
+			"printed": "015/032",
+			"front": "91aacc8b68e5c398eeea7b2f20dfb353"
+		},
+		"CLF-016": {
+			"printed": "016/032",
+			"front": "74636e7ddb7010b09ef7084aa72365ef"
+		},
+		"CLF-017": {
+			"printed": "017/032",
+			"front": "8288d0461e4e3485e5a1c66848240e61"
+		},
+		"CLF-018": {
+			"printed": "018/032",
+			"front": "93327571b87bd99301ae7bc664550778"
+		},
+		"CLF-019": {
+			"printed": "019/032",
+			"front": "bd2e769f99a1e7b90ad62456421f58dd"
+		},
+		"CLF-020": {
+			"printed": "020/032",
+			"front": "74785f95b3d972cee010e6707a2e8d4f"
+		},
+		"CLF-021": {
+			"printed": "021/032",
+			"front": "f13d05a17eed72945148acb4682910fc"
+		},
+		"CLF-022": {
+			"printed": "022/032",
+			"front": "6e6aea93cbab42949d6d582dd68970f1"
+		},
+		"CLF-023": {
+			"printed": "023/032",
+			"front": "306722d2f7153a4ea6ab8d70b7cf76a9"
+		},
+		"CLF-024": {
+			"printed": "024/032",
+			"front": "33564b56e86e783771dc2d77ebfd4f5d"
+		},
+		"CLF-025": {
+			"printed": "025/032",
+			"front": "e0ddcb29969dc228ac801ed86c5f62af"
+		},
+		"CLF-026": {
+			"printed": "026/032",
+			"front": "404f01f61ff2a208eb7845fe93ae57ba"
+		},
+		"CLF-027": {
+			"printed": "027/032",
+			"front": "6bbad4a3046863040ab03b0ce858855f"
+		},
+		"CLF-028": {
+			"printed": "028/032",
+			"front": "330f2e2683c32e15d64f097ec6377ee7"
+		},
+		"CLF-029": {
+			"printed": "029/032",
+			"front": "f9cc822111eb483009805720eba37af5"
+		},
+		"CLF-030": {
+			"printed": "030/032",
+			"front": "292b4c11abed534fcf7fd597271f382d"
+		},
+		"CLF-031": {
+			"printed": "031/032",
+			"front": "77a78eeb8e406163e36da9eb69396b2d"
+		},
+		"CLF-032": {
+			"printed": "032/032",
+			"front": "cede36ddea62feb734394a928ff77b39"
+		},
+		"CLF-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44418"
+		},
+		"CLF-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44413"
+		},
+		"CLL-001": {
+			"printed": "001/032",
+			"front": "2ca0cfa2daf50eb647e3655c068acc52"
+		},
+		"CLL-002": {
+			"printed": "002/032",
+			"front": "b10cf076d091a661423e73854d4fba58"
+		},
+		"CLL-003": {
+			"printed": "003/032",
+			"front": "9b32287a62544d470b7b93cb1927f37e"
+		},
+		"CLL-004": {
+			"printed": "004/032",
+			"front": "fa4f34ecb710a6eb2944e1f3095f607e"
+		},
+		"CLL-005": {
+			"printed": "005/032",
+			"front": "5ae34087a5094825a7b0c2267589cf40"
+		},
+		"CLL-006": {
+			"printed": "006/032",
+			"front": "00ab7318dd0ca257efdd03c28379f4b2"
+		},
+		"CLL-007": {
+			"printed": "007/032",
+			"front": "c922677457cb22127d42793c7bc9f9d1"
+		},
+		"CLL-008": {
+			"printed": "008/032",
+			"front": "6d2c4168093a9b45497a5cc3e7d91534"
+		},
+		"CLL-009": {
+			"printed": "009/032",
+			"front": "cf5da63e550b77fe117ed7cd97df43e8"
+		},
+		"CLL-010": {
+			"printed": "010/032",
+			"front": "e89a7ecc87b8b130658fdba236775324"
+		},
+		"CLL-011": {
+			"printed": "011/032",
+			"front": "d5030a8f868e48930e7991a2ba5cbf21"
+		},
+		"CLL-012": {
+			"printed": "012/032",
+			"front": "9d12b56427cb887d380331f73098dac8"
+		},
+		"CLL-013": {
+			"printed": "013/032",
+			"front": "5c42762d6cb51ad21b5674ac05ef0c67"
+		},
+		"CLL-014": {
+			"printed": "014/032",
+			"front": "0de6fe6a950edfcadead5e30f4006f89"
+		},
+		"CLL-015": {
+			"printed": "015/032",
+			"front": "cffb5d0e1a572498541cfc0496fdbd75"
+		},
+		"CLL-016": {
+			"printed": "016/032",
+			"front": "73e615aa7c84e8ec786b94b1c38cce95"
+		},
+		"CLL-017": {
+			"printed": "017/032",
+			"front": "62daabf52890d3551fdf49990ae67b9c"
+		},
+		"CLL-018": {
+			"printed": "018/032",
+			"front": "1b31f188841a679d787a3f0f2576aaa9"
+		},
+		"CLL-019": {
+			"printed": "019/032",
+			"front": "99df30c1b80f44279f523608e7064c15"
+		},
+		"CLL-020": {
+			"printed": "020/032",
+			"front": "6a47d275802a3f3457441fe957f0ed46"
+		},
+		"CLL-021": {
+			"printed": "021/032",
+			"front": "175a65b6b8b38e199b1360a6d8e68748"
+		},
+		"CLL-022": {
+			"printed": "022/032",
+			"front": "4c771c3603d9ba597c54d8092cbd4543"
+		},
+		"CLL-023": {
+			"printed": "023/032",
+			"front": "ae70a8e3f29aa9dfc990fde8a810f318"
+		},
+		"CLL-024": {
+			"printed": "024/032",
+			"front": "28aa28f5ce420bfb74d3cdc2ca5ad163"
+		},
+		"CLL-025": {
+			"printed": "025/032",
+			"front": "de6754116c23a74430ffb8ac51e62988"
+		},
+		"CLL-026": {
+			"printed": "026/032",
+			"front": "f93f04146badf8d74b47a4306360647d"
+		},
+		"CLL-027": {
+			"printed": "027/032",
+			"front": "8432d17a170895dbce1559ef1fcc673c"
+		},
+		"CLL-028": {
+			"printed": "028/032",
+			"front": "b1218a9fbb8573ac5d9adce70947f88f"
+		},
+		"CLL-029": {
+			"printed": "029/032",
+			"front": "21cde02d0dca749182d2fe93839387f0"
+		},
+		"CLL-030": {
+			"printed": "030/032",
+			"front": "77a3c5500cc6b35d35b91ed8b3d1519f"
+		},
+		"CLL-031": {
+			"printed": "031/032",
+			"front": "e9e20c6cbcfca35be395a24296ce7940"
+		},
+		"CLL-032": {
+			"printed": "032/032",
+			"front": "11e472415ae228aad2fb0c44c76dda74"
+		},
+		"CLL-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44414"
+		},
+		"CLL-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44416"
+		},
+		"CLK-001": {
+			"printed": "001/032",
+			"front": "094c3b15c28a63bab2eef1eede85870f"
+		},
+		"CLK-002": {
+			"printed": "002/032",
+			"front": "4fa78bc1f4267251e9369d14adb283d4"
+		},
+		"CLK-003": {
+			"printed": "003/032",
+			"front": "d896e201ac4fe4a517d6a68670f9bd2f"
+		},
+		"CLK-004": {
+			"printed": "004/032",
+			"front": "cecc5228d1571d96a27557e6e5134e64"
+		},
+		"CLK-005": {
+			"printed": "005/032",
+			"front": "5c08e6cebd5f1d16cae922b6de039801"
+		},
+		"CLK-006": {
+			"printed": "006/032",
+			"front": "205e8e396fed52929c21d22abfb3eb2d"
+		},
+		"CLK-007": {
+			"printed": "007/032",
+			"front": "7656c890bd408c4f71f87b0cc926205b"
+		},
+		"CLK-008": {
+			"printed": "008/032",
+			"front": "bc9f3fa01184499d183eaeb6fe8f0c62"
+		},
+		"CLK-009": {
+			"printed": "009/032",
+			"front": "1da578447b75e896f52ae9b5b87e4427"
+		},
+		"CLK-010": {
+			"printed": "010/032",
+			"front": "0752ca43d06b161baf91ae579afab8d8"
+		},
+		"CLK-011": {
+			"printed": "011/032",
+			"front": "dd9b31c60b93df5b1bf8eb398e1d00f7"
+		},
+		"CLK-012": {
+			"printed": "012/032",
+			"front": "dcfa43643367d06e17212f973f621042"
+		},
+		"CLK-013": {
+			"printed": "013/032",
+			"front": "d8c1457625a9c051bc7b83a5e4b09775"
+		},
+		"CLK-014": {
+			"printed": "014/032",
+			"front": "e160e5f1f328866c9c7cf897525b459d"
+		},
+		"CLK-015": {
+			"printed": "015/032",
+			"front": "3c504b926a91dbd92cdbffc4d26ccb37"
+		},
+		"CLK-016": {
+			"printed": "016/032",
+			"front": "b4ea8db09b2d376b79cf9af505929083"
+		},
+		"CLK-017": {
+			"printed": "017/032",
+			"front": "77454938a877bddee350833bd93647da"
+		},
+		"CLK-018": {
+			"printed": "018/032",
+			"front": "409f6e3ec547427a0cb6e61cd61e7904"
+		},
+		"CLK-019": {
+			"printed": "019/032",
+			"front": "102c3c445bc77e97377d6ed07f0f6a02"
+		},
+		"CLK-020": {
+			"printed": "020/032",
+			"front": "872d358a4efb801fdfd4ec1118baa43c"
+		},
+		"CLK-021": {
+			"printed": "021/032",
+			"front": "cd8a36f5009a5ce75a72698d674158d4"
+		},
+		"CLK-022": {
+			"printed": "022/032",
+			"front": "69473b48ab276ff7824c21c8fec43fbf"
+		},
+		"CLK-023": {
+			"printed": "023/032",
+			"front": "0a48bd970d61c5766d10d14c6fe10043"
+		},
+		"CLK-024": {
+			"printed": "024/032",
+			"front": "25abb2a0220ac7c5cb0befdde4037272"
+		},
+		"CLK-025": {
+			"printed": "025/032",
+			"front": "0db38952ee720babc5283d661888dbda"
+		},
+		"CLK-026": {
+			"printed": "026/032",
+			"front": "e7356a6ecd7adfdfb40b15fb9ed216f2"
+		},
+		"CLK-027": {
+			"printed": "027/032",
+			"front": "9f9af5948cdf698e93dcfad41fff9f5f"
+		},
+		"CLK-028": {
+			"printed": "028/032",
+			"front": "a02a1d5cf0e56c6a7b5063a16164f864"
+		},
+		"CLK-029": {
+			"printed": "029/032",
+			"front": "7892a384ff21759b820a8793b8ca65e5"
+		},
+		"CLK-030": {
+			"printed": "030/032",
+			"front": "6077618ee24034eaaba7b65a661f001f"
+		},
+		"CLK-031": {
+			"printed": "031/032",
+			"front": "6c5b79c994d857855219a0cdca92b329"
+		},
+		"CLK-032": {
+			"printed": "032/032",
+			"front": "193f0f60e2c4acca7e583c6bed686020"
+		},
+		"CLK-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44417"
+		},
+		"CLK-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/44415"
+		}
+	}
+}

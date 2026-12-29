@@ -1,0 +1,19 @@
+meta {
+  name: Japanese KK-003 printing
+  type: http
+  seq: 491
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/KK-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq KK-003
+  res.body.name: eq カメックス
+  res.body.hp: eq 140
+  res.body.variants_detailed.length: eq 2
+}

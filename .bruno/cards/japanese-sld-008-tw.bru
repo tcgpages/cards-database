@@ -1,0 +1,21 @@
+meta {
+  name: Traditional Chinese SLD-008
+  type: http
+  seq: 345
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SLD-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SLD-008
+  res.body.name: eq 達克萊伊VSTAR
+  res.body.stage: eq VSTAR
+  res.body.abilities[0].name: eq 星星深淵
+  res.body.attacks[0].name: eq 惡之波動
+  res.body.attacks.length: eq 1
+}

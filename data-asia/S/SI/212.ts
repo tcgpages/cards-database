@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "イワーク",
 		'zh-tw': "大岩蛇"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "いわおとし",
 			'zh-tw': "落石"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "がんせきタックル",
 			'zh-tw': "巨岩衝撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも60ダメージ。",
 			'zh-tw': "這隻寶可夢也受到60點傷害。"
 		},
 
@@ -40,7 +44,20 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "大きく 丈夫な 体を くねらせ よじらせ 時速８０キロで 地面を 勢いよく 掘り進む。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587922,
+				tcgplayer: 595777,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [95]
 }
 
 export default card

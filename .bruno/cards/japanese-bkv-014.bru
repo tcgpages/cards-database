@@ -1,0 +1,17 @@
+meta {
+  name: Japanese BKv-014 printing
+  type: http
+  seq: 492
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BKv-014
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKv-014
+  res.body.name: eq ベル
+}

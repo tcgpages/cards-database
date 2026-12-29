@@ -52,7 +52,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
-	regulationMark: "H",
+	regulationMark: "G",
 	rarity: "Promo",
 	dexId: [778],
 };

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カイリューV",
 		'zh-tw': "快龍V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はかいこうせん",
 			'zh-tw': "破壞光線"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
 			'zh-tw': "選擇1個對手的戰鬥寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Water", "Lightning"]
 	}, {
 		name: {
+			ja: "バスターテール",
 			'zh-tw': "光炮尾"
 		},
 
@@ -36,7 +40,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576685 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare V",
+	dexId: [149]
 }
 
 export default card

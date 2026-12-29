@@ -4,7 +4,7 @@ import serie from '../XYb'
 const set: Set = {
 	id: 'CP5',
 	name: {
-		ja: '冷酷の反逆者',
+		ja: '幻・伝説ドリームキラコレクション',
 		ko: '냉혹한 반역자'
 	},
 

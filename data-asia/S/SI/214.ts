@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カラカラ",
 		'zh-tw': "卡拉卡拉"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たたく",
 			'zh-tw': "敲擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "母親の ホネを 被っているので 素顔も 表情も わからない。 ただ いつも ずっと 泣いているぞ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587924,
+				tcgplayer: 595779,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [104]
 }
 
 export default card

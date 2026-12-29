@@ -1,0 +1,18 @@
+meta {
+  name: Japanese HS+-GRA printing
+  type: http
+  seq: 490
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HS+-GRA
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS+-GRA
+  res.body.name: eq 基本草エネルギー
+  res.body.energyType: eq Normal
+}

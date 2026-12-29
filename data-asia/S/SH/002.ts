@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "朽木妖"
@@ -44,4 +45,49 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "オーロット" },
+	illustrator: "Narumi Sato",
+	category: "Pokemon",
+	hp: 120,
+	types: ["Grass"],
+
+	description: { ja: "足の 先から 細い 根っこを 伸ばして 森の 木々と 結びつき 自在に 操る 力を もつ。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "ボクレー" },
+
+	attacks: [
+		{
+			name: { ja: "ひっぱたく" },
+			damage: 40,
+			cost: ["Grass", "Colorless"],
+		},
+		{
+			name: { ja: "ウッドハンマー" },
+			damage: 90,
+			cost: ["Grass", "Colorless", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Fire", value: "×2" }],
+	resistances: [],
+
+	retreat: 2,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564186,
+				tcgplayer: 596181,
+			},
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+	dexId: [709],
+}
+
+export const localized = { ja }
 export default card

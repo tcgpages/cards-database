@@ -1,0 +1,22 @@
+meta {
+  name: Japanese DPt2-Sg-001 printing
+  type: http
+  seq: 690
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt2-Sg-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt2-Sg-001
+  res.body.name: eq ギャロップ四
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 70
+  res.body.dexId[0]: eq 78
+  res.body.attacks[0].name: eq ピックアップ
+}

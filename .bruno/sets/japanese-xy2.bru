@@ -1,0 +1,33 @@
+meta {
+  name: Japanese XY2 checklist
+  type: http
+  seq: 162
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XY2
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY2
+  res.body.name: eq ワイルドブレイズ
+  res.body.cardCount.official: eq 80
+  res.body.cardCount.total: eq 90
+  res.body.cards.length: eq 90
+}
+
+tests {
+  test("Japanese XY2 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 90 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XY2-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("キャタピー")
+    expect(cards.find(card => card.localId === "080").name).to.equal("磁気嵐")
+    expect(cards.find(card => card.localId === "090").name).to.equal("メガガルーラEX")
+    expect(cards.find(card => card.localId === "088").name).to.equal("メガリザードンEX")
+    expect(cards.find(card => card.localId === "089").name).to.equal("メガリザードンEX")
+  })
+}

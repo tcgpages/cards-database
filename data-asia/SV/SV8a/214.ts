@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "OKUBO",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1023],
 	hp: 220,
 	types: ["Psychic"],
 	stage: "Basic",

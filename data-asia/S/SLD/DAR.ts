@@ -11,7 +11,13 @@ const card: Card = {
 
 	category: "Energy",
 	energyType: "Normal",
-	regulationMark: "G"
+	variants: [
+		{
+			type: "normal",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

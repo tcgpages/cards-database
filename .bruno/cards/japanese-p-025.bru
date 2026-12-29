@@ -1,0 +1,19 @@
+meta {
+  name: Japanese P-025 printing
+  type: http
+  seq: 513
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/P-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq P-025
+  res.body.name: eq ブラッキー
+  res.body.evolveFrom: eq イーブイ
+  res.body.dexId[0]: eq 197
+}

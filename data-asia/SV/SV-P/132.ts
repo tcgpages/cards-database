@@ -55,7 +55,7 @@ const card: Card = {
 
 	retreat: 3,
 	rarity: "Promo",
-	dexId: [659],
+	dexId: [569],
 };
 
 export default card;

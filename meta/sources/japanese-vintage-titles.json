@@ -1,0 +1,1055 @@
+{
+	"description": "Original Japanese and Neo catalog titles and selected card fields.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"PMCG1": {
+			"official": 102,
+			"total": 102
+		},
+		"PMCG3": {
+			"official": 48,
+			"total": 48
+		},
+		"PMCG4": {
+			"official": 65,
+			"total": 65
+		},
+		"PMCG5": {
+			"official": 96,
+			"total": 96
+		},
+		"PMCG6": {
+			"official": 98,
+			"total": 98
+		},
+		"neo1": {
+			"official": 96,
+			"total": 96
+		},
+		"neo2": {
+			"official": 56,
+			"total": 57
+		},
+		"neo3": {
+			"official": 57,
+			"total": 57
+		},
+		"neo4": {
+			"official": 113,
+			"total": 113
+		}
+	},
+	"method": [
+		"Preserve the existing local IDs on these unnumbered cards. Reference list positions are not printed numbers. Compare names and forms, species numbers and HP before applying changes. Use the original front for the 50 HP of Slowpoke. Retain the owner blank on Chansey. Retain the conventional Special Energy title for the two Colorless symbols.",
+		"Preserve the original identities on Unown D and F, including their abilities. Both Ruin Wall illustrations carry the same printed title. Keep the original positions for Fossil Egg and Hyper Devolution Spray, and use the existing neo4-229 ID for Dark Houndoom. The printed Neo trainer and energy categories use the same subtypes as other Japanese records. Existing attack translations, variants and product links are unchanged.",
+		"Restore the missing Pokémon Power classification on the 15 Neo Revelation cards with a printed special power. Use the Japanese power labels, retaining the existing effect text."
+	],
+	"checklists": [],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"expansion-pack-base-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/expansion-pack-base-set.json",
+				"sha256": "178e6ade874f112a993b074d154effb00da12372e16b59c33860469948124ed5"
+			},
+			"mystery-of-the-fossils": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mystery-of-the-fossils.json",
+				"sha256": "8eee16535c8ce3c0b40de7a7f615eb1e818a127296f406e2d44051ee224a1190"
+			},
+			"rocket-gang": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/rocket-gang.json",
+				"sha256": "7b9161ffaefe65d26dd835635d8a51338a4490430146ed5a7befde96d4c4eccd"
+			},
+			"leader-s-stadium-gym-heroes": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/leader-s-stadium-gym-heroes.json",
+				"sha256": "02f8bf904efcce76842ec2d6edfc7b7a8d4412f2dd5a229d00953c404fc5c253"
+			},
+			"challenge-from-the-darkness-gym-challenge": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/challenge-from-the-darkness-gym-challenge.json",
+				"sha256": "d76183424a3298531293007de0e1974ad379a3f7a75448bf236cd09a4ca859cf"
+			},
+			"gold-silver-to-a-new-world-neo-genesis": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/gold-silver-to-a-new-world-neo-genesis.json",
+				"sha256": "d2ebf4c1ef2e4d0e38f92edbbd352300700429d1677eced3c86c48f250983d7a"
+			},
+			"crossing-the-ruins-neo-discovery": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/crossing-the-ruins-neo-discovery.json",
+				"sha256": "26e86fadb8016ae5237df0e0e637d539678027bb04304f10c2286d11017a67e6"
+			},
+			"awakening-legends-neo-revelation": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/awakening-legends-neo-revelation.json",
+				"sha256": "d711f21f4721e8473bbd79dc01fae745fdd8c40a3d6dcd7cda4e8d2d8f3f089c"
+			},
+			"darkness-and-to-light-neo-destiny": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/darkness-and-to-light-neo-destiny.json",
+				"sha256": "d928c60e038cb470dfae4e465445bbdf42a860a7d3e50239bc027fd9ffd7c932"
+			}
+		}
+	},
+	"cards": {
+		"PMCG1-069": {
+			"url": "https://pcg-search.com/card/1st/1st1069.php",
+			"sourceFront": "a12d08618adaefd435f84eda44d8e74b"
+		},
+		"PMCG1-078": {
+			"url": "https://pcg-search.com/card/1st/1st1075.php",
+			"sourceFront": "76ddb10442ee0520495d871d8a228c7c"
+		},
+		"PMCG1-082": {
+			"url": "https://pcg-search.com/card/1st/1st1089.php",
+			"sourceFront": "2fdee696c315363d4133b974e8ca3b15"
+		},
+		"PMCG1-089": {
+			"url": "https://pcg-search.com/card/1st/1st1082.php",
+			"sourceFront": "76a301e93037a2d53240d97fa2b88ae7"
+		},
+		"PMCG1-096": {
+			"url": "https://pcg-search.com/card/1st/1st1096.php",
+			"sourceFront": "54025db928f8f6655940cd3044bd1645"
+		},
+		"PMCG3-014": {
+			"url": "https://pcg-search.com/card/1st/1st3018.php",
+			"sourceFront": "80724427284555dbe378c4359ff04831"
+		},
+		"PMCG4-010": {
+			"url": "https://pcg-search.com/card/1st/1st4007.php",
+			"sourceFront": "e4ac04a597d0aa3492ded65b5779468b"
+		},
+		"PMCG5-043": {
+			"url": "https://pcg-search.com/card/1st/1stgym1044.php",
+			"sourceFront": "3146f048a7566b6dc7e99c5aa7b419df"
+		},
+		"PMCG6-003": {
+			"url": "https://pcg-search.com/card/1st/1stgym2018.php",
+			"sourceFront": "f87986da1a1d15332071838f27082c88"
+		},
+		"PMCG6-004": {
+			"url": "https://pcg-search.com/card/1st/1stgym2021.php",
+			"sourceFront": "9aac454d0006cca8cfa4281a579a5110"
+		},
+		"PMCG6-075": {
+			"url": "https://pcg-search.com/card/1st/1stgym2097.php",
+			"sourceFront": "3eba256ccc127f0725a380862941f2a4"
+		},
+		"neo1-001": {
+			"url": "https://pcg-search.com/card/neo/neo1001.php"
+		},
+		"neo1-004": {
+			"url": "https://pcg-search.com/card/neo/neo1004.php"
+		},
+		"neo1-005": {
+			"url": "https://pcg-search.com/card/neo/neo1005.php"
+		},
+		"neo1-006": {
+			"url": "https://pcg-search.com/card/neo/neo1006.php"
+		},
+		"neo1-007": {
+			"url": "https://pcg-search.com/card/neo/neo1007.php"
+		},
+		"neo1-008": {
+			"url": "https://pcg-search.com/card/neo/neo1008.php"
+		},
+		"neo1-009": {
+			"url": "https://pcg-search.com/card/neo/neo1009.php"
+		},
+		"neo1-012": {
+			"url": "https://pcg-search.com/card/neo/neo1012.php"
+		},
+		"neo1-013": {
+			"url": "https://pcg-search.com/card/neo/neo1013.php"
+		},
+		"neo1-014": {
+			"url": "https://pcg-search.com/card/neo/neo1014.php"
+		},
+		"neo1-015": {
+			"url": "https://pcg-search.com/card/neo/neo1015.php"
+		},
+		"neo1-016": {
+			"url": "https://pcg-search.com/card/neo/neo1016.php"
+		},
+		"neo1-018": {
+			"url": "https://pcg-search.com/card/neo/neo1018.php"
+		},
+		"neo1-019": {
+			"url": "https://pcg-search.com/card/neo/neo1019.php"
+		},
+		"neo1-020": {
+			"url": "https://pcg-search.com/card/neo/neo1020.php"
+		},
+		"neo1-021": {
+			"url": "https://pcg-search.com/card/neo/neo1021.php"
+		},
+		"neo1-022": {
+			"url": "https://pcg-search.com/card/neo/neo1022.php"
+		},
+		"neo1-023": {
+			"url": "https://pcg-search.com/card/neo/neo1023.php"
+		},
+		"neo1-024": {
+			"url": "https://pcg-search.com/card/neo/neo1024.php"
+		},
+		"neo1-026": {
+			"url": "https://pcg-search.com/card/neo/neo1026.php"
+		},
+		"neo1-027": {
+			"url": "https://pcg-search.com/card/neo/neo1027.php"
+		},
+		"neo1-028": {
+			"url": "https://pcg-search.com/card/neo/neo1028.php"
+		},
+		"neo1-030": {
+			"url": "https://pcg-search.com/card/neo/neo1030.php"
+		},
+		"neo1-031": {
+			"url": "https://pcg-search.com/card/neo/neo1031.php"
+		},
+		"neo1-032": {
+			"url": "https://pcg-search.com/card/neo/neo1032.php"
+		},
+		"neo1-033": {
+			"url": "https://pcg-search.com/card/neo/neo1033.php"
+		},
+		"neo1-034": {
+			"url": "https://pcg-search.com/card/neo/neo1034.php"
+		},
+		"neo1-037": {
+			"url": "https://pcg-search.com/card/neo/neo1037.php"
+		},
+		"neo1-038": {
+			"url": "https://pcg-search.com/card/neo/neo1038.php"
+		},
+		"neo1-039": {
+			"url": "https://pcg-search.com/card/neo/neo1039.php"
+		},
+		"neo1-040": {
+			"url": "https://pcg-search.com/card/neo/neo1040.php"
+		},
+		"neo1-041": {
+			"url": "https://pcg-search.com/card/neo/neo1041.php"
+		},
+		"neo1-042": {
+			"url": "https://pcg-search.com/card/neo/neo1042.php"
+		},
+		"neo1-043": {
+			"url": "https://pcg-search.com/card/neo/neo1043.php"
+		},
+		"neo1-044": {
+			"url": "https://pcg-search.com/card/neo/neo1044.php"
+		},
+		"neo1-045": {
+			"url": "https://pcg-search.com/card/neo/neo1045.php",
+			"sourceFront": "62588f80721ea9bdd2b3a3f9e1d69751"
+		},
+		"neo1-046": {
+			"url": "https://pcg-search.com/card/neo/neo1046.php"
+		},
+		"neo1-047": {
+			"url": "https://pcg-search.com/card/neo/neo1047.php"
+		},
+		"neo1-048": {
+			"url": "https://pcg-search.com/card/neo/neo1048.php"
+		},
+		"neo1-049": {
+			"url": "https://pcg-search.com/card/neo/neo1049.php"
+		},
+		"neo1-050": {
+			"url": "https://pcg-search.com/card/neo/neo1050.php"
+		},
+		"neo1-051": {
+			"url": "https://pcg-search.com/card/neo/neo1051.php"
+		},
+		"neo1-052": {
+			"url": "https://pcg-search.com/card/neo/neo1052.php"
+		},
+		"neo1-053": {
+			"url": "https://pcg-search.com/card/neo/neo1053.php"
+		},
+		"neo1-055": {
+			"url": "https://pcg-search.com/card/neo/neo1055.php"
+		},
+		"neo1-056": {
+			"url": "https://pcg-search.com/card/neo/neo1056.php"
+		},
+		"neo1-057": {
+			"url": "https://pcg-search.com/card/neo/neo1057.php"
+		},
+		"neo1-058": {
+			"url": "https://pcg-search.com/card/neo/neo1058.php"
+		},
+		"neo1-059": {
+			"url": "https://pcg-search.com/card/neo/neo1059.php"
+		},
+		"neo1-060": {
+			"url": "https://pcg-search.com/card/neo/neo1060.php"
+		},
+		"neo1-061": {
+			"url": "https://pcg-search.com/card/neo/neo1061.php"
+		},
+		"neo1-062": {
+			"url": "https://pcg-search.com/card/neo/neo1062.php"
+		},
+		"neo1-063": {
+			"url": "https://pcg-search.com/card/neo/neo1063.php"
+		},
+		"neo1-064": {
+			"url": "https://pcg-search.com/card/neo/neo1064.php"
+		},
+		"neo1-065": {
+			"url": "https://pcg-search.com/card/neo/neo1065.php"
+		},
+		"neo1-066": {
+			"url": "https://pcg-search.com/card/neo/neo1066.php"
+		},
+		"neo1-067": {
+			"url": "https://pcg-search.com/card/neo/neo1067.php"
+		},
+		"neo1-070": {
+			"url": "https://pcg-search.com/card/neo/neo1070.php"
+		},
+		"neo1-071": {
+			"url": "https://pcg-search.com/card/neo/neo1071.php"
+		},
+		"neo1-073": {
+			"url": "https://pcg-search.com/card/neo/neo1073.php"
+		},
+		"neo1-074": {
+			"url": "https://pcg-search.com/card/neo/neo1074.php"
+		},
+		"neo1-075": {
+			"url": "https://pcg-search.com/card/neo/neo1075.php"
+		},
+		"neo1-076": {
+			"url": "https://pcg-search.com/card/neo/neo1076.php"
+		},
+		"neo1-077": {
+			"url": "https://pcg-search.com/card/neo/neo1077.php"
+		},
+		"neo1-078": {
+			"url": "https://pcg-search.com/card/neo/neo1078.php"
+		},
+		"neo1-079": {
+			"url": "https://pcg-search.com/card/neo/neo1079.php"
+		},
+		"neo1-080": {
+			"url": "https://pcg-search.com/card/neo/neo1080.php"
+		},
+		"neo1-081": {
+			"url": "https://pcg-search.com/card/neo/neo1081.php"
+		},
+		"neo1-082": {
+			"url": "https://pcg-search.com/card/neo/neo1082.php",
+			"sourceFront": "bfa9c80b56cd73b8b0bf02265d4fb744"
+		},
+		"neo1-083": {
+			"url": "https://pcg-search.com/card/neo/neo1083.php"
+		},
+		"neo1-084": {
+			"url": "https://pcg-search.com/card/neo/neo1084.php"
+		},
+		"neo1-085": {
+			"url": "https://pcg-search.com/card/neo/neo1085.php"
+		},
+		"neo1-086": {
+			"url": "https://pcg-search.com/card/neo/neo1086.php"
+		},
+		"neo1-087": {
+			"url": "https://pcg-search.com/card/neo/neo1087.php"
+		},
+		"neo1-088": {
+			"url": "https://pcg-search.com/card/neo/neo1088.php"
+		},
+		"neo1-089": {
+			"url": "https://pcg-search.com/card/neo/neo1089.php"
+		},
+		"neo1-090": {
+			"url": "https://pcg-search.com/card/neo/neo1090.php"
+		},
+		"neo1-091": {
+			"url": "https://pcg-search.com/card/neo/neo1091.php"
+		},
+		"neo1-092": {
+			"url": "https://pcg-search.com/card/neo/neo1092.php"
+		},
+		"neo1-093": {
+			"url": "https://pcg-search.com/card/neo/neo1093.php"
+		},
+		"neo1-094": {
+			"url": "https://pcg-search.com/card/neo/neo1094.php"
+		},
+		"neo1-095": {
+			"url": "https://pcg-search.com/card/neo/neo1095.php"
+		},
+		"neo1-096": {
+			"url": "https://pcg-search.com/card/neo/neo1096.php"
+		},
+		"neo2-002": {
+			"url": "https://pcg-search.com/card/neo/neo2002.php"
+		},
+		"neo2-003": {
+			"url": "https://pcg-search.com/card/neo/neo2003.php"
+		},
+		"neo2-004": {
+			"url": "https://pcg-search.com/card/neo/neo2004.php"
+		},
+		"neo2-005": {
+			"url": "https://pcg-search.com/card/neo/neo2005.php"
+		},
+		"neo2-006": {
+			"url": "https://pcg-search.com/card/neo/neo2006.php"
+		},
+		"neo2-007": {
+			"url": "https://pcg-search.com/card/neo/neo2007.php"
+		},
+		"neo2-008": {
+			"url": "https://pcg-search.com/card/neo/neo2008.php"
+		},
+		"neo2-009": {
+			"url": "https://pcg-search.com/card/neo/neo2009.php"
+		},
+		"neo2-010": {
+			"url": "https://pcg-search.com/card/neo/neo2010.php"
+		},
+		"neo2-011": {
+			"url": "https://pcg-search.com/card/neo/neo2011.php"
+		},
+		"neo2-012": {
+			"url": "https://pcg-search.com/card/neo/neo2012.php"
+		},
+		"neo2-013": {
+			"url": "https://pcg-search.com/card/neo/neo2013.php"
+		},
+		"neo2-015": {
+			"url": "https://pcg-search.com/card/neo/neo2015.php"
+		},
+		"neo2-016": {
+			"url": "https://pcg-search.com/card/neo/neo2016.php"
+		},
+		"neo2-017": {
+			"url": "https://pcg-search.com/card/neo/neo2017.php"
+		},
+		"neo2-018": {
+			"url": "https://pcg-search.com/card/neo/neo2018.php"
+		},
+		"neo2-019": {
+			"url": "https://pcg-search.com/card/neo/neo2019.php"
+		},
+		"neo2-020": {
+			"url": "https://pcg-search.com/card/neo/neo2020.php"
+		},
+		"neo2-021": {
+			"url": "https://pcg-search.com/card/neo/neo2021.php"
+		},
+		"neo2-022": {
+			"url": "https://pcg-search.com/card/neo/neo2022.php"
+		},
+		"neo2-023": {
+			"url": "https://pcg-search.com/card/neo/neo2023.php"
+		},
+		"neo2-024": {
+			"url": "https://pcg-search.com/card/neo/neo2024.php"
+		},
+		"neo2-025": {
+			"url": "https://pcg-search.com/card/neo/neo2026.php",
+			"sourceFront": "09627b5a03f2dbbb27f8551eb7e42e87"
+		},
+		"neo2-026": {
+			"url": "https://pcg-search.com/card/neo/neo2025.php",
+			"sourceFront": "60f15200ff9bbe565190da48db8cc354"
+		},
+		"neo2-027": {
+			"url": "https://pcg-search.com/card/neo/neo2027.php"
+		},
+		"neo2-028": {
+			"url": "https://pcg-search.com/card/neo/neo2028.php"
+		},
+		"neo2-029": {
+			"url": "https://pcg-search.com/card/neo/neo2029.php"
+		},
+		"neo2-030": {
+			"url": "https://pcg-search.com/card/neo/neo2030.php"
+		},
+		"neo2-031": {
+			"url": "https://pcg-search.com/card/neo/neo2031.php"
+		},
+		"neo2-032": {
+			"url": "https://pcg-search.com/card/neo/neo2032.php"
+		},
+		"neo2-033": {
+			"url": "https://pcg-search.com/card/neo/neo2033.php"
+		},
+		"neo2-034": {
+			"url": "https://pcg-search.com/card/neo/neo2034.php"
+		},
+		"neo2-035": {
+			"url": "https://pcg-search.com/card/neo/neo2035.php"
+		},
+		"neo2-036": {
+			"url": "https://pcg-search.com/card/neo/neo2036.php"
+		},
+		"neo2-037": {
+			"url": "https://pcg-search.com/card/neo/neo2037.php"
+		},
+		"neo2-038": {
+			"url": "https://pcg-search.com/card/neo/neo2038.php"
+		},
+		"neo2-039": {
+			"url": "https://pcg-search.com/card/neo/neo2039.php"
+		},
+		"neo2-040": {
+			"url": "https://pcg-search.com/card/neo/neo2040.php"
+		},
+		"neo2-041": {
+			"url": "https://pcg-search.com/card/neo/neo2041.php"
+		},
+		"neo2-042": {
+			"url": "https://pcg-search.com/card/neo/neo2042.php"
+		},
+		"neo2-043": {
+			"url": "https://pcg-search.com/card/neo/neo2043.php"
+		},
+		"neo2-044": {
+			"url": "https://pcg-search.com/card/neo/neo2044.php"
+		},
+		"neo2-045": {
+			"url": "https://pcg-search.com/card/neo/neo2045.php"
+		},
+		"neo2-046": {
+			"url": "https://pcg-search.com/card/neo/neo2046.php"
+		},
+		"neo2-047": {
+			"url": "https://pcg-search.com/card/neo/neo2047.php"
+		},
+		"neo2-048": {
+			"url": "https://pcg-search.com/card/neo/neo2048.php"
+		},
+		"neo2-049": {
+			"url": "https://pcg-search.com/card/neo/neo2049.php"
+		},
+		"neo2-050": {
+			"url": "https://pcg-search.com/card/neo/neo2050.php"
+		},
+		"neo2-051": {
+			"url": "https://pcg-search.com/card/neo/neo2051.php"
+		},
+		"neo2-052": {
+			"url": "https://pcg-search.com/card/neo/neo2052.php"
+		},
+		"neo2-053": {
+			"url": "https://pcg-search.com/card/neo/neo2053.php"
+		},
+		"neo2-054": {
+			"sameTitle": [
+				"https://pcg-search.com/card/neo/neo2054.php",
+				"https://pcg-search.com/card/neo/neo2055.php"
+			]
+		},
+		"neo2-055": {
+			"url": "https://pcg-search.com/card/neo/neo2056.php",
+			"sourceFront": "d583113bd3a7d50bb6079e85117f3370"
+		},
+		"neo2-056": {
+			"url": "https://pcg-search.com/card/neo/neo2057.php",
+			"sourceFront": "1fbe06585eddfb18a6d8fb9d41c39819"
+		},
+		"neo2-057": {
+			"sameTitle": [
+				"https://pcg-search.com/card/neo/neo2054.php",
+				"https://pcg-search.com/card/neo/neo2055.php"
+			]
+		},
+		"neo3-001": {
+			"url": "https://pcg-search.com/card/neo/neo3001.php"
+		},
+		"neo3-002": {
+			"url": "https://pcg-search.com/card/neo/neo3002.php"
+		},
+		"neo3-003": {
+			"url": "https://pcg-search.com/card/neo/neo3003.php"
+		},
+		"neo3-005": {
+			"url": "https://pcg-search.com/card/neo/neo3005.php"
+		},
+		"neo3-007": {
+			"url": "https://pcg-search.com/card/neo/neo3007.php"
+		},
+		"neo3-008": {
+			"url": "https://pcg-search.com/card/neo/neo3008.php"
+		},
+		"neo3-009": {
+			"url": "https://pcg-search.com/card/neo/neo3009.php"
+		},
+		"neo3-010": {
+			"url": "https://pcg-search.com/card/neo/neo3010.php"
+		},
+		"neo3-011": {
+			"url": "https://pcg-search.com/card/neo/neo3011.php"
+		},
+		"neo3-012": {
+			"url": "https://pcg-search.com/card/neo/neo3012.php"
+		},
+		"neo3-013": {
+			"url": "https://pcg-search.com/card/neo/neo3013.php"
+		},
+		"neo3-014": {
+			"url": "https://pcg-search.com/card/neo/neo3014.php"
+		},
+		"neo3-015": {
+			"url": "https://pcg-search.com/card/neo/neo3015.php"
+		},
+		"neo3-016": {
+			"url": "https://pcg-search.com/card/neo/neo3016.php"
+		},
+		"neo3-017": {
+			"url": "https://pcg-search.com/card/neo/neo3017.php"
+		},
+		"neo3-018": {
+			"url": "https://pcg-search.com/card/neo/neo3018.php"
+		},
+		"neo3-019": {
+			"url": "https://pcg-search.com/card/neo/neo3019.php"
+		},
+		"neo3-021": {
+			"url": "https://pcg-search.com/card/neo/neo3021.php"
+		},
+		"neo3-022": {
+			"url": "https://pcg-search.com/card/neo/neo3022.php"
+		},
+		"neo3-023": {
+			"url": "https://pcg-search.com/card/neo/neo3023.php"
+		},
+		"neo3-024": {
+			"url": "https://pcg-search.com/card/neo/neo3024.php"
+		},
+		"neo3-025": {
+			"url": "https://pcg-search.com/card/neo/neo3025.php"
+		},
+		"neo3-026": {
+			"url": "https://pcg-search.com/card/neo/neo3026.php"
+		},
+		"neo3-027": {
+			"url": "https://pcg-search.com/card/neo/neo3027.php"
+		},
+		"neo3-028": {
+			"url": "https://pcg-search.com/card/neo/neo3028.php"
+		},
+		"neo3-029": {
+			"url": "https://pcg-search.com/card/neo/neo3029.php"
+		},
+		"neo3-030": {
+			"url": "https://pcg-search.com/card/neo/neo3030.php"
+		},
+		"neo3-031": {
+			"url": "https://pcg-search.com/card/neo/neo3031.php"
+		},
+		"neo3-032": {
+			"url": "https://pcg-search.com/card/neo/neo3032.php"
+		},
+		"neo3-033": {
+			"url": "https://pcg-search.com/card/neo/neo3033.php"
+		},
+		"neo3-035": {
+			"url": "https://pcg-search.com/card/neo/neo3035.php"
+		},
+		"neo3-036": {
+			"url": "https://pcg-search.com/card/neo/neo3036.php"
+		},
+		"neo3-037": {
+			"url": "https://pcg-search.com/card/neo/neo3037.php"
+		},
+		"neo3-038": {
+			"url": "https://pcg-search.com/card/neo/neo3038.php"
+		},
+		"neo3-039": {
+			"url": "https://pcg-search.com/card/neo/neo3039.php"
+		},
+		"neo3-040": {
+			"url": "https://pcg-search.com/card/neo/neo3040.php"
+		},
+		"neo3-041": {
+			"url": "https://pcg-search.com/card/neo/neo3041.php"
+		},
+		"neo3-042": {
+			"url": "https://pcg-search.com/card/neo/neo3042.php"
+		},
+		"neo3-043": {
+			"url": "https://pcg-search.com/card/neo/neo3043.php"
+		},
+		"neo3-044": {
+			"url": "https://pcg-search.com/card/neo/neo3044.php"
+		},
+		"neo3-045": {
+			"url": "https://pcg-search.com/card/neo/neo3045.php"
+		},
+		"neo3-046": {
+			"url": "https://pcg-search.com/card/neo/neo3046.php"
+		},
+		"neo3-047": {
+			"url": "https://pcg-search.com/card/neo/neo3047.php"
+		},
+		"neo3-048": {
+			"url": "https://pcg-search.com/card/neo/neo3048.php"
+		},
+		"neo3-049": {
+			"url": "https://pcg-search.com/card/neo/neo3049.php"
+		},
+		"neo3-050": {
+			"url": "https://pcg-search.com/card/neo/neo3050.php"
+		},
+		"neo3-051": {
+			"url": "https://pcg-search.com/card/neo/neo3051.php"
+		},
+		"neo3-052": {
+			"url": "https://pcg-search.com/card/neo/neo3052.php"
+		},
+		"neo3-053": {
+			"url": "https://pcg-search.com/card/neo/neo3053.php"
+		},
+		"neo3-054": {
+			"url": "https://pcg-search.com/card/neo/neo3054.php"
+		},
+		"neo3-055": {
+			"url": "https://pcg-search.com/card/neo/neo3055.php"
+		},
+		"neo3-056": {
+			"url": "https://pcg-search.com/card/neo/neo3056.php"
+		},
+		"neo3-057": {
+			"url": "https://pcg-search.com/card/neo/neo3057.php"
+		},
+		"neo4-001": {
+			"url": "https://pcg-search.com/card/neo/neo4001.php"
+		},
+		"neo4-003": {
+			"url": "https://pcg-search.com/card/neo/neo4003.php"
+		},
+		"neo4-004": {
+			"url": "https://pcg-search.com/card/neo/neo4004.php"
+		},
+		"neo4-005": {
+			"url": "https://pcg-search.com/card/neo/neo4005.php"
+		},
+		"neo4-006": {
+			"url": "https://pcg-search.com/card/neo/neo4006.php"
+		},
+		"neo4-007": {
+			"url": "https://pcg-search.com/card/neo/neo4007.php"
+		},
+		"neo4-008": {
+			"url": "https://pcg-search.com/card/neo/neo4008.php"
+		},
+		"neo4-010": {
+			"url": "https://pcg-search.com/card/neo/neo4010.php"
+		},
+		"neo4-011": {
+			"url": "https://pcg-search.com/card/neo/neo4011.php"
+		},
+		"neo4-012": {
+			"url": "https://pcg-search.com/card/neo/neo4012.php"
+		},
+		"neo4-013": {
+			"url": "https://pcg-search.com/card/neo/neo4013.php"
+		},
+		"neo4-014": {
+			"url": "https://pcg-search.com/card/neo/neo4014.php"
+		},
+		"neo4-015": {
+			"url": "https://pcg-search.com/card/neo/neo4015.php"
+		},
+		"neo4-016": {
+			"url": "https://pcg-search.com/card/neo/neo4016.php"
+		},
+		"neo4-017": {
+			"url": "https://pcg-search.com/card/neo/neo4017.php"
+		},
+		"neo4-018": {
+			"url": "https://pcg-search.com/card/neo/neo4018.php"
+		},
+		"neo4-019": {
+			"url": "https://pcg-search.com/card/neo/neo4019.php"
+		},
+		"neo4-020": {
+			"url": "https://pcg-search.com/card/neo/neo4020.php"
+		},
+		"neo4-021": {
+			"url": "https://pcg-search.com/card/neo/neo4021.php"
+		},
+		"neo4-022": {
+			"url": "https://pcg-search.com/card/neo/neo4022.php"
+		},
+		"neo4-023": {
+			"url": "https://pcg-search.com/card/neo/neo4023.php"
+		},
+		"neo4-025": {
+			"url": "https://pcg-search.com/card/neo/neo4025.php"
+		},
+		"neo4-026": {
+			"url": "https://pcg-search.com/card/neo/neo4026.php"
+		},
+		"neo4-027": {
+			"url": "https://pcg-search.com/card/neo/neo4027.php"
+		},
+		"neo4-028": {
+			"url": "https://pcg-search.com/card/neo/neo4028.php"
+		},
+		"neo4-029": {
+			"url": "https://pcg-search.com/card/neo/neo4029.php"
+		},
+		"neo4-030": {
+			"url": "https://pcg-search.com/card/neo/neo4030.php"
+		},
+		"neo4-031": {
+			"url": "https://pcg-search.com/card/neo/neo4031.php"
+		},
+		"neo4-032": {
+			"url": "https://pcg-search.com/card/neo/neo4032.php"
+		},
+		"neo4-033": {
+			"url": "https://pcg-search.com/card/neo/neo4033.php"
+		},
+		"neo4-034": {
+			"url": "https://pcg-search.com/card/neo/neo4034.php"
+		},
+		"neo4-035": {
+			"url": "https://pcg-search.com/card/neo/neo4035.php"
+		},
+		"neo4-036": {
+			"url": "https://pcg-search.com/card/neo/neo4036.php"
+		},
+		"neo4-037": {
+			"url": "https://pcg-search.com/card/neo/neo4037.php"
+		},
+		"neo4-038": {
+			"url": "https://pcg-search.com/card/neo/neo4038.php"
+		},
+		"neo4-039": {
+			"url": "https://pcg-search.com/card/neo/neo4039.php"
+		},
+		"neo4-040": {
+			"url": "https://pcg-search.com/card/neo/neo4040.php"
+		},
+		"neo4-041": {
+			"url": "https://pcg-search.com/card/neo/neo4041.php"
+		},
+		"neo4-042": {
+			"url": "https://pcg-search.com/card/neo/neo4042.php"
+		},
+		"neo4-043": {
+			"url": "https://pcg-search.com/card/neo/neo4043.php"
+		},
+		"neo4-044": {
+			"url": "https://pcg-search.com/card/neo/neo4044.php"
+		},
+		"neo4-045": {
+			"url": "https://pcg-search.com/card/neo/neo4045.php"
+		},
+		"neo4-046": {
+			"url": "https://pcg-search.com/card/neo/neo4046.php"
+		},
+		"neo4-047": {
+			"url": "https://pcg-search.com/card/neo/neo4047.php"
+		},
+		"neo4-048": {
+			"url": "https://pcg-search.com/card/neo/neo4048.php"
+		},
+		"neo4-049": {
+			"url": "https://pcg-search.com/card/neo/neo4049.php"
+		},
+		"neo4-050": {
+			"url": "https://pcg-search.com/card/neo/neo4050.php"
+		},
+		"neo4-051": {
+			"url": "https://pcg-search.com/card/neo/neo4051.php"
+		},
+		"neo4-052": {
+			"url": "https://pcg-search.com/card/neo/neo4052.php"
+		},
+		"neo4-053": {
+			"url": "https://pcg-search.com/card/neo/neo4053.php"
+		},
+		"neo4-054": {
+			"url": "https://pcg-search.com/card/neo/neo4054.php"
+		},
+		"neo4-055": {
+			"url": "https://pcg-search.com/card/neo/neo4055.php"
+		},
+		"neo4-056": {
+			"url": "https://pcg-search.com/card/neo/neo4056.php"
+		},
+		"neo4-057": {
+			"url": "https://pcg-search.com/card/neo/neo4057.php"
+		},
+		"neo4-058": {
+			"url": "https://pcg-search.com/card/neo/neo4058.php"
+		},
+		"neo4-059": {
+			"url": "https://pcg-search.com/card/neo/neo4059.php"
+		},
+		"neo4-060": {
+			"url": "https://pcg-search.com/card/neo/neo4060.php"
+		},
+		"neo4-061": {
+			"url": "https://pcg-search.com/card/neo/neo4061.php"
+		},
+		"neo4-062": {
+			"url": "https://pcg-search.com/card/neo/neo4062.php"
+		},
+		"neo4-063": {
+			"url": "https://pcg-search.com/card/neo/neo4063.php"
+		},
+		"neo4-064": {
+			"url": "https://pcg-search.com/card/neo/neo4064.php"
+		},
+		"neo4-065": {
+			"url": "https://pcg-search.com/card/neo/neo4065.php"
+		},
+		"neo4-066": {
+			"url": "https://pcg-search.com/card/neo/neo4066.php"
+		},
+		"neo4-067": {
+			"url": "https://pcg-search.com/card/neo/neo4067.php"
+		},
+		"neo4-068": {
+			"url": "https://pcg-search.com/card/neo/neo4068.php"
+		},
+		"neo4-069": {
+			"url": "https://pcg-search.com/card/neo/neo4069.php"
+		},
+		"neo4-070": {
+			"url": "https://pcg-search.com/card/neo/neo4070.php"
+		},
+		"neo4-071": {
+			"url": "https://pcg-search.com/card/neo/neo4071.php"
+		},
+		"neo4-072": {
+			"url": "https://pcg-search.com/card/neo/neo4072.php"
+		},
+		"neo4-073": {
+			"url": "https://pcg-search.com/card/neo/neo4073.php"
+		},
+		"neo4-074": {
+			"url": "https://pcg-search.com/card/neo/neo4074.php"
+		},
+		"neo4-075": {
+			"url": "https://pcg-search.com/card/neo/neo4075.php"
+		},
+		"neo4-076": {
+			"url": "https://pcg-search.com/card/neo/neo4076.php"
+		},
+		"neo4-077": {
+			"url": "https://pcg-search.com/card/neo/neo4077.php"
+		},
+		"neo4-078": {
+			"url": "https://pcg-search.com/card/neo/neo4078.php"
+		},
+		"neo4-079": {
+			"url": "https://pcg-search.com/card/neo/neo4079.php"
+		},
+		"neo4-080": {
+			"url": "https://pcg-search.com/card/neo/neo4080.php"
+		},
+		"neo4-081": {
+			"url": "https://pcg-search.com/card/neo/neo4081.php"
+		},
+		"neo4-082": {
+			"url": "https://pcg-search.com/card/neo/neo4082.php"
+		},
+		"neo4-083": {
+			"url": "https://pcg-search.com/card/neo/neo4083.php"
+		},
+		"neo4-084": {
+			"url": "https://pcg-search.com/card/neo/neo4084.php"
+		},
+		"neo4-085": {
+			"url": "https://pcg-search.com/card/neo/neo4085.php"
+		},
+		"neo4-087": {
+			"url": "https://pcg-search.com/card/neo/neo4087.php"
+		},
+		"neo4-088": {
+			"url": "https://pcg-search.com/card/neo/neo4088.php"
+		},
+		"neo4-089": {
+			"url": "https://pcg-search.com/card/neo/neo4089.php"
+		},
+		"neo4-090": {
+			"url": "https://pcg-search.com/card/neo/neo4090.php"
+		},
+		"neo4-091": {
+			"url": "https://pcg-search.com/card/neo/neo4091.php"
+		},
+		"neo4-092": {
+			"url": "https://pcg-search.com/card/neo/neo4092.php"
+		},
+		"neo4-093": {
+			"url": "https://pcg-search.com/card/neo/neo4093.php"
+		},
+		"neo4-094": {
+			"url": "https://pcg-search.com/card/neo/neo4094.php"
+		},
+		"neo4-095": {
+			"url": "https://pcg-search.com/card/neo/neo4095.php"
+		},
+		"neo4-096": {
+			"url": "https://pcg-search.com/card/neo/neo4096.php"
+		},
+		"neo4-097": {
+			"url": "https://pcg-search.com/card/neo/neo4097.php"
+		},
+		"neo4-098": {
+			"url": "https://pcg-search.com/card/neo/neo4098.php"
+		},
+		"neo4-099": {
+			"url": "https://pcg-search.com/card/neo/neo4099.php"
+		},
+		"neo4-100": {
+			"url": "https://pcg-search.com/card/neo/neo4100.php"
+		},
+		"neo4-101": {
+			"url": "https://pcg-search.com/card/neo/neo4101.php"
+		},
+		"neo4-102": {
+			"url": "https://pcg-search.com/card/neo/neo4102.php"
+		},
+		"neo4-103": {
+			"url": "https://pcg-search.com/card/neo/neo4103.php"
+		},
+		"neo4-104": {
+			"url": "https://pcg-search.com/card/neo/neo4104.php"
+		},
+		"neo4-105": {
+			"url": "https://pcg-search.com/card/neo/neo4105.php"
+		},
+		"neo4-106": {
+			"url": "https://pcg-search.com/card/neo/neo4106.php"
+		},
+		"neo4-107": {
+			"url": "https://pcg-search.com/card/neo/neo4107.php"
+		},
+		"neo4-108": {
+			"url": "https://pcg-search.com/card/neo/neo4108.php"
+		},
+		"neo4-109": {
+			"url": "https://pcg-search.com/card/neo/neo4109.php"
+		},
+		"neo4-110": {
+			"url": "https://pcg-search.com/card/neo/neo4110.php"
+		},
+		"neo4-111": {
+			"url": "https://pcg-search.com/card/neo/neo4111.php"
+		},
+		"neo4-112": {
+			"url": "https://pcg-search.com/card/neo/neo4112.php"
+		},
+		"neo4-113": {
+			"url": "https://pcg-search.com/card/neo/neo4113.php"
+		},
+		"neo4-229": {
+			"url": "https://pcg-search.com/card/neo/neo4024.php",
+			"sourceFront": "2b5f06434f59c7ef19d2d59576a467e8"
+		}
+	}
+}

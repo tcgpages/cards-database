@@ -1,0 +1,19 @@
+meta {
+  name: Japanese CLL-021 printing
+  type: http
+  seq: 285
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLL-021
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLL-021
+  res.body.name: eq パソコン通信
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

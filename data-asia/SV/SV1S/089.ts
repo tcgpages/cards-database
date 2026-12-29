@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Shin Nagasawa",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [983],
 	hp: 170,

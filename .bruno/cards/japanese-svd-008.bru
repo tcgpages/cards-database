@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SVD-008 printing
+  type: http
+  seq: 256
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVD-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVD-008
+  res.body.name: eq ジュナイパーex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 320
+  res.body.dexId[0]: eq 724
+  res.body.attacks[0].name: eq ハンティングアロー
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 721018
+}

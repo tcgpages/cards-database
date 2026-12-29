@@ -1,0 +1,33 @@
+meta {
+  name: Japanese DP6 checklist
+  type: http
+  seq: 208
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DP6
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP6
+  res.body.name: eq 破空の激闘
+  res.body.cardCount.official: eq 92
+  res.body.cardCount.total: eq 92
+  res.body.cards.length: eq 92
+}
+
+tests {
+  test("Japanese DP6 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 92 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DP6-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("モンジャラ")
+    expect(cards.find(card => card.localId === "092").name).to.equal("リザードン")
+    expect(cards.find(card => card.localId === "083").name).to.equal("ポケドロアー+")
+    expect(cards.find(card => card.localId === "084").name).to.equal("ポケヒーラー+")
+    expect(cards.find(card => card.localId === "085").name).to.equal("ポケブロアー+")
+  })
+}

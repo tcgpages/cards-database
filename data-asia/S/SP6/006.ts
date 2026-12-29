@@ -13,46 +13,36 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Metal"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	abilities: [{
 		type: "Ability",
 
 		name: {
+			ja: "シールドスター",
 			'zh-tw': "盾之星星"
 		},
 
 		effect: {
+			ja: "自分の番に使える。次の相手の番、自分のポケモン全員が、相手のポケモンから受けるワザのダメージは「-100」される。（新しく場に出したポケモンもふくむ。）［対戦中、自分はVSTARパワーを1回しか使えない。］",
 			'zh-tw': "在自己的回合時可使用。在下個對手的回合，自己的所有寶可夢受到對手的寶可夢招式的傷害「-100」點。（包含新上場的寶可夢。）[對戰中，己方只可使用1次【VSTAR】力量。]"
 		}
 	}],
 
-	attacks: [{
-		name: {
-			'zh-tw': "終極衝擊",
-			ja: "ギガインパクト"
+	attacks: [
+		{
+			name: {
+				'zh-tw': "終極衝擊",
+				ja: "ギガインパクト",
+			},
+			effect: {
+				'zh-tw': "在下個自己的回合，這隻寶可夢無法使用招式。",
+				ja: "次の自分の番、このポケモンはワザが使えない。",
+			},
+			damage: 220,
+			cost: ["Metal", "Metal", "Colorless"],
 		},
-
-		effect: {
-			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用招式。",
-			ja: "次の自分の番、このポケモンはワザが使えない。"
-		},
-
-		damage: 220,
-		cost: ["Metal", "Metal", "Colorless"]
-	}, {
-		name: {
-			ja: "特性"
-		}
-	}, {
-		name: {
-			ja: "シールドスター"
-		},
-
-		effect: {
-			ja: "自分の番に使える。次の相手の番、自分のポケモン全員が、相手のポケモンから受けるワザのダメージは「-100」される。（新しく場に出したポケモンもふくむ。）［対戦中、自分はVSTARパワーを1回しか使えない。］"
-		}
-	}],
+	],
 
 	weaknesses: [{
 		type: "Fire",
@@ -65,7 +55,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ザマゼンタV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 666781,
+				tcgplayer: 594025,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [889]
 }
 
 export default card

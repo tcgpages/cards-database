@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "かがやくイーブイ",
 		'zh-tw': "光輝伊布"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "まわりの 環境に 合わせて 体の つくりを 変えていく 能力の 持ち主。",
 		'zh-tw': "伊布擁有著能夠為了適應周遭的環境而改變身體構造的能力。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "キラキラあつめ",
 			'zh-tw': "集亮亮"
 		},
 
 		effect: {
+			ja: "自分の場のポケモンのタイプの数ぶんまで、自分の山札から好きなカードを選び、手札に加える。そして山札を切る。",
 			'zh-tw': "從自己的牌庫任意選擇最多與自己的場上寶可夢屬性種類數量相同數量的卡，加入手牌。並且重洗牌庫。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ブーストダッシュ",
 			'zh-tw': "突進衝刺"
 		},
 
@@ -44,7 +49,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576726 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Radiant Rare",
+	dexId: [133]
 }
 
 export default card

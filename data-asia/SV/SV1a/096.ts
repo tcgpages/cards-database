@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Kouki Saitou",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [908],
 	hp: 310,
 	types: ["Grass"],
 	stage: "Stage2",

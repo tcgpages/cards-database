@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "雄偉牙",
@@ -58,4 +59,43 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "イワンコ" },
+	illustrator: "sui",
+	category: "Pokemon",
+	hp: 70,
+	types: ["Fighting"],
+
+	description: { ja: "小さいころは よく 懐く。 育つと 気性が 荒くなるが 主への 恩は 忘れない。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "おてパンチ" },
+			damage: 10,
+			cost: ["Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Grass", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752259,
+				tcgplayer: 588703,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [744],
+}
+
+export const localized = { ja }
 export default card

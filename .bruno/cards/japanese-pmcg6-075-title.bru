@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG6-075 title
+  type: http
+  seq: 627
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG6-075
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG6-075
+  res.body.name: eq _____のラッキー
+}

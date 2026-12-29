@@ -42,7 +42,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "若這隻寶可夢身上放置有傷害指示物，則這個招式只需要1個【雷】能量即可使用。",
-			ja: "このワザは、このポケモンにダメカンがのっているなら、エネルギー1個で使える。"
+			ja: "このワザは、このポケモンにダメカンがのっているなら、雷エネルギー1個で使える。"
 		},
 
 		damage: 130,
@@ -56,7 +56,19 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "E",
-	dexId: [836]
+	dexId: [836],
+	evolveFrom: { ja: "ワンパチ" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 606628,
+				tcgplayer: 594088,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

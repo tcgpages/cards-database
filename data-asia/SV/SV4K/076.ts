@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Yuu Nishida",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [877],
 	hp: 70,

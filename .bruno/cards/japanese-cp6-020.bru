@@ -1,0 +1,19 @@
+meta {
+  name: Japanese CP6-020 printing
+  type: http
+  seq: 180
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CP6-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP6-020
+  res.body.name: eq ブーバー
+  res.body.hp: eq 80
+  res.body.level: eq 24
+}

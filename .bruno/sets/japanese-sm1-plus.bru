@@ -1,0 +1,17 @@
+meta {
+  name: Japanese Sun and Moon plus by ID
+  type: http
+  seq: 496
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/sm1+.json
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM1+
+  res.body.name: eq サン＆ムーン
+}

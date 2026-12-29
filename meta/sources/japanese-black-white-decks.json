@@ -1,0 +1,2358 @@
+{
+	"description": "Japanese Black & White collection sheets and decks.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"CS1": {
+			"official": 9,
+			"total": 9
+		},
+		"HS": {
+			"official": 37,
+			"total": 43
+		},
+		"BKc": {
+			"official": 14,
+			"total": 16
+		},
+		"BKt": {
+			"official": 14,
+			"total": 17
+		},
+		"BKv": {
+			"official": 14,
+			"total": 17
+		},
+		"BTV": {
+			"official": 21,
+			"total": 24
+		},
+		"HS+": {
+			"official": 34,
+			"total": 40
+		},
+		"BKR": {
+			"official": 18,
+			"total": 20
+		},
+		"BKZ": {
+			"official": 18,
+			"total": 20
+		},
+		"BGS": {
+			"official": 20,
+			"total": 26
+		},
+		"HSP": {
+			"official": 34,
+			"total": 40
+		},
+		"GBR": {
+			"official": 15,
+			"total": 18
+		},
+		"SZD": {
+			"official": 15,
+			"total": 18
+		},
+		"KLD": {
+			"official": 15,
+			"total": 18
+		},
+		"HSZ": {
+			"official": 34,
+			"total": 40
+		},
+		"MDB": {
+			"official": 46,
+			"total": 51
+		},
+		"PPD": {
+			"official": 17,
+			"total": 19
+		},
+		"BKB": {
+			"official": 18,
+			"total": 20
+		},
+		"BKW": {
+			"official": 18,
+			"total": 20
+		},
+		"WAK": {
+			"official": 47,
+			"total": 55
+		},
+		"PBG": {
+			"official": 16,
+			"total": 18
+		},
+		"KK": {
+			"official": 18,
+			"total": 19
+		}
+	},
+	"method": [
+		"Use one continuous checklist for CS1, HS, BGS, HS+, HSP and HSZ across the deck colors. The three overlapping BK checklists use the Japanese set-logo identifiers BKc, BKt and BKv. KK follows the official KK image and logo paths for the K+K deck.",
+		"HS+ and HSP are distinct printed marks for the Pikachu and DX Pikachu sets. Keep the literal plus like the existing SM1+ header. Using a lower-case p would collide with HSP. The Japanese card search records provide shared attacks and names, not the separate HS+ artwork. Use padded collector numbers as printed and the existing Asian Basic Energy keys.",
+		"Use one printing per finish on the cards with multiple deck silhouettes. The silhouettes and order numbers are not separate local IDs. Match the market by product and collector number, leaving out the two conflicting 60 HP listings. CS1 004 has 70 HP and BKW 009 has 50 HP."
+	],
+	"checklists": [
+		"https://bulbapedia.bulbagarden.net/wiki/Beginning_Set_(TCG)",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"journey-partners": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/journey-partners.json",
+				"sha256": "3cf99c1babd0bfab2577cf4d2f1496f295b83b66c2af1f856168218942eb8bc5"
+			},
+			"beginning-set-black-white": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/beginning-set-black-white.json",
+				"sha256": "664f22c12752a13013c89d936498b0a4dd5ef1d4c594c0b9710d7949434fe489"
+			},
+			"cobalion-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/cobalion-battle-strength-deck.json",
+				"sha256": "2f79994e6c2c67b1e2281f5cb5a5229feaad72557acc4302e2225f36314ac137"
+			},
+			"terrakion-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/terrakion-battle-strength-deck.json",
+				"sha256": "5ad6db10f11289f807bebe0d2c6ee74366a0d46a78982ce0fc5f64da25c504fa"
+			},
+			"virizion-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/virizion-battle-strength-deck.json",
+				"sha256": "6f37cb97d838ff41f34ed126ea2e8ee63401befb92f30bc6e27c15d1a4ec8a2c"
+			},
+			"battle-theme-deck-victini": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-theme-deck-victini.json",
+				"sha256": "68f7c405bf8ed22cc1246f07de5fa378e95fac6817d8c4ef927d2e173d6efe76"
+			},
+			"beginning-set-black-white-2": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/beginning-set-black-white-2.json",
+				"sha256": "a265e1c8dbe795991022632060700a623301f9c782d6264a5c1640a431505937"
+			},
+			"reshiram-ex-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/reshiram-ex-battle-strength-deck.json",
+				"sha256": "6312eaa2f45563c8cc142b7cb563cd5745d0108544c38b746e612d30f2585743"
+			},
+			"zekrom-ex-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/zekrom-ex-battle-strength-deck.json",
+				"sha256": "13650ecab8e24953c9f4414d8f0e6d1e8f20b51503d0e0c12bf52e9b4c940fbf"
+			},
+			"battle-gift-set-thundurus-vs-tornadus": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-gift-set-thundurus-vs-tornadus.json",
+				"sha256": "77122d34037b598e3863cea30badb124f506d1ca360d74326cf6cc18583678ee"
+			},
+			"beginning-set-pikachu": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/beginning-set-pikachu.json",
+				"sha256": "c6e0c2a32aad12505ae5bf480c3bfb578a3c5d16695f2c9cb0042b4d39fe66bb"
+			},
+			"garchomp-half-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/garchomp-half-deck.json",
+				"sha256": "121a4bdb1ad2e499d849847bdbb8b42d8af5b4e2e2d08a5eb316e6fb15407d26"
+			},
+			"hydreigon-half-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/hydreigon-half-deck.json",
+				"sha256": "f3e463a24d3d5037abcaa2528b5d97e07b0d7135dc4c215a858137526b888199"
+			},
+			"keldeo-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/keldeo-battle-strength-deck.json",
+				"sha256": "2620319744c6d0c904c649b34a760a3ef7c0751c50a1f9e7082b342bceedb154"
+			},
+			"national-beginning-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/national-beginning-set.json",
+				"sha256": "0a1f9093f0f7c12373a68bc07f367dbe8a90ded19a6b5262111cc74c244d74de"
+			},
+			"master-deck-build-box-ex": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/master-deck-build-box-ex.json",
+				"sha256": "e6d9d2cd613f4a4f89535b8f12672b34ca802c08044b3f73daf0c4e208ca317b"
+			},
+			"team-plasma-powered-half-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/team-plasma-powered-half-deck.json",
+				"sha256": "398235e5b1e32ff61c8f24ef0bc707c863c779723aa0ed32e5e5188d8f19e3b9"
+			},
+			"black-kyurem-ex-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/black-kyurem-ex-battle-strength-deck.json",
+				"sha256": "b7005f47e837d056de3dd417f6ab76f757ad45856b6794df447d88bcd64d6816"
+			},
+			"white-kyurem-ex-battle-strength-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/white-kyurem-ex-battle-strength-deck.json",
+				"sha256": "2fe69c3ccfdf7f14a169f14b04b31670fb099e124c799843b0826a70e23888e4"
+			},
+			"everyone-s-exciting-battle": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/everyone-s-exciting-battle.json",
+				"sha256": "6be3cd7c0f128e916feda47cfc2d653ecab3701d5000ac138db0249a995873ba"
+			},
+			"team-plasma-battle-gift-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/team-plasma-battle-gift-set.json",
+				"sha256": "a4db00891ddf90cbc86549db883a5dc31501a8c3f88599182ed26431e2c713f4"
+			},
+			"blastoise-kyurem-ex-combo-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/blastoise-kyurem-ex-combo-deck.json",
+				"sha256": "1c48ca04f3fbdb2a0269c2d0206cd43a78b67909c21431f36d9bcd49948ba8f5"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"CS1": "https://tcgcsv.com/tcgplayer/85/23933/products",
+		"BKc": "https://tcgcsv.com/tcgplayer/85/23952/products",
+		"BKt": "https://tcgcsv.com/tcgplayer/85/23951/products",
+		"BKv": "https://tcgcsv.com/tcgplayer/85/23950/products",
+		"BTV": "https://tcgcsv.com/tcgplayer/85/23934/products",
+		"BKR": "https://tcgcsv.com/tcgplayer/85/23935/products",
+		"BKZ": "https://tcgcsv.com/tcgplayer/85/23936/products",
+		"BGS": "https://tcgcsv.com/tcgplayer/85/23944/products",
+		"GBR": "https://tcgcsv.com/tcgplayer/85/23942/products",
+		"SZD": "https://tcgcsv.com/tcgplayer/85/23943/products",
+		"KLD": "https://tcgcsv.com/tcgplayer/85/23941/products",
+		"HSZ": "https://tcgcsv.com/tcgplayer/85/24863/products",
+		"MDB": "https://tcgcsv.com/tcgplayer/85/23940/products",
+		"PPD": "https://tcgcsv.com/tcgplayer/85/23945/products",
+		"BKB": "https://tcgcsv.com/tcgplayer/85/23946/products",
+		"BKW": "https://tcgcsv.com/tcgplayer/85/23947/products",
+		"WAK": "https://tcgcsv.com/tcgplayer/85/23939/products",
+		"PBG": "https://tcgcsv.com/tcgplayer/85/23949/products",
+		"KK": "https://tcgcsv.com/tcgplayer/85/23938/products"
+	},
+	"cards": {
+		"CS1-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27001",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/CS1t.gif"
+		},
+		"CS1-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27002"
+		},
+		"CS1-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27003"
+		},
+		"CS1-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27004",
+			"sourceFront": "269fc966e0ebc002eb3b8f24b735cf9e"
+		},
+		"CS1-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27005"
+		},
+		"CS1-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27006"
+		},
+		"CS1-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27007"
+		},
+		"CS1-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27008"
+		},
+		"CS1-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27009"
+		},
+		"HS-001": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27010"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27011"
+				}
+			],
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/HSt.gif"
+		},
+		"HS-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27012"
+		},
+		"HS-003": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27013"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27014"
+				}
+			]
+		},
+		"HS-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27029"
+		},
+		"HS-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27015"
+		},
+		"HS-006": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27030"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27031"
+				}
+			]
+		},
+		"HS-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27032"
+		},
+		"HS-008": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27034"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27067"
+				}
+			]
+		},
+		"HS-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27048"
+		},
+		"HS-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27035"
+		},
+		"HS-011": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27049"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27050"
+				}
+			]
+		},
+		"HS-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27051"
+		},
+		"HS-013": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27052"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27053"
+				}
+			]
+		},
+		"HS-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27016"
+		},
+		"HS-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27054"
+		},
+		"HS-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27055"
+		},
+		"HS-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27036"
+		},
+		"HS-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27037"
+		},
+		"HS-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27038"
+		},
+		"HS-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27056"
+		},
+		"HS-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27057"
+		},
+		"HS-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27058"
+		},
+		"HS-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27019"
+		},
+		"HS-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27017"
+		},
+		"HS-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27018"
+		},
+		"HS-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27020"
+		},
+		"HS-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27059"
+		},
+		"HS-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27040"
+		},
+		"HS-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27021"
+		},
+		"HS-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27039"
+		},
+		"HS-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27041"
+		},
+		"HS-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27060"
+		},
+		"HS-033": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27022"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27042"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27061"
+				}
+			]
+		},
+		"HS-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27023"
+		},
+		"HS-035": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27024"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27043"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27062"
+				}
+			]
+		},
+		"HS-036": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27025"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27044"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27063"
+				}
+			]
+		},
+		"HS-037": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27026"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27045"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27064"
+				}
+			]
+		},
+		"HS-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27028"
+		},
+		"HS-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27046"
+		},
+		"HS-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27027"
+		},
+		"HS-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27047"
+		},
+		"HS-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27066"
+		},
+		"HS-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27065"
+		},
+		"BKc-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27247",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKc.gif"
+		},
+		"BKc-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27248"
+		},
+		"BKc-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27249"
+		},
+		"BKc-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27250"
+		},
+		"BKc-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27251"
+		},
+		"BKc-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27252"
+		},
+		"BKc-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27253"
+		},
+		"BKc-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27254"
+		},
+		"BKc-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27255"
+		},
+		"BKc-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27256"
+		},
+		"BKc-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27257"
+		},
+		"BKc-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27258"
+		},
+		"BKc-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27259"
+		},
+		"BKc-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27260"
+		},
+		"BKc-DAR": {
+			"unnumberedBasicEnergy": "基本悪エネルギー"
+		},
+		"BKc-MET": {
+			"unnumberedBasicEnergy": "基本鋼エネルギー"
+		},
+		"BKt-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27233",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKt.gif"
+		},
+		"BKt-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27234"
+		},
+		"BKt-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27235"
+		},
+		"BKt-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27236"
+		},
+		"BKt-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27237"
+		},
+		"BKt-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27238"
+		},
+		"BKt-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27239"
+		},
+		"BKt-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27240"
+		},
+		"BKt-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27241"
+		},
+		"BKt-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27242"
+		},
+		"BKt-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27243"
+		},
+		"BKt-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27244"
+		},
+		"BKt-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27245"
+		},
+		"BKt-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27246"
+		},
+		"BKt-FIG": {
+			"unnumberedBasicEnergy": "基本闘エネルギー"
+		},
+		"BKt-LIG": {
+			"unnumberedBasicEnergy": "基本雷エネルギー"
+		},
+		"BKt-PSY": {
+			"unnumberedBasicEnergy": "基本超エネルギー"
+		},
+		"BKv-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27219",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKv.gif"
+		},
+		"BKv-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27220"
+		},
+		"BKv-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27221"
+		},
+		"BKv-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27222"
+		},
+		"BKv-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27223"
+		},
+		"BKv-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27224"
+		},
+		"BKv-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27225"
+		},
+		"BKv-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27226"
+		},
+		"BKv-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27227"
+		},
+		"BKv-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27228"
+		},
+		"BKv-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27229"
+		},
+		"BKv-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27230"
+		},
+		"BKv-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27231"
+		},
+		"BKv-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27232"
+		},
+		"BKv-FIR": {
+			"unnumberedBasicEnergy": "基本炎エネルギー"
+		},
+		"BKv-GRA": {
+			"unnumberedBasicEnergy": "基本草エネルギー"
+		},
+		"BKv-WAT": {
+			"unnumberedBasicEnergy": "基本水エネルギー"
+		},
+		"BTV-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27300",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BTV.gif"
+		},
+		"BTV-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27301"
+		},
+		"BTV-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27302"
+		},
+		"BTV-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27303"
+		},
+		"BTV-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27304"
+		},
+		"BTV-006": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27305"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27306"
+				}
+			]
+		},
+		"BTV-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27307"
+		},
+		"BTV-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27308"
+		},
+		"BTV-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27309"
+		},
+		"BTV-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27310"
+		},
+		"BTV-011": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27311"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27312"
+				}
+			]
+		},
+		"BTV-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27313"
+		},
+		"BTV-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27314"
+		},
+		"BTV-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27315"
+		},
+		"BTV-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27316"
+		},
+		"BTV-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27317"
+		},
+		"BTV-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27318"
+		},
+		"BTV-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27319"
+		},
+		"BTV-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27320"
+		},
+		"BTV-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27321"
+		},
+		"BTV-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27322"
+		},
+		"BTV-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27323"
+		},
+		"BTV-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27324"
+		},
+		"BTV-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27325"
+		},
+		"HS+-001": {
+			"gameplayFrom": "HSP-001",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27701",
+			"sourceFront": "ccb15634c872520de65c7e9d786db148",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/HSPt.gif"
+		},
+		"HS+-002": {
+			"gameplayFrom": "HSP-002",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27702",
+			"sourceFront": "d5533214766068e3e51769ea4a8eab0b"
+		},
+		"HS+-003": {
+			"gameplayFrom": "HSP-003",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27703",
+			"sourceFront": "2b1aa841e88c261605a1f15850674202"
+		},
+		"HS+-004": {
+			"gameplayFrom": "HSP-004",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27717",
+			"sourceFront": "76919b603f247a687bfa29fed6fde4be"
+		},
+		"HS+-005": {
+			"gameplayFrom": "HSP-005",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27704",
+			"sourceFront": "efe0bbacd3ebd6ffe47a0b14f8232263"
+		},
+		"HS+-006": {
+			"gameplayFrom": "HSP-006",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27718",
+			"sourceFront": "9cf16e09483a59868c31db06fc1772a5"
+		},
+		"HS+-007": {
+			"gameplayFrom": "HSP-007",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27719",
+			"sourceFront": "748f395b9185a387db847da16ae8bf08"
+		},
+		"HS+-008": {
+			"gameplayFrom": "HSP-008",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27720",
+			"sourceFront": "f517f78d81b82e267a11e5bdd72316e3"
+		},
+		"HS+-009": {
+			"gameplayFrom": "HSP-009",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27733",
+			"sourceFront": "59cb07208999f29fa7af96d1f281d99c"
+		},
+		"HS+-010": {
+			"gameplayFrom": "HSP-010",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27721",
+			"sourceFront": "ea7518d9d4b86aae7c73b418e570ad22"
+		},
+		"HS+-011": {
+			"gameplayFrom": "HSP-011",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27734",
+			"sourceFront": "415ed78dbe65d41c6cad11fe5d9dfb58"
+		},
+		"HS+-012": {
+			"gameplayFrom": "HSP-012",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27735",
+			"sourceFront": "c75c54d4956f922583f3e10a54aba75d"
+		},
+		"HS+-013": {
+			"gameplayFrom": "HSP-013",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27736",
+			"sourceFront": "4af9f10a62bf8e5f19b890854c8ae610"
+		},
+		"HS+-014": {
+			"gameplayFrom": "HSP-014",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27705",
+			"sourceFront": "69005c647098b78ca18bb422392fc075"
+		},
+		"HS+-015": {
+			"gameplayFrom": "HSP-015",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27737",
+			"sourceFront": "95250de803febbaa0a6926d890d464b9"
+		},
+		"HS+-016": {
+			"gameplayFrom": "HSP-016",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27722",
+			"sourceFront": "e359d23ae852fc694c8a7237648a436f"
+		},
+		"HS+-017": {
+			"gameplayFrom": "HSP-017",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27723",
+			"sourceFront": "eaba1a7a3207a9540d118f910fe010a5"
+		},
+		"HS+-018": {
+			"gameplayFrom": "HSP-018",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27724",
+			"sourceFront": "18f38af27662a50ccc25949d2d413eae"
+		},
+		"HS+-019": {
+			"gameplayFrom": "HSP-019",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27738",
+			"sourceFront": "c113c64ad9886ca96f2bfe79d2d255ab"
+		},
+		"HS+-020": {
+			"gameplayFrom": "HSP-020",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27739",
+			"sourceFront": "fe71bf9dc807eff3409e219c36ee1f7f"
+		},
+		"HS+-021": {
+			"gameplayFrom": "HSP-021",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27740",
+			"sourceFront": "6d958fbc0f820f31f442f33763752db6"
+		},
+		"HS+-022": {
+			"gameplayFrom": "HSP-022",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27706",
+			"sourceFront": "d7b08d115f33c7822b5fc8d750e33427"
+		},
+		"HS+-023": {
+			"gameplayFrom": "HSP-023",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27707",
+			"sourceFront": "a1ef5068b70c2757e660b6357bd959a6"
+		},
+		"HS+-024": {
+			"gameplayFrom": "HSP-024",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27708",
+			"sourceFront": "71b370f01e495976aa139d7e2c13d22e"
+		},
+		"HS+-025": {
+			"gameplayFrom": "HSP-025",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27709",
+			"sourceFront": "30cd07c9185697274b343f87c45ba0b9"
+		},
+		"HS+-026": {
+			"gameplayFrom": "HSP-026",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27741",
+			"sourceFront": "ca3d957ee518a7175cbfcb608c33559c"
+		},
+		"HS+-027": {
+			"gameplayFrom": "HSP-027",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27725",
+			"sourceFront": "637f07ff76cd8ef6f8b49189b70fae05"
+		},
+		"HS+-028": {
+			"gameplayFrom": "HSP-028",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27726",
+			"sourceFront": "c2e979a6bc5ec78655597bc92375cf0b"
+		},
+		"HS+-029": {
+			"gameplayFrom": "HSP-029",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27742",
+			"sourceFront": "90c02f18100ea9ef20881dfda88aacbe"
+		},
+		"HS+-030": {
+			"gameplayFrom": "HSP-030",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27710",
+			"sourceFront": "ed105b00f62c12f587ff563cc411cd09"
+		},
+		"HS+-031": {
+			"gameplayFrom": "HSP-031",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27711",
+			"sourceFront": "bb0aea5f2106b0f3bc148ae9c264ac17"
+		},
+		"HS+-032": {
+			"gameplayFrom": "HSP-032",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27712",
+			"sourceFront": "986d2398c5aaa26b8d501337b5c15ff6"
+		},
+		"HS+-033": {
+			"gameplayFrom": "HSP-033",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27713",
+			"sourceFront": "7c0857b4eac668040cdecee6bc804d68"
+		},
+		"HS+-034": {
+			"gameplayFrom": "HSP-034",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27714",
+			"sourceFront": "394c8375f555e22b7c703abb6f326643"
+		},
+		"HS+-GRA": {
+			"gameplayFrom": "HSP-GRA",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27715",
+			"sourceFront": "989c22337717b22b468a044c01036c48"
+		},
+		"HS+-FIG": {
+			"gameplayFrom": "HSP-FIG",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27716",
+			"sourceFront": "6ef478f3239144a0b9f84ae8b37207b4"
+		},
+		"HS+-FIR": {
+			"gameplayFrom": "HSP-FIR",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27731",
+			"sourceFront": "1f50aebf3778f54a04a466f87982ba31"
+		},
+		"HS+-LIG": {
+			"gameplayFrom": "HSP-LIG",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27732",
+			"sourceFront": "025c688ccdc82b7b89b46516c290bd55"
+		},
+		"HS+-PSY": {
+			"gameplayFrom": "HSP-PSY",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27748",
+			"sourceFront": "72e39c589e37301a792688e94cbb8771"
+		},
+		"HS+-WAT": {
+			"gameplayFrom": "HSP-WAT",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27747",
+			"sourceFront": "f0241be051a6dc096bc7d26b61d51501"
+		},
+		"BKR-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27605",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKR.gif"
+		},
+		"BKR-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27606"
+		},
+		"BKR-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27607"
+		},
+		"BKR-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27608"
+		},
+		"BKR-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27609"
+		},
+		"BKR-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27610"
+		},
+		"BKR-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27611"
+		},
+		"BKR-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27612"
+		},
+		"BKR-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27613"
+		},
+		"BKR-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27614"
+		},
+		"BKR-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27615"
+		},
+		"BKR-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27616"
+		},
+		"BKR-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27617"
+		},
+		"BKR-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27618"
+		},
+		"BKR-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27619"
+		},
+		"BKR-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27620"
+		},
+		"BKR-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27621"
+		},
+		"BKR-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27622"
+		},
+		"BKR-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27665"
+		},
+		"BKR-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27666"
+		},
+		"BKZ-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27623",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKZ.gif"
+		},
+		"BKZ-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27624"
+		},
+		"BKZ-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27625"
+		},
+		"BKZ-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27626"
+		},
+		"BKZ-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27627"
+		},
+		"BKZ-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27628"
+		},
+		"BKZ-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27629"
+		},
+		"BKZ-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27630"
+		},
+		"BKZ-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27631"
+		},
+		"BKZ-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27632"
+		},
+		"BKZ-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27633"
+		},
+		"BKZ-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27634"
+		},
+		"BKZ-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27635"
+		},
+		"BKZ-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27636"
+		},
+		"BKZ-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27637"
+		},
+		"BKZ-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27638"
+		},
+		"BKZ-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27639"
+		},
+		"BKZ-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27640"
+		},
+		"BKZ-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27667"
+		},
+		"BKZ-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27668"
+		},
+		"BGS-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27669",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BGSt.gif"
+		},
+		"BGS-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27670"
+		},
+		"BGS-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27671"
+		},
+		"BGS-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27672"
+		},
+		"BGS-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27685"
+		},
+		"BGS-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27686"
+		},
+		"BGS-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27687"
+		},
+		"BGS-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27688"
+		},
+		"BGS-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27689"
+		},
+		"BGS-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27690"
+		},
+		"BGS-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27673"
+		},
+		"BGS-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27674"
+		},
+		"BGS-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27691"
+		},
+		"BGS-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27675"
+		},
+		"BGS-015": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27676"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27692"
+				}
+			]
+		},
+		"BGS-016": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27677"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27693"
+				}
+			]
+		},
+		"BGS-017": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27678"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27694"
+				}
+			]
+		},
+		"BGS-018": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27679"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27695"
+				}
+			]
+		},
+		"BGS-019": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27680"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27696"
+				}
+			]
+		},
+		"BGS-020": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27681"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27697"
+				}
+			]
+		},
+		"BGS-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27700"
+		},
+		"BGS-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27699"
+		},
+		"BGS-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27682"
+		},
+		"BGS-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27698"
+		},
+		"BGS-MET": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27684"
+		},
+		"BGS-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27683"
+		},
+		"HSP-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27701",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/HSPt.gif",
+			"sourceFront": "2224951507336c4cf6e839f2353fba7a"
+		},
+		"HSP-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27702"
+		},
+		"HSP-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27703"
+		},
+		"HSP-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27717"
+		},
+		"HSP-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27704"
+		},
+		"HSP-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27718"
+		},
+		"HSP-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27719"
+		},
+		"HSP-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27720"
+		},
+		"HSP-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27733"
+		},
+		"HSP-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27721"
+		},
+		"HSP-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27734"
+		},
+		"HSP-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27735"
+		},
+		"HSP-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27736"
+		},
+		"HSP-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27705"
+		},
+		"HSP-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27737"
+		},
+		"HSP-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27722"
+		},
+		"HSP-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27723"
+		},
+		"HSP-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27724"
+		},
+		"HSP-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27738"
+		},
+		"HSP-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27739"
+		},
+		"HSP-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27740"
+		},
+		"HSP-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27706"
+		},
+		"HSP-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27707"
+		},
+		"HSP-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27708"
+		},
+		"HSP-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27709"
+		},
+		"HSP-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27741"
+		},
+		"HSP-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27725"
+		},
+		"HSP-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27726"
+		},
+		"HSP-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27742"
+		},
+		"HSP-030": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27710"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27727"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27743"
+				}
+			]
+		},
+		"HSP-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27711"
+		},
+		"HSP-032": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27712"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27728"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27744"
+				}
+			]
+		},
+		"HSP-033": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27713"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27729"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27745"
+				}
+			]
+		},
+		"HSP-034": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27714"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27730"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/27746"
+				}
+			]
+		},
+		"HSP-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27715"
+		},
+		"HSP-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27716"
+		},
+		"HSP-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27731"
+		},
+		"HSP-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27732"
+		},
+		"HSP-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27748"
+		},
+		"HSP-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27747"
+		},
+		"GBR-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27976",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/GBR.gif"
+		},
+		"GBR-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27977"
+		},
+		"GBR-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27978"
+		},
+		"GBR-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27979"
+		},
+		"GBR-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27980"
+		},
+		"GBR-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27981"
+		},
+		"GBR-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27982"
+		},
+		"GBR-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27983"
+		},
+		"GBR-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27984"
+		},
+		"GBR-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27985"
+		},
+		"GBR-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27986"
+		},
+		"GBR-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27987"
+		},
+		"GBR-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27988"
+		},
+		"GBR-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27989"
+		},
+		"GBR-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27990"
+		},
+		"GBR-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27993"
+		},
+		"GBR-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27992"
+		},
+		"GBR-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27991"
+		},
+		"SZD-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27958",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/SZD.gif"
+		},
+		"SZD-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27959"
+		},
+		"SZD-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27960"
+		},
+		"SZD-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27961"
+		},
+		"SZD-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27962"
+		},
+		"SZD-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27963"
+		},
+		"SZD-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27964"
+		},
+		"SZD-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27965"
+		},
+		"SZD-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27966"
+		},
+		"SZD-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27967"
+		},
+		"SZD-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27968"
+		},
+		"SZD-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27969"
+		},
+		"SZD-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27970"
+		},
+		"SZD-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27971"
+		},
+		"SZD-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27972"
+		},
+		"SZD-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27975"
+		},
+		"SZD-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27973"
+		},
+		"SZD-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/27974"
+		},
+		"KLD-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28006",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/KLD.gif"
+		},
+		"KLD-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28007"
+		},
+		"KLD-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28008"
+		},
+		"KLD-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28009"
+		},
+		"KLD-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28010"
+		},
+		"KLD-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28011"
+		},
+		"KLD-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28012"
+		},
+		"KLD-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28013"
+		},
+		"KLD-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28014"
+		},
+		"KLD-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28015"
+		},
+		"KLD-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28016"
+		},
+		"KLD-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28017"
+		},
+		"KLD-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28018"
+		},
+		"KLD-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28019"
+		},
+		"KLD-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28020"
+		},
+		"KLD-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28022"
+		},
+		"KLD-MET": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28023"
+		},
+		"KLD-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28021"
+		},
+		"HSZ-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28024",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/HSZt.gif",
+			"sourceFront": "1743a6c28f897a4f9a5b9b76d22533d6"
+		},
+		"HSZ-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28025"
+		},
+		"HSZ-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28026"
+		},
+		"HSZ-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28027"
+		},
+		"HSZ-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28040"
+		},
+		"HSZ-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28041"
+		},
+		"HSZ-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28042"
+		},
+		"HSZ-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28043"
+		},
+		"HSZ-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28056"
+		},
+		"HSZ-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28057"
+		},
+		"HSZ-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28058"
+		},
+		"HSZ-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28059"
+		},
+		"HSZ-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28060"
+		},
+		"HSZ-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28061"
+		},
+		"HSZ-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28062"
+		},
+		"HSZ-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28063"
+		},
+		"HSZ-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28028"
+		},
+		"HSZ-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28029"
+		},
+		"HSZ-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28030"
+		},
+		"HSZ-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28031"
+		},
+		"HSZ-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28044"
+		},
+		"HSZ-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28045"
+		},
+		"HSZ-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28046"
+		},
+		"HSZ-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28047"
+		},
+		"HSZ-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28048"
+		},
+		"HSZ-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28032"
+		},
+		"HSZ-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28049"
+		},
+		"HSZ-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28064"
+		},
+		"HSZ-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28033"
+		},
+		"HSZ-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28065"
+		},
+		"HSZ-031": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28034"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28050"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28066"
+				}
+			]
+		},
+		"HSZ-032": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28035"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28051"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28067"
+				}
+			]
+		},
+		"HSZ-033": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28036"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28052"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28068"
+				}
+			]
+		},
+		"HSZ-034": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28037"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28053"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28069"
+				}
+			]
+		},
+		"HSZ-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28038"
+		},
+		"HSZ-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28039"
+		},
+		"HSZ-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28054"
+		},
+		"HSZ-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28055"
+		},
+		"HSZ-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28070"
+		},
+		"HSZ-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28071"
+		},
+		"MDB-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28314",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/MDB.gif"
+		},
+		"MDB-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28315"
+		},
+		"MDB-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28316"
+		},
+		"MDB-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28317"
+		},
+		"MDB-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28318"
+		},
+		"MDB-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28319"
+		},
+		"MDB-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28320"
+		},
+		"MDB-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28321"
+		},
+		"MDB-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28322"
+		},
+		"MDB-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28323"
+		},
+		"MDB-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28324"
+		},
+		"MDB-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28325"
+		},
+		"MDB-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28326"
+		},
+		"MDB-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28327"
+		},
+		"MDB-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28328"
+		},
+		"MDB-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28329"
+		},
+		"MDB-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28330"
+		},
+		"MDB-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28331"
+		},
+		"MDB-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28332"
+		},
+		"MDB-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28333"
+		},
+		"MDB-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28334"
+		},
+		"MDB-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28335"
+		},
+		"MDB-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28336"
+		},
+		"MDB-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28337"
+		},
+		"MDB-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28338"
+		},
+		"MDB-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28339"
+		},
+		"MDB-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28340"
+		},
+		"MDB-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28341"
+		},
+		"MDB-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28342"
+		},
+		"MDB-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28343"
+		},
+		"MDB-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28344"
+		},
+		"MDB-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28345"
+		},
+		"MDB-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28346"
+		},
+		"MDB-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28347"
+		},
+		"MDB-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28348"
+		},
+		"MDB-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28349"
+		},
+		"MDB-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28350"
+		},
+		"MDB-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28351"
+		},
+		"MDB-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28352"
+		},
+		"MDB-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28353"
+		},
+		"MDB-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28354"
+		},
+		"MDB-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28355"
+		},
+		"MDB-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28356"
+		},
+		"MDB-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28357"
+		},
+		"MDB-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28358"
+		},
+		"MDB-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28359"
+		},
+		"MDB-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28364"
+		},
+		"MDB-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28360"
+		},
+		"MDB-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28362"
+		},
+		"MDB-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28363"
+		},
+		"MDB-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28361"
+		},
+		"PPD-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28295",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/PPD.gif"
+		},
+		"PPD-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28296"
+		},
+		"PPD-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28297"
+		},
+		"PPD-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28298"
+		},
+		"PPD-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28299"
+		},
+		"PPD-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28300"
+		},
+		"PPD-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28301"
+		},
+		"PPD-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28302"
+		},
+		"PPD-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28303"
+		},
+		"PPD-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28304"
+		},
+		"PPD-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28305"
+		},
+		"PPD-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28306"
+		},
+		"PPD-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28307"
+		},
+		"PPD-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28308"
+		},
+		"PPD-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28309"
+		},
+		"PPD-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28310"
+		},
+		"PPD-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28311"
+		},
+		"PPD-MET": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28313"
+		},
+		"PPD-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28312"
+		},
+		"BKB-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28370",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKB.gif"
+		},
+		"BKB-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28371"
+		},
+		"BKB-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28372"
+		},
+		"BKB-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28373"
+		},
+		"BKB-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28374"
+		},
+		"BKB-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28375"
+		},
+		"BKB-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28376"
+		},
+		"BKB-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28377"
+		},
+		"BKB-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28378"
+		},
+		"BKB-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28379"
+		},
+		"BKB-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28380"
+		},
+		"BKB-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28381"
+		},
+		"BKB-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28382"
+		},
+		"BKB-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28383"
+		},
+		"BKB-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28384"
+		},
+		"BKB-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28385"
+		},
+		"BKB-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28386"
+		},
+		"BKB-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28387"
+		},
+		"BKB-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28389"
+		},
+		"BKB-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28388"
+		},
+		"BKW-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28390",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/BKW.gif"
+		},
+		"BKW-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28391"
+		},
+		"BKW-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28392"
+		},
+		"BKW-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28393"
+		},
+		"BKW-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28394"
+		},
+		"BKW-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28395"
+		},
+		"BKW-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28396"
+		},
+		"BKW-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28397"
+		},
+		"BKW-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28398",
+			"sourceFront": "ea3a791e0f00c1f11cd5e2bf5e9a3b45"
+		},
+		"BKW-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28399"
+		},
+		"BKW-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28400"
+		},
+		"BKW-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28401"
+		},
+		"BKW-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28402"
+		},
+		"BKW-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28403"
+		},
+		"BKW-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28404"
+		},
+		"BKW-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28405"
+		},
+		"BKW-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28406"
+		},
+		"BKW-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28407"
+		},
+		"BKW-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28408"
+		},
+		"BKW-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28409"
+		},
+		"WAK-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28434",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/WAK.gif"
+		},
+		"WAK-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28435"
+		},
+		"WAK-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28436"
+		},
+		"WAK-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28437"
+		},
+		"WAK-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28438"
+		},
+		"WAK-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28443"
+		},
+		"WAK-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28444"
+		},
+		"WAK-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28445"
+		},
+		"WAK-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28446"
+		},
+		"WAK-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28447"
+		},
+		"WAK-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28452"
+		},
+		"WAK-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28453"
+		},
+		"WAK-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28454"
+		},
+		"WAK-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28455"
+		},
+		"WAK-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28456"
+		},
+		"WAK-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28461"
+		},
+		"WAK-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28462"
+		},
+		"WAK-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28463"
+		},
+		"WAK-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28464"
+		},
+		"WAK-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28465"
+		},
+		"WAK-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28470"
+		},
+		"WAK-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28471"
+		},
+		"WAK-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28472"
+		},
+		"WAK-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28473"
+		},
+		"WAK-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28474"
+		},
+		"WAK-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28479"
+		},
+		"WAK-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28480"
+		},
+		"WAK-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28481"
+		},
+		"WAK-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28482"
+		},
+		"WAK-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28483"
+		},
+		"WAK-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28488"
+		},
+		"WAK-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28489"
+		},
+		"WAK-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28490"
+		},
+		"WAK-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28491"
+		},
+		"WAK-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28492"
+		},
+		"WAK-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28497"
+		},
+		"WAK-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28498"
+		},
+		"WAK-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28499"
+		},
+		"WAK-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28500"
+		},
+		"WAK-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28501"
+		},
+		"WAK-041": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28439"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28457"
+				}
+			]
+		},
+		"WAK-042": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28448"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28466"
+				}
+			]
+		},
+		"WAK-043": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28484"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28502"
+				}
+			]
+		},
+		"WAK-044": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28475"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28493"
+				}
+			]
+		},
+		"WAK-045": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28440"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28449"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28458"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28467"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28476"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28485"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28494"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28503"
+				}
+			]
+		},
+		"WAK-046": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28459"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28468"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28486"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28495"
+				}
+			]
+		},
+		"WAK-047": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28441"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28450"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28477"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/28504"
+				}
+			]
+		},
+		"WAK-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28496"
+		},
+		"WAK-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28487"
+		},
+		"WAK-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28451"
+		},
+		"WAK-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28442"
+		},
+		"WAK-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28469"
+		},
+		"WAK-MET": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28505"
+		},
+		"WAK-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28478"
+		},
+		"WAK-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28460"
+		},
+		"PBG-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28416",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/PBG.gif"
+		},
+		"PBG-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28417"
+		},
+		"PBG-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28418"
+		},
+		"PBG-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28419"
+		},
+		"PBG-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28420"
+		},
+		"PBG-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28421"
+		},
+		"PBG-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28422"
+		},
+		"PBG-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28423"
+		},
+		"PBG-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28424"
+		},
+		"PBG-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28425"
+		},
+		"PBG-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28426"
+		},
+		"PBG-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28427"
+		},
+		"PBG-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28428"
+		},
+		"PBG-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28429"
+		},
+		"PBG-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28430"
+		},
+		"PBG-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28431"
+		},
+		"PBG-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28433"
+		},
+		"PBG-PSY": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28432"
+		},
+		"KK-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28654",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/KK.gif",
+			"sourceFront": "26f6577bebef6ad01df5e9f316755b02"
+		},
+		"KK-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28655"
+		},
+		"KK-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28656"
+		},
+		"KK-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28657"
+		},
+		"KK-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28658"
+		},
+		"KK-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28659"
+		},
+		"KK-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28660"
+		},
+		"KK-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28661"
+		},
+		"KK-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28662"
+		},
+		"KK-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28663"
+		},
+		"KK-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28664"
+		},
+		"KK-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28665"
+		},
+		"KK-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28666"
+		},
+		"KK-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28667"
+		},
+		"KK-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28668"
+		},
+		"KK-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28669"
+		},
+		"KK-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28670"
+		},
+		"KK-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28671"
+		},
+		"KK-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/28672"
+		}
+	}
+}

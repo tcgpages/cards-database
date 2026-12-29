@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "Saki Hayashiro",
 	category: "Pokemon",
+	dexId: [139],
 	hp: 190,
 	types: ["Water"],
 	stage: "Basic",

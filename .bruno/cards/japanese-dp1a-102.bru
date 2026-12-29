@@ -1,0 +1,24 @@
+meta {
+  name: Japanese DP1a-102 printing
+  type: http
+  seq: 200
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP1a-102
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP1a-102
+  res.body.name: eq ペラップ
+  res.body.dexId[0]: eq 441
+  res.body.hp: eq 60
+  res.body.rarity: eq Common
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.attacks[0].name: eq さきどり
+}

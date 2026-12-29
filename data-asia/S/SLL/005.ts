@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Fighting"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		name: {
@@ -49,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ルカリオV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 609672,
+				tcgplayer: 594128,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [448]
 }
 
 export default card

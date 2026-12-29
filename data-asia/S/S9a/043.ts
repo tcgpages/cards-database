@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Masakazu Fukuda",
+	rarity: "Radiant Rare",
 	category: "Pokemon",
 	hp: 90,
 	types: ["Fighting"],

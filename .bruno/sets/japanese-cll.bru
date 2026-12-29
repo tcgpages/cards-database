@@ -1,0 +1,32 @@
+meta {
+  name: Japanese CLL checklist
+  type: http
+  seq: 281
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/CLL
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLL
+  res.body.name: eq ポケモンカードゲーム Classic リザードン＆ホウオウexデッキ
+  res.body.cardCount.official: eq 32
+  res.body.cardCount.total: eq 34
+  res.body.cards.length: eq 34
+}
+
+tests {
+  test("Japanese CLL has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 32 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIR", "LIG")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "CLL-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ヒトカゲ")
+    expect(cards.find(card => card.localId === "LIG").name).to.equal("基本雷エネルギー")
+    expect(cards.find(card => card.localId === "032").name).to.equal("無色2個エネルギー")
+  })
+}

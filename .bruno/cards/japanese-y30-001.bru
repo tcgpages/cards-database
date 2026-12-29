@@ -1,0 +1,24 @@
+meta {
+  name: Japanese Y30-001 printing
+  type: http
+  seq: 422
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Y30-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Y30-001
+  res.body.name: eq ニューラ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 215
+  res.body.attacks[0].name: eq こごえるかぜ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564394
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605447
+}

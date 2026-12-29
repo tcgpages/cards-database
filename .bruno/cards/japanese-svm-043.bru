@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SVM-043 printing
+  type: http
+  seq: 244
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVM-043
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVM-043
+  res.body.name: eq マルマイン
+  res.body.hp: eq 90
+}

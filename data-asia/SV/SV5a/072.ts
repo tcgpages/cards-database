@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Fujimoto Gold",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [845],
 	hp: 110,

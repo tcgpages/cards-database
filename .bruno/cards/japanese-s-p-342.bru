@@ -1,0 +1,20 @@
+meta {
+  name: Japanese S-P-342 printing
+  type: http
+  seq: 306
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S-P-342
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S-P-342
+  res.body.name: eq デデンネGX
+  res.body.dexId[0]: eq 702
+  res.body.hp: eq 160
+  res.body.abilities[0].name: eq デデチェンジ
+}

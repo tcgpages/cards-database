@@ -1,0 +1,40 @@
+meta {
+  name: Japanese card sets
+  type: graphql
+  seq: 8
+}
+
+post {
+  url: {{BASE_URL}}/v2/graphql
+  body: graphql
+  auth: none
+}
+
+body:graphql {
+  query JapaneseCardSets {
+    single: card(id: "M6-001") @locale(lang: "ja") { id name set { id serie { id } } }
+    legacy: card(id: "SV2a-025", filters: {name: "ピカチュウ"}) @locale(lang: "ja") { id }
+    earlier: card(filters: {id: "SM6-001"}) @locale(lang: "ja") { id set { id serie { id } } }
+    list: cards(filters: {id: "eq:SV2a-025"}) @locale(lang: "ja") { id set { id serie { id } } }
+    english: card(id: "sm3-18") { id set { id serie { id } } }
+  }
+}
+
+assert {
+  res.status: eq 200
+  res.body.data.single.id: eq M6-001
+  res.body.data.single.name: eq ヘラクロス
+  res.body.data.single.set.id: eq M6
+  res.body.data.single.set.serie.id: eq M
+  res.body.data.legacy.id: eq SV2a-025
+  res.body.data.earlier.id: eq SM6-001
+  res.body.data.earlier.set.id: eq SM6
+  res.body.data.earlier.set.serie.id: eq SM
+  res.body.data.list.length: eq 1
+  res.body.data.list[0].id: eq SV2a-025
+  res.body.data.list[0].set.id: eq SV2a
+  res.body.data.list[0].set.serie.id: eq SV
+  res.body.data.english.id: eq sm3-18
+  res.body.data.english.set.id: eq sm3
+  res.body.data.english.set.serie.id: eq sm
+}

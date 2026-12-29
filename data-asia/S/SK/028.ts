@@ -18,7 +18,18 @@ const card: Card = {
 	},
 
 	trainerType: "Stadium",
-	regulationMark: "D"
+	regulationMark: "D",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 606531,
+				tcgplayer: 594150,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

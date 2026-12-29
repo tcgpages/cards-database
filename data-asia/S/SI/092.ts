@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "スイクンV",
 		'zh-tw': "水君V"
 	},
 
@@ -19,20 +20,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "しゅんそく",
 			'zh-tw': "瞬步"
 		},
 
 		effect: {
+			ja: "このポケモンがバトル場にいるなら、自分の番に1回使える。自分の山札を1枚引く。",
 			'zh-tw': "若這隻寶可夢在戰鬥場上，則在自己的回合時可使用1次。從自己的牌庫抽出1張卡。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "ブリザードロンド",
 			'zh-tw': "暴雪迴旋曲"
 		},
 
 		effect: {
+			ja: "おたがいのベンチポケモンの数×20ダメージ追加。",
 			'zh-tw': "增加雙方的備戰寶可夢的數量×20點傷害。"
 		},
 
@@ -46,7 +51,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 587802,
+				tcgplayer: 595628,
+			},
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [245]
 }
 
 export default card

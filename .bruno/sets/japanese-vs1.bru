@@ -1,0 +1,36 @@
+meta {
+  name: Japanese VS1 checklist
+  type: http
+  seq: 215
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/VS1
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq VS1
+  res.body.name: eq ポケモンカード★VS
+  res.body.cardCount.official: eq 141
+  res.body.cardCount.total: eq 151
+  res.body.cards.length: eq 151
+}
+
+tests {
+  test("Japanese VS1 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 151 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "VS1-" + n))
+    expect(cards.find(card => card.localId === "077").name).to.equal("イツキのヤドキング")
+    expect(cards.find(card => card.localId === "142").name).to.equal("R団のバンギラス")
+    expect(cards.find(card => card.localId === "145").name).to.equal("闘エネルギー")
+    expect(cards.find(card => card.localId === "149").name).to.equal("炎エネルギー")
+    expect(cards.find(card => card.localId === "150").name).to.equal("草エネルギー")
+    expect(cards.find(card => card.localId === "147").name).to.equal("雷エネルギー")
+    expect(cards.find(card => card.localId === "146").name).to.equal("超エネルギー")
+    expect(cards.find(card => card.localId === "148").name).to.equal("水エネルギー")
+  })
+}

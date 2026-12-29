@@ -1,0 +1,17 @@
+meta {
+  name: Existing zh-tw SP5 001
+  type: http
+  seq: 308
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SP5-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.name: eq 甲賀忍蛙V-UNION
+  res.body.set.cardCount.official: eq 0
+}

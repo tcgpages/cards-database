@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S10b-006 printing
+  type: http
+  seq: 111
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S10b-006
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S10b-006
+  res.body.dexId[0]: eq 167
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[1].subtype: eq peelable-ditto
+}

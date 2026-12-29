@@ -1,0 +1,27 @@
+meta {
+  name: Japanese DP5b-059 printing
+  type: http
+  seq: 207
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP5b-059
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP5b-059
+  res.body.name: eq ミミロップ
+  res.body.dexId[0]: eq 428
+  res.body.hp: eq 80
+  res.body.rarity: eq Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 698417
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 606979
+  res.body.abilities[0].name: eq いやしのしっぽ
+  res.body.attacks[0].name: eq もってくる
+}

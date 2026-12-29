@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マリルリ",
 		'zh-tw': "瑪力露麗"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "お腹の 泡のような 模様は 水の 中で 自分の 姿を カモフラージュ してくれる。",
 		'zh-tw': "肚子上像泡泡一樣的花紋在水中便成了隱藏自己身影的迷彩。"
 	},
 
@@ -21,16 +23,19 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "もぐってたすける",
 			'zh-tw': "潛入幫忙"
 		},
 
 		effect: {
+			ja: "自分のトラッシュからポケモンとサポートを合計3枚まで選び、相手に見せて、手札に加える。",
 			'zh-tw': "從自己的棄牌區選擇寶可夢卡與支援者卡合計最多3張，在給對手看過後加入手牌。"
 		},
 
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "なみのり",
 			'zh-tw': "衝浪"
 		},
 
@@ -44,7 +49,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "マリル" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570480 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [184]
 }
 
 export default card

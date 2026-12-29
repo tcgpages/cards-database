@@ -1,0 +1,19 @@
+meta {
+  name: Japanese M1S-065 printing
+  type: http
+  seq: 922
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M1S-065
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M1S-065
+  res.body.name: eq テッカニン
+  res.body.rarity: eq Illustration rare
+  res.body.illustrator: eq Tetsu Kayama
+}
