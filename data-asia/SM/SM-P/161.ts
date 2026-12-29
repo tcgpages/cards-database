@@ -9,6 +9,7 @@ const card: Card = {
 	hp: 200,
 	types: ["Darkness"],
 	stage: "Stage1",
+	evolveFrom: { ja: "アローラ コラッタ" },
 	suffix: "GX",
 
 	attacks: [
