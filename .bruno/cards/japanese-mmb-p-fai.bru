@@ -1,0 +1,18 @@
+meta {
+  name: Japanese MMB-P-FAI printing
+  type: http
+  seq: 438
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MMB-P-FAI
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MMB-P-FAI
+  res.body.name: eq 基本フェアリーエネルギー
+  res.body.energyType: eq Normal
+}

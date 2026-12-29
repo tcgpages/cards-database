@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "裁判"
@@ -19,4 +20,24 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ジャッジマン" },
+	illustrator: "Ryuta Fuse",
+	category: "Trainer",
+	trainerType: "Supporter",
+
+	effect: { ja: "おたがいのプレイヤーは、それぞれ手札をすべて山札にもどして切る。その後、それぞれ山札を4枚引く。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564232 },
+		},
+	],
+	regulationMark: "E",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

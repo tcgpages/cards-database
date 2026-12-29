@@ -1,0 +1,24 @@
+meta {
+  name: Japanese CLK-010 printing
+  type: http
+  seq: 282
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLK-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLK-010
+  res.body.name: eq スイクンex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 220
+  res.body.dexId[0]: eq 245
+  res.body.attacks[0].name: eq クリスタルブラスト
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 744635
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 591884
+}

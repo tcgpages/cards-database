@@ -1,0 +1,25 @@
+meta {
+  name: Japanese XY4-097 printing
+  type: http
+  seq: 164
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY4-097
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY4-097
+  res.body.name: eq メガゲンガーEX
+  res.body.dexId[0]: eq 94
+  res.body.hp: eq 220
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564055
+  res.body.attacks[0].name: eq ファントムゲート
+}

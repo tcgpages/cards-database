@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガラル ネギガナイト",
 		'zh-tw': "伽勒爾 蔥遊兵"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "硬いネギの 葉で 攻撃を いなし 鋭い 茎で 反撃。 ネギは 武具であり 食材。",
 		'zh-tw': "會用堅硬的蔥葉抵擋攻擊， 接著用鋒利的莖反擊。 牠的蔥既是武器也是食材。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つつく",
 			'zh-tw': "啄"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ネギストライク",
 			'zh-tw': "蔥之強襲"
 		},
 
 		effect: {
+			ja: "このポケモンに「ポケモンのどうぐ」がついているなら、90ダメージ追加。その場合、このワザのダメージは抵抗力を計算しない。",
 			'zh-tw': "若這隻寶可夢身上附有「寶可夢道具」，則增加90點傷害。這個情況下，這個招式的傷害不計算抵抗力。"
 		},
 
@@ -45,7 +50,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ガラル カモネギ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587921,
+				tcgplayer: 595776,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [865]
 }
 
 export default card

@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S7R checklist
+  type: http
+  seq: 102
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S7R
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S7R
+  res.body.name: eq 蒼空ストリーム
+  res.body.cardCount.official: eq 67
+  res.body.cardCount.total: eq 90
+  res.body.cards.length: eq 90
+}
+
+tests {
+  test("Japanese S7R has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 90 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S7R-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ハネッコ")
+    expect(cards.find(card => card.localId === "067").name).to.equal("オーロラエネルギー")
+    expect(cards.find(card => card.localId === "090").name).to.equal("基本雷エネルギー")
+  })
+}

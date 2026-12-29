@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メラルバ",
 		'zh-tw': "燃燒蟲"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "太陽を 盗んだ 幼虫と 呼ばれていた。 ツノから 噴き出す 炎は 鉄板も 焼き切る。",
 		'zh-tw': "過去被稱為盜日幼蟲。從角噴出來的火焰， 就連鐵板都能燒斷。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ほのお",
 			'zh-tw': "火焰"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fire"]
 	}, {
 		name: {
+			ja: "とっしん",
 			'zh-tw': "猛撞"
 		},
 
 		effect: {
+			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721030,
+				tcgplayer: 588863,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [636]
 }
 
 export default card

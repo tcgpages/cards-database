@@ -18,7 +18,18 @@ const card: Card = {
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609685,
+				tcgplayer: 594122,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

@@ -1,0 +1,1666 @@
+{
+	"description": "Japanese VS, web, ADV and PCG expansion checklists.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"VS1": {
+			"official": 141,
+			"total": 151
+		},
+		"web1": {
+			"official": 48,
+			"total": 48
+		},
+		"ADV2": {
+			"official": 53,
+			"total": 53
+		},
+		"ADV3": {
+			"official": 54,
+			"total": 54
+		},
+		"ADV4": {
+			"official": 80,
+			"total": 88
+		},
+		"ADV5": {
+			"official": 83,
+			"total": 83
+		},
+		"PCG7": {
+			"official": 52,
+			"total": 60
+		},
+		"PCG10": {
+			"official": 108,
+			"total": 108
+		}
+	},
+	"method": [
+		"Use the existing upstream set files, dates, denominators and collector number widths. Upstream ADV4 is the Magma vs Aqua release, ADV5 is Undone Seal and PCG10 is World Champions Pack.",
+		"The unnumbered VS Energy cards use the published order matching the upstream 143, 144 and 151 records. ADV4 and PCG7 add the eight set-specific Energy cards with Asian type IDs. Darkness and Metal are Special Energy here. Do not duplicate generic Energy cards across unrelated packs.",
+		"For VS, web and ADV, verify Japanese names, numbers, credits, stats, attack names, costs and damage against the individual Japanese listings. These records are for catalog and search. They do not include all rules text or abilities. PCG10 uses its numbered Japanese detail records.",
+		"Use product references only for explicitly matched Japanese variants. Respect existing IDs, no reindexing, no images."
+	],
+	"checklists": [
+		"https://pcg-search.com/card/card_list.php",
+		"https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/",
+		"https://www.pokemimi.com/box/adv-375077/",
+		"https://www.pokemimi.com/box/pcg-ff2a49/",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"pokemon-vs": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pokemon-vs.json",
+				"sha256": "2f95378c2a7a44eaf484fda4ad8bbe301b2ba27f76cefa97a4cba6ccb7b85338"
+			},
+			"pokemon-web": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pokemon-web.json",
+				"sha256": "20670703c6b484d996e3c2a88f14d06c380c1bca946d3eb10fe439d1151b2366"
+			},
+			"miracle-of-the-desert": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/miracle-of-the-desert.json",
+				"sha256": "8e99f1876057d1a734ea16d55e7a301d9893d82c213f5dd8a81257135c99e00f"
+			},
+			"rulers-of-the-heavens": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/rulers-of-the-heavens.json",
+				"sha256": "fa067bb8532748218e2af2112044946f414431f13b8ef03b1379a4fafb8ac6b3"
+			},
+			"magma-vs-aqua-two-ambitions": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/magma-vs-aqua-two-ambitions.json",
+				"sha256": "019fc8319d3bf8a6ac72a4097e0d59e28ed8418e549d77379915bcaefa3d22f5"
+			},
+			"undone-seal": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/undone-seal.json",
+				"sha256": "0418307b2c4cf66f4c6fce057c0e6c9c58a0bd188edd12728101a7956ec1b547"
+			},
+			"holon-phantom": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/holon-phantom.json",
+				"sha256": "da799439f1ff4b7fb1efb3d09f4f248134136926c5948f6b90b06071ee652586"
+			},
+			"world-champions-pack": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/world-champions-pack.json",
+				"sha256": "ad7a8e944a365181cb92b01a8d9b24e1b58fe5dc0ea5081d30c443dcf3206cc8"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"VS1": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24180/products",
+			"cardmarketExpansion": 4168
+		},
+		"web1": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24141/products",
+			"cardmarketExpansion": 4355
+		},
+		"ADV2": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24139/products",
+			"cardmarketExpansion": 5873
+		},
+		"ADV3": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24128/products",
+			"cardmarketExpansion": 5872
+		},
+		"ADV4": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24124/products",
+			"cardmarketExpansion": 5869
+		},
+		"ADV5": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24119/products",
+			"cardmarketExpansion": 5864
+		},
+		"PCG10": {
+			"tcgplayer": "https://tcgcsv.com/tcgplayer/85/24053/products",
+			"cardmarketExpansion": 4314
+		}
+	},
+	"cards": {
+		"VS1-077": {
+			"url": "https://pcg-search.com/card/vs/vs0077.php",
+			"printed": "077/141"
+		},
+		"VS1-142": {
+			"url": "https://pcg-search.com/card/vs/vs0142.php",
+			"printed": "142/141"
+		},
+		"VS1-145": {
+			"url": "https://pcg-search.com/card/vs/vs0en6.php",
+			"unnumbered": "闘エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"VS1-149": {
+			"url": "https://pcg-search.com/card/vs/vs0en2.php",
+			"unnumbered": "炎エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"VS1-150": {
+			"url": "https://pcg-search.com/card/vs/vs0en1.php",
+			"unnumbered": "草エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"VS1-147": {
+			"url": "https://pcg-search.com/card/vs/vs0en4.php",
+			"unnumbered": "雷エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"VS1-146": {
+			"url": "https://pcg-search.com/card/vs/vs0en5.php",
+			"unnumbered": "超エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"VS1-148": {
+			"url": "https://pcg-search.com/card/vs/vs0en3.php",
+			"unnumbered": "水エネルギー",
+			"order": "https://japanesepokecards.com/sets/pokemon-vs-japanese-card-list/"
+		},
+		"web1-039": {
+			"url": "https://pcg-search.com/card/web/web0039.php",
+			"printed": "039/048"
+		},
+		"ADV2-001": {
+			"url": "https://pcg-search.com/card/adv/adv2001.php",
+			"printed": "001/053"
+		},
+		"ADV2-002": {
+			"url": "https://pcg-search.com/card/adv/adv2002.php",
+			"printed": "002/053"
+		},
+		"ADV2-003": {
+			"url": "https://pcg-search.com/card/adv/adv2003.php",
+			"printed": "003/053"
+		},
+		"ADV2-004": {
+			"url": "https://pcg-search.com/card/adv/adv2004.php",
+			"printed": "004/053"
+		},
+		"ADV2-005": {
+			"url": "https://pcg-search.com/card/adv/adv2005.php",
+			"printed": "005/053"
+		},
+		"ADV2-006": {
+			"url": "https://pcg-search.com/card/adv/adv2006.php",
+			"printed": "006/053"
+		},
+		"ADV2-007": {
+			"url": "https://pcg-search.com/card/adv/adv2007.php",
+			"printed": "007/053"
+		},
+		"ADV2-008": {
+			"url": "https://pcg-search.com/card/adv/adv2008.php",
+			"printed": "008/053"
+		},
+		"ADV2-009": {
+			"url": "https://pcg-search.com/card/adv/adv2009.php",
+			"printed": "009/053"
+		},
+		"ADV2-010": {
+			"url": "https://pcg-search.com/card/adv/adv2010.php",
+			"printed": "010/053"
+		},
+		"ADV2-011": {
+			"url": "https://pcg-search.com/card/adv/adv2011.php",
+			"printed": "011/053"
+		},
+		"ADV2-012": {
+			"url": "https://pcg-search.com/card/adv/adv2012.php",
+			"printed": "012/053",
+			"numberCheck": "Printed 012/053. One marketplace lists a denominator of 052."
+		},
+		"ADV2-013": {
+			"url": "https://pcg-search.com/card/adv/adv2013.php",
+			"printed": "013/053"
+		},
+		"ADV2-014": {
+			"url": "https://pcg-search.com/card/adv/adv2014.php",
+			"printed": "014/053"
+		},
+		"ADV2-015": {
+			"url": "https://pcg-search.com/card/adv/adv2015.php",
+			"printed": "015/053"
+		},
+		"ADV2-016": {
+			"url": "https://pcg-search.com/card/adv/adv2016.php",
+			"printed": "016/053"
+		},
+		"ADV2-017": {
+			"url": "https://pcg-search.com/card/adv/adv2017.php",
+			"printed": "017/053"
+		},
+		"ADV2-018": {
+			"url": "https://pcg-search.com/card/adv/adv2018.php",
+			"printed": "018/053"
+		},
+		"ADV2-019": {
+			"url": "https://pcg-search.com/card/adv/adv2019.php",
+			"printed": "019/053"
+		},
+		"ADV2-020": {
+			"url": "https://pcg-search.com/card/adv/adv2020.php",
+			"printed": "020/053"
+		},
+		"ADV2-021": {
+			"url": "https://pcg-search.com/card/adv/adv2021.php",
+			"printed": "021/053"
+		},
+		"ADV2-022": {
+			"url": "https://pcg-search.com/card/adv/adv2022.php",
+			"printed": "022/053"
+		},
+		"ADV2-023": {
+			"url": "https://pcg-search.com/card/adv/adv2023.php",
+			"printed": "023/053"
+		},
+		"ADV2-024": {
+			"url": "https://pcg-search.com/card/adv/adv2024.php",
+			"printed": "024/053"
+		},
+		"ADV2-025": {
+			"url": "https://pcg-search.com/card/adv/adv2025.php",
+			"printed": "025/053"
+		},
+		"ADV2-026": {
+			"url": "https://pcg-search.com/card/adv/adv2026.php",
+			"printed": "026/053"
+		},
+		"ADV2-027": {
+			"url": "https://pcg-search.com/card/adv/adv2027.php",
+			"printed": "027/053"
+		},
+		"ADV2-028": {
+			"url": "https://pcg-search.com/card/adv/adv2028.php",
+			"printed": "028/053"
+		},
+		"ADV2-029": {
+			"url": "https://pcg-search.com/card/adv/adv2029.php",
+			"printed": "029/053"
+		},
+		"ADV2-030": {
+			"url": "https://pcg-search.com/card/adv/adv2030.php",
+			"printed": "030/053"
+		},
+		"ADV2-031": {
+			"url": "https://pcg-search.com/card/adv/adv2031.php",
+			"printed": "031/053"
+		},
+		"ADV2-032": {
+			"url": "https://pcg-search.com/card/adv/adv2032.php",
+			"printed": "032/053"
+		},
+		"ADV2-033": {
+			"url": "https://pcg-search.com/card/adv/adv2033.php",
+			"printed": "033/053"
+		},
+		"ADV2-034": {
+			"url": "https://pcg-search.com/card/adv/adv2034.php",
+			"printed": "034/053"
+		},
+		"ADV2-035": {
+			"url": "https://pcg-search.com/card/adv/adv2035.php",
+			"printed": "035/053"
+		},
+		"ADV2-036": {
+			"url": "https://pcg-search.com/card/adv/adv2036.php",
+			"printed": "036/053"
+		},
+		"ADV2-037": {
+			"url": "https://pcg-search.com/card/adv/adv2037.php",
+			"printed": "037/053"
+		},
+		"ADV2-038": {
+			"url": "https://pcg-search.com/card/adv/adv2038.php",
+			"printed": "038/053"
+		},
+		"ADV2-039": {
+			"url": "https://pcg-search.com/card/adv/adv2039.php",
+			"printed": "039/053"
+		},
+		"ADV2-040": {
+			"url": "https://pcg-search.com/card/adv/adv2040.php",
+			"printed": "040/053"
+		},
+		"ADV2-041": {
+			"url": "https://pcg-search.com/card/adv/adv2041.php",
+			"printed": "041/053"
+		},
+		"ADV2-042": {
+			"url": "https://pcg-search.com/card/adv/adv2042.php",
+			"printed": "042/053"
+		},
+		"ADV2-043": {
+			"url": "https://pcg-search.com/card/adv/adv2043.php",
+			"printed": "043/053"
+		},
+		"ADV2-044": {
+			"url": "https://pcg-search.com/card/adv/adv2044.php",
+			"printed": "044/053"
+		},
+		"ADV2-045": {
+			"url": "https://pcg-search.com/card/adv/adv2045.php",
+			"printed": "045/053"
+		},
+		"ADV2-046": {
+			"url": "https://pcg-search.com/card/adv/adv2046.php",
+			"printed": "046/053"
+		},
+		"ADV2-047": {
+			"url": "https://pcg-search.com/card/adv/adv2047.php",
+			"printed": "047/053"
+		},
+		"ADV2-048": {
+			"url": "https://pcg-search.com/card/adv/adv2048.php",
+			"printed": "048/053"
+		},
+		"ADV2-049": {
+			"url": "https://pcg-search.com/card/adv/adv2049.php",
+			"printed": "049/053"
+		},
+		"ADV2-050": {
+			"url": "https://pcg-search.com/card/adv/adv2050.php",
+			"printed": "050/053"
+		},
+		"ADV2-051": {
+			"url": "https://pcg-search.com/card/adv/adv2051.php",
+			"printed": "051/053"
+		},
+		"ADV2-052": {
+			"url": "https://pcg-search.com/card/adv/adv2052.php",
+			"printed": "052/053"
+		},
+		"ADV2-053": {
+			"url": "https://pcg-search.com/card/adv/adv2053.php",
+			"printed": "053/053",
+			"rarityCheck": "Verified printed ◆ mark."
+		},
+		"ADV3-001": {
+			"url": "https://pcg-search.com/card/adv/adv3001.php",
+			"printed": "001/054"
+		},
+		"ADV3-002": {
+			"url": "https://pcg-search.com/card/adv/adv3002.php",
+			"printed": "002/054"
+		},
+		"ADV3-003": {
+			"url": "https://pcg-search.com/card/adv/adv3003.php",
+			"printed": "003/054"
+		},
+		"ADV3-004": {
+			"url": "https://pcg-search.com/card/adv/adv3004.php",
+			"printed": "004/054"
+		},
+		"ADV3-005": {
+			"url": "https://pcg-search.com/card/adv/adv3005.php",
+			"printed": "005/054"
+		},
+		"ADV3-006": {
+			"url": "https://pcg-search.com/card/adv/adv3006.php",
+			"printed": "006/054"
+		},
+		"ADV3-007": {
+			"url": "https://pcg-search.com/card/adv/adv3007.php",
+			"printed": "007/054"
+		},
+		"ADV3-008": {
+			"url": "https://pcg-search.com/card/adv/adv3008.php",
+			"printed": "008/054"
+		},
+		"ADV3-009": {
+			"url": "https://pcg-search.com/card/adv/adv3009.php",
+			"printed": "009/054"
+		},
+		"ADV3-010": {
+			"url": "https://pcg-search.com/card/adv/adv3010.php",
+			"printed": "010/054"
+		},
+		"ADV3-011": {
+			"url": "https://pcg-search.com/card/adv/adv3011.php",
+			"printed": "011/054"
+		},
+		"ADV3-012": {
+			"url": "https://pcg-search.com/card/adv/adv3012.php",
+			"printed": "012/054"
+		},
+		"ADV3-013": {
+			"url": "https://pcg-search.com/card/adv/adv3013.php",
+			"printed": "013/054"
+		},
+		"ADV3-014": {
+			"url": "https://pcg-search.com/card/adv/adv3014.php",
+			"printed": "014/054"
+		},
+		"ADV3-015": {
+			"url": "https://pcg-search.com/card/adv/adv3015.php",
+			"printed": "015/054"
+		},
+		"ADV3-016": {
+			"url": "https://pcg-search.com/card/adv/adv3016.php",
+			"printed": "016/054"
+		},
+		"ADV3-017": {
+			"url": "https://pcg-search.com/card/adv/adv3017.php",
+			"printed": "017/054"
+		},
+		"ADV3-018": {
+			"url": "https://pcg-search.com/card/adv/adv3018.php",
+			"printed": "018/054"
+		},
+		"ADV3-019": {
+			"url": "https://pcg-search.com/card/adv/adv3019.php",
+			"printed": "019/054"
+		},
+		"ADV3-020": {
+			"url": "https://pcg-search.com/card/adv/adv3020.php",
+			"printed": "020/054"
+		},
+		"ADV3-021": {
+			"url": "https://pcg-search.com/card/adv/adv3021.php",
+			"printed": "021/054"
+		},
+		"ADV3-022": {
+			"url": "https://pcg-search.com/card/adv/adv3022.php",
+			"printed": "022/054"
+		},
+		"ADV3-023": {
+			"url": "https://pcg-search.com/card/adv/adv3023.php",
+			"printed": "023/054",
+			"rarityCheck": "Verified printed ◆ mark."
+		},
+		"ADV3-024": {
+			"url": "https://pcg-search.com/card/adv/adv3024.php",
+			"printed": "024/054"
+		},
+		"ADV3-025": {
+			"url": "https://pcg-search.com/card/adv/adv3025.php",
+			"printed": "025/054"
+		},
+		"ADV3-026": {
+			"url": "https://pcg-search.com/card/adv/adv3026.php",
+			"printed": "026/054"
+		},
+		"ADV3-027": {
+			"url": "https://pcg-search.com/card/adv/adv3027.php",
+			"printed": "027/054"
+		},
+		"ADV3-028": {
+			"url": "https://pcg-search.com/card/adv/adv3028.php",
+			"printed": "028/054"
+		},
+		"ADV3-029": {
+			"url": "https://pcg-search.com/card/adv/adv3029.php",
+			"printed": "029/054"
+		},
+		"ADV3-030": {
+			"url": "https://pcg-search.com/card/adv/adv3030.php",
+			"printed": "030/054"
+		},
+		"ADV3-031": {
+			"url": "https://pcg-search.com/card/adv/adv3031.php",
+			"printed": "031/054"
+		},
+		"ADV3-032": {
+			"url": "https://pcg-search.com/card/adv/adv3032.php",
+			"printed": "032/054"
+		},
+		"ADV3-033": {
+			"url": "https://pcg-search.com/card/adv/adv3033.php",
+			"printed": "033/054"
+		},
+		"ADV3-034": {
+			"url": "https://pcg-search.com/card/adv/adv3034.php",
+			"printed": "034/054"
+		},
+		"ADV3-035": {
+			"url": "https://pcg-search.com/card/adv/adv3035.php",
+			"printed": "035/054"
+		},
+		"ADV3-036": {
+			"url": "https://pcg-search.com/card/adv/adv3036.php",
+			"printed": "036/054"
+		},
+		"ADV3-037": {
+			"url": "https://pcg-search.com/card/adv/adv3037.php",
+			"printed": "037/054"
+		},
+		"ADV3-038": {
+			"url": "https://pcg-search.com/card/adv/adv3038.php",
+			"printed": "038/054"
+		},
+		"ADV3-039": {
+			"url": "https://pcg-search.com/card/adv/adv3039.php",
+			"printed": "039/054"
+		},
+		"ADV3-040": {
+			"url": "https://pcg-search.com/card/adv/adv3040.php",
+			"printed": "040/054",
+			"rarityCheck": "Verified printed ★ mark."
+		},
+		"ADV3-041": {
+			"url": "https://pcg-search.com/card/adv/adv3041.php",
+			"printed": "041/054"
+		},
+		"ADV3-042": {
+			"url": "https://pcg-search.com/card/adv/adv3042.php",
+			"printed": "042/054"
+		},
+		"ADV3-043": {
+			"url": "https://pcg-search.com/card/adv/adv3043.php",
+			"printed": "043/054"
+		},
+		"ADV3-044": {
+			"url": "https://pcg-search.com/card/adv/adv3044.php",
+			"printed": "044/054"
+		},
+		"ADV3-045": {
+			"url": "https://pcg-search.com/card/adv/adv3045.php",
+			"printed": "045/054"
+		},
+		"ADV3-046": {
+			"url": "https://pcg-search.com/card/adv/adv3046.php",
+			"printed": "046/054"
+		},
+		"ADV3-047": {
+			"url": "https://pcg-search.com/card/adv/adv3047.php",
+			"printed": "047/054"
+		},
+		"ADV3-048": {
+			"url": "https://pcg-search.com/card/adv/adv3048.php",
+			"printed": "048/054"
+		},
+		"ADV3-049": {
+			"url": "https://pcg-search.com/card/adv/adv3049.php",
+			"printed": "049/054"
+		},
+		"ADV3-050": {
+			"url": "https://pcg-search.com/card/adv/adv3050.php",
+			"printed": "050/054"
+		},
+		"ADV3-051": {
+			"url": "https://pcg-search.com/card/adv/adv3051.php",
+			"printed": "051/054"
+		},
+		"ADV3-052": {
+			"url": "https://pcg-search.com/card/adv/adv3052.php",
+			"printed": "052/054"
+		},
+		"ADV3-053": {
+			"url": "https://pcg-search.com/card/adv/adv3053.php",
+			"printed": "053/054"
+		},
+		"ADV3-054": {
+			"url": "https://pcg-search.com/card/adv/adv3054.php",
+			"printed": "054/054"
+		},
+		"ADV4-001": {
+			"url": "https://pcg-search.com/card/adv/advex1001.php",
+			"printed": "001/080"
+		},
+		"ADV4-002": {
+			"url": "https://pcg-search.com/card/adv/advex1002.php",
+			"printed": "002/080"
+		},
+		"ADV4-003": {
+			"url": "https://pcg-search.com/card/adv/advex1003.php",
+			"printed": "003/080"
+		},
+		"ADV4-004": {
+			"url": "https://pcg-search.com/card/adv/advex1004.php",
+			"printed": "004/080"
+		},
+		"ADV4-005": {
+			"url": "https://pcg-search.com/card/adv/advex1005.php",
+			"printed": "005/080"
+		},
+		"ADV4-006": {
+			"url": "https://pcg-search.com/card/adv/advex1006.php",
+			"printed": "006/080"
+		},
+		"ADV4-007": {
+			"url": "https://pcg-search.com/card/adv/advex1007.php",
+			"printed": "007/080"
+		},
+		"ADV4-008": {
+			"url": "https://pcg-search.com/card/adv/advex1008.php",
+			"printed": "008/080"
+		},
+		"ADV4-009": {
+			"url": "https://pcg-search.com/card/adv/advex1009.php",
+			"printed": "009/080"
+		},
+		"ADV4-010": {
+			"url": "https://pcg-search.com/card/adv/advex1010.php",
+			"printed": "010/080"
+		},
+		"ADV4-011": {
+			"url": "https://pcg-search.com/card/adv/advex1011.php",
+			"printed": "011/080"
+		},
+		"ADV4-012": {
+			"url": "https://pcg-search.com/card/adv/advex1012.php",
+			"printed": "012/080"
+		},
+		"ADV4-013": {
+			"url": "https://pcg-search.com/card/adv/advex1013.php",
+			"printed": "013/080"
+		},
+		"ADV4-014": {
+			"url": "https://pcg-search.com/card/adv/advex1014.php",
+			"printed": "014/080"
+		},
+		"ADV4-015": {
+			"url": "https://pcg-search.com/card/adv/advex1015.php",
+			"printed": "015/080"
+		},
+		"ADV4-016": {
+			"url": "https://pcg-search.com/card/adv/advex1016.php",
+			"printed": "016/080"
+		},
+		"ADV4-017": {
+			"url": "https://pcg-search.com/card/adv/advex1017.php",
+			"printed": "017/080"
+		},
+		"ADV4-018": {
+			"url": "https://pcg-search.com/card/adv/advex1018.php",
+			"printed": "018/080"
+		},
+		"ADV4-019": {
+			"url": "https://pcg-search.com/card/adv/advex1019.php",
+			"printed": "019/080"
+		},
+		"ADV4-020": {
+			"url": "https://pcg-search.com/card/adv/advex1020.php",
+			"printed": "020/080"
+		},
+		"ADV4-021": {
+			"url": "https://pcg-search.com/card/adv/advex1021.php",
+			"printed": "021/080"
+		},
+		"ADV4-022": {
+			"url": "https://pcg-search.com/card/adv/advex1022.php",
+			"printed": "022/080"
+		},
+		"ADV4-023": {
+			"url": "https://pcg-search.com/card/adv/advex1023.php",
+			"printed": "023/080"
+		},
+		"ADV4-024": {
+			"url": "https://pcg-search.com/card/adv/advex1024.php",
+			"printed": "024/080"
+		},
+		"ADV4-025": {
+			"url": "https://pcg-search.com/card/adv/advex1025.php",
+			"printed": "025/080"
+		},
+		"ADV4-026": {
+			"url": "https://pcg-search.com/card/adv/advex1026.php",
+			"printed": "026/080"
+		},
+		"ADV4-027": {
+			"url": "https://pcg-search.com/card/adv/advex1027.php",
+			"printed": "027/080"
+		},
+		"ADV4-028": {
+			"url": "https://pcg-search.com/card/adv/advex1028.php",
+			"printed": "028/080"
+		},
+		"ADV4-029": {
+			"url": "https://pcg-search.com/card/adv/advex1029.php",
+			"printed": "029/080"
+		},
+		"ADV4-030": {
+			"url": "https://pcg-search.com/card/adv/advex1030.php",
+			"printed": "030/080"
+		},
+		"ADV4-031": {
+			"url": "https://pcg-search.com/card/adv/advex1031.php",
+			"printed": "031/080"
+		},
+		"ADV4-032": {
+			"url": "https://pcg-search.com/card/adv/advex1032.php",
+			"printed": "032/080"
+		},
+		"ADV4-033": {
+			"url": "https://pcg-search.com/card/adv/advex1033.php",
+			"printed": "033/080"
+		},
+		"ADV4-034": {
+			"url": "https://pcg-search.com/card/adv/advex1034.php",
+			"printed": "034/080"
+		},
+		"ADV4-035": {
+			"url": "https://pcg-search.com/card/adv/advex1035.php",
+			"printed": "035/080"
+		},
+		"ADV4-036": {
+			"url": "https://pcg-search.com/card/adv/advex1036.php",
+			"printed": "036/080"
+		},
+		"ADV4-037": {
+			"url": "https://pcg-search.com/card/adv/advex1037.php",
+			"printed": "037/080"
+		},
+		"ADV4-038": {
+			"url": "https://pcg-search.com/card/adv/advex1038.php",
+			"printed": "038/080"
+		},
+		"ADV4-039": {
+			"url": "https://pcg-search.com/card/adv/advex1039.php",
+			"printed": "039/080"
+		},
+		"ADV4-040": {
+			"url": "https://pcg-search.com/card/adv/advex1040.php",
+			"printed": "040/080"
+		},
+		"ADV4-041": {
+			"url": "https://pcg-search.com/card/adv/advex1041.php",
+			"printed": "041/080"
+		},
+		"ADV4-042": {
+			"url": "https://pcg-search.com/card/adv/advex1042.php",
+			"printed": "042/080"
+		},
+		"ADV4-043": {
+			"url": "https://pcg-search.com/card/adv/advex1043.php",
+			"printed": "043/080"
+		},
+		"ADV4-044": {
+			"url": "https://pcg-search.com/card/adv/advex1044.php",
+			"printed": "044/080"
+		},
+		"ADV4-045": {
+			"url": "https://pcg-search.com/card/adv/advex1045.php",
+			"printed": "045/080"
+		},
+		"ADV4-046": {
+			"url": "https://pcg-search.com/card/adv/advex1046.php",
+			"printed": "046/080"
+		},
+		"ADV4-047": {
+			"url": "https://pcg-search.com/card/adv/advex1047.php",
+			"printed": "047/080"
+		},
+		"ADV4-048": {
+			"url": "https://pcg-search.com/card/adv/advex1048.php",
+			"printed": "048/080"
+		},
+		"ADV4-049": {
+			"url": "https://pcg-search.com/card/adv/advex1049.php",
+			"printed": "049/080"
+		},
+		"ADV4-050": {
+			"url": "https://pcg-search.com/card/adv/advex1050.php",
+			"printed": "050/080"
+		},
+		"ADV4-051": {
+			"url": "https://pcg-search.com/card/adv/advex1051.php",
+			"printed": "051/080"
+		},
+		"ADV4-052": {
+			"url": "https://pcg-search.com/card/adv/advex1052.php",
+			"printed": "052/080"
+		},
+		"ADV4-053": {
+			"url": "https://pcg-search.com/card/adv/advex1053.php",
+			"printed": "053/080"
+		},
+		"ADV4-054": {
+			"url": "https://pcg-search.com/card/adv/advex1054.php",
+			"printed": "054/080"
+		},
+		"ADV4-055": {
+			"url": "https://pcg-search.com/card/adv/advex1055.php",
+			"printed": "055/080"
+		},
+		"ADV4-056": {
+			"url": "https://pcg-search.com/card/adv/advex1056.php",
+			"printed": "056/080"
+		},
+		"ADV4-057": {
+			"url": "https://pcg-search.com/card/adv/advex1057.php",
+			"printed": "057/080"
+		},
+		"ADV4-058": {
+			"url": "https://pcg-search.com/card/adv/advex1058.php",
+			"printed": "058/080"
+		},
+		"ADV4-059": {
+			"url": "https://pcg-search.com/card/adv/advex1059.php",
+			"printed": "059/080"
+		},
+		"ADV4-060": {
+			"url": "https://pcg-search.com/card/adv/advex1060.php",
+			"printed": "060/080"
+		},
+		"ADV4-061": {
+			"url": "https://pcg-search.com/card/adv/advex1061.php",
+			"printed": "061/080"
+		},
+		"ADV4-062": {
+			"url": "https://pcg-search.com/card/adv/advex1062.php",
+			"printed": "062/080"
+		},
+		"ADV4-063": {
+			"url": "https://pcg-search.com/card/adv/advex1063.php",
+			"printed": "063/080"
+		},
+		"ADV4-064": {
+			"url": "https://pcg-search.com/card/adv/advex1064.php",
+			"printed": "064/080"
+		},
+		"ADV4-065": {
+			"url": "https://pcg-search.com/card/adv/advex1065.php",
+			"printed": "065/080"
+		},
+		"ADV4-066": {
+			"url": "https://pcg-search.com/card/adv/advex1066.php",
+			"printed": "066/080"
+		},
+		"ADV4-067": {
+			"url": "https://pcg-search.com/card/adv/advex1067.php",
+			"printed": "067/080"
+		},
+		"ADV4-068": {
+			"url": "https://pcg-search.com/card/adv/advex1068.php",
+			"printed": "068/080"
+		},
+		"ADV4-069": {
+			"url": "https://pcg-search.com/card/adv/advex1069.php",
+			"printed": "069/080"
+		},
+		"ADV4-070": {
+			"url": "https://pcg-search.com/card/adv/advex1070.php",
+			"printed": "070/080"
+		},
+		"ADV4-071": {
+			"url": "https://pcg-search.com/card/adv/advex1071.php",
+			"printed": "071/080"
+		},
+		"ADV4-072": {
+			"url": "https://pcg-search.com/card/adv/advex1072.php",
+			"printed": "072/080"
+		},
+		"ADV4-073": {
+			"url": "https://pcg-search.com/card/adv/advex1073.php",
+			"printed": "073/080"
+		},
+		"ADV4-074": {
+			"url": "https://pcg-search.com/card/adv/advex1074.php",
+			"printed": "074/080"
+		},
+		"ADV4-075": {
+			"url": "https://pcg-search.com/card/adv/advex1075.php",
+			"printed": "075/080"
+		},
+		"ADV4-076": {
+			"url": "https://pcg-search.com/card/adv/advex1076.php",
+			"printed": "076/080"
+		},
+		"ADV4-077": {
+			"url": "https://pcg-search.com/card/adv/advex1077.php",
+			"printed": "077/080"
+		},
+		"ADV4-078": {
+			"url": "https://pcg-search.com/card/adv/advex1078.php",
+			"printed": "078/080"
+		},
+		"ADV4-079": {
+			"url": "https://pcg-search.com/card/adv/advex1079.php",
+			"printed": "079/080"
+		},
+		"ADV4-080": {
+			"url": "https://pcg-search.com/card/adv/advex1080.php",
+			"printed": "080/080"
+		},
+		"ADV4-DAR": {
+			"url": "https://pcg-search.com/card/adv/advex1en7.php",
+			"unnumbered": "悪エネルギー"
+		},
+		"ADV4-FIG": {
+			"url": "https://pcg-search.com/card/adv/advex1en6.php",
+			"unnumbered": "基本闘エネルギー"
+		},
+		"ADV4-FIR": {
+			"url": "https://pcg-search.com/card/adv/advex1en2.php",
+			"unnumbered": "基本炎エネルギー"
+		},
+		"ADV4-GRA": {
+			"url": "https://pcg-search.com/card/adv/advex1en1.php",
+			"unnumbered": "基本草エネルギー"
+		},
+		"ADV4-LIG": {
+			"url": "https://pcg-search.com/card/adv/advex1en4.php",
+			"unnumbered": "基本雷エネルギー"
+		},
+		"ADV4-MET": {
+			"url": "https://pcg-search.com/card/adv/advex1en8.php",
+			"unnumbered": "鋼エネルギー"
+		},
+		"ADV4-PSY": {
+			"url": "https://pcg-search.com/card/adv/advex1en5.php",
+			"unnumbered": "基本超エネルギー"
+		},
+		"ADV4-WAT": {
+			"url": "https://pcg-search.com/card/adv/advex1en3.php",
+			"unnumbered": "基本水エネルギー"
+		},
+		"ADV5-001": {
+			"url": "https://pcg-search.com/card/adv/adv4001.php",
+			"printed": "001/083"
+		},
+		"ADV5-002": {
+			"url": "https://pcg-search.com/card/adv/adv4002.php",
+			"printed": "002/083"
+		},
+		"ADV5-003": {
+			"url": "https://pcg-search.com/card/adv/adv4003.php",
+			"printed": "003/083"
+		},
+		"ADV5-004": {
+			"url": "https://pcg-search.com/card/adv/adv4004.php",
+			"printed": "004/083"
+		},
+		"ADV5-005": {
+			"url": "https://pcg-search.com/card/adv/adv4005.php",
+			"printed": "005/083"
+		},
+		"ADV5-006": {
+			"url": "https://pcg-search.com/card/adv/adv4006.php",
+			"printed": "006/083"
+		},
+		"ADV5-007": {
+			"url": "https://pcg-search.com/card/adv/adv4007.php",
+			"printed": "007/083"
+		},
+		"ADV5-008": {
+			"url": "https://pcg-search.com/card/adv/adv4008.php",
+			"printed": "008/083"
+		},
+		"ADV5-009": {
+			"url": "https://pcg-search.com/card/adv/adv4009.php",
+			"printed": "009/083"
+		},
+		"ADV5-010": {
+			"url": "https://pcg-search.com/card/adv/adv4010.php",
+			"printed": "010/083"
+		},
+		"ADV5-011": {
+			"url": "https://pcg-search.com/card/adv/adv4011.php",
+			"printed": "011/083"
+		},
+		"ADV5-012": {
+			"url": "https://pcg-search.com/card/adv/adv4012.php",
+			"printed": "012/083"
+		},
+		"ADV5-013": {
+			"url": "https://pcg-search.com/card/adv/adv4013.php",
+			"printed": "013/083"
+		},
+		"ADV5-014": {
+			"url": "https://pcg-search.com/card/adv/adv4014.php",
+			"printed": "014/083"
+		},
+		"ADV5-015": {
+			"url": "https://pcg-search.com/card/adv/adv4015.php",
+			"printed": "015/083"
+		},
+		"ADV5-016": {
+			"url": "https://pcg-search.com/card/adv/adv4016.php",
+			"printed": "016/083"
+		},
+		"ADV5-017": {
+			"url": "https://pcg-search.com/card/adv/adv4017.php",
+			"printed": "017/083"
+		},
+		"ADV5-018": {
+			"url": "https://pcg-search.com/card/adv/adv4018.php",
+			"printed": "018/083"
+		},
+		"ADV5-019": {
+			"url": "https://pcg-search.com/card/adv/adv4019.php",
+			"printed": "019/083"
+		},
+		"ADV5-020": {
+			"url": "https://pcg-search.com/card/adv/adv4020.php",
+			"printed": "020/083"
+		},
+		"ADV5-021": {
+			"url": "https://pcg-search.com/card/adv/adv4021.php",
+			"printed": "021/083"
+		},
+		"ADV5-022": {
+			"url": "https://pcg-search.com/card/adv/adv4022.php",
+			"printed": "022/083"
+		},
+		"ADV5-023": {
+			"url": "https://pcg-search.com/card/adv/adv4023.php",
+			"printed": "023/083"
+		},
+		"ADV5-024": {
+			"url": "https://pcg-search.com/card/adv/adv4024.php",
+			"printed": "024/083"
+		},
+		"ADV5-025": {
+			"url": "https://pcg-search.com/card/adv/adv4025.php",
+			"printed": "025/083"
+		},
+		"ADV5-026": {
+			"url": "https://pcg-search.com/card/adv/adv4026.php",
+			"printed": "026/083"
+		},
+		"ADV5-027": {
+			"url": "https://pcg-search.com/card/adv/adv4027.php",
+			"printed": "027/083"
+		},
+		"ADV5-028": {
+			"url": "https://pcg-search.com/card/adv/adv4028.php",
+			"printed": "028/083"
+		},
+		"ADV5-029": {
+			"url": "https://pcg-search.com/card/adv/adv4029.php",
+			"printed": "029/083"
+		},
+		"ADV5-030": {
+			"url": "https://pcg-search.com/card/adv/adv4030.php",
+			"printed": "030/083"
+		},
+		"ADV5-031": {
+			"url": "https://pcg-search.com/card/adv/adv4031.php",
+			"printed": "031/083"
+		},
+		"ADV5-032": {
+			"url": "https://pcg-search.com/card/adv/adv4032.php",
+			"printed": "032/083"
+		},
+		"ADV5-033": {
+			"url": "https://pcg-search.com/card/adv/adv4033.php",
+			"printed": "033/083"
+		},
+		"ADV5-034": {
+			"url": "https://pcg-search.com/card/adv/adv4034.php",
+			"printed": "034/083"
+		},
+		"ADV5-035": {
+			"url": "https://pcg-search.com/card/adv/adv4035.php",
+			"printed": "035/083"
+		},
+		"ADV5-036": {
+			"url": "https://pcg-search.com/card/adv/adv4036.php",
+			"printed": "036/083"
+		},
+		"ADV5-037": {
+			"url": "https://pcg-search.com/card/adv/adv4037.php",
+			"printed": "037/083"
+		},
+		"ADV5-038": {
+			"url": "https://pcg-search.com/card/adv/adv4038.php",
+			"printed": "038/083"
+		},
+		"ADV5-039": {
+			"url": "https://pcg-search.com/card/adv/adv4039.php",
+			"printed": "039/083"
+		},
+		"ADV5-040": {
+			"url": "https://pcg-search.com/card/adv/adv4040.php",
+			"printed": "040/083"
+		},
+		"ADV5-041": {
+			"url": "https://pcg-search.com/card/adv/adv4041.php",
+			"printed": "041/083"
+		},
+		"ADV5-042": {
+			"url": "https://pcg-search.com/card/adv/adv4042.php",
+			"printed": "042/083"
+		},
+		"ADV5-043": {
+			"url": "https://pcg-search.com/card/adv/adv4043.php",
+			"printed": "043/083"
+		},
+		"ADV5-044": {
+			"url": "https://pcg-search.com/card/adv/adv4044.php",
+			"printed": "044/083"
+		},
+		"ADV5-045": {
+			"url": "https://pcg-search.com/card/adv/adv4045.php",
+			"printed": "045/083"
+		},
+		"ADV5-046": {
+			"url": "https://pcg-search.com/card/adv/adv4046.php",
+			"printed": "046/083"
+		},
+		"ADV5-047": {
+			"url": "https://pcg-search.com/card/adv/adv4047.php",
+			"printed": "047/083"
+		},
+		"ADV5-048": {
+			"url": "https://pcg-search.com/card/adv/adv4048.php",
+			"printed": "048/083"
+		},
+		"ADV5-049": {
+			"url": "https://pcg-search.com/card/adv/adv4049.php",
+			"printed": "049/083"
+		},
+		"ADV5-050": {
+			"url": "https://pcg-search.com/card/adv/adv4050.php",
+			"printed": "050/083"
+		},
+		"ADV5-051": {
+			"url": "https://pcg-search.com/card/adv/adv4051.php",
+			"printed": "051/083"
+		},
+		"ADV5-052": {
+			"url": "https://pcg-search.com/card/adv/adv4052.php",
+			"printed": "052/083"
+		},
+		"ADV5-053": {
+			"url": "https://pcg-search.com/card/adv/adv4053.php",
+			"printed": "053/083"
+		},
+		"ADV5-054": {
+			"url": "https://pcg-search.com/card/adv/adv4054.php",
+			"printed": "054/083"
+		},
+		"ADV5-055": {
+			"url": "https://pcg-search.com/card/adv/adv4055.php",
+			"printed": "055/083"
+		},
+		"ADV5-056": {
+			"url": "https://pcg-search.com/card/adv/adv4056.php",
+			"printed": "056/083"
+		},
+		"ADV5-057": {
+			"url": "https://pcg-search.com/card/adv/adv4057.php",
+			"printed": "057/083"
+		},
+		"ADV5-058": {
+			"url": "https://pcg-search.com/card/adv/adv4058.php",
+			"printed": "058/083"
+		},
+		"ADV5-059": {
+			"url": "https://pcg-search.com/card/adv/adv4059.php",
+			"printed": "059/083"
+		},
+		"ADV5-060": {
+			"url": "https://pcg-search.com/card/adv/adv4060.php",
+			"printed": "060/083"
+		},
+		"ADV5-061": {
+			"url": "https://pcg-search.com/card/adv/adv4061.php",
+			"printed": "061/083"
+		},
+		"ADV5-062": {
+			"url": "https://pcg-search.com/card/adv/adv4062.php",
+			"printed": "062/083"
+		},
+		"ADV5-063": {
+			"url": "https://pcg-search.com/card/adv/adv4063.php",
+			"printed": "063/083"
+		},
+		"ADV5-064": {
+			"url": "https://pcg-search.com/card/adv/adv4064.php",
+			"printed": "064/083"
+		},
+		"ADV5-065": {
+			"url": "https://pcg-search.com/card/adv/adv4065.php",
+			"printed": "065/083"
+		},
+		"ADV5-066": {
+			"url": "https://pcg-search.com/card/adv/adv4066.php",
+			"printed": "066/083"
+		},
+		"ADV5-067": {
+			"url": "https://pcg-search.com/card/adv/adv4067.php",
+			"printed": "067/083"
+		},
+		"ADV5-068": {
+			"url": "https://pcg-search.com/card/adv/adv4068.php",
+			"printed": "068/083"
+		},
+		"ADV5-069": {
+			"url": "https://pcg-search.com/card/adv/adv4069.php",
+			"printed": "069/083"
+		},
+		"ADV5-070": {
+			"url": "https://pcg-search.com/card/adv/adv4070.php",
+			"printed": "070/083"
+		},
+		"ADV5-071": {
+			"url": "https://pcg-search.com/card/adv/adv4071.php",
+			"printed": "071/083"
+		},
+		"ADV5-072": {
+			"url": "https://pcg-search.com/card/adv/adv4072.php",
+			"printed": "072/083"
+		},
+		"ADV5-073": {
+			"url": "https://pcg-search.com/card/adv/adv4073.php",
+			"printed": "073/083"
+		},
+		"ADV5-074": {
+			"url": "https://pcg-search.com/card/adv/adv4074.php",
+			"printed": "074/083"
+		},
+		"ADV5-075": {
+			"url": "https://pcg-search.com/card/adv/adv4075.php",
+			"printed": "075/083"
+		},
+		"ADV5-076": {
+			"url": "https://pcg-search.com/card/adv/adv4076.php",
+			"printed": "076/083"
+		},
+		"ADV5-077": {
+			"url": "https://pcg-search.com/card/adv/adv4077.php",
+			"printed": "077/083"
+		},
+		"ADV5-078": {
+			"url": "https://pcg-search.com/card/adv/adv4078.php",
+			"printed": "078/083"
+		},
+		"ADV5-079": {
+			"url": "https://pcg-search.com/card/adv/adv4079.php",
+			"printed": "079/083"
+		},
+		"ADV5-080": {
+			"url": "https://pcg-search.com/card/adv/adv4080.php",
+			"printed": "080/083"
+		},
+		"ADV5-081": {
+			"url": "https://pcg-search.com/card/adv/adv4081.php",
+			"printed": "081/083"
+		},
+		"ADV5-082": {
+			"url": "https://pcg-search.com/card/adv/adv4082.php",
+			"printed": "082/083"
+		},
+		"ADV5-083": {
+			"url": "https://pcg-search.com/card/adv/adv4083.php",
+			"printed": "083/083"
+		},
+		"PCG7-DAR": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en7.php",
+			"unnumbered": "悪エネルギー"
+		},
+		"PCG7-FIG": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en6.php",
+			"unnumbered": "基本闘エネルギー"
+		},
+		"PCG7-FIR": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en2.php",
+			"unnumbered": "基本炎エネルギー"
+		},
+		"PCG7-GRA": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en1.php",
+			"unnumbered": "基本草エネルギー"
+		},
+		"PCG7-LIG": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en4.php",
+			"unnumbered": "基本雷エネルギー"
+		},
+		"PCG7-MET": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en8.php",
+			"unnumbered": "鋼エネルギー"
+		},
+		"PCG7-PSY": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en5.php",
+			"unnumbered": "基本超エネルギー"
+		},
+		"PCG7-WAT": {
+			"url": "https://pcg-search.com/card/pcg/pcg7en3.php",
+			"unnumbered": "基本水エネルギー"
+		},
+		"PCG10-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4000"
+		},
+		"PCG10-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4001"
+		},
+		"PCG10-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4002"
+		},
+		"PCG10-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4003"
+		},
+		"PCG10-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4004",
+			"hpCheck": "The printed card and Japanese detail list 110 HP."
+		},
+		"PCG10-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4005"
+		},
+		"PCG10-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4006"
+		},
+		"PCG10-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4007"
+		},
+		"PCG10-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4008"
+		},
+		"PCG10-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4009"
+		},
+		"PCG10-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4010"
+		},
+		"PCG10-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4011"
+		},
+		"PCG10-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4012"
+		},
+		"PCG10-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4013"
+		},
+		"PCG10-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4014"
+		},
+		"PCG10-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4015"
+		},
+		"PCG10-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4016"
+		},
+		"PCG10-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4017"
+		},
+		"PCG10-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4018"
+		},
+		"PCG10-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4019"
+		},
+		"PCG10-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4020"
+		},
+		"PCG10-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4021"
+		},
+		"PCG10-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4022"
+		},
+		"PCG10-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4023"
+		},
+		"PCG10-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4024"
+		},
+		"PCG10-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4025"
+		},
+		"PCG10-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4026"
+		},
+		"PCG10-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4027"
+		},
+		"PCG10-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4028"
+		},
+		"PCG10-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4029"
+		},
+		"PCG10-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4030"
+		},
+		"PCG10-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4031"
+		},
+		"PCG10-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4032"
+		},
+		"PCG10-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4033"
+		},
+		"PCG10-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4034"
+		},
+		"PCG10-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4035"
+		},
+		"PCG10-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4036"
+		},
+		"PCG10-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4037"
+		},
+		"PCG10-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4038"
+		},
+		"PCG10-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4039"
+		},
+		"PCG10-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4040"
+		},
+		"PCG10-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4041"
+		},
+		"PCG10-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4042"
+		},
+		"PCG10-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4043"
+		},
+		"PCG10-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4044"
+		},
+		"PCG10-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4045"
+		},
+		"PCG10-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4046"
+		},
+		"PCG10-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4047"
+		},
+		"PCG10-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4048"
+		},
+		"PCG10-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4049"
+		},
+		"PCG10-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4050"
+		},
+		"PCG10-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4051"
+		},
+		"PCG10-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4052"
+		},
+		"PCG10-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4053"
+		},
+		"PCG10-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4054"
+		},
+		"PCG10-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4055"
+		},
+		"PCG10-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4056"
+		},
+		"PCG10-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4057"
+		},
+		"PCG10-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4058"
+		},
+		"PCG10-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4059"
+		},
+		"PCG10-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4060"
+		},
+		"PCG10-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4061"
+		},
+		"PCG10-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4062"
+		},
+		"PCG10-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4063"
+		},
+		"PCG10-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4064"
+		},
+		"PCG10-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4065"
+		},
+		"PCG10-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4066"
+		},
+		"PCG10-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4067"
+		},
+		"PCG10-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4068"
+		},
+		"PCG10-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4069"
+		},
+		"PCG10-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4070"
+		},
+		"PCG10-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4071"
+		},
+		"PCG10-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4072"
+		},
+		"PCG10-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4073"
+		},
+		"PCG10-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4074"
+		},
+		"PCG10-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4075"
+		},
+		"PCG10-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4076"
+		},
+		"PCG10-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4077"
+		},
+		"PCG10-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4078"
+		},
+		"PCG10-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4079"
+		},
+		"PCG10-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4080"
+		},
+		"PCG10-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4081"
+		},
+		"PCG10-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4082"
+		},
+		"PCG10-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4083"
+		},
+		"PCG10-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4084"
+		},
+		"PCG10-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4085"
+		},
+		"PCG10-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4086"
+		},
+		"PCG10-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4087"
+		},
+		"PCG10-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4088"
+		},
+		"PCG10-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4089"
+		},
+		"PCG10-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4090"
+		},
+		"PCG10-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4091"
+		},
+		"PCG10-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4092"
+		},
+		"PCG10-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4093"
+		},
+		"PCG10-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4094"
+		},
+		"PCG10-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4095"
+		},
+		"PCG10-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4096"
+		},
+		"PCG10-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4097"
+		},
+		"PCG10-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4098"
+		},
+		"PCG10-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4099"
+		},
+		"PCG10-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4100"
+		},
+		"PCG10-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4101"
+		},
+		"PCG10-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4102"
+		},
+		"PCG10-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4103"
+		},
+		"PCG10-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4104"
+		},
+		"PCG10-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4105"
+		},
+		"PCG10-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4106"
+		},
+		"PCG10-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/4107"
+		}
+	}
+}

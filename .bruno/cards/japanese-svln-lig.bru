@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SVLN-LIG printing
+  type: http
+  seq: 237
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVLN-LIG
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLN-LIG
+  res.body.name: eq 基本雷エネルギー
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 785499
+}

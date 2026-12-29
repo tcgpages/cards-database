@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "チュリネ",
 		'zh-tw': "百合根娃娃",
 		th: "จูริเน"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "綺麗な 水と 土を 好む。 棲み処の 環境が 悪くなると 新たな土地へと 群れで 引っ越す。",
 		'zh-tw': "喜歡乾淨的水和土壤。如果棲息地的環境變差，就會成群遷移到新的地方。",
 		th: "ชื่นชอบน้ำและดินที่สะอาด เมื่อสภาพแวดล้อมของบริเวณที่อยู่อาศัยสกปรกขึ้น จะย้ายหาที่อยู่ใหม่กันเป็นฝูง"
 	},
@@ -23,6 +25,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "タネばくだん",
 			'zh-tw': "種子炸彈",
 			th: "ระเบิดเมล็ดพืช"
 		},
@@ -37,7 +40,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570370 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [548]
 }
 
 export default card

@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "小火馬",
@@ -57,4 +58,45 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ポニータ" },
+	illustrator: "takashi shiraishi",
+	category: "Pokemon",
+	hp: 70,
+	types: ["Fire"],
+
+	description: { ja: "生まれたばかりは 走るのが へた。  仲間と かけっこを するうちに  足腰が 強く 育っていく。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "エネチャージ" },
+			cost: ["Colorless"],
+			effect: { ja: "自分の山札から基本エネルギーを1枚選び、相手に見せて、手札に加える。そして山札を切る。" },
+		},
+		{
+			name: { ja: "ほのおのしっぽ" },
+			damage: 20,
+			cost: ["Fire", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Water", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752218 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [77],
+}
+
+export const localized = { ja }
 export default card

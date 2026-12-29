@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "タルップルV",
 		'zh-tw': "豐蜜龍V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "スイートインパクト",
 			'zh-tw': "甜蜜衝擊"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「30」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「30」HP。"
 		},
 
@@ -41,7 +45,25 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587752,
+				tcgplayer: 595568,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 595568 },
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [842]
 }
 
 export default card

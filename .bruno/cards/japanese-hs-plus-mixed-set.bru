@@ -1,0 +1,17 @@
+meta {
+  name: Japanese HS plus with encoded first letter
+  type: http
+  seq: 500
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/%48S+/003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS+-003
+  res.body.set.id: eq HS+
+}

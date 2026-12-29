@@ -1,0 +1,20 @@
+meta {
+  name: Japanese DP-P-unnumbered-7010 printing
+  type: http
+  seq: 756
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP-P-unnumbered-7010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP-P-unnumbered-7010
+  res.body.name: eq ずがいの化石
+  res.body.hp: eq 50
+  res.body.abilities[0].type: eq Poke-BODY
+  res.body.trainerType: eq Item
+}

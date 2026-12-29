@@ -1,0 +1,26 @@
+meta {
+  name: Japanese BW6b-065 printing
+  type: http
+  seq: 156
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW6b-065
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW6b-065
+  res.body.name: eq チルタリス
+  res.body.dexId[0]: eq 334
+  res.body.hp: eq 70
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 568525
+  res.body.abilities[0].name: eq たたかいのうた
+  res.body.attacks[0].name: eq かっくう
+}

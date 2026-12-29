@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Tomokazu Komiya",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [997],
 	hp: 90,

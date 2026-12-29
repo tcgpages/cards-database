@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "スナバァ",
 		'zh-tw': "沙丘娃"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "しんどう",
 			'zh-tw': "震動"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "ホロウショット",
 			'zh-tw': "陰森射擊"
 		},
 
@@ -41,7 +44,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "砂遊びで 作った 砂山は 帰るとき 壊さないと 魂が 宿り スナバァに なるかもしれない。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587905,
+				tcgplayer: 595755,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [769]
 }
 
 export default card

@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SM7a-073 printing
+  type: http
+  seq: 1018
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM7a-073
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM7a-073
+  res.body.name: eq カウンターゲイン
+  res.body.localId: eq "073"
+  res.body.set.id: eq SM7a
+  res.body.set.cardCount.official: eq 60
+  res.body.set.cardCount.total: eq 73
+}

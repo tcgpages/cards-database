@@ -1,0 +1,43 @@
+import { Card } from "../../../interfaces"
+import Set from "../L-P"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ストライク" },
+	illustrator: "Wataru Kawahara",
+	category: "Pokemon",
+	hp: 60,
+	types: ["Grass"],
+
+	description: { ja: "うごいても ざんぞうしか みえない。 とまっても くさむらに みをかくすと ほごしょくで わからない。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "ざんぞうぎり" },
+			damage: 20,
+			cost: ["Colorless", "Colorless"],
+			effect: { ja: "次の相手の番、このポケモンがワザのダメージを受けるとき、自分はコインを1回投げる。オモテなら、このポケモンはそのダメージを受けない。" },
+		},
+	],
+
+	weaknesses: [{ type: "Fire", value: "×2" }],
+	resistances: [],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "holo",
+			foil: "cosmos",
+			thirdParty: {
+				tcgplayer: 608588,
+				cardmarket: 566189,
+			},
+		},
+	],
+	rarity: "Promo",
+	dexId: [123],
+}
+
+export default card

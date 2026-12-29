@@ -11,6 +11,7 @@ const card: Card = {
 
 	illustrator: "N-DESIGN Inc.",
 	category: "Pokemon",
+	dexId: [493],
 	hp: 220,
 	types: ["Colorless"],
 	stage: "Basic",
@@ -43,9 +44,7 @@ const card: Card = {
 		value: "×2"
 	}],
 
-	resistances: [{
-		type: "Colorless"
-	}],
+	resistances: [],
 
 	variants: [
 		{

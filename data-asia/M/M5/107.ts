@@ -26,7 +26,7 @@ const card: Card = {
 	],
 
 	trainerType: "Tool",
-	regulationMark: "J",
+	regulationMark: "I",
 	rarity: "Ultra Rare",
 };
 

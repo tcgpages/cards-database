@@ -9,7 +9,14 @@ const card: Card = {
 	},
 
 	category: "Energy",
-	energyType: "Normal"
+	energyType: "Normal",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 667541 },
+		},
+	],
+	rarity: "None"
 }
 
 export default card

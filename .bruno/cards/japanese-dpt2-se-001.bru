@@ -1,0 +1,22 @@
+meta {
+  name: Japanese DPt2-Se-001 printing
+  type: http
+  seq: 689
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt2-Se-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt2-Se-001
+  res.body.name: eq ハッサム四
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 212
+  res.body.attacks[0].name: eq いあいぎり
+}

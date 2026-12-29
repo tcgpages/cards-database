@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SEK-001 printing
+  type: http
+  seq: 314
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SEK-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SEK-001
+  res.body.name: eq カメックスV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 220
+  res.body.dexId[0]: eq 9
+  res.body.attacks[0].name: eq みずでっぽう
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 523720
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 594259
+}

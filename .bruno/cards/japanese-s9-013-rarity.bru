@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S9-013 printed rarity
+  type: http
+  seq: 599
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9-013
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9-013
+  res.body.name: eq シェイミVSTAR
+  res.body.rarity: eq Holo Rare VSTAR
+  res.body.dexId[0]: eq 492
+}

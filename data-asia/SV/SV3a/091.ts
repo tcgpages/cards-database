@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Oswaldo KATO",
+	rarity: "Secret Rare",
 	category: "Trainer",
 
 	effect: {

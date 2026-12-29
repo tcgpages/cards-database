@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヤンヤンマ",
 		'zh-tw': "蜻蜻蜓"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "つばさでうつ",
 			'zh-tw': "翅膀攻擊"
 		},
 
@@ -36,7 +39,26 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "高速で 羽を 羽ばたかせると 衝撃波が 発生して まわりの 窓ガラスが 割れていく。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587715,
+				tcgplayer: 595527,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595528 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [193]
 }
 
 export default card

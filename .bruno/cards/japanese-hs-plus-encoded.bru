@@ -1,0 +1,18 @@
+meta {
+  name: Japanese HS plus encoded number
+  type: http
+  seq: 494
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/HS%2B/003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS+-003
+  res.body.name: eq ジャローダ
+  res.body.set.id: eq HS+
+}

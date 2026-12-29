@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SVC-003 printing
+  type: http
+  seq: 265
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVC-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVC-003
+  res.body.name: eq ビリリダマ
+  res.body.hp: eq 70
+}

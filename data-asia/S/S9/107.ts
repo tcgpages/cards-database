@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Saki Hayashiro",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [547],
 	hp: 190,
 	types: ["Psychic"],
 	stage: "Basic",

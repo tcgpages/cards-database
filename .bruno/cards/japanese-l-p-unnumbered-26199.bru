@@ -1,0 +1,20 @@
+meta {
+  name: Japanese L-P-unnumbered-26199 printing
+  type: http
+  seq: 836
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L-P-unnumbered-26199
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L-P-unnumbered-26199
+  res.body.name: eq 幻影のゾロア
+  res.body.rarity: eq Promo
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 570
+}

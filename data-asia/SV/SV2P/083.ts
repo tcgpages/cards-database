@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Saya Tsuruta",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [982],
 	hp: 140,

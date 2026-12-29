@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SM11-098
+  type: http
+  seq: 872
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM11-098
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM11-098
+  res.body.name: eq ミュウツー&ミュウGX
+  res.body.attacks[0].name: eq ミラクルツインGX
+  res.body.attacks[0].damage: eq 200
+}

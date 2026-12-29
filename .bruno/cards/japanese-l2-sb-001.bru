@@ -1,0 +1,23 @@
+meta {
+  name: Japanese L2-Sb-001 printing
+  type: http
+  seq: 707
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L2-Sb-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-Sb-001
+  res.body.name: eq サワムラー
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 106
+  res.body.attacks[0].name: eq キック
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 669084
+}

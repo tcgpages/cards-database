@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG6-004 title
+  type: http
+  seq: 626
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG6-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG6-004
+  res.body.name: eq サカキのニドラン♂
+}

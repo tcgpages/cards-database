@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SVLS-FIR printing
+  type: http
+  seq: 236
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVLS-FIR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLS-FIR
+  res.body.name: eq 基本炎エネルギー
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 785546
+}

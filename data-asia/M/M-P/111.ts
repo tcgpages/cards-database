@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "みだれひっかき" },
+			effect: { ja: "コインを3回投げ、オモテの数×20ダメージ。" },
 			damage: "20×",
 			cost: ["Colorless", "Colorless"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [390],
 };

@@ -1,0 +1,19 @@
+meta {
+  name: Damage on th S12a-097
+  type: http
+  seq: 901
+}
+
+get {
+  url: {{BASE_URL}}/v2/th/cards/S12a-097
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12a-097
+  res.body.name: eq เรจิสตีล
+  res.body.attacks[1].name: eq เฮฟวีบอมเบอร์
+  res.body.attacks[1].damage: eq 220-
+}

@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Igarashi",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [785],
 	hp: 210,
 	types: ["Lightning"],
 	stage: "Basic",

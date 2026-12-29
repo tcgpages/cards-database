@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-298 printing
+  type: http
+  seq: 375
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-298
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-298
+  res.body.name: eq メガサチコEX
+  res.body.hp: eq 240
+  res.body.attacks[0].name: eq ギャラクシーボイス
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヘラクロス",
 		'zh-tw': "赫拉克羅斯"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つのでつく",
 			'zh-tw': "角撞"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "いっぽんなげ",
 			'zh-tw': "一力上投"
 		},
 
 		effect: {
+			ja: "コインを2回投げ、すべてオモテなら、160ダメージ追加。",
 			'zh-tw': "擲2次硬幣，若全部為正面，則增加160點傷害。"
 		},
 
@@ -40,7 +44,26 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "甘いミツを 求め 森の 中を 探しまわる。 怪力は 自慢だが 飛ぶのは あまり 得意では ない。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587717,
+				tcgplayer: 595531,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595532 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [214]
 }
 
 export default card

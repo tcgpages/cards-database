@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG1-089 title
+  type: http
+  seq: 621
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG1-089
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG1-089
+  res.body.name: eq にせオーキドはかせ
+}

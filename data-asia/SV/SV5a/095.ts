@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Toyste Beach",
+	rarity: "Secret Rare",
 	category: "Trainer",
 
 	effect: {

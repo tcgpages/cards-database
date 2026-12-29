@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVEL-008 printing
+  type: http
+  seq: 259
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVEL-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVEL-008
+  res.body.name: eq ラウドボーンex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 330
+  res.body.dexId[0]: eq 911
+  res.body.attacks[0].name: eq ラスターバーン
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 734205
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 588985
+}

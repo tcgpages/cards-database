@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Eske Yoshinob",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [879],
 	hp: 300,
 	types: ["Metal"],
 	stage: "Stage1",

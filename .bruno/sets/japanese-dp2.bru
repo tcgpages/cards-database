@@ -1,0 +1,32 @@
+meta {
+  name: Japanese DP2 checklist
+  type: http
+  seq: 202
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DP2
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP2
+  res.body.name: eq 湖の秘密
+  res.body.cardCount.official: eq 123
+  res.body.cardCount.total: eq 123
+  res.body.cards.length: eq 123
+}
+
+tests {
+  test("Japanese DP2 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 123 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DP2-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("パラス")
+    expect(cards.find(card => card.localId === "123").name).to.equal("マルチエネルギー")
+    expect(cards.find(card => card.localId === "031").name).to.equal("ワニノコ")
+    expect(cards.find(card => card.localId === "063").name).to.equal("アンノーンE")
+  })
+}

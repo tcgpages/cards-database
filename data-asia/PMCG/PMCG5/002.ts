@@ -44,7 +44,7 @@ const card: Card = {
 		{
 			type: "normal",
 			thirdParty: {
-				tcgplayer: 576791
+				tcgplayer: 576790
 			},
 		},
 	],

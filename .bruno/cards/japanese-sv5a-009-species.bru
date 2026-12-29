@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV5a-009 species
+  type: http
+  seq: 542
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV5a-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV5a-009
+  res.body.name: eq ヤバソチャex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 1013
+}

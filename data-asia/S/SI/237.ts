@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キテルグマ",
 		'zh-tw': "穿著熊"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぐるぐるパンチ",
 			'zh-tw': "轉轉拳"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをこんらんにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【混亂】。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Fighting", "Colorless"]
 	}, {
 		name: {
+			ja: "かいりき",
 			'zh-tw': "怪力"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "格闘家 顔負けの 技で 仕留めた 獲物を 両脇に 抱えて すみかへ 持ち帰る。" },
+	evolveFrom: { ja: "ヌイコグマ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587947,
+				tcgplayer: 595804,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [760]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "シビルドン",
 		'zh-tw': "麻麻鰻魚王"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "腕の 力で 海から はい出し 水辺の 獲物に 襲いかかる。 一瞬で 海へ 引きずりこむ。",
 		'zh-tw': "用手臂的力量從大海裡爬出，襲擊水邊的獵物。會瞬間將獵物拖入海中。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "アッパーショック",
 			'zh-tw': "衝天擊"
 		},
 
 		effect: {
+			ja: "この番、このポケモンが「シビビール」から進化していたなら、相手のバトルポケモンをマヒにする。",
 			'zh-tw': "在這個回合，若這隻寶可夢從「麻麻鰻」進化，則將對手的戰鬥寶可夢【麻痺】。"
 		},
 
@@ -32,10 +36,12 @@ const card: Card = {
 		cost: ["Lightning"]
 	}, {
 		name: {
+			ja: "ワイルドボルト",
 			'zh-tw': "瘋狂伏特"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -49,7 +55,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "シビビール" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570497 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [604]
 }
 
 export default card

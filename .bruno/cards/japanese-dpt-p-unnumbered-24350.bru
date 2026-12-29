@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DPt-P-unnumbered-24350 printing
+  type: http
+  seq: 761
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-P-unnumbered-24350
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-P-unnumbered-24350
+  res.body.name: eq アルセウス
+  res.body.dexId[0]: eq 493
+  res.body.illustrator: eq Natsumi Nishiyama
+}

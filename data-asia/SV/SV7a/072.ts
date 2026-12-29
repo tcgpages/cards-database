@@ -50,7 +50,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
-	rarity: "None"
+	rarity: "Illustration rare"
 }
 
 export default card

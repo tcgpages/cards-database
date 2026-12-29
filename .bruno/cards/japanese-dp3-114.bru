@@ -1,0 +1,21 @@
+meta {
+  name: Japanese DP3-114 printing
+  type: http
+  seq: 209
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP3-114
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP3-114
+  res.body.name: eq ディアルガLV.X
+  res.body.stage: eq LEVEL-UP
+  res.body.evolveFrom: eq ディアルガ
+  res.body.hp: eq 110
+  res.body.dexId[0]: eq 483
+}

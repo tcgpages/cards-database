@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S6a-098 printing
+  type: http
+  seq: 101
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S6a-098
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S6a-098
+  res.body.name: eq インテレオン
+  res.body.dexId[0]: eq 818
+  res.body.hp: eq 150
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq E
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 570560
+  res.body.abilities[0].name: eq クイックシューター
+  res.body.attacks[0].name: eq たきのぼり
+}

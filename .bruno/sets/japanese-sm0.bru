@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SM0 checklist
+  type: http
+  seq: 125
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM0
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM0
+  res.body.name: eq ピカチュウと新しい仲間たち
+  res.body.cardCount.official: eq 4
+  res.body.cardCount.total: eq 4
+  res.body.cards.length: eq 4
+}
+
+tests {
+  test("Japanese SM0 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 4 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SM0-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("モクロー")
+    expect(cards.find(card => card.localId === "004").name).to.equal("ピカチュウ")
+  })
+}

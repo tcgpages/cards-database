@@ -1,0 +1,17 @@
+meta {
+  name: Japanese SK-020 printing
+  type: http
+  seq: 344
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SK-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SK-020
+  res.body.effect: eq このカードをつけているポケモンの最大HPは「30」大きくなる。
+}

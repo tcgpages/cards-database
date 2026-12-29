@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S5a-093 printing
+  type: http
+  seq: 100
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S5a-093
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S5a-093
+  res.body.name: eq カビゴン
+  res.body.dexId[0]: eq 143
+  res.body.hp: eq 130
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 570458
+  res.body.abilities[0].name: eq くいだめ
+  res.body.attacks[0].name: eq のしかかり
+}

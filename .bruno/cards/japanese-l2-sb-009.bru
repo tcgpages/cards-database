@@ -1,0 +1,18 @@
+meta {
+  name: Japanese L2-Sb-009 printing
+  type: http
+  seq: 716
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L2-Sb-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L2-Sb-009
+  res.body.name: eq バンギラス
+  res.body.variants_detailed.length: eq 4
+}

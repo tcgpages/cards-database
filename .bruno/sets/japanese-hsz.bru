@@ -1,0 +1,32 @@
+meta {
+  name: Japanese HSZ checklist
+  type: http
+  seq: 474
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/HSZ
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HSZ
+  res.body.name: eq はじめてセット 全国図鑑版
+  res.body.cardCount.official: eq 34
+  res.body.cardCount.total: eq 40
+  res.body.cards.length: eq 40
+}
+
+tests {
+  test("Japanese HSZ has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 34 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIG", "FIR", "GRA", "LIG", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "HSZ-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("シェイミ")
+    expect(cards.find(card => card.localId === "LIG").name).to.equal("基本雷エネルギー")
+    expect(cards.find(card => card.localId === "034").name).to.equal("チェレン")
+  })
+}

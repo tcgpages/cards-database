@@ -9,6 +9,7 @@ const card: Card = {
 		ko: "기본 강철 에너지"
 	},
 
+	rarity: "Secret Rare",
 	category: "Energy",
 	energyType: "Normal",
 

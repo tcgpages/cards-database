@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "アレルギー性花粉",
+				ja: "アレルギーほうし",
 			},
 			effect: {
 				ja: "ParaSectがプレイしている限り、プレイヤーの破棄パイルのカードは、攻撃やポケモンパワーの影響を受けません。 ParaSectが眠り、混乱し、麻痺した場合、このパワーは機能しなくなります。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

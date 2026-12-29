@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV2P-015 species
+  type: http
+  seq: 537
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV2P-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV2P-015
+  res.body.name: eq チオンジェンex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 1001
+}

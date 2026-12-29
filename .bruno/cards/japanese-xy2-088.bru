@@ -1,0 +1,20 @@
+meta {
+  name: Japanese XY2-088 printing
+  type: http
+  seq: 178
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY2-088
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY2-088
+  res.body.hp: eq 220
+  res.body.name: eq メガリザードンEX
+  res.body.types[0]: eq Fire
+  res.body.attacks[0].name: eq グレンダイブ
+}

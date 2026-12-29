@@ -75,7 +75,7 @@ const card: Card = {
 		}
 	}],
 
-	rarity: "None",
+	rarity: "Illustration rare",
 }
 
 export default card

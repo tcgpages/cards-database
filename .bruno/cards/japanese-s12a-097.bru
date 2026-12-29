@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details S12a-097
+  type: http
+  seq: 867
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S12a-097
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S12a-097
+  res.body.name: eq レジスチル
+  res.body.attacks[1].name: eq ヘビーボンバー
+  res.body.attacks[1].damage: eq 220-
+}

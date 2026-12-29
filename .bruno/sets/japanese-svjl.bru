@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SVJL checklist
+  type: http
+  seq: 234
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVJL
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVJL
+  res.body.name: eq バトルマスターデッキテラスタルリザードンex
+  res.body.cardCount.official: eq 21
+  res.body.cardCount.total: eq 21
+  res.body.cards.length: eq 21
+}
+
+tests {
+  test("Japanese SVJL has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 21 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVJL-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ヒトカゲ")
+    expect(cards.find(card => card.localId === "021").name).to.equal("ダブルターボエネルギー")
+  })
+}

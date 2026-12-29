@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "バシャーモV",
 		'zh-tw': "火焰雞V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "とびひざげり",
 			'zh-tw': "飛膝踢"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ほのおのうず",
 			'zh-tw': "火焰旋渦"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを2個選び、トラッシュする。",
 			'zh-tw': "選擇2個這隻寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587767,
+				tcgplayer: 595587,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [257]
 }
 
 export default card

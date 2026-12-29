@@ -15,6 +15,7 @@ const card: Card = {
 	illustrator: "5ban Graphics",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [1017],
 	hp: 210,
 	types: ["Grass"],
 	stage: "Basic",

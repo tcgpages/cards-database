@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "hncl",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

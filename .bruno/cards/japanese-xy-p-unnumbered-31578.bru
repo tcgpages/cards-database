@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-unnumbered-31578 printing
+  type: http
+  seq: 825
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-unnumbered-31578
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-unnumbered-31578
+  res.body.name: eq ビクトリーリング
+  res.body.rarity: eq Promo
+  res.body.variants_detailed[0].stamp[0]: eq 3rd-place
+}

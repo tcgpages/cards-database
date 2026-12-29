@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVP1-002 printing
+  type: http
+  seq: 255
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVP1-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVP1-002
+  res.body.name: eq リククラゲex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 270
+  res.body.dexId[0]: eq 949
+  res.body.attacks[0].name: eq コロニーラッシュ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 708463
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 588691
+}

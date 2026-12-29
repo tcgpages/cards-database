@@ -1,0 +1,24 @@
+meta {
+  name: Japanese DPt3-Sl-001 printing
+  type: http
+  seq: 691
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt3-Sl-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt3-Sl-001
+  res.body.name: eq リザードンG
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 100
+  res.body.dexId[0]: eq 6
+  res.body.attacks[0].name: eq かえんひこう
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 676453
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608731
+}

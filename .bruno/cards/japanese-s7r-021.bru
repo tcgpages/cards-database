@@ -1,0 +1,21 @@
+meta {
+  name: Japanese S7R-021 printing
+  type: http
+  seq: 108
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S7R-021
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S7R-021
+  res.body.name: eq ギャラドスVMAX
+  res.body.attacks[0].name: eq はかいこうせん
+  res.body.attacks[0].damage: eq 120
+  res.body.attacks[1].name: eq ダイボウクン
+  res.body.attacks[1].damage: eq 240
+}

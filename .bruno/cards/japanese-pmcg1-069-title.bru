@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG1-069 title
+  type: http
+  seq: 620
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG1-069
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG1-069
+  res.body.name: eq ハクリュウ
+}

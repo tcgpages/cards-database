@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SH"
+import Set, { localized as localSets } from "../SH"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "粉碎之錘"
@@ -19,4 +20,27 @@ const card: Card = {
 	regulationMark: "D"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "クラッシュハンマー" },
+	illustrator: "sadaji",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "コインを1回投げオモテなら、相手の場のポケモンについているエネルギーを1個選び、トラッシュする。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564225,
+				tcgplayer: 596172,
+			},
+		},
+	],
+	regulationMark: "D",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

@@ -1,0 +1,24 @@
+meta {
+  name: Charizard ex SV3-125 ja
+  type: http
+  seq: 794
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV3-125
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV3-125
+  res.body.name: eq リザードンex
+  res.body.hp: eq 330
+  res.body.types[0]: eq Darkness
+  res.body.weaknesses[0].type: eq Grass
+  res.body.weaknesses[0].value: eq ×2
+  res.body.attacks[0].cost[0]: eq Fire
+  res.body.attacks[0].cost[1]: eq Fire
+  res.body.dexId[0]: eq 6
+}

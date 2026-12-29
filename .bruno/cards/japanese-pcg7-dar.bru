@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG7-DAR printing
+  type: http
+  seq: 228
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG7-DAR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG7-DAR
+  res.body.name: eq 悪エネルギー
+  res.body.energyType: eq Special
+}

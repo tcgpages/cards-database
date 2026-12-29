@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "オニシズクモ",
 		'zh-tw': "滴蛛霸"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "むしくい",
 			'zh-tw': "蟲咬"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Grass"]
 	}, {
 		name: {
+			ja: "あわだまとばし",
 			'zh-tw': "飛射泡彈"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを1個選び、ベンチポケモンにつけ替える。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，改附於備戰寶可夢身上。"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "頭の 水泡の 中に シズクモを 入れて エサの 残りを 食べさせながら 世話を するのだ。" },
+	evolveFrom: { ja: "シズクモ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587741,
+				tcgplayer: 595557,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [752]
 }
 
 export default card

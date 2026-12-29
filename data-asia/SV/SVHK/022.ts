@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "老大的指令",
@@ -23,4 +24,27 @@ const card: Card = {
 	regulationMark: "G"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "ガッツのつるはし" },
+	illustrator: "Eske Yoshinob",
+	category: "Trainer",
+	trainerType: "Item",
+
+	effect: { ja: "自分の山札を上から1枚オモテにして、そのカードが闘エネルギーなら、自分のベンチポケモンにつける。闘エネルギーでないなら、相手に見せて、手札に加える。" },
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752273,
+				tcgplayer: 588717,
+			},
+		},
+	],
+	regulationMark: "F",
+	rarity: "None",
+}
+
+export const localized = { ja }
 export default card

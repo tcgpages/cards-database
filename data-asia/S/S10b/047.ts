@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "メルメタルV",
 		'zh-tw': "美錄梅塔V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "アームチャージ",
 			'zh-tw': "臂充能"
 		},
 
 		effect: {
+			ja: "のぞむなら、自分の手札から鋼エネルギーを1枚選び、このポケモンにつける。",
 			'zh-tw': "若希望，從自己的手牌選擇1張【鋼】能量卡，附於這隻寶可夢身上。"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Metal", "Metal"]
 	}, {
 		name: {
+			ja: "メガトンパンチ",
 			'zh-tw': "百萬噸重拳"
 		},
 
@@ -46,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576702 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare V",
+	dexId: [809]
 }
 
 export default card

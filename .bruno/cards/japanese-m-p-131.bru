@@ -1,0 +1,23 @@
+meta {
+  name: Japanese M-P-131 printing
+  type: http
+  seq: 972
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-131
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-131
+  res.body.name: eq ピカチュウex
+  res.body.hp: eq 190
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq YOSHIROTTEN
+  res.body.attacks[0].effect: eq 自分の山札からたねポケモンを好きなだけ選び、ベンチに出す。そして山札を切る。
+  res.body.attacks[1].effect: eq このポケモンについているエネルギーを、すべてトラッシュする。
+}

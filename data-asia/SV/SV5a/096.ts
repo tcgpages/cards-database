@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
+	rarity: "Secret Rare",
 	category: "Energy",
 
 	effect: {

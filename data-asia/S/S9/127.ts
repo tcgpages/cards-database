@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "ORBITALLINK Inc.",
+	rarity: "Secret Rare",
 	category: "Trainer",
 
 	effect: {

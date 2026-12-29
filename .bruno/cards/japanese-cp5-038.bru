@@ -1,0 +1,26 @@
+meta {
+  name: Japanese CP5-038 printing
+  type: http
+  seq: 176
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CP5-038
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP5-038
+  res.body.name: eq ゼルネアスEX
+  res.body.dexId[0]: eq 716
+  res.body.hp: eq 170
+  res.body.rarity: eq None
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 560414
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 606056
+  res.body.attacks[0].name: eq ブレイクスルー
+}

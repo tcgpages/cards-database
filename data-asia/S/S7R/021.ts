@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ギャラドスVMAX",
 		'zh-tw': "暴鯉龍VMAX"
 	},
 
@@ -14,14 +15,28 @@ const card: Card = {
 	types: ["Water"],
 	stage: "VMAX",
 
-	attacks: [{
-		name: {
-			'zh-tw': "極巨暴君"
+	attacks: [
+		{
+			name: {
+				ja: "はかいこうせん",
+				'zh-tw': "破壞光線",
+			},
+			damage: 120,
+			cost: ["Water", "Water", "Colorless"],
+			effect: {
+				ja: "相手のバトルポケモンについているエネルギーを1個選び、トラッシュする。",
+				'zh-tw': "選擇1個對手的戰鬥寶可夢身上附加的能量，將其丟棄。",
+			},
 		},
-
-		damage: 240,
-		cost: ["Water", "Water", "Water", "Colorless"]
-	}],
+		{
+			name: {
+				ja: "ダイボウクン",
+				'zh-tw': "極巨暴君",
+			},
+			damage: 240,
+			cost: ["Water", "Water", "Water", "Colorless"],
+		},
+	],
 
 	weaknesses: [{
 		type: "Lightning",
@@ -29,7 +44,17 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ギャラドスV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 569433 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare VMAX",
+	dexId: [130]
 }
 
 export default card

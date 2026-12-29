@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Eske Yoshinob",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [121],
 	hp: 190,
 	types: ["Water"],
 	stage: "Basic",

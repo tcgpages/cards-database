@@ -1,0 +1,21 @@
+meta {
+  name: Japanese M-P-127 printing
+  type: http
+  seq: 971
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-127
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-127
+  res.body.name: eq クワッス
+  res.body.hp: eq 70
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq Saboteri
+}

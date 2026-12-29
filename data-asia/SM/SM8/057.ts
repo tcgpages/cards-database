@@ -20,7 +20,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "コケおどし 90-" },
+			name: { ja: "コケおどし" },
+			damage: "90-",
 			cost: [],
 			effect: {
 				ja: "相手のバトルポケモンについているエネルギーの数x30ダメージぶん、このワザのダメージは小さくなる。",

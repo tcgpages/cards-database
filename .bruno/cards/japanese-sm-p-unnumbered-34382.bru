@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-unnumbered-34382 printing
+  type: http
+  seq: 805
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-unnumbered-34382
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-unnumbered-34382
+  res.body.name: eq 殿堂の書
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq A
+}

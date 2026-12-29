@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ミミッキュV",
 		'zh-tw': "謎擬ＱV"
 	},
 
@@ -19,20 +20,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "ダミードール",
 			'zh-tw': "虛構娃娃"
 		},
 
 		effect: {
+			ja: "自分の番に、このカードを手札からベンチに出したとき、1回使える。次の相手の番の終わりまで、この「ミミッキュV」は、相手のポケモンからワザのダメージを受けない。",
 			'zh-tw': "在自己的回合，當從手牌將這張卡放置於備戰區時，可使用1次。在下個對手的回合結束前，這隻「謎擬Ｑ【V】」不會受到對手的寶可夢招式的傷害。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "うらやむひとみ",
 			'zh-tw': "羨慕之瞳"
 		},
 
 		effect: {
+			ja: "相手がすでにとったサイドの枚数×3個ぶんのダメカンを、相手のバトルポケモンにのせる。",
 			'zh-tw': "將與對手已經獲得的獎賞卡的張數×3個的相同數量的傷害指示物，放置於對手的戰鬥寶可夢身上。"
 		},
 
@@ -50,7 +55,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587907,
+				tcgplayer: 595757,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [778]
 }
 
 export default card

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ガラル ヤドン",
 		'zh-tw': "伽勒爾 呆呆獸"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "ガラル地方にだけ 生息する 植物の タネを 食べているため しっぽは スパイシーな 味わいだ。",
 		'zh-tw': "牠以只生長在伽勒爾地區的植物的種子為食， 因此尾巴是辣味的。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぴりっ",
 			'zh-tw': "麻"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -46,7 +50,25 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587874,
+				tcgplayer: 595720,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595721 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [79]
 }
 
 export default card

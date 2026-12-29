@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "KEIICHIRO ITO",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1003],
 	hp: 240,
 	types: ["Fighting"],
 	stage: "Basic",

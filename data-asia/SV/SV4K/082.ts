@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Eske Yoshinob",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [563],
 	hp: 260,
 	types: ["Psychic"],
 	stage: "Stage1",

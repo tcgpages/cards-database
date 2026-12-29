@@ -13,7 +13,10 @@ const set: Set = {
 	cardCount: {
 		official: 96
 	},
-	releaseDate: '2014-09-13'
+	releaseDate: {
+		ja: '2014-06-14',
+		ko: '2014-09-13'
+	}
 }
 
 export default set

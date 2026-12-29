@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "コダック",
 		'zh-tw': "可達鴨"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "みずかけ",
 			'zh-tw': "潑水"
 		},
 
@@ -29,7 +31,26 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "頭痛が 発生している 間 脳細胞が 普段の １０倍 活動 していることが わかった。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587786,
+				tcgplayer: 595608,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595609 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [54]
 }
 
 export default card

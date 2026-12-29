@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S5a checklist
+  type: http
+  seq: 100
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S5a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S5a
+  res.body.name: eq 双璧のファイター
+  res.body.cardCount.official: eq 70
+  res.body.cardCount.total: eq 96
+  res.body.cards.length: eq 96
+}
+
+tests {
+  test("Japanese S5a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 96 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S5a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ビードル")
+    expect(cards.find(card => card.localId === "070").name).to.equal("ダイ木の丘")
+    expect(cards.find(card => card.localId === "096").name).to.equal("基本闘エネルギー")
+  })
+}

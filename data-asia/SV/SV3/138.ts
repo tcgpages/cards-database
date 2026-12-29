@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Ryota Murayama",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

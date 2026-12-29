@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-408 printing
+  type: http
+  seq: 364
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-408
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-408
+  res.body.name: eq サーナイト
+  res.body.regulationMark: eq C
+  res.body.dexId[0]: eq 282
+}

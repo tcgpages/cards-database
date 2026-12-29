@@ -3,6 +3,7 @@ import Set from "../S-P"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "櫻花寶"
@@ -37,4 +38,23 @@ const card: Card = {
 	regulationMark: "E"
 }
 
+const ja: Card = {
+	set: Set,
+	name: { ja: "基本鋼エネルギー" },
+	category: "Energy",
+	energyType: "Normal",
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				tcgplayer: 649773,
+				cardmarket: 525065,
+			},
+		},
+	],
+	rarity: "Promo",
+}
+
+export const localized = { ja }
 export default card

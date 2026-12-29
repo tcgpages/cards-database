@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-172 printing
+  type: http
+  seq: 86
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-172
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-172
+  res.body.name: eq ムク
+  res.body.category: eq Trainer
+  res.body.rarity: eq Promo
+  res.body.trainerType: eq Supporter
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq normal
+}

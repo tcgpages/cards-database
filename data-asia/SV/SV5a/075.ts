@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [58],
 	hp: 80,

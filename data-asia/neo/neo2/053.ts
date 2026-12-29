@@ -15,6 +15,7 @@ const card: Card = {
 			type: "normal",
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

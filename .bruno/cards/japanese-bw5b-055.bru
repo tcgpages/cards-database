@@ -1,0 +1,25 @@
+meta {
+  name: Japanese BW5b-055 printing
+  type: http
+  seq: 154
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW5b-055
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW5b-055
+  res.body.name: eq ワルビアル
+  res.body.dexId[0]: eq 553
+  res.body.hp: eq 150
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569129
+  res.body.attacks[0].name: eq くらいつく
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "アブリー",
 		'zh-tw': "萌虻"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はばたく",
 			'zh-tw': "羽擊"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "敵が 発する オーラから つぎの 行動を 予測する。 攻撃を ひらりと かわして 反撃する。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587903,
+				tcgplayer: 595753,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [742]
 }
 
 export default card

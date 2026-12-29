@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SMF-005 printing
+  type: http
+  seq: 409
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMF-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMF-005
+  res.body.name: eq こだわりハチマキ
+  res.body.trainerType: eq Tool
+}

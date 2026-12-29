@@ -1,0 +1,19 @@
+meta {
+  name: Japanese Pt1-056 evolution
+  type: http
+  seq: 1048
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-056
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-056
+  res.body.name: eq ラムパルド
+  res.body.stage: eq Stage2
+  res.body.evolveFrom: eq ズガイドス
+}

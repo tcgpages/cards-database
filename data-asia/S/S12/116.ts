@@ -9,10 +9,12 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Mochizuki",
+	rarity: "Hyper rare",
 	category: "Pokemon",
+	dexId: [201],
 	hp: 250,
 	types: ["Psychic"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		cost: ["Psychic"],

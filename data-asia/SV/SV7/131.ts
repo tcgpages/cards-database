@@ -31,7 +31,7 @@ const card: Card = {
 
 	trainerType: "Supporter",
 	regulationMark: "H",
-	rarity: "None"
+	rarity: "Special illustration rare"
 }
 
 export default card

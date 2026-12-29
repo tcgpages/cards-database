@@ -13,46 +13,36 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Darkness"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	abilities: [{
 		type: "Ability",
 
 		name: {
+			ja: "スターアビス",
 			'zh-tw': "星星深淵"
 		},
 
 		effect: {
+			ja: "自分の番に使える。自分のトラッシュからグッズを2枚まで選び、相手に見せて、手札に加える。［対戦中、自分はVSTARパワーを1回しか使えない。］",
 			'zh-tw': "在自己的回合時可使用。從自己的棄牌區選擇最多2張物品卡，在給對手看過後加入手牌。[對戰中，己方只可使用1次【VSTAR】力量。]"
 		}
 	}],
 
-	attacks: [{
-		name: {
-			'zh-tw': "惡之波動",
-			ja: "あくのはどう"
+	attacks: [
+		{
+			name: {
+				'zh-tw': "惡之波動",
+				ja: "あくのはどう",
+			},
+			effect: {
+				'zh-tw': "增加自己的場上寶可夢身上附加的【惡】能量的數量×30點傷害。",
+				ja: "自分の場のポケモンについている悪エネルギーの数×30ダメージ追加。",
+			},
+			damage: "30＋",
+			cost: ["Colorless", "Colorless"],
 		},
-
-		effect: {
-			'zh-tw': "增加自己的場上寶可夢身上附加的【惡】能量的數量×30點傷害。",
-			ja: "自分の場のポケモンについているエネルギーの数×30ダメージ追加。"
-		},
-
-		damage: "30＋",
-		cost: ["Colorless", "Colorless"]
-	}, {
-		name: {
-			ja: "特性"
-		}
-	}, {
-		name: {
-			ja: "スターアビス"
-		},
-
-		effect: {
-			ja: "自分の番に使える。自分のトラッシュからグッズを2枚まで選び、相手に見せて、手札に加える。［対戦中、自分はVSTARパワーを1回しか使えない。］"
-		}
-	}],
+	],
 
 	weaknesses: [{
 		type: "Grass",
@@ -60,7 +50,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ダークライV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 609697,
+				tcgplayer: 596237,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [491]
 }
 
 export default card

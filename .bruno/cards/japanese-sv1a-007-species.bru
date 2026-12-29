@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV1a-007 species
+  type: http
+  seq: 535
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV1a-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV1a-007
+  res.body.name: eq マスカーニャex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 908
+}

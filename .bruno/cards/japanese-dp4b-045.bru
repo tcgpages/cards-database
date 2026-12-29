@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP4b-045 evolution
+  type: http
+  seq: 1040
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP4b-045
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP4b-045
+  res.body.name: eq ネンドール
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ヤジロン
+}

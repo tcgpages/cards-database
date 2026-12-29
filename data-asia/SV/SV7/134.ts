@@ -26,7 +26,7 @@ const card: Card = {
 	],
 
 	trainerType: "Tool",
-	rarity: "None"
+	rarity: "Secret Rare"
 }
 
 export default card

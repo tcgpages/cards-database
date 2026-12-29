@@ -14,6 +14,7 @@ const card: Card = {
 	illustrator: "Saki Hayashiro",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [334],
 	hp: 260,
 	types: ["Dragon"],
 	stage: "Stage1",

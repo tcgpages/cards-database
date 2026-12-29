@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SP3 checklist
+  type: http
+  seq: 318
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SP3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP3
+  res.body.name: eq ジャンボパックセット 白銀のランス＆漆黒のガイスト
+  res.body.cardCount.official: eq 6
+  res.body.cardCount.total: eq 6
+  res.body.cards.length: eq 6
+}
+
+tests {
+  test("Japanese SP3 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 6 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SP3-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("はくばバドレックスV")
+    expect(cards.find(card => card.localId === "006").name).to.equal("ホラー超エネルギー")
+  })
+}

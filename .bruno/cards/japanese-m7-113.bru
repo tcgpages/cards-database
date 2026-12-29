@@ -1,0 +1,24 @@
+meta {
+  name: Japanese M7-113 printing
+  type: http
+  seq: 66
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M7-113
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7-113
+  res.body.name: eq マキシの熱血
+  res.body.category: eq Trainer
+  res.body.rarity: eq Special illustration rare
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 735244
+  res.body.trainerType: eq Supporter
+  res.body.illustrator: eq Tetsuo Hara
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Japanese PtR checklist
+  type: http
+  seq: 694
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PtR
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PtR
+  res.body.name: eq コレクションパック レジギガスLV.X
+  res.body.cardCount.official: eq 12
+  res.body.cardCount.total: eq 12
+  res.body.cards.length: eq 12
+}
+
+tests {
+  test("Japanese PtR has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 12 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PtR-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ナエトル")
+    expect(cards.find(card => card.localId === "012").name).to.equal("時空のゆがみ")
+  })
+}

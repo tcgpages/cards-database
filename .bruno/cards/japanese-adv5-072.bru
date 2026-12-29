@@ -1,0 +1,26 @@
+meta {
+  name: Japanese ADV5-072 printing
+  type: http
+  seq: 220
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV5-072
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV5-072
+  res.body.name: eq レジスチルex
+  res.body.dexId[0]: eq 379
+  res.body.hp: eq 90
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 784088
+  res.body.abilities[0].name: eq かたいからだ
+  res.body.attacks[0].name: eq メタルウェーブ
+}

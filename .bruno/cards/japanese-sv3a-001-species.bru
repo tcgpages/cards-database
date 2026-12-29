@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV3a-001 species
+  type: http
+  seq: 539
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV3a-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV3a-001
+  res.body.name: eq ユキメノコex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 478
+}

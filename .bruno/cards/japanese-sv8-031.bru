@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details SV8-031
+  type: http
+  seq: 890
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV8-031
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV8-031
+  res.body.name: eq テツノツツミ
+  res.body.attacks[0].name: eq ガストコリジョン
+  res.body.attacks[0].damage: eq 200-
+}

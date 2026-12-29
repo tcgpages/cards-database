@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Jiro Sasumo",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [470],
 	hp: 270,
 	types: ["Grass"],
 	stage: "Stage1",

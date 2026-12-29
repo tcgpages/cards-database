@@ -1,0 +1,18 @@
+meta {
+  name: Japanese neo4-229 title
+  type: http
+  seq: 636
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo4-229
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo4-229
+  res.body.name: eq わるいヘルガー
+  res.body.dexId[0]: eq 229
+}

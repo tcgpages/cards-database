@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SVLN-005 species
+  type: http
+  seq: 547
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVLN-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLN-005
+  res.body.name: eq ニンフィアex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 700
+}

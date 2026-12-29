@@ -1,0 +1,30 @@
+meta {
+  name: Japanese MPS checklist
+  type: http
+  seq: 730
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/MPS
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MPS
+  res.body.name: eq 映画10周年記念 プレミアムシート
+  res.body.cardCount.official: eq 11
+  res.body.cardCount.total: eq 11
+  res.body.cards.length: eq 11
+}
+
+tests {
+  test("Japanese MPS has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 11 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "MPS-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("逆襲のミュウツー")
+    expect(cards.find(card => card.localId === "011").name).to.equal("蒼海の王子マナフィ")
+  })
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "チュリネ",
 		'zh-tw': "百合根娃娃"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "タネばくだん",
 			'zh-tw': "種子炸彈"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "綺麗な 水と 土を 好む。 棲み処の 環境が 悪くなると 新たな土地へと 群れで 引っ越す。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587731,
+				tcgplayer: 595546,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [548]
 }
 
 export default card

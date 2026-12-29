@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ロコン",
 		'zh-tw': "六尾"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "けとばす",
 			'zh-tw': "踢飛"
 		},
 
@@ -29,7 +31,26 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "６本の しっぽは 育つごとに 毛並みが 良くなり 美しくなる。 抱きしめると ほんのり 温かい。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587756,
+				tcgplayer: 595572,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595573 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [37]
 }
 
 export default card

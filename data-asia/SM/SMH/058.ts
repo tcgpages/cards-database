@@ -1,0 +1,45 @@
+import { Card } from "../../../interfaces"
+import Set from "../SMH"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ルチャブル" },
+	illustrator: "Naoki Saito",
+	category: "Pokemon",
+	hp: 80,
+	types: ["Fighting"],
+
+	description: { ja: "翼を 使い 空中で 姿勢を コントロール。 防ぎにくい 頭上から 攻撃を 仕掛ける。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "とびひざげり" },
+			damage: 20,
+			cost: ["Fighting"],
+		},
+		{
+			name: { ja: "フリーフォール" },
+			damage: "80-",
+			cost: ["Colorless", "Colorless", "Colorless"],
+			effect: { ja: "相手のバトルポケモンのにげるためのエネルギーの数×20ダメージぶん、このワザのダメージは小さくなる。" },
+		},
+	],
+
+	weaknesses: [{ type: "Lightning", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-20" }],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 564936 },
+		},
+	],
+	regulationMark: "B",
+	rarity: "None",
+	dexId: [701],
+}
+
+export default card

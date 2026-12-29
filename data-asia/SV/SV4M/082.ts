@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Satoshi Shirai",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [681],
 	hp: 330,
 	types: ["Metal"],
 	stage: "Stage2",

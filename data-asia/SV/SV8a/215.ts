@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Tetsu Kayama",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [989],
 	hp: 220,
 	types: ["Fighting"],
 	stage: "Basic",

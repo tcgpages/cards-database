@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "シェルブレード" },
+			effect: { ja: "コインを1回投げオモテなら、30ダメージ追加。" },
 			damage: "10+",
 			cost: ["Water", "Colorless"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [501],
 };

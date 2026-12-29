@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ウソッキー",
 		'zh-tw': "樹才怪"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "いつも 木のふりを している。 体の つくりは 植物より 石や 岩などに 近いようだ。",
 		'zh-tw': "總是偽裝成樹的樣子。身體構造比起植物來， 好像更接近石頭或岩石之類的東西。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "なぐってかくれる",
 			'zh-tw': "打擊躲藏"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。",
 			'zh-tw': "擲1次硬幣若為正面，則在下個對手的回合，這隻寶可夢不會受到招式的傷害與效果的影響。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Fighting"]
 	}, {
 		name: {
+			ja: "ひじうち",
 			'zh-tw': "肘擊"
 		},
 
@@ -45,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721110,
+				tcgplayer: 588881,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [185]
 }
 
 export default card

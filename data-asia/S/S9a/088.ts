@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "nagimiso",
+	rarity: "Hyper rare",
 	category: "Trainer",
 
 	effect: {

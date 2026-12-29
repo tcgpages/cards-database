@@ -1,0 +1,18 @@
+meta {
+  name: Japanese S9a-029 stage
+  type: http
+  seq: 611
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9a-029
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9a-029
+  res.body.name: eq ヒスイ バクフーンVSTAR
+  res.body.stage: eq VSTAR
+}

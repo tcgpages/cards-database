@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ホイーガ",
 		'zh-tw': "車輪毬",
 		th: "วีกา"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Darkness"],
 
 	description: {
+		ja: "普段は 動かないが 襲われると 高速 回転して 走り回り 体当たりで 反撃するのだ。",
 		'zh-tw': "平時雖然一動也不動。但遇襲時就會高速旋轉四處奔馳，並以身體撞擊來反擊。",
 		th: "ปกติจะไม่ขยับตัวแต่ถ้าถูกเล่นงานเมื่อไหร่ จะโต้กลับด้วยการหมุนตัวด้วยความเร็วสูงแล้วเอาตัวพุ่งชน"
 	},
@@ -23,11 +25,13 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくばり",
 			'zh-tw': "毒針",
 			th: "เหล็กในพิษ"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。",
 			th: "ทำให้โปเกมอนบนตำแหน่งต่อสู้ฝ่ายตรงข้ามเป็นสภาวะ [พิษ]"
 		},
@@ -36,6 +40,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ころがりタックル",
 			'zh-tw': "滾動衝撞",
 			th: "กลิ้งโจมตี"
 		},
@@ -50,7 +55,17 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "フシデ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570416 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [544]
 }
 
 export default card

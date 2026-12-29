@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

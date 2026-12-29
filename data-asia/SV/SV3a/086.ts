@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Jerky",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [785],
 	hp: 210,
 	types: ["Lightning"],
 	stage: "Basic",

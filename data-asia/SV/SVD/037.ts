@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "レアコイル",
 		'zh-tw': "三合一磁怪"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Lightning"],
 
 	description: {
+		ja: "３つのコイルは 強い 磁力で 結びついている。 そばに寄ると 強い 耳鳴りに 襲われる。",
 		'zh-tw': "３隻小磁怪因著強烈的磁力而結合。只要靠近牠 就會發生強烈的耳鳴。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Lightning"]
 	}, {
 		name: {
+			ja: "エレキボール",
 			'zh-tw': "電球"
 		},
 
@@ -41,7 +45,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "コイル" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721049,
+				tcgplayer: 588923,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [82]
 }
 
 export default card

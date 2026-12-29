@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "スクールガール",
 		'zh-tw': "女學生"
 	},
 
@@ -12,11 +13,23 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
+		ja: "自分の山札を2枚引く。相手のサイドの残り枚数が6枚・4枚・2枚なら、さらに2枚引く。",
 		'zh-tw': "從自己的牌庫抽出2張卡。若對手剩餘獎賞卡的張數為6張・4張・2張，則再抽出2張卡。"
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588110,
+				tcgplayer: 596016,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

@@ -1,0 +1,18 @@
+meta {
+  name: Traditional Chinese SPD-008
+  type: http
+  seq: 347
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SPD-008
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SPD-008
+  res.body.name: eq 克雷色利亞
+  res.body.regulationMark: eq E
+}

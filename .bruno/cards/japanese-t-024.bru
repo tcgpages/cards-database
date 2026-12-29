@@ -1,0 +1,18 @@
+meta {
+  name: Japanese T-024 printing
+  type: http
+  seq: 521
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/T-024
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq T-024
+  res.body.name: eq イマクニ?のバクオングex
+  res.body.attacks[0].damage: eq 50
+}

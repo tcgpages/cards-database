@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "リボンバッジ",
 		'zh-tw': "蝴蝶結徽章"
 	},
 
@@ -12,11 +13,20 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
+		ja: "このカードをつけている、名前に「ニンフィアV」とつくポケモンが、相手のポケモンからワザのダメージを受けてきぜつしたとき、とられるサイドは1枚少なくなる。",
 		'zh-tw': "寶可夢道具卡，附於自己的寶可夢使用。1隻寶可夢只可附上1張寶可夢道具卡，並且保持附加狀態。"
 	},
 
 	trainerType: "Tool",
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570527 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon"
 }
 
 export default card

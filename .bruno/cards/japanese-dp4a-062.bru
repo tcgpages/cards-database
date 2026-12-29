@@ -1,0 +1,26 @@
+meta {
+  name: Japanese DP4a-062 printing
+  type: http
+  seq: 204
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP4a-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP4a-062
+  res.body.name: eq エアームド
+  res.body.dexId[0]: eq 227
+  res.body.hp: eq 70
+  res.body.rarity: eq Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 698722
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 606792
+  res.body.attacks[0].name: eq エアクラッシュ
+}

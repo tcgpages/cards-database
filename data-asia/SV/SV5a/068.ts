@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Saboteri",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [1012],
 	hp: 30,

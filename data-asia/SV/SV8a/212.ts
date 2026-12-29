@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Cona Nitanda",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [700],
 	hp: 270,
 	types: ["Psychic"],
 	stage: "Stage1",

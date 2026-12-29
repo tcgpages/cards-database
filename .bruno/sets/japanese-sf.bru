@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SF checklist
+  type: http
+  seq: 317
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SF
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SF
+  res.body.name: eq プレミアムトレーナーボックス ICHIGEKI、RENGEKI
+  res.body.cardCount.official: eq 33
+  res.body.cardCount.total: eq 33
+  res.body.cards.length: eq 33
+}
+
+tests {
+  test("Japanese SF has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 33 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SF-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ユキハミ")
+    expect(cards.find(card => card.localId === "033").name).to.equal("れんげきエネルギー")
+  })
+}

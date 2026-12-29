@@ -12,7 +12,7 @@ const card: Card = {
 	},
 
 	illustrator: "Cona Nitanda",
-	rarity: "None",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

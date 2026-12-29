@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "ミサイルばり" },
+			effect: { ja: "コインを4回投げ、オモテの数×10ダメージ。" },
 			damage: "10×",
 			cost: ["Grass", "Colorless"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [650],
 };

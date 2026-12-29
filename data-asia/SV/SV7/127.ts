@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "Teeziro",
 	category: "Pokemon",
+	dexId: [1019],
 	hp: 330,
 	types: ["Grass"],
 	stage: "Stage2",
@@ -68,7 +69,7 @@ const card: Card = {
 		}
 	}],
 
-	rarity: "None"
+	rarity: "Special illustration rare"
 }
 
 export default card

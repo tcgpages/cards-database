@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ネモ",
 		'zh-tw': "妮莫"
 	},
 
@@ -12,11 +13,20 @@ const card: Card = {
 	category: "Trainer",
 
 	effect: {
+		ja: "自分の山札を3枚引く。",
 		'zh-tw': "從自己的牌庫抽出3張卡。"
 	},
 
 	trainerType: "Supporter",
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 702928 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

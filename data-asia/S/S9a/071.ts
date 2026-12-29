@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Souichirou Gunjima",
+	rarity: "Character Rare",
 	category: "Pokemon",
 	dexId: [900],
 	hp: 140,

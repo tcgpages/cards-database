@@ -1,0 +1,32 @@
+meta {
+  name: Japanese MDB checklist
+  type: http
+  seq: 475
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/MDB
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MDB
+  res.body.name: eq トッププレイヤーが選ぶ100＋40枚 マスターデッキビルドBOX EX
+  res.body.cardCount.official: eq 46
+  res.body.cardCount.total: eq 51
+  res.body.cards.length: eq 51
+}
+
+tests {
+  test("Japanese MDB has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 46 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIR", "LIG", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "MDB-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ビクティニ")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "046").name).to.equal("ブレンドエネルギー 水雷闘鋼")
+  })
+}

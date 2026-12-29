@@ -1,0 +1,22 @@
+meta {
+  name: Japanese S8-129 printing
+  type: http
+  seq: 57
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8-129
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8-129
+  res.body.name: eq 基本炎エネルギー
+  res.body.category: eq Energy
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 576206
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 577431
+}

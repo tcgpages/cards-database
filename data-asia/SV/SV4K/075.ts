@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Shinya Komatsu",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [569],
 	hp: 120,

@@ -1,0 +1,31 @@
+meta {
+  name: Japanese S6a checklist
+  type: http
+  seq: 101
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S6a
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S6a
+  res.body.name: eq イーブイヒーローズ
+  res.body.cardCount.official: eq 69
+  res.body.cardCount.total: eq 101
+  res.body.cards.length: eq 101
+}
+
+tests {
+  test("Japanese S6a has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 101 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S6a-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("カイロス")
+    expect(cards.find(card => card.localId === "069").name).to.equal("トレジャーエネルギー")
+    expect(cards.find(card => card.localId === "101").name).to.equal("基本悪エネルギー")
+  })
+}

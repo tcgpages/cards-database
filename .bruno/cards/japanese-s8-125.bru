@@ -1,0 +1,28 @@
+meta {
+  name: Japanese S8-125 printing
+  type: http
+  seq: 913
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8-125
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8-125
+  res.body.name: eq モココ
+  res.body.regulationMark: eq E
+  res.body.legal.standard: eq false
+  res.body.illustrator: eq Studio Bora Inc.
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 576203
+  res.body.abilities[0].name: eq エレキダイナモ
+  res.body.attacks[0].name: eq エレキボール
+  res.body.attacks[0].damage: eq 50
+  res.body.hp: eq 90
+  res.body.retreat: eq 2
+  res.body.attacks.length: eq 1
+}

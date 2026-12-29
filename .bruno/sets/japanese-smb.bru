@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SMB checklist
+  type: http
+  seq: 391
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMB
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMB
+  res.body.name: eq プレミアムトレーナーボックス
+  res.body.cardCount.official: eq 18
+  res.body.cardCount.total: eq 27
+  res.body.cards.length: eq 27
+}
+
+tests {
+  test("Japanese SMB has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 18 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMB-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ネストボール")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "018").name).to.equal("ミステリーエネルギー")
+  })
+}

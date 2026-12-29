@@ -22,7 +22,7 @@ const card: Card = {
 	effect: {
 		ja: "自分の山札から、HPが「70」以下のたねポケモンを2枚まで選び、ベンチに出す。そして山札を切る。"
 	},
-	regulationMark: "I",
+	regulationMark: "H",
 	rarity: "Secret Rare"
 }
 

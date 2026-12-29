@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "從自己的牌庫選擇1張【超】能量卡，附於自己的寶可夢身上。並且重洗牌庫。若在後攻玩家的最初回合使用，則可附上的張數改為最多3張，附於自己的1隻寶可夢身上。",
-			ja: "自分の山札からエネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。後攻プレイヤーの最初の番なら、つけられる枚数は3枚までになり、自分のポケモン1匹につける。"
+			ja: "自分の山札から超エネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。後攻プレイヤーの最初の番なら、つけられる枚数は3枚までになり、自分のポケモン1匹につける。"
 		},
 
 		cost: ["Psychic"]
@@ -59,8 +59,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F",
-	dexId: [488]
+	regulationMark: "E",
+	dexId: [488],
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667502,
+				tcgplayer: 594032,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

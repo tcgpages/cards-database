@@ -1,0 +1,368 @@
+{
+	"description": "DP movie sheets, Entry Pack ’08 and Japanese-language Pikachu World cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"MPS": {
+			"official": 11,
+			"total": 11
+		},
+		"EP08": {
+			"official": 42,
+			"total": 42
+		},
+		"MPS08": {
+			"official": 9,
+			"total": 9
+		},
+		"PW": {
+			"official": 2,
+			"total": 2
+		}
+	},
+	"method": [
+		"Follow the four Japanese card search logo identifiers. Keep the printed 001 through 009 on MPS08. For the unnumbered fixed DP lists, use three-digit checklist positions as for PMCG. Keep Mew before Lucario in MPS, and use the last position of EP08 for the unnumbered Potion. These positions are catalogue identifiers. Use 14 July 2007 for the first theatrical and Pokémon Center sale of MPS, ahead of the general release on 3 August.",
+		"EP08 includes the DX additions under the same mark. Match the full printed Pokédex HANDY910is title and both Raichu finishes. The Potion scan shows a first edition stamp and a regular finish. Represent the documented finishes, omitting unconfirmed printings.",
+		"Only the two Japanese PW cards belong in this locale. Follow the existing BW-P unnumbered-<Japanese card ID> convention for the original and the 7-Eleven / Pokémon Center edition. The eight additional language prints are outside the Japanese list."
+	],
+	"checklists": [
+		"https://hakuu.client.jp/dragon-scales-/DP-eiga-premium-sheet/simple-menu.html",
+		"https://w.atwiki.jp/ringomaki/pages/153.html",
+		"https://www.pokemon-card.com/products/index.html?dateLowerD=1&dateLowerM=1&dateLowerY=2007&dateUpperD=31&dateUpperM=12&dateUpperY=2009&page=1&productType=others",
+		"https://hakuu.client.jp/dragon-scales-/DP-entry-pack08-dx/raichuu-simple-menu.html",
+		"https://www.suruga-ya.jp/product/detail/620007950",
+		"https://bulbapedia.bulbagarden.net/wiki/LEGEND_TCG_Era_merchandise",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"10th-movie-commemoration-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/10th-movie-commemoration-set.json",
+				"sha256": "e1b8edcecd34574ca84b71e5156e2f75da07351433d8656d762a4b21f4755f4d"
+			},
+			"entry-pack-08": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/entry-pack-08.json",
+				"sha256": "c2a4c8a6d2d83e94a3a47dc76a197b39736128cd42bdae6593c58f76c403999f"
+			},
+			"11th-movie-commemoration-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/11th-movie-commemoration-set.json",
+				"sha256": "1eb92ba63c8b8a6bf62a3fd06bff3c8de3d9c12d435c5f2f56afb324921d7088"
+			},
+			"pikachu-world-collection": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/pikachu-world-collection.json",
+				"sha256": "401cb96a25dbc01798ff478d2d09d641bfbb45e7d138200cd386b25acbda0bc2"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"MPS": "https://tcgcsv.com/tcgplayer/85/24146/products",
+		"EP08": "https://tcgcsv.com/tcgplayer/85/24041/products",
+		"MPS08": "https://tcgcsv.com/tcgplayer/85/24145/products"
+	},
+	"cards": {
+		"MPS-001": {
+			"checklist": "001",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5000",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/MPS.gif"
+		},
+		"MPS-002": {
+			"checklist": "002",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5001"
+		},
+		"MPS-003": {
+			"checklist": "003",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5002"
+		},
+		"MPS-004": {
+			"checklist": "004",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5003"
+		},
+		"MPS-005": {
+			"checklist": "005",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5004"
+		},
+		"MPS-006": {
+			"checklist": "006",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5005"
+		},
+		"MPS-007": {
+			"checklist": "007",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5006"
+		},
+		"MPS-008": {
+			"checklist": "008",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5007"
+		},
+		"MPS-009": {
+			"checklist": "009",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5009"
+		},
+		"MPS-010": {
+			"checklist": "010",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5008"
+		},
+		"MPS-011": {
+			"checklist": "011",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/5010"
+		},
+		"EP08-001": {
+			"checklist": "001",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15000",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/EP08.gif"
+		},
+		"EP08-002": {
+			"checklist": "002",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15001"
+		},
+		"EP08-003": {
+			"checklist": "003",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15002"
+		},
+		"EP08-004": {
+			"checklist": "004",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15003"
+		},
+		"EP08-005": {
+			"checklist": "005",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15004"
+		},
+		"EP08-006": {
+			"checklist": "006",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15005"
+		},
+		"EP08-007": {
+			"checklist": "007",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15006"
+		},
+		"EP08-008": {
+			"checklist": "008",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15013"
+		},
+		"EP08-009": {
+			"checklist": "009",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15014"
+		},
+		"EP08-010": {
+			"checklist": "010",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15015"
+		},
+		"EP08-011": {
+			"checklist": "011",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15016"
+		},
+		"EP08-012": {
+			"checklist": "012",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15017"
+		},
+		"EP08-013": {
+			"checklist": "013",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15018"
+		},
+		"EP08-014": {
+			"checklist": "014",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15019"
+		},
+		"EP08-015": {
+			"checklist": "015",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15022"
+		},
+		"EP08-016": {
+			"checklist": "016",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15023"
+		},
+		"EP08-017": {
+			"checklist": "017",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15024"
+		},
+		"EP08-018": {
+			"checklist": "018",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15025"
+		},
+		"EP08-019": {
+			"checklist": "019",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15026"
+		},
+		"EP08-020": {
+			"checklist": "020",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15027"
+		},
+		"EP08-021": {
+			"checklist": "021",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15028"
+		},
+		"EP08-022": {
+			"checklist": "022",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15029"
+		},
+		"EP08-023": {
+			"checklist": "023",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15032"
+		},
+		"EP08-024": {
+			"checklist": "024",
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/15033"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/15043"
+				}
+			],
+			"sourceFront": "020a169ce11a34a484183507ba9422aa"
+		},
+		"EP08-025": {
+			"checklist": "025",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15034"
+		},
+		"EP08-026": {
+			"checklist": "026",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15035"
+		},
+		"EP08-027": {
+			"checklist": "027",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15036"
+		},
+		"EP08-028": {
+			"checklist": "028",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15037"
+		},
+		"EP08-029": {
+			"checklist": "029",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15038"
+		},
+		"EP08-030": {
+			"checklist": "030",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15039"
+		},
+		"EP08-031": {
+			"checklist": "031",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15008"
+		},
+		"EP08-032": {
+			"checklist": "032",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15009"
+		},
+		"EP08-033": {
+			"checklist": "033",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15020"
+		},
+		"EP08-034": {
+			"checklist": "034",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15030"
+		},
+		"EP08-035": {
+			"checklist": "035",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15007"
+		},
+		"EP08-036": {
+			"checklist": "036",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15021"
+		},
+		"EP08-037": {
+			"checklist": "037",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15011"
+		},
+		"EP08-038": {
+			"checklist": "038",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15040"
+		},
+		"EP08-039": {
+			"checklist": "039",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15010"
+		},
+		"EP08-040": {
+			"checklist": "040",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15041"
+		},
+		"EP08-041": {
+			"checklist": "041",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15012"
+		},
+		"EP08-042": {
+			"checklist": "potion",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/15031",
+			"sourceFront": "2f13afe860cc11e2b2a12d75203ba76f"
+		},
+		"MPS08-001": {
+			"checklist": "001",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19264",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/MPS08.gif"
+		},
+		"MPS08-002": {
+			"checklist": "002",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19266"
+		},
+		"MPS08-003": {
+			"checklist": "003",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19268"
+		},
+		"MPS08-004": {
+			"checklist": "004",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19270"
+		},
+		"MPS08-005": {
+			"checklist": "005",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19272"
+		},
+		"MPS08-006": {
+			"checklist": "006",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19274"
+		},
+		"MPS08-007": {
+			"checklist": "007",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19276"
+		},
+		"MPS08-008": {
+			"checklist": "008",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19278"
+		},
+		"MPS08-009": {
+			"checklist": "009",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19280"
+		},
+		"PW-unnumbered-26189": {
+			"checklist": "pikachu-v1",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26189",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/PW.gif",
+			"edition": "ポケモンカードゲーム ピカチュウ ワールド",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/PW/026189_P_PIKACHUU.gif"
+		},
+		"PW-unnumbered-26190": {
+			"checklist": "pikachu-v2",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/26190",
+			"edition": "ポケモンカードゲーム ピカチュウ ワールド セブン-イレブン・ポケモンセンター オリジナルバージョン",
+			"scan": "https://www.pokemon-card.com/assets/images/card_images/large/PW/026190_P_PIKACHUU.gif"
+		}
+	}
+}

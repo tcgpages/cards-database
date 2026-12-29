@@ -4,10 +4,9 @@ import Set from "../S8";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "基本炎エネルギー",
+		ja: "基本草エネルギー",
 	},
 
-	illustrator: "",
 	category: "Energy",
 	energyType: "Normal",
 
@@ -15,7 +14,7 @@ const card: Card = {
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 576206,
+				cardmarket: 576205,
 				tcgplayer: 577430,
 			},
 		},

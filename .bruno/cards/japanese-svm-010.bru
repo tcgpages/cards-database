@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVM-010 printing
+  type: http
+  seq: 238
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVM-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVM-010
+  res.body.name: eq モロバレルex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 260
+  res.body.dexId[0]: eq 591
+  res.body.attacks[0].name: eq ほうしだま
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 801237
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 630164
+}

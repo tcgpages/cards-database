@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ダストダス",
 		'zh-tw': "灰塵山"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくガス",
 			'zh-tw': "毒瓦斯"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Darkness"]
 	}, {
 		name: {
+			ja: "ヘドロのうず",
 			'zh-tw': "污泥旋渦"
 		},
 
@@ -40,7 +44,21 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "右腕から 出す 毒液は 弱った 生物が 浴びれば 即死するほど 危険な シロモノ。" },
+	evolveFrom: { ja: "ヤブクロン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587990,
+				tcgplayer: 595859,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [569]
 }
 
 export default card

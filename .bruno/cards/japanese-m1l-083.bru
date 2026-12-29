@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M1L-083 printing
+  type: http
+  seq: 920
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M1L-083
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M1L-083
+  res.body.name: eq 夜のタンカ
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq H
+  res.body.legal.standard: eq true
+}

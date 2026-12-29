@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヌマクロー",
 		'zh-tw': "沼躍魚"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "ドロドロに ぬかるんだ 足場で 生活する うちに 鍛えられ 強靭な 足腰に なった。",
 		'zh-tw': "生活在黏稠泥濘的地上，久而久之鍛鍊出了強韌的下盤。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どろかけ",
 			'zh-tw': "擲泥"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "エネループ",
 			'zh-tw': "能量閉環"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを1個選び、手札にもどす。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，放回手牌。"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "ミズゴロウ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570483 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [259]
 }
 
 export default card

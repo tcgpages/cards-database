@@ -1,0 +1,26 @@
+meta {
+  name: Japanese Pt3-100 printing
+  type: http
+  seq: 183
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt3-100
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt3-100
+  res.body.name: eq サンダー
+  res.body.dexId[0]: eq 145
+  res.body.hp: eq 70
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 677651
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 607441
+  res.body.attacks[0].name: eq ライトニングバーン
+}

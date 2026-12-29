@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Saboteri",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1013],
 	hp: 240,
 	types: ["Grass"],
 	stage: "Stage1",

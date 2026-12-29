@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ドーミラー",
 		'zh-tw': "銅鏡怪"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぶつかる",
 			'zh-tw': "衝撞"
 		},
 
@@ -34,7 +36,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "磨けば 光り 真実を 映しだすとも いわれるが ドーミラーは とても 嫌がる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588012,
+				tcgplayer: 595885,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [436]
 }
 
 export default card

@@ -1,0 +1,25 @@
+meta {
+  name: Japanese LL-036 printing
+  type: http
+  seq: 189
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/LL-036
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq LL-036
+  res.body.name: eq ダークライ&クレセリアLEGEND
+  res.body.dexId[0]: eq 491
+  res.body.hp: eq 150
+  res.body.rarity: eq LEGEND
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 668970
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608655
+  res.body.attacks[0].name: eq ロストクライシス
+}

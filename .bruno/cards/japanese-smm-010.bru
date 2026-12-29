@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SMM-010 printing
+  type: http
+  seq: 406
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMM-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMM-010
+  res.body.name: eq ブラッキー&ダークライGX
+  res.body.dexId[0]: eq 197
+  res.body.dexId[1]: eq 491
+  res.body.attacks[1].name: eq デッドムーンGX
+  res.body.attacks[1].cost.length: eq 1
+}

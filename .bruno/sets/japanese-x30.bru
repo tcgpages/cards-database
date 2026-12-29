@@ -1,0 +1,32 @@
+meta {
+  name: Japanese X30 checklist
+  type: http
+  seq: 421
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/X30
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq X30
+  res.body.name: eq ゼルネアスデッキ30
+  res.body.cardCount.official: eq 14
+  res.body.cardCount.total: eq 15
+  res.body.cards.length: eq 15
+}
+
+tests {
+  test("Japanese X30 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 14 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FAI")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "X30-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("プリン")
+    expect(cards.find(card => card.localId === "FAI").name).to.equal("基本フェアリーエネルギー")
+    expect(cards.find(card => card.localId === "014").name).to.equal("フェアリーガーデン")
+  })
+}

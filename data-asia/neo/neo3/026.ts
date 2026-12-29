@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ラントン",
+		ja: "ランターン",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "水没",
+				ja: "せんすい",
 			},
 			effect: {
 				ja: "ターン中に（攻撃の前）</em> </em>、ターンの終わりまでLanturnのタイプを水に変更することができます。 Lanturnが眠ったり、混乱したり、麻痺している場合、この力は使用できません。このパワーを使用した後にラントンが眠り、混乱し、麻痺した場合、そのタイプは稲妻に戻ります。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

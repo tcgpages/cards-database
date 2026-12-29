@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "PLANETA Hiiragi",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [979],
 	hp: 320,
 	types: ["Fighting"],
 	stage: "Stage2",

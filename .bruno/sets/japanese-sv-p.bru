@@ -1,0 +1,46 @@
+meta {
+  name: Japanese SV-P checklist
+  type: http
+  seq: 290
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SV-P
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P
+  res.body.name: eq スカーレット&バイオレット プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 333
+  res.body.cards.length: eq 333
+}
+
+tests {
+  test("Japanese SV-P has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 291 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(numbers).to.have.length(291)
+    numbers.push(
+      "unnumbered-42953", "unnumbered-42954", "unnumbered-42955", "unnumbered-43134",
+      "unnumbered-43135", "unnumbered-43136", "unnumbered-44237", "unnumbered-44238",
+      "unnumbered-44239", "unnumbered-44240", "unnumbered-44241", "unnumbered-44242",
+      "unnumbered-44243", "unnumbered-45407", "unnumbered-45408", "unnumbered-45409",
+      "unnumbered-45414", "unnumbered-45415", "unnumbered-45416", "unnumbered-45659",
+      "unnumbered-45660", "unnumbered-45661", "unnumbered-46142", "unnumbered-46143",
+      "unnumbered-46144", "unnumbered-46228", "unnumbered-46306", "unnumbered-46307",
+      "unnumbered-46308", "unnumbered-47006", "unnumbered-47007", "unnumbered-47008",
+      "unnumbered-47292", "unnumbered-47293", "unnumbered-47294", "unnumbered-47359",
+      "unnumbered-47360", "unnumbered-47361", "unnumbered-47500", "unnumbered-47501",
+      "unnumbered-47502", "unnumbered-48261",
+    )
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SV-P-" + n))
+    expect(cards.find(card => card.localId === "147").name).to.equal("マツバの確信")
+    expect(cards.find(card => card.localId === "153").name).to.equal("ネモ")
+    expect(cards.find(card => card.localId === "154").name).to.equal("ネモ")
+    expect(cards.find(card => card.localId === "291").name).to.equal("ピカチュウ")
+  })
+}

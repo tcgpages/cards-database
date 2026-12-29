@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "オニスズメ",
 		'zh-tw': "烈雀"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "つつく",
 			'zh-tw': "啄"
 		},
 
@@ -34,7 +36,26 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "羽が 短く 長い 距離を 飛べない。 せわしなく 動き まわって むしポケモンを ついばむ。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588038,
+				tcgplayer: 595917,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595918 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [21]
 }
 
 export default card

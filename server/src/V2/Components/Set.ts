@@ -1,4 +1,4 @@
-import type { Set as SDKSet, SetResume, SupportedLanguages } from '@tcgdex/sdk'
+import type { Set as SDKSet, SetResume } from '@tcgdex/sdk'
 import { executeQuery, type Query } from '../../libs/QueryEngine/filter'
 import { objectOmit } from '@dzeio/object-util'
 
@@ -42,9 +42,12 @@ export const sets = {
 	'zh-cn': zhcn,
 } as const
 
+// The SDK language union omits the Japanese and other Asian catalogs served here.
+type SetLanguage = keyof typeof sets
+
 type MappedSet = any // (typeof en)[number]
 
-export async function getAllSets(lang: SupportedLanguages): Promise<Array<SDKSet>> {
+export async function getAllSets(lang: SetLanguage): Promise<Array<SDKSet>> {
 	return Promise.all((sets[lang] as Array<MappedSet>).map(transformSet))
 }
 
@@ -58,16 +61,20 @@ async function transformSet(set: MappedSet): Promise<SDKSet> {
 	}
 }
 
-export async function findSets(lang: SupportedLanguages, query: Query<SDKSet>) {
+export async function findSets(lang: SetLanguage, query: Query<SDKSet>) {
 	return executeQuery(await getAllSets(lang), query).data
 }
 
-export async function findOneSet(lang: SupportedLanguages, query: Query<SDKSet>) {
-	const res = await findSets(lang, query)
-	if (res.length === 0) {
-		return undefined
-	}
-	return res[0]
+export async function findOneSet(lang: SetLanguage, query: Query<SDKSet>, rawName?: string): Promise<SDKSet | undefined> {
+	const sets = await findSets(lang, query)
+	const name = rawName ?? (typeof query.name === 'string' ? query.name : undefined)
+	if (lang !== 'ja' || !name || sets.length < 2) return sets[0]
+
+	// A deck can contain the expansion title, and empty translations can share it.
+	// Rank only exact titles among the remaining matches, preserving partial searches.
+	const key = name.toLowerCase()
+	const exact = sets.filter(set => set.name.toLowerCase() === key)
+	return exact.find(set => set.cards.length > 0) ?? exact[0] ?? sets[0]
 }
 
 export function setToBrief(set: SDKSet): SetResume {

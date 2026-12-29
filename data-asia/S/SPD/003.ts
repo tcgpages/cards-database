@@ -56,7 +56,19 @@ const card: Card = {
 
 	retreat: 0,
 	regulationMark: "F",
-	dexId: [121]
+	dexId: [121],
+	evolveFrom: { ja: "ヒトデマン" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667496,
+				tcgplayer: 594036,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

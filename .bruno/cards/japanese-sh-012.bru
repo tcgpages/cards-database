@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SH-012 printing
+  type: http
+  seq: 309
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SH-012
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SH-012
+  res.body.name: eq マルヤクデ
+  res.body.stage: eq Stage1
+  res.body.dexId[0]: eq 851
+}

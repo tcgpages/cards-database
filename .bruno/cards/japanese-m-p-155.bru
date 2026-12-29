@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-155 printing
+  type: http
+  seq: 976
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-155
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-155
+  res.body.name: eq リオル
+  res.body.hp: eq 80
+  res.body.regulationMark: eq I
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq hncl
+  res.body.attacks[0].effect: eq 次の自分の番、このポケモンは「かそくづき」が使えない。
+}

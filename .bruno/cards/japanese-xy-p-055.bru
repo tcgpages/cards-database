@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-055 printing
+  type: http
+  seq: 378
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-055
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-055
+  res.body.name: eq ゲンガーソウルリンク
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[1].foil: eq cracked-ice
+}

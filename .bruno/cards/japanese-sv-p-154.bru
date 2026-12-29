@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SV-P-154 printing
+  type: http
+  seq: 291
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV-P-154
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV-P-154
+  res.body.name: eq ネモ
+  res.body.regulationMark: eq G
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 587897
+}

@@ -1,0 +1,26 @@
+meta {
+  name: Japanese XY2-090 printing
+  type: http
+  seq: 162
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY2-090
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY2-090
+  res.body.name: eq メガガルーラEX
+  res.body.dexId[0]: eq 115
+  res.body.hp: eq 230
+  res.body.rarity: eq Secret Rare
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564393
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 603363
+  res.body.attacks[0].name: eq ガンガンパンチ
+}

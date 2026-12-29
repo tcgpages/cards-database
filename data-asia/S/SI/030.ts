@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "シズクモ",
 		'zh-tw': "滴蛛"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "むしくい",
 			'zh-tw': "蟲咬"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "普段は 水の 中で 生活 しているが エサを 探しに 陸に 上がるときは 水泡を かぶる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587740,
+				tcgplayer: 595556,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [751]
 }
 
 export default card

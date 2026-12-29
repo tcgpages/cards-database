@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S3a-092 printing
+  type: http
+  seq: 95
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S3a-092
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S3a-092
+  res.body.name: eq ヤレユータン
+  res.body.dexId[0]: eq 765
+  res.body.hp: eq 120
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 571958
+  res.body.abilities[0].name: eq さるぢえ
+  res.body.attacks[0].name: eq はりたおす
+}

@@ -10,7 +10,9 @@ const card: Card = {
 	},
 
 	illustrator: "Toshinao Aoki",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [201],
 	hp: 180,
 	types: ["Psychic"],
 	stage: "Basic",

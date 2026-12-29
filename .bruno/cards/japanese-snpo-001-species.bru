@@ -1,0 +1,18 @@
+meta {
+  name: Japanese SNPo-001 species
+  type: http
+  seq: 440
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SNPo-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SNPo-001
+  res.body.name: eq オンバーン
+  res.body.dexId[0]: eq 715
+}

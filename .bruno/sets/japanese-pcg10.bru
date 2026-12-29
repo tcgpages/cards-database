@@ -1,0 +1,31 @@
+meta {
+  name: Japanese PCG10 checklist
+  type: http
+  seq: 222
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PCG10
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG10
+  res.body.name: eq ワールドチャンピオンズパック
+  res.body.cardCount.official: eq 108
+  res.body.cardCount.total: eq 108
+  res.body.cards.length: eq 108
+}
+
+tests {
+  test("Japanese PCG10 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 108 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PCG10-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("タネボー")
+    expect(cards.find(card => card.localId === "108").name).to.equal("基本闘エネルギー")
+    expect(cards.find(card => card.localId === "005").name).to.equal("ユレイドル")
+  })
+}

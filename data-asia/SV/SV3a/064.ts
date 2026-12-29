@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "rika",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [458],
 	hp: 30,

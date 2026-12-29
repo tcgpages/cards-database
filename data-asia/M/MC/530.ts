@@ -20,7 +20,8 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "おおぶりスイング 240-" },
+			name: { ja: "おおぶりスイング" },
+			damage: "240-",
 			cost: ["Metal"],
 			effect: {
 				ja: "相手のバトルポケモンについているエネルギーの数×60ダメージぶん、このワザのダメージは小さくなる。",

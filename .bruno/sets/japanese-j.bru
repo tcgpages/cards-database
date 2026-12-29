@@ -1,0 +1,30 @@
+meta {
+  name: Japanese J checklist
+  type: http
+  seq: 506
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/J
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq J
+  res.body.name: eq J プロモカード
+  res.body.cardCount.official: eq 0
+  res.body.cardCount.total: eq 2
+  res.body.cards.length: eq 2
+}
+
+tests {
+  test("Japanese J has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 2 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "J-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("時を超えたセレビィ")
+    expect(cards.find(card => card.localId === "002").name).to.equal("ラティアスとラティオス")
+  })
+}

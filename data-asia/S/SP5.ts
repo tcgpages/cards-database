@@ -17,4 +17,13 @@ const set: Set = {
 	}
 }
 
+const ja: Set = {
+	id: set.id,
+	name: { ja: "スペシャルカードセット ミュウツーV-UNION、ゲッコウガV-UNION、ザシアンV-UNION" },
+	serie: serie,
+	cardCount: { official: 13 },
+	releaseDate: { ja: "2021-08-20" },
+}
+
+export const localized = { ja }
 export default set

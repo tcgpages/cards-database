@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゾウドウ",
 		'zh-tw': "銅象"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Metal"],
 
 	description: {
+		ja: "力仕事なら お任せ。 銅の 体は 雨で 錆び 鮮やかな 緑に 変わる。",
 		'zh-tw': "擅長需要力氣的工作。 銅質的身體會因雨水而生鏽， 轉變成鮮豔的綠色。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ころがる",
 			'zh-tw': "滾動"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "10まんばりき",
 			'zh-tw': "十萬馬力"
 		},
 
 		effect: {
+			ja: "このポケモンにも20ダメージ。",
 			'zh-tw': "這隻寶可夢也受到20點傷害。"
 		},
 
@@ -50,7 +55,19 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588021,
+				tcgplayer: 595896,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [878]
 }
 
 export default card

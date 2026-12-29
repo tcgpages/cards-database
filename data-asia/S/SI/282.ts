@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "バルチャイ",
 		'zh-tw': "禿鷹丫頭"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "するどいはね",
 			'zh-tw': "銳利羽"
 		},
 
@@ -23,10 +25,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "エアスラッシュ",
 			'zh-tw': "空氣斬"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを1個選び、トラッシュする。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -45,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "すぐに 大きく 育つので お尻の 骸骨は 巣の 中で お下がりとして 使いまわされる。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587992,
+				tcgplayer: 595861,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [629]
 }
 
 export default card

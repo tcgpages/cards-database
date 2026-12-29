@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details S11-119
+  type: http
+  seq: 866
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S11-119
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S11-119
+  res.body.name: eq ドラピオンVSTAR
+  res.body.attacks[0].name: eq ビッグバンアーム
+  res.body.attacks[0].damage: eq 250-
+}

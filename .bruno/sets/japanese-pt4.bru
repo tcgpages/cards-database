@@ -1,0 +1,32 @@
+meta {
+  name: Japanese Pt4 checklist
+  type: http
+  seq: 184
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/Pt4
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt4
+  res.body.name: eq アルセウス光臨
+  res.body.cardCount.official: eq 90
+  res.body.cardCount.total: eq 98
+  res.body.cards.length: eq 98
+}
+
+tests {
+  test("Japanese Pt4 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 90 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "Pt4-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("スピアーG")
+    expect(cards.find(card => card.localId === "090").name).to.equal("アルティメットゾーン")
+    expect(cards.find(card => card.localId === "MET").name).to.equal("基本鋼エネルギー")
+  })
+}

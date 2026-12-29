@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "シャックル",
+		ja: "ツボツボ",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "ハードシェル",
+				ja: "かたいから",
 			},
 			effect: {
 				ja: "攻撃が（あなた自身を含む）<em> </em>がシャックル<em>（脱力感と抵抗を適用した後）に40以下のダメージを与えたとき、その損傷を10に減らします（攻撃の他の影響はまだ起こります。）",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

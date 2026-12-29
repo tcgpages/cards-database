@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY-P-078 printing
+  type: http
+  seq: 372
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY-P-078
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY-P-078
+  res.body.name: eq デデンネ
+  res.body.dexId[0]: eq 702
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 601983
+}

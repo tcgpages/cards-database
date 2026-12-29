@@ -1,0 +1,57 @@
+{
+	"description": "Resolve release dates before comparing sets. Correct three Japanese Sun & Moon packs, two Japanese promotion start dates and the SM7a printed denominator.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"SM6b": {
+			"official": 66,
+			"total": 86
+		},
+		"SM7a": {
+			"official": 60,
+			"total": 73
+		},
+		"SM8b": {
+			"official": 150,
+			"total": 250
+		},
+		"M-P": {
+			"official": 0,
+			"total": 132
+		},
+		"SV-P": {
+			"official": 0,
+			"total": 288
+		}
+	},
+	"method": [
+		"Use a localized releaseDate for each shared set. Japanese dates come from the Japanese launch announcements. The Korean dates correspond to the existing Korean product names, including the ULTIMATE edition of GX Ultra Shiny.",
+		"The Japanese and Korean cards both show 060/060 on Unit Energy. Secret cards continue above 060. Keep all 73 Japanese collector IDs and leave the empty Korean checklists intact.",
+		"The first SV-P Pikachu was available with the Japanese Scarlet and Violet packaged games on 18 November 2022. The first MEGA promo pack was distributed from 1 August 2025. Keep their existing promo codes and open denominators."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/card-search/details.php/card/35221/regu/all",
+		"https://pokemoncard.co.kr/cards/detail/BS2018012060",
+		"https://pokemoncard.co.kr/cards/detail/BS2018012062",
+		"https://www.pokemon.co.jp/ex/sv/ja/lineup/220601_01/"
+	],
+	"productPages": {
+		"SM6b": {
+			"ja": "https://www.pokemon-card.com/info/2018/20180413_001155.html",
+			"ko": "https://pokemoncard.co.kr/card/137"
+		},
+		"SM7a": {
+			"ja": "https://www.pokemon-card.com/info/2018/20180629_001261.html",
+			"ko": "https://pokemoncard.co.kr/card/152"
+		},
+		"SM8b": {
+			"ja": "https://www.pokemon-card.com/info/2018/20181102_001466.html",
+			"ko": "https://pokemoncard.co.kr/card/223"
+		},
+		"M-P": {
+			"ja": "https://www.pokemon-card.com/info/005136.html"
+		},
+		"SV-P": {
+			"ja": "https://www.pokemon.co.jp/ex/sv/ja/lineup/220803_02/"
+		}
+	}
+}

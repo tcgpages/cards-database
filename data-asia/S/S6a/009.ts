@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヒメンカ",
 		'zh-tw': "幼棉棉"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "そよ風で くるくる 回りながら 楽しそうに 歌う 愛らしさに 魅せられ 育てる 人が 多い。",
 		'zh-tw': "會隨著微風一邊轉圈圈一邊愉快地唱歌。許多人因為喜歡這可愛的模樣而培育牠。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ちょっとすいとる",
 			'zh-tw': "吸取一下"
 		},
 
 		effect: {
+			ja: "このポケモンのHPを「10」回復する。",
 			'zh-tw': "將這隻寶可夢恢復「10」HP。"
 		},
 
@@ -38,7 +42,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570472 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [829]
 }
 
 export default card

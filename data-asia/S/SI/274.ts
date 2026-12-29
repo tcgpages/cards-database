@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "フシデ",
 		'zh-tw': "百足蜈蚣"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "どくばり",
 			'zh-tw': "毒針"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをどくにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【中毒】。"
 		},
 
@@ -33,7 +36,21 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "かみついて 猛毒を 与える。 天敵の 大きな とりポケモンも 体が しびれて 動けなくなる。" },
+	variants: [
+		{
+			type: "reverse",
+			thirdParty: {
+				cardmarket: 587984,
+				tcgplayer: 595849,
+			},
+			foil: "mirror",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [543]
 }
 
 export default card

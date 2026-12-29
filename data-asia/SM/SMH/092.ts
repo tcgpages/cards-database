@@ -1,0 +1,48 @@
+import { Card } from "../../../interfaces"
+import Set from "../SMH"
+
+const card: Card = {
+	set: Set,
+	name: { ja: "ディアンシー" },
+	illustrator: "TOKIYA",
+	category: "Pokemon",
+	hp: 90,
+	types: ["Fairy"],
+
+	description: { ja: "メレシーの 突然変異。 ピンク色に 輝く 体は 世界一 美しいと 言われる。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "きらめくいのり" },
+			cost: ["Fairy"],
+			effect: { ja: "自分の場のポケモン1匹から進化するカードを、自分の山札から1枚選び、そのポケモンにのせて進化させる。そして山札を切る。" },
+		},
+		{
+			name: { ja: "ダイヤストーム" },
+			damage: 30,
+			cost: ["Fairy", "Colorless"],
+			effect: { ja: "自分の妖ポケモン全員のHPを、それぞれ「30」回復する。" },
+		},
+	],
+
+	weaknesses: [{ type: "Metal", value: "×2" }],
+	resistances: [{ type: "Darkness", value: "-20" }],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 564970,
+				tcgplayer: 599308,
+			},
+		},
+	],
+	regulationMark: "A",
+	rarity: "None",
+	dexId: [719],
+}
+
+export default card

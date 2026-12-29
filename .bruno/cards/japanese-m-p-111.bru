@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-111 printing
+  type: http
+  seq: 963
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-111
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-111
+  res.body.name: eq ヒコザル
+  res.body.hp: eq 60
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq Saboteri
+  res.body.attacks[0].effect: eq コインを3回投げ、オモテの数×20ダメージ。
+}

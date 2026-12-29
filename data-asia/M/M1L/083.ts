@@ -17,7 +17,7 @@ const card: Card = {
 	variants: [{"type": "holo"}],
 
 	trainerType: "Item",
-	regulationMark: "I",
+	regulationMark: "H",
 	rarity: "Ultra Rare",
 
 	thirdParty: {

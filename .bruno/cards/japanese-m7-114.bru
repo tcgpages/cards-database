@@ -1,0 +1,29 @@
+meta {
+  name: Japanese M7-114 printing
+  type: http
+  seq: 67
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M7-114
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7-114
+  res.body.name: eq メガルカリオZex
+  res.body.category: eq Pokemon
+  res.body.rarity: eq Mega Hyper Rare
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 735498
+  res.body.hp: eq 330
+  res.body.illustrator: eq takuyoa
+  res.body.stage: eq Stage1
+  res.body.dexId[0]: eq 448
+  res.body.evolveFrom: eq リオル
+  res.body.abilities[0].name: eq ハドウシーカー
+  res.body.attacks[0].damage: eq 120+
+}

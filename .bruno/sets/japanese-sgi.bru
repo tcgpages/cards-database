@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SGI checklist
+  type: http
+  seq: 321
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SGI
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SGI
+  res.body.name: eq ハイクラスデッキ「インテレオンVMAX」
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 24
+  res.body.cards.length: eq 24
+}
+
+tests {
+  test("Japanese SGI has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 23 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SGI-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ラプラス")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "022").name).to.equal("れんげきエネルギー")
+  })
+}

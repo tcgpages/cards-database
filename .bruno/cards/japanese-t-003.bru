@@ -1,0 +1,18 @@
+meta {
+  name: Japanese T-003 printing
+  type: http
+  seq: 519
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/T-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq T-003
+  res.body.name: eq サンダース
+  res.body.evolveFrom: eq イーブイ
+}

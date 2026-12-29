@@ -45,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667524,
+				tcgplayer: 594061,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [807]
 }
 
 export default card

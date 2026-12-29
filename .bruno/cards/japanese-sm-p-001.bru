@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-001 printing
+  type: http
+  seq: 361
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-001
+  res.body.name: eq カビゴンGX
+  res.body.dexId[0]: eq 143
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 598078
+}

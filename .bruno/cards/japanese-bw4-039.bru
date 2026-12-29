@@ -1,0 +1,19 @@
+meta {
+  name: Japanese BW4-039 fossil
+  type: http
+  seq: 1030
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW4-039
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW4-039
+  res.body.name: eq プテラ
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq ひみつのコハク プテラ
+}

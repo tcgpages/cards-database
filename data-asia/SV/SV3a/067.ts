@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Atsushi Furusawa",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [595],
 	hp: 40,

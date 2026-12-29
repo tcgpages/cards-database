@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ハリテヤマ",
 		'zh-tw': "鐵掌力士"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fighting"],
 
 	description: {
+		ja: "太って 大きな ハリテヤマが 強いとは 限らない。 小柄でも 身軽で 技に 長けたものもいる。",
 		'zh-tw': "體型壯碩的鐵掌力士未必就很強。 也有體型雖小，但身輕如燕 且技巧高超的鐵掌力士存在。"
 	},
 
@@ -23,16 +25,19 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "こんじょう",
 			'zh-tw': "毅力"
 		},
 
 		effect: {
+			ja: "このポケモンが、ワザのダメージを受けてきぜつするとき、自分はコインを1回投げる。オモテなら、このポケモンはきぜつせず、残りHPが「10」の状態で場に残る。",
 			'zh-tw': "這隻寶可夢受到招式的傷害而【氣絕】時，擲1次硬幣。若為正面，則這隻寶可夢不會【氣絕】，而是以剩餘HP為「10」的狀態留在場上。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "ぶちかます",
 			'zh-tw': "頭突"
 		},
 
@@ -46,7 +51,20 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "マクノシタ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587930,
+				tcgplayer: 595786,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [297]
 }
 
 export default card

@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Taira Akitsu",
+	rarity: "Character Super Rare",
 	category: "Pokemon",
+	dexId: [445],
 	hp: 200,
 	types: ["Dragon"],
 	stage: "Basic",

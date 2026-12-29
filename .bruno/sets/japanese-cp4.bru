@@ -1,0 +1,33 @@
+meta {
+  name: Japanese CP4 checklist
+  type: http
+  seq: 175
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/CP4
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP4
+  res.body.name: eq プレミアムチャンピオンパック EX×M×BREAK
+  res.body.cardCount.official: eq 131
+  res.body.cardCount.total: eq 140
+  res.body.cards.length: eq 140
+}
+
+tests {
+  test("Japanese CP4 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 131 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "CP4-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("スピアーEX")
+    expect(cards.find(card => card.localId === "131").name).to.equal("ダブル無色エネルギー")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "FAI").name).to.equal("基本フェアリーエネルギー")
+  })
+}

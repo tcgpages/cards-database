@@ -1,0 +1,19 @@
+meta {
+  name: Japanese CLF-020 printing
+  type: http
+  seq: 284
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLF-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLF-020
+  res.body.name: eq パソコン通信
+  res.body.category: eq Trainer
+  res.body.trainerType: eq Item
+}

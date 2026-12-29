@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヤクデ",
 		'zh-tw': "燒火蚣"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "発熱した 体で 獲物を 締め上げる。 こんがり 焼けたら むしゃむしゃ いただくのだ。",
 		'zh-tw': "會用滾燙的身體勒緊獵物，等到烤得恰到好處之時，就把牠們大口大口地吃掉。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "こがす",
 			'zh-tw': "灼熱"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをやけどにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【灼傷】。"
 		},
 
@@ -37,7 +41,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569428 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [850]
 }
 
 export default card

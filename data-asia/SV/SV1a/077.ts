@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Po-Suzuki",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [668],
 	hp: 120,

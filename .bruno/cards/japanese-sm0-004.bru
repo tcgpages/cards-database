@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SM0-004 printing
+  type: http
+  seq: 125
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM0-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM0-004
+  res.body.name: eq ピカチュウ
+  res.body.category: eq Pokemon
+  res.body.rarity: eq None
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 576609
+  res.body.dexId[0]: eq 25
+}

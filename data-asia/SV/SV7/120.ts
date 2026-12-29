@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "PLANETA Yamashita",
 	category: "Pokemon",
+	dexId: [308],
 	hp: 260,
 	types: ["Fighting"],
 	stage: "Stage1",
@@ -65,7 +66,7 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "H",
-	rarity: "None",
+	rarity: "Ultra Rare",
 }
 
 export default card

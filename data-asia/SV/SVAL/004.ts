@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ラウドボーン",
 		'zh-tw': "骨紋巨聲鱷",
 		th: "ลาวด์โบน",
 		id: "Skeledirge"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Fire"],
 
 	description: {
+		ja: "優しい 歌声は 聴いた者の 魂を 癒す。 ３０００度の 炎で 敵を 焼き尽くす。",
 		'zh-tw': "溫柔的歌聲能療癒聽者的靈魂。會使用３０００度的火焰 將敵人燒成灰燼。",
 		th: "เสียงร้องเพลงที่อ่อนโยนจะช่วยเยียวยาจิตวิญญาณของผู้ฟัง เผาคู่ต่อสู้ให้เป็นจุณด้วยเปลวไฟที่ร้อน 3000 องศาเซลเซียส",
 		id: "Suara nyanyian lembut Skeledirge menenangkan jiwa orang-orang yang mendengarnya. Pokémon ini membakar hangus lawannya dengan api bersuhu 3000"
@@ -25,12 +27,14 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ねっしょう",
 			'zh-tw': "熱情歌唱",
 			th: "ร้องอย่างเมามัน",
 			id: "Menyanyi Bersemangat"
 		},
 
 		effect: {
+			ja: "自分のトラッシュから基本エネルギーを2枚まで選び、自分のポケモンに好きなようにつける。",
 			'zh-tw': "從自己的棄牌區選擇最多2張基本能量卡，以任意方式附於自己的寶可夢身上。",
 			th: "เลือกการ์ดพลังงานพื้นฐานได้สูงสุด 2 ใบจากตำแหน่งทิ้งการ์ดฝ่ายเรา ติดที่โปเกมอนฝ่ายเราตามชอบ",
 			id: "Pilih paling banyak 2 lembar Energi Dasar dari Trash sendiri, lalu kenakan sesukanya pada Pokémon sendiri."
@@ -40,12 +44,14 @@ const card: Card = {
 		cost: ["Fire"]
 	}, {
 		name: {
+			ja: "ブレイズシャウト",
 			'zh-tw': "火焰嚎叫",
 			th: "เบลซเชาต์",
 			id: "Blaze Shout"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。",
 			th: "โปเกมอนนี้ก็จะได้รับแดเมจ 30 ด้วย",
 			id: "Pokémon ini juga menerima kerusakan sejumlah 30."
@@ -61,7 +67,24 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "アチゲータ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692922,
+				tcgplayer: 591278,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "holo",
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [911]
 }
 
 export default card

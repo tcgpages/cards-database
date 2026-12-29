@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "matazo",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [522],
 	hp: 60,

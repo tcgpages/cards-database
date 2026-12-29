@@ -1,0 +1,35 @@
+meta {
+  name: Use language-specific counts for shared Japanese deck codes
+  type: http
+  seq: 776
+}
+
+get {
+  url: {{BASE_URL}}/status
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+}
+
+tests {
+  test("Each checklist uses its own total for cards and images", function () {
+    const rows = res.getBody().split("</tr>")
+    for (const [code, japanese, chinese] of [["SVHK", 53, 24], ["SVHM", 53, 24], ["SP5", 13, 4], ["SH", 59, 59]]) {
+      const row = rows.find(line => line.includes("(" + code + ")"))
+      expect(row, code).to.include("100.00% <br />(" + japanese + " / " + japanese + ")")
+      expect(row, code).to.include("100.00% <br />(" + chinese + " / " + chinese + ")")
+      expect(row, code).not.to.include("too-much")
+      const cells = Array.from(row.matchAll(/(\d+\.\d+)% <br \/>[ ]*\((\d+) \/ (\d+)\)/g))
+      expect(cells.length, code).to.be.at.least(4)
+      expect(cells.length % 2, code).to.equal(0)
+      for (let i = 0; i < cells.length; i += 2) {
+        const [, imagePercent, images, total] = cells[i + 1]
+        expect(total, code).to.equal(cells[i][3])
+        expect(imagePercent, code).to.equal((100 * Number(images) / Number(total)).toFixed(2))
+      }
+    }
+  })
+}

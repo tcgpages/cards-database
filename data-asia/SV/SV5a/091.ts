@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "MINAMINAMI Take",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [901],
 	hp: 260,
 	types: ["Colorless"],
 	stage: "Basic",

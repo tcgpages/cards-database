@@ -1,0 +1,26 @@
+meta {
+  name: Japanese L1b-062 printing
+  type: http
+  seq: 186
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L1b-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L1b-062
+  res.body.name: eq ミルタンク
+  res.body.dexId[0]: eq 241
+  res.body.hp: eq 90
+  res.body.rarity: eq Uncommon
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 670055
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 608297
+  res.body.attacks[0].name: eq モーモーしぼり
+}

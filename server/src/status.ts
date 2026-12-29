@@ -368,8 +368,9 @@ export default express.Router()
 
 						// find the set in the first available language (Should be English globally)
 						const setTotal = await findOneSet(data[0] as 'en', { id: setId })
-						let str = '<tr>' + `<td>${setTotal?.name} (${setId}) <br />${setTotal?.cardCount.total ?? 1} cards</td>`
-						// let str = '<tr>' + `<td>${setId})</td>`
+						const label = `${setTotal?.name} (${setId})`
+						let str = ''
+						let separateChecklist = false
 
 						// Loop through every languages
 						const l = objectKeys(langs)
@@ -379,7 +380,7 @@ export default express.Router()
 							let stats: any = langs[it]
 
 							// Get the stats we want
-							const item = stats.sets[serieId]?.[setId] as {count: number, images: number} | undefined
+							const item = stats.sets[serieId]?.[setId] as {count: number, images: number, localTotal?: number} | undefined
 
 							// if item dont exist for the language skip it
 							if (!item) {
@@ -387,19 +388,19 @@ export default express.Router()
 								return
 							}
 
-							// Calculate percentages and status
-							const percent = 100 * item.count / (setTotal?.cardCount.total ?? 1)
-							const imgPercent = 100 * item.images / (setTotal?.cardCount.total ?? 1)
-							// const percent = 100 //100 * item.count / (setTotal?.cardCount.total ?? 1)
-							// const imgPercent = 100 //100 * item.images / (setTotal?.cardCount.total ?? 1)
+							const total = item.localTotal ?? setTotal?.cardCount.total ?? 1
+							const percent = total ? 100 * item.count / total : 0
+							const imgPercent = total ? 100 * item.images / total : 0
+							const denominator = item.localTotal === undefined ? '' : ' / ' + total
+							if (item.localTotal !== undefined) separateChecklist = true
 
 							// append to string :D
-							str +=`<td class="${percent > 100 ? 'too-much' : percent === 100 ? '' : percent === 0 ? 'empty' : 'missing-cards'}">${percent.toFixed(2)}% <br />(${item.count})</td>
-							<td class="${imgPercent > 100 ? 'too-much' : imgPercent === 100 ? '' : imgPercent === 0 ? 'empty' : 'missing-img'}">${imgPercent.toFixed(2)}% <br />(${item.images})</td>`
+							str +=`<td class="${percent > 100 ? 'too-much' : percent === 100 ? '' : percent === 0 ? 'empty' : 'missing-cards'}">${percent.toFixed(2)}% <br />(${item.count}${denominator})</td>
+							<td class="${imgPercent > 100 ? 'too-much' : imgPercent === 100 ? '' : imgPercent === 0 ? 'empty' : 'missing-img'}">${imgPercent.toFixed(2)}% <br />(${item.images}${denominator})</td>`
 						})
 
-						// finish Row
-						return str + '</tr>'
+						const size = separateChecklist ? 'Totals by language' : `${setTotal?.cardCount.total ?? 1} cards`
+						return `<tr><td>${label} <br />${size}</td>${str}</tr>`
 					}))).join('')}
 				</tbody>
 			`}))).join('')}

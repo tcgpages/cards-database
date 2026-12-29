@@ -1,0 +1,18 @@
+meta {
+  name: Japanese DPt-P-unnumbered-24351 printing
+  type: http
+  seq: 762
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-P-unnumbered-24351
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-P-unnumbered-24351
+  res.body.name: eq トロピカルウインド
+  res.body.variants_detailed[0].stamp[0]: eq worlds-2009
+}

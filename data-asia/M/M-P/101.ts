@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "やどりぎのタネ" },
+			effect: { ja: "このポケモンのHPを「10」回復する。" },
 			damage: 10,
 			cost: ["Grass"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [1],
 };

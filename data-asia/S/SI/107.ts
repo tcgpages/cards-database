@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゲッコウガV",
 		'zh-tw': "甲賀忍蛙V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "みずきり",
 			'zh-tw': "水漂"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Water", "Colorless"]
 	}, {
 		name: {
+			ja: "しゅりけんらんぶ",
 			'zh-tw': "手裏劍亂舞"
 		},
 
 		effect: {
+			ja: "コインを3回投げ、オモテの数×80ダメージ。",
 			'zh-tw': "擲3次硬幣，造成正面出現的次數×80點傷害。"
 		},
 
@@ -41,7 +45,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587817,
+				tcgplayer: 595646,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [658]
 }
 
 export default card

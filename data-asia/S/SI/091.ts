@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "マンタイン",
 		'zh-tw': "巨翅飛魚"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "とびはねる",
 			'zh-tw': "彈跳"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。"
 		},
 
@@ -27,6 +30,7 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "スプラッシュ",
 			'zh-tw': "飛濺"
 		},
 
@@ -40,7 +44,26 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "悠然と 海を 泳ぐ。 食べ残しを 狙った テッポウオが くっついていても 気にしていない。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587801,
+				tcgplayer: 595626,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595627 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [226]
 }
 
 export default card

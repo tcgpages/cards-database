@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details MC-013
+  type: http
+  seq: 862
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MC-013
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MC-013
+  res.body.name: eq モジャンボ
+  res.body.attacks[0].name: eq おおいかぶさる
+  res.body.attacks[0].damage: eq 150-
+}

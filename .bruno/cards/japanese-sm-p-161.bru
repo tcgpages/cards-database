@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SM-P-161 evolution
+  type: http
+  seq: 369
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM-P-161
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM-P-161
+  res.body.name: eq アローラ ラッタGX
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq アローラ コラッタ
+}

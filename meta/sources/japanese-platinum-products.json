@@ -1,0 +1,1722 @@
+{
+	"description": "Japanese DP, Platinum and LEGEND decks, collection packs, film cards and Pokémon Scramble.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"DPs-Sd": {
+			"official": 14,
+			"total": 14
+		},
+		"DPs-Sg": {
+			"official": 14,
+			"total": 14
+		},
+		"DPt-EPd": {
+			"official": 13,
+			"total": 13
+		},
+		"DPt-EPg": {
+			"official": 13,
+			"total": 13
+		},
+		"DPt-EPp": {
+			"official": 13,
+			"total": 13
+		},
+		"DPt-GBhi": {
+			"official": 13,
+			"total": 13
+		},
+		"DPt-GBpi": {
+			"official": 15,
+			"total": 15
+		},
+		"DPt-GBpo": {
+			"official": 15,
+			"total": 15
+		},
+		"DPt-GBna": {
+			"official": 14,
+			"total": 14
+		},
+		"DPt2-Se": {
+			"official": 18,
+			"total": 18
+		},
+		"DPt2-Sg": {
+			"official": 18,
+			"total": 18
+		},
+		"DPt3-Sl": {
+			"official": 16,
+			"total": 16
+		},
+		"DPt3-Sg": {
+			"official": 16,
+			"total": 16
+		},
+		"PtM": {
+			"official": 12,
+			"total": 12
+		},
+		"PtR": {
+			"official": 12,
+			"total": 12
+		},
+		"PtS": {
+			"official": 12,
+			"total": 12
+		},
+		"DPt4-Sgf": {
+			"official": 17,
+			"total": 17
+		},
+		"DPt4-Slp": {
+			"official": 17,
+			"total": 17
+		},
+		"Ran": {
+			"official": 16,
+			"total": 19
+		},
+		"DPt-MRP09": {
+			"official": 22,
+			"total": 30
+		},
+		"Bk": {
+			"official": 10,
+			"total": 10
+		},
+		"Bb": {
+			"official": 9,
+			"total": 9
+		},
+		"Br": {
+			"official": 11,
+			"total": 11
+		},
+		"Bd": {
+			"official": 10,
+			"total": 10
+		},
+		"El": {
+			"official": 15,
+			"total": 15
+		},
+		"Em": {
+			"official": 14,
+			"total": 14
+		},
+		"L2-Sh": {
+			"official": 19,
+			"total": 19
+		},
+		"L2-Sb": {
+			"official": 19,
+			"total": 19
+		}
+	},
+	"method": [
+		"Keep the printed PtM, PtR and PtS marks in the DPt series. The Japanese product listings also use CPm, CPr and CPs for their image folders. Where a common symbol would collide across checklists, use the official Japanese logo IDs, including the lower-case deck suffixes on Bk, Bb, Br, Bd, El, Em, L2-Sh and L2-Sb. The source manifest links those logos. Use the established three-digit local IDs.",
+		"Match all numbered Japanese card records by collector number, species, print and title. Keep the printed SP and LV.X designations. On dual-finish cards, the two Japanese records have identical gameplay and title. Use a single number with the documented printings.",
+		"Keep the 016 denominator on Ran through 019. Use the original 022 denominator and eight unnumbered Asian Energy keys for the 2009 movie pack. Omit the incompatible Togekiss and Arceus HP listings, the misspelled Professor Rowan product and the unresolved Technical Machine listing."
+	],
+	"checklists": [
+		"https://www.pokemimi.com/box/1st-8ab554/",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"giratina-vs-dialga-deck-kit-dialga": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/giratina-vs-dialga-deck-kit-dialga.json",
+				"sha256": "502ec35700d6a10b0137270ce0d44bf5597a032e4e3fe4a48e18de86eda9a994"
+			},
+			"giratina-vs-dialga-deck-kit-giratina": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/giratina-vs-dialga-deck-kit-giratina.json",
+				"sha256": "e547fd48b754ba5557ee396979c09e3a42532884bf280f8bd5011e04269996a0"
+			},
+			"dpt-entry-pack-dialga": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-entry-pack-dialga.json",
+				"sha256": "928ea2b0714c8bd78a9641d614a7353e11a279fc559c23eedc0b8b5bf7d0ffb7"
+			},
+			"dpt-entry-pack-giratina": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-entry-pack-giratina.json",
+				"sha256": "1e4a5ac39127a2443727b822c0cf6fd8a828a7d3ee21b33181d73391e0710770"
+			},
+			"dpt-entry-pack-palkia": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-entry-pack-palkia.json",
+				"sha256": "599cf601931be4b759d55c4a3a5fce32449b3f9fbbcd8c687b5911bc6c9e193c"
+			},
+			"dpt-gift-box-chimchar": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-gift-box-chimchar.json",
+				"sha256": "097bc19f6800b047f951b3c20058b1723a3e49d79ecf83836668e253f66f372e"
+			},
+			"dpt-gift-box-pikachu": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-gift-box-pikachu.json",
+				"sha256": "870c27d7edea912d8b934fd7c8c9fd51d9a23b47ff28e4a3885360e0b9f18b20"
+			},
+			"dpt-gift-box-piplup": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-gift-box-piplup.json",
+				"sha256": "b79ad9b3797f3b196d9de3a88396475887b1c1e5941d7272ed8606ac18f5407b"
+			},
+			"dpt-gift-box-turtwig": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/dpt-gift-box-turtwig.json",
+				"sha256": "f385eea2f488441914e2b0645d5abbcf3dcc81376ab8dce11efbf0768436fe51"
+			},
+			"infernape-vs-gallade-sp-deck-kit-gallade": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/infernape-vs-gallade-sp-deck-kit-gallade.json",
+				"sha256": "31863404f0ec9b1eb0476db430c9e8c10610dce4dab1018f2ca36d911ccd4871"
+			},
+			"infernape-vs-gallade-sp-deck-kit-infernape": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/infernape-vs-gallade-sp-deck-kit-infernape.json",
+				"sha256": "6b59eea3a2da71b3e02b5b6df257e03ee0a631d7dfc1a381b74fb68cf7be7454"
+			},
+			"garchomp-vs-charizard-sp-deck-kit-charizard": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/garchomp-vs-charizard-sp-deck-kit-charizard.json",
+				"sha256": "6c60a1b94fc9bf54adaccba9000a96e6e65230568ad3c424b0991b83d85db96a"
+			},
+			"garchomp-vs-charizard-sp-deck-kit-garchomp": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/garchomp-vs-charizard-sp-deck-kit-garchomp.json",
+				"sha256": "91da11929630a0b141dcde5e21655ae1603d8babff92469eb0dc67002cce7c5d"
+			},
+			"mewtwo-lv-x-collection-pack": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mewtwo-lv-x-collection-pack.json",
+				"sha256": "76b2130423ca6b6cf775b5ea4b6f469226a8a9d89cb2e3420272cc0b7ffc4c4e"
+			},
+			"regigigas-lv-x-collection-pack": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/regigigas-lv-x-collection-pack.json",
+				"sha256": "d94c033d09e20fa86e287be99ab4d62206478e2c810a8530f44b9ce90ae7957f"
+			},
+			"shaymin-lv-x-collection-pack": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/shaymin-lv-x-collection-pack.json",
+				"sha256": "86bc267c51da1d0d748484d942fd571d2cceeaf79a6c5c18c96c7d804842f11c"
+			},
+			"arceus-lv-x-deck-grass-fire": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/arceus-lv-x-deck-grass-fire.json",
+				"sha256": "1d604c27e6b61739fa6d213f9b0007d1e0be35bdd46f59d151dfd5b0116a097e"
+			},
+			"arceus-lv-x-deck-lightning-psychic": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/arceus-lv-x-deck-lightning-psychic.json",
+				"sha256": "c03f083345599e15de729c52fadefd124e2eb3a09884c023013abdae6a259228"
+			},
+			"melee-pokemon-scramble": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/melee-pokemon-scramble.json",
+				"sha256": "3f62911510a253f78ba4d1271af5bd24da7aa10c320d2dc74f1c98fe5cd66a1b"
+			},
+			"movie-commemoration-random-pack": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/movie-commemoration-random-pack.json",
+				"sha256": "063ecc9e7570c865bbac7222bad3345d5e3ec065e085454d17b4aefbae01233c"
+			},
+			"battle-starter-deck-blastoise": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-starter-deck-blastoise.json",
+				"sha256": "80f8e20ab9d506ade3a3174bb9caaef9f0505eeff4a529e33fd7d5b8f5cd0a78"
+			},
+			"battle-starter-deck-magmortar": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-starter-deck-magmortar.json",
+				"sha256": "c09766b344a7967c5950ca05873a1c7b19c443caf8356829cc88085e43794b8e"
+			},
+			"battle-starter-deck-raichu": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-starter-deck-raichu.json",
+				"sha256": "5d1add9fed63d4e35279bc89a8db1f1f92babb77453d89cc12109ff0e7400cfd"
+			},
+			"battle-starter-deck-torterra": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/battle-starter-deck-torterra.json",
+				"sha256": "bbe78adf86476e6aeb75e01b30568d6c517ff78999d6b253a88f031d64495a61"
+			},
+			"leafeon-vs-metagross-expert-deck-leafeon": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/leafeon-vs-metagross-expert-deck-leafeon.json",
+				"sha256": "a6fdc89d0b56e09e687531e34bae326f393c875ba8874fe42e26d0581bf866dd"
+			},
+			"leafeon-vs-metagross-expert-deck-metagross": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/leafeon-vs-metagross-expert-deck-metagross.json",
+				"sha256": "757c8acd5a773dad726d9c81e1cc84c69edad6f4782531a025810f0d374afe96"
+			},
+			"steelix-constructed-standard-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/steelix-constructed-standard-deck.json",
+				"sha256": "d30331b4d715a7c62b042f1039cddd34d22be4262346a5dfc7c0ad05d7b5385d"
+			},
+			"tyranitar-constructed-standard-deck": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/tyranitar-constructed-standard-deck.json",
+				"sha256": "c6b0a7d3d8dba3c70220ec1aa1eb860a57cb0cd47207cac82259b25e1c986527"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"DPs-Sd": "https://tcgcsv.com/tcgplayer/85/24045/products",
+		"DPs-Sg": "https://tcgcsv.com/tcgplayer/85/24046/products",
+		"DPt-EPd": "https://tcgcsv.com/tcgplayer/85/24042/products",
+		"DPt-EPg": "https://tcgcsv.com/tcgplayer/85/24043/products",
+		"DPt-EPp": "https://tcgcsv.com/tcgplayer/85/24044/products",
+		"DPt-GBhi": "https://tcgcsv.com/tcgplayer/85/24035/products",
+		"DPt-GBpi": "https://tcgcsv.com/tcgplayer/85/24036/products",
+		"DPt-GBpo": "https://tcgcsv.com/tcgplayer/85/24037/products",
+		"DPt-GBna": "https://tcgcsv.com/tcgplayer/85/24038/products",
+		"DPt2-Se": "https://tcgcsv.com/tcgplayer/85/24031/products",
+		"DPt2-Sg": "https://tcgcsv.com/tcgplayer/85/24030/products",
+		"DPt3-Sl": "https://tcgcsv.com/tcgplayer/85/24033/products",
+		"DPt3-Sg": "https://tcgcsv.com/tcgplayer/85/24032/products",
+		"PtM": "https://tcgcsv.com/tcgplayer/85/24004/products",
+		"PtR": "https://tcgcsv.com/tcgplayer/85/24005/products",
+		"PtS": "https://tcgcsv.com/tcgplayer/85/24006/products",
+		"DPt4-Sgf": "https://tcgcsv.com/tcgplayer/85/24054/products",
+		"DPt4-Slp": "https://tcgcsv.com/tcgplayer/85/24055/products",
+		"Ran": "https://tcgcsv.com/tcgplayer/85/24151/products",
+		"DPt-MRP09": "https://tcgcsv.com/tcgplayer/85/24144/products",
+		"Bk": "https://tcgcsv.com/tcgplayer/85/24056/products",
+		"Bb": "https://tcgcsv.com/tcgplayer/85/24057/products",
+		"Br": "https://tcgcsv.com/tcgplayer/85/24058/products",
+		"Bd": "https://tcgcsv.com/tcgplayer/85/24059/products",
+		"El": "https://tcgcsv.com/tcgplayer/85/24028/products",
+		"Em": "https://tcgcsv.com/tcgplayer/85/24029/products",
+		"L2-Sh": "https://tcgcsv.com/tcgplayer/85/24080/products",
+		"L2-Sb": "https://tcgcsv.com/tcgplayer/85/24081/products"
+	},
+	"cards": {
+		"DPs-Sd-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19025",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPs-Sd.gif",
+			"release": "ポケモンカードゲームDP 対戦スターターパック「ギラティナVSディアルガ」(ディアルガデッキ)",
+			"sourceFront": "2fc2acfb370cb286b28853d9a21750ee"
+		},
+		"DPs-Sd-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19027"
+		},
+		"DPs-Sd-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19029"
+		},
+		"DPs-Sd-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19031"
+		},
+		"DPs-Sd-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19033"
+		},
+		"DPs-Sd-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19035"
+		},
+		"DPs-Sd-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19037"
+		},
+		"DPs-Sd-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19039"
+		},
+		"DPs-Sd-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19041"
+		},
+		"DPs-Sd-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19042"
+		},
+		"DPs-Sd-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19043"
+		},
+		"DPs-Sd-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19044"
+		},
+		"DPs-Sd-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19045"
+		},
+		"DPs-Sd-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19047"
+		},
+		"DPs-Sg-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19000",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPs-Sg.gif",
+			"release": "ポケモンカードゲームDP 対戦スターターパック「ギラティナVSディアルガ」(ギラティナデッキ)",
+			"sourceFront": "878dd075cdf181c08b0dc55e5d2b74c0"
+		},
+		"DPs-Sg-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19002"
+		},
+		"DPs-Sg-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19004"
+		},
+		"DPs-Sg-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19006"
+		},
+		"DPs-Sg-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19008"
+		},
+		"DPs-Sg-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19010"
+		},
+		"DPs-Sg-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19012"
+		},
+		"DPs-Sg-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19014"
+		},
+		"DPs-Sg-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19017"
+		},
+		"DPs-Sg-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19018"
+		},
+		"DPs-Sg-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19019"
+		},
+		"DPs-Sg-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19020"
+		},
+		"DPs-Sg-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19021"
+		},
+		"DPs-Sg-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/19023"
+		},
+		"DPt-EPd-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21022",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-EPd.gif",
+			"release": "ポケモンカードゲームDPt エントリーパック(ディアルガデッキ)",
+			"sourceFront": "711cd660f608169a3b5d169198f5e3ca"
+		},
+		"DPt-EPd-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21024"
+		},
+		"DPt-EPd-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21026"
+		},
+		"DPt-EPd-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21028"
+		},
+		"DPt-EPd-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21030"
+		},
+		"DPt-EPd-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21032"
+		},
+		"DPt-EPd-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21034"
+		},
+		"DPt-EPd-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21036"
+		},
+		"DPt-EPd-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21038"
+		},
+		"DPt-EPd-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21039"
+		},
+		"DPt-EPd-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21040"
+		},
+		"DPt-EPd-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21041"
+		},
+		"DPt-EPd-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21042"
+		},
+		"DPt-EPg-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21001",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-EPg.gif",
+			"release": "ポケモンカードゲームDPt エントリーパック(ギラティナデッキ)",
+			"sourceFront": "f94ec5365a97d361b637afbaa5374883"
+		},
+		"DPt-EPg-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21003"
+		},
+		"DPt-EPg-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21005"
+		},
+		"DPt-EPg-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21007"
+		},
+		"DPt-EPg-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21009"
+		},
+		"DPt-EPg-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21011"
+		},
+		"DPt-EPg-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21013"
+		},
+		"DPt-EPg-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21015"
+		},
+		"DPt-EPg-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21017"
+		},
+		"DPt-EPg-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21018"
+		},
+		"DPt-EPg-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21019"
+		},
+		"DPt-EPg-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21020"
+		},
+		"DPt-EPg-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21021"
+		},
+		"DPt-EPp-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21043",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-EPp.gif",
+			"release": "ポケモンカードゲームDPt エントリーパック(パルキアデッキ)",
+			"sourceFront": "c4b2c5003ac20e6975475ddc59c8475b"
+		},
+		"DPt-EPp-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21045"
+		},
+		"DPt-EPp-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21047"
+		},
+		"DPt-EPp-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21049"
+		},
+		"DPt-EPp-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21051"
+		},
+		"DPt-EPp-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21053"
+		},
+		"DPt-EPp-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21055"
+		},
+		"DPt-EPp-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21057"
+		},
+		"DPt-EPp-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21059"
+		},
+		"DPt-EPp-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21060"
+		},
+		"DPt-EPp-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21061"
+		},
+		"DPt-EPp-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21062"
+		},
+		"DPt-EPp-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21063"
+		},
+		"DPt-GBhi-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21501",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-GBhi.gif",
+			"release": "ポケモンカードゲームDPtギフトボックス（ヒコザルデッキ）",
+			"sourceFront": "7578c5c2be8bc58a1076a61bc0c825cc"
+		},
+		"DPt-GBhi-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21503"
+		},
+		"DPt-GBhi-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21505"
+		},
+		"DPt-GBhi-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21507"
+		},
+		"DPt-GBhi-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21508"
+		},
+		"DPt-GBhi-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21510"
+		},
+		"DPt-GBhi-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21511"
+		},
+		"DPt-GBhi-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21512"
+		},
+		"DPt-GBhi-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21514"
+		},
+		"DPt-GBhi-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21516"
+		},
+		"DPt-GBhi-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21518"
+		},
+		"DPt-GBhi-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21520"
+		},
+		"DPt-GBhi-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21521"
+		},
+		"DPt-GBpi-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21570",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-GBpi.gif",
+			"release": "ポケモンカードゲームDPtギフトボックス（ピカチュウデッキ）",
+			"sourceFront": "5fd88abe42dacbf99c3d668e4b043d23"
+		},
+		"DPt-GBpi-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21572"
+		},
+		"DPt-GBpi-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21574"
+		},
+		"DPt-GBpi-004": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/21576"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/21577"
+				}
+			]
+		},
+		"DPt-GBpi-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21578"
+		},
+		"DPt-GBpi-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21580"
+		},
+		"DPt-GBpi-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21582"
+		},
+		"DPt-GBpi-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21584"
+		},
+		"DPt-GBpi-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21586"
+		},
+		"DPt-GBpi-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21594"
+		},
+		"DPt-GBpi-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21595"
+		},
+		"DPt-GBpi-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21596"
+		},
+		"DPt-GBpi-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21597"
+		},
+		"DPt-GBpi-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21598"
+		},
+		"DPt-GBpi-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21599"
+		},
+		"DPt-GBpo-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21545",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-GBpo.gif",
+			"release": "ポケモンカードゲームDPtギフトボックス（ポッチャマデッキ）",
+			"sourceFront": "84fb4485a8a3d2563dfbdbe5fd8e6f01"
+		},
+		"DPt-GBpo-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21547"
+		},
+		"DPt-GBpo-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21549"
+		},
+		"DPt-GBpo-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21551"
+		},
+		"DPt-GBpo-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21553"
+		},
+		"DPt-GBpo-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21555"
+		},
+		"DPt-GBpo-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21557"
+		},
+		"DPt-GBpo-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21559"
+		},
+		"DPt-GBpo-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21561"
+		},
+		"DPt-GBpo-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21562"
+		},
+		"DPt-GBpo-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21564"
+		},
+		"DPt-GBpo-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21565"
+		},
+		"DPt-GBpo-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21566"
+		},
+		"DPt-GBpo-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21567"
+		},
+		"DPt-GBpo-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21568"
+		},
+		"DPt-GBna-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21522",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-GBna.gif",
+			"release": "ポケモンカードゲームDPtギフトボックス（ナエトルデッキ）",
+			"sourceFront": "b7f7073813a4e3b3bf65a5668a0e1f4d"
+		},
+		"DPt-GBna-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21524"
+		},
+		"DPt-GBna-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21526"
+		},
+		"DPt-GBna-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21528"
+		},
+		"DPt-GBna-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21530"
+		},
+		"DPt-GBna-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21532"
+		},
+		"DPt-GBna-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21534"
+		},
+		"DPt-GBna-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21536"
+		},
+		"DPt-GBna-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21538"
+		},
+		"DPt-GBna-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21539"
+		},
+		"DPt-GBna-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21541"
+		},
+		"DPt-GBna-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21542"
+		},
+		"DPt-GBna-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21543"
+		},
+		"DPt-GBna-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/21544"
+		},
+		"DPt2-Se-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22033",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt2-Se.gif",
+			"release": "ポケモンカードゲームDPt 対戦スターターパックSP「ゴウカザルVSエルレイド」（エルレイドデッキ）",
+			"sourceFront": "5ca05b1d05343de8a9fea8b5a79c70a5"
+		},
+		"DPt2-Se-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22035"
+		},
+		"DPt2-Se-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22037"
+		},
+		"DPt2-Se-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22039"
+		},
+		"DPt2-Se-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22041"
+		},
+		"DPt2-Se-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22043"
+		},
+		"DPt2-Se-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22045"
+		},
+		"DPt2-Se-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22047"
+		},
+		"DPt2-Se-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22049"
+		},
+		"DPt2-Se-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22052"
+		},
+		"DPt2-Se-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22054"
+		},
+		"DPt2-Se-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22055"
+		},
+		"DPt2-Se-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22056"
+		},
+		"DPt2-Se-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22057"
+		},
+		"DPt2-Se-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22058"
+		},
+		"DPt2-Se-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22060"
+		},
+		"DPt2-Se-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22062"
+		},
+		"DPt2-Se-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22064"
+		},
+		"DPt2-Sg-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22001",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt2-Sg.gif",
+			"release": "ポケモンカードゲームDPt 対戦スターターパックSP「ゴウカザルVSエルレイド」（ゴウカザルデッキ）",
+			"sourceFront": "8a10d13427ef949d352708805902a801"
+		},
+		"DPt2-Sg-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22003"
+		},
+		"DPt2-Sg-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22005"
+		},
+		"DPt2-Sg-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22007"
+		},
+		"DPt2-Sg-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22010"
+		},
+		"DPt2-Sg-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22012"
+		},
+		"DPt2-Sg-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22014"
+		},
+		"DPt2-Sg-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22016"
+		},
+		"DPt2-Sg-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22018"
+		},
+		"DPt2-Sg-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22020"
+		},
+		"DPt2-Sg-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22022"
+		},
+		"DPt2-Sg-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22023"
+		},
+		"DPt2-Sg-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22024"
+		},
+		"DPt2-Sg-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22025"
+		},
+		"DPt2-Sg-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22026"
+		},
+		"DPt2-Sg-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22028"
+		},
+		"DPt2-Sg-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22030"
+		},
+		"DPt2-Sg-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/22032"
+		},
+		"DPt3-Sl-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23028",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt3-Sl.gif",
+			"release": "ポケモンカードゲームDPt 対戦スターターパックSP「ガブリアスVSリザードン」（リザードンデッキ）",
+			"sourceFront": "dd7a1f9225f36666add6d20a96888653"
+		},
+		"DPt3-Sl-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23030"
+		},
+		"DPt3-Sl-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23033"
+		},
+		"DPt3-Sl-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23035"
+		},
+		"DPt3-Sl-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23037"
+		},
+		"DPt3-Sl-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23039"
+		},
+		"DPt3-Sl-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23041"
+		},
+		"DPt3-Sl-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23043"
+		},
+		"DPt3-Sl-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23045"
+		},
+		"DPt3-Sl-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23046"
+		},
+		"DPt3-Sl-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23047"
+		},
+		"DPt3-Sl-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23048"
+		},
+		"DPt3-Sl-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23049"
+		},
+		"DPt3-Sl-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23050"
+		},
+		"DPt3-Sl-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23052"
+		},
+		"DPt3-Sl-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23054"
+		},
+		"DPt3-Sg-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23001",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt3-Sg.gif",
+			"release": "ポケモンカードゲームDPt 対戦スターターパックSP「ガブリアスVSリザードン」（ガブリアスデッキ）",
+			"sourceFront": "6007cbad3c4c5250f00e71b7d6419e2b"
+		},
+		"DPt3-Sg-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23003"
+		},
+		"DPt3-Sg-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23005"
+		},
+		"DPt3-Sg-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23007"
+		},
+		"DPt3-Sg-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23009"
+		},
+		"DPt3-Sg-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23011"
+		},
+		"DPt3-Sg-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23013"
+		},
+		"DPt3-Sg-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23016",
+			"sourceFront": "19cc051e329e6311bb7fc9e9e57903c7"
+		},
+		"DPt3-Sg-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23018"
+		},
+		"DPt3-Sg-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23019"
+		},
+		"DPt3-Sg-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23020"
+		},
+		"DPt3-Sg-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23021"
+		},
+		"DPt3-Sg-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23022"
+		},
+		"DPt3-Sg-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23023"
+		},
+		"DPt3-Sg-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23025"
+		},
+		"DPt3-Sg-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23027"
+		},
+		"PtM-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23551",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/CPm.gif",
+			"release": "ポケモンカードゲーム　コレクションパック　ミュウツーLV.X",
+			"sourceFront": "b327be674d7f82512d42ff97db772d45"
+		},
+		"PtM-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23553"
+		},
+		"PtM-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23555"
+		},
+		"PtM-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23557"
+		},
+		"PtM-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23559"
+		},
+		"PtM-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23561"
+		},
+		"PtM-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23564"
+		},
+		"PtM-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23566"
+		},
+		"PtM-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23568"
+		},
+		"PtM-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23570"
+		},
+		"PtM-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23573"
+		},
+		"PtM-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23575"
+		},
+		"PtR-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23501",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/CPr.gif",
+			"release": "ポケモンカードゲーム　コレクションパック　レジギガスLV.X",
+			"sourceFront": "e1934d095669aa341860fb369599f4ac"
+		},
+		"PtR-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23503"
+		},
+		"PtR-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23505"
+		},
+		"PtR-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23507"
+		},
+		"PtR-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23509"
+		},
+		"PtR-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23511"
+		},
+		"PtR-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23514"
+		},
+		"PtR-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23516"
+		},
+		"PtR-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23518"
+		},
+		"PtR-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23520"
+		},
+		"PtR-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23522"
+		},
+		"PtR-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23525"
+		},
+		"PtS-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23526",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/CPs.gif",
+			"release": "ポケモンカードゲーム　コレクションパック　シェイミLV.X",
+			"sourceFront": "3cf021bdf2ca5ff4471e41897decd754"
+		},
+		"PtS-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23528"
+		},
+		"PtS-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23530"
+		},
+		"PtS-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23533"
+		},
+		"PtS-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23535"
+		},
+		"PtS-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23537"
+		},
+		"PtS-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23540"
+		},
+		"PtS-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23542"
+		},
+		"PtS-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23544"
+		},
+		"PtS-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23546"
+		},
+		"PtS-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23548"
+		},
+		"PtS-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/23550"
+		},
+		"DPt4-Sgf-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24001",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt4-Sgf.gif",
+			"release": "ポケモンカードゲームDPt 構築スタンダードデッキ「アルセウスLV.X草＆炎」",
+			"sourceFront": "473357e99c6c565ead60bb6802785392"
+		},
+		"DPt4-Sgf-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24003"
+		},
+		"DPt4-Sgf-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24005"
+		},
+		"DPt4-Sgf-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24007"
+		},
+		"DPt4-Sgf-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24009"
+		},
+		"DPt4-Sgf-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24011"
+		},
+		"DPt4-Sgf-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24013"
+		},
+		"DPt4-Sgf-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24015"
+		},
+		"DPt4-Sgf-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24017"
+		},
+		"DPt4-Sgf-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24018"
+		},
+		"DPt4-Sgf-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24020",
+			"sourceFront": "c9286a71d94f74cfaf585674ef48247f"
+		},
+		"DPt4-Sgf-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24024"
+		},
+		"DPt4-Sgf-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24025"
+		},
+		"DPt4-Sgf-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24026"
+		},
+		"DPt4-Sgf-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24027"
+		},
+		"DPt4-Sgf-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24028"
+		},
+		"DPt4-Sgf-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24030"
+		},
+		"DPt4-Slp-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24032",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt4-Slp.gif",
+			"release": "ポケモンカードゲームDPt 構築スタンダードデッキ「アルセウスLV.X雷＆超」",
+			"sourceFront": "e4285770e258ab7103fd2655749d0b1c"
+		},
+		"DPt4-Slp-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24033"
+		},
+		"DPt4-Slp-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24035"
+		},
+		"DPt4-Slp-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24037"
+		},
+		"DPt4-Slp-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24039"
+		},
+		"DPt4-Slp-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24041"
+		},
+		"DPt4-Slp-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24043"
+		},
+		"DPt4-Slp-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24045"
+		},
+		"DPt4-Slp-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24047"
+		},
+		"DPt4-Slp-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24049"
+		},
+		"DPt4-Slp-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24051"
+		},
+		"DPt4-Slp-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24055"
+		},
+		"DPt4-Slp-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24056"
+		},
+		"DPt4-Slp-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24057"
+		},
+		"DPt4-Slp-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24058"
+		},
+		"DPt4-Slp-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24059",
+			"sourceFront": "2e99f84283c813fd85733619a1317d76"
+		},
+		"DPt4-Slp-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24061"
+		},
+		"Ran-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24281",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Ran.gif",
+			"release": "乱戦！ポケモンスクランブル×ポケモンカードゲーム",
+			"sourceFront": "2534984cc3e0ed6260ff23b45eef2b89"
+		},
+		"Ran-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24282"
+		},
+		"Ran-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24283"
+		},
+		"Ran-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24284"
+		},
+		"Ran-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24285"
+		},
+		"Ran-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24286"
+		},
+		"Ran-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24287"
+		},
+		"Ran-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24288"
+		},
+		"Ran-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24289"
+		},
+		"Ran-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24290"
+		},
+		"Ran-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24292"
+		},
+		"Ran-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24293"
+		},
+		"Ran-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24295"
+		},
+		"Ran-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24296"
+		},
+		"Ran-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24297"
+		},
+		"Ran-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24298"
+		},
+		"Ran-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41359",
+			"sourceFront": "f47c379044b241b0fe7861232cf360ab"
+		},
+		"Ran-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41360",
+			"sourceFront": "062efb472005bab7816e2b00665acc2e"
+		},
+		"Ran-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/41361",
+			"sourceFront": "41e1d6765d6d2b8b79d6023f42cf07ed"
+		},
+		"DPt-MRP09-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24300",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/DPt-MRP09.gif",
+			"release": "映画公開記念ランダムパック2009",
+			"sourceFront": "492a1a0c48d4bb168ac61ee502ffe138"
+		},
+		"DPt-MRP09-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24301"
+		},
+		"DPt-MRP09-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24302"
+		},
+		"DPt-MRP09-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24303"
+		},
+		"DPt-MRP09-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24304"
+		},
+		"DPt-MRP09-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24305"
+		},
+		"DPt-MRP09-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24306"
+		},
+		"DPt-MRP09-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24307"
+		},
+		"DPt-MRP09-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24308"
+		},
+		"DPt-MRP09-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24309"
+		},
+		"DPt-MRP09-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24310"
+		},
+		"DPt-MRP09-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24311"
+		},
+		"DPt-MRP09-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24312"
+		},
+		"DPt-MRP09-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24313"
+		},
+		"DPt-MRP09-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24314"
+		},
+		"DPt-MRP09-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24315"
+		},
+		"DPt-MRP09-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24316"
+		},
+		"DPt-MRP09-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24317"
+		},
+		"DPt-MRP09-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24318"
+		},
+		"DPt-MRP09-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24319"
+		},
+		"DPt-MRP09-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24321"
+		},
+		"DPt-MRP09-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/24323"
+		},
+		"DPt-MRP09-DAR": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本悪エネルギー"
+		},
+		"DPt-MRP09-FIG": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本闘エネルギー"
+		},
+		"DPt-MRP09-FIR": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本炎エネルギー"
+		},
+		"DPt-MRP09-GRA": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本草エネルギー"
+		},
+		"DPt-MRP09-LIG": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本雷エネルギー"
+		},
+		"DPt-MRP09-MET": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本鋼エネルギー"
+		},
+		"DPt-MRP09-PSY": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本超エネルギー"
+		},
+		"DPt-MRP09-WAT": {
+			"url": "https://www.pokemimi.com/box/1st-8ab554/",
+			"unnumbered": "基本水エネルギー"
+		},
+		"Bk-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25443",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Bk.gif",
+			"release": "ポケモンカードゲーム バトルスタートデッキ カメックス",
+			"sourceFront": "34f6a0af6b226645f13508c7ebb2926e"
+		},
+		"Bk-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25445"
+		},
+		"Bk-003": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25447"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25448"
+				}
+			]
+		},
+		"Bk-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25449"
+		},
+		"Bk-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25450"
+		},
+		"Bk-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25452"
+		},
+		"Bk-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25454"
+		},
+		"Bk-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25456"
+		},
+		"Bk-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25458"
+		},
+		"Bk-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25460"
+		},
+		"Bb-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25426",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Bb.gif",
+			"release": "ポケモンカードゲーム バトルスタートデッキ ブーバーン",
+			"sourceFront": "61a71f1a6cb89bf37e5cae6c52e976f3"
+		},
+		"Bb-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25427"
+		},
+		"Bb-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25429"
+		},
+		"Bb-004": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25431"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25432"
+				}
+			]
+		},
+		"Bb-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25433"
+		},
+		"Bb-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25435"
+		},
+		"Bb-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25437"
+		},
+		"Bb-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25439"
+		},
+		"Bb-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25441"
+		},
+		"Br-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25462",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Br.gif",
+			"release": "ポケモンカードゲーム バトルスタートデッキ ライチュウ",
+			"sourceFront": "812306fe782771d64cd9534e564a943a"
+		},
+		"Br-002": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25463"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25464"
+				}
+			]
+		},
+		"Br-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25465"
+		},
+		"Br-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25467"
+		},
+		"Br-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25469"
+		},
+		"Br-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25471"
+		},
+		"Br-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25473"
+		},
+		"Br-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25475"
+		},
+		"Br-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25477"
+		},
+		"Br-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25479"
+		},
+		"Br-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25481"
+		},
+		"Bd-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25407",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Bd.gif",
+			"release": "ポケモンカードゲーム バトルスタートデッキ ドダイトス",
+			"sourceFront": "6d71a262c675fc00b7d10581daffd83f"
+		},
+		"Bd-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25409"
+		},
+		"Bd-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25411"
+		},
+		"Bd-004": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25413"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25414"
+				}
+			]
+		},
+		"Bd-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25415"
+		},
+		"Bd-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25416"
+		},
+		"Bd-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25418"
+		},
+		"Bd-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25420"
+		},
+		"Bd-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25422"
+		},
+		"Bd-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25424"
+		},
+		"El-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25353",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/El.gif",
+			"release": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（リーフィアデッキ）",
+			"sourceFront": "1032381a3331b59c4ef0c577f512b975"
+		},
+		"El-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25354"
+		},
+		"El-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25356"
+		},
+		"El-004": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25358"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25359"
+				}
+			]
+		},
+		"El-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25360"
+		},
+		"El-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25362"
+		},
+		"El-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25364"
+		},
+		"El-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25366"
+		},
+		"El-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25368"
+		},
+		"El-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25370"
+		},
+		"El-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25372"
+		},
+		"El-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25374"
+		},
+		"El-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25376"
+		},
+		"El-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25378"
+		},
+		"El-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25380"
+		},
+		"Em-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25381",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/Em.gif",
+			"release": "ポケモンカードゲーム エキスパートデッキ リーフィアVSメタグロス ＋Online（メタグロスデッキ）",
+			"sourceFront": "c4ddbf185f3943b0fedea971592217e9"
+		},
+		"Em-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25382"
+		},
+		"Em-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25384"
+		},
+		"Em-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25385"
+		},
+		"Em-005": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25387"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25388"
+				}
+			]
+		},
+		"Em-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25390"
+		},
+		"Em-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25392"
+		},
+		"Em-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25393"
+		},
+		"Em-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25395"
+		},
+		"Em-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25397"
+		},
+		"Em-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25399"
+		},
+		"Em-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25401"
+		},
+		"Em-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25403"
+		},
+		"Em-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25405"
+		},
+		"L2-Sh-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25537",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/L2-Sh.gif",
+			"release": "ポケモンカードゲームLEGEND 構築スタンダードデッキ「ハガネール鋼」",
+			"sourceFront": "0e6af8491af6053e60df23ed52d97234"
+		},
+		"L2-Sh-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25539"
+		},
+		"L2-Sh-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25541"
+		},
+		"L2-Sh-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25542"
+		},
+		"L2-Sh-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25544"
+		},
+		"L2-Sh-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25545"
+		},
+		"L2-Sh-007": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25547"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25549"
+				}
+			]
+		},
+		"L2-Sh-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25551"
+		},
+		"L2-Sh-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25553"
+		},
+		"L2-Sh-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25555"
+		},
+		"L2-Sh-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25557"
+		},
+		"L2-Sh-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25559"
+		},
+		"L2-Sh-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25561"
+		},
+		"L2-Sh-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25563"
+		},
+		"L2-Sh-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25565"
+		},
+		"L2-Sh-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25567"
+		},
+		"L2-Sh-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25569"
+		},
+		"L2-Sh-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25571"
+		},
+		"L2-Sh-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25573"
+		},
+		"L2-Sb-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25501",
+			"officialMark": "https://www.pokemon-card.com/assets/images/card/regulation_logo_1/L2-Sb.gif",
+			"release": "ポケモンカードゲームLEGEND 構築スタンダードデッキ「バンギラス悪」",
+			"sourceFront": "7aaf74e1479f9885b96481d1494935af"
+		},
+		"L2-Sb-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25503"
+		},
+		"L2-Sb-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25505"
+		},
+		"L2-Sb-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25507"
+		},
+		"L2-Sb-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25509"
+		},
+		"L2-Sb-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25510"
+		},
+		"L2-Sb-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25512"
+		},
+		"L2-Sb-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25513"
+		},
+		"L2-Sb-009": {
+			"printings": [
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25515"
+				},
+				{
+					"url": "https://www.pokemon-card.com/card-search/details.php/card/25517"
+				}
+			]
+		},
+		"L2-Sb-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25519"
+		},
+		"L2-Sb-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25520"
+		},
+		"L2-Sb-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25522"
+		},
+		"L2-Sb-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25524"
+		},
+		"L2-Sb-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25526"
+		},
+		"L2-Sb-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25528"
+		},
+		"L2-Sb-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25530"
+		},
+		"L2-Sb-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25532"
+		},
+		"L2-Sb-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25534"
+		},
+		"L2-Sb-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/25536"
+		}
+	}
+}

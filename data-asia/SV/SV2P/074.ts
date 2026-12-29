@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Nelnal",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [875],
 	hp: 110,

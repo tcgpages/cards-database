@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SD checklist
+  type: http
+  seq: 312
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SD
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SD
+  res.body.name: eq Vスタートデッキ
+  res.body.cardCount.official: eq 127
+  res.body.cardCount.total: eq 127
+  res.body.cards.length: eq 127
+}
+
+tests {
+  test("Japanese SD has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 127 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SD-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギバナV")
+    expect(cards.find(card => card.localId === "127").name).to.equal("ツインエネルギー")
+  })
+}

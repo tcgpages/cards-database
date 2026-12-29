@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ヒポポタス",
 		'zh-tw': "沙河馬"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "たいあたり",
 			'zh-tw': "撞擊"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Fighting", "Colorless"]
 	}, {
 		name: {
+			ja: "マッドショット",
 			'zh-tw': "泥巴射擊"
 		},
 
@@ -36,7 +39,20 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "おもに 昼間に 活動する。 砂漠の夜は 冷えるので 砂の 奥深くに 潜って 眠る。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587936,
+				tcgplayer: 595792,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [449]
 }
 
 export default card

@@ -1,0 +1,19 @@
+meta {
+  name: Traditional Chinese SI-192
+  type: http
+  seq: 358
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SI-192
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-192
+  res.body.name: eq 仙子伊布VMAX
+  res.body.hp: eq 310
+  res.body.stage: eq VMAX
+}

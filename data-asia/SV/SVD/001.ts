@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "クヌギダマ",
 		'zh-tw': "榛果球"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "口から 吐き出す 液体は 木の皮を つける 接着剤。 空気に 触れると 固まるのだ。",
 		'zh-tw': "口中吐出的液體是牠用來貼上樹皮的膠水， 一接觸到空氣就會凝固。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ガードプレス",
 			'zh-tw': "防守壓制"
 		},
 
 		effect: {
+			ja: "次の相手の番、このポケモンが受けるワザのダメージは「-30」される。",
 			'zh-tw': "在下個對手的回合，這隻寶可夢受到招式的傷害「-30」點。"
 		},
 
@@ -38,7 +42,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721008,
+				tcgplayer: 588826,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [204]
 }
 
 export default card

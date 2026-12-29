@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Narumi Sato",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [133],
 	hp: 50,

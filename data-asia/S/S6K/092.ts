@@ -7,26 +7,28 @@ const card: Card = {
 		ja: "マルマイン",
 	},
 
-	illustrator: "",
+	illustrator: "Ryo Ueda",
 	category: "Pokemon",
 	hp: 90,
 	types: ["Lightning"],
 
 	stage: "Stage1",
 
-	attacks: [
+	abilities: [
 		{
-			name: { ja: "ボムボムチェイン" },
-			damage: "20+",
-			cost: ["Lightning"],
+			type: "Ability",
+			name: { ja: "エネエネはつでん" },
 			effect: {
-				ja: "ダメージを与える前に、自分の場のポケモンについている「ポケモンのどうぐ」を好きなだけトラッシュし、その枚数×40ダメージ追加。",
+				ja: "このポケモンがベンチにいるなら、自分の番に1回使えて、使ったなら、このポケモンをきぜつさせる。自分の山札から雷エネルギーを2枚まで選び、自分の雷ポケモンに好きなようにつける。そして山札を切る。",
 			},
 		},
+	],
+
+	attacks: [
 		{
-			name: { ja: "エレキボール" },
-			damage: 70,
-			cost: ["Lightning", "Colorless"],
+			cost: ["Lightning", "Lightning", "Colorless"],
+			name: { ja: "ライトニングボール" },
+			damage: 100,
 		},
 	],
 
@@ -48,7 +50,7 @@ const card: Card = {
 	},
 
 	retreat: 1,
-	regulationMark: "G",
+	regulationMark: "D",
 	rarity: "Secret Rare",
 	dexId: [101],
 };

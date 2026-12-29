@@ -1,0 +1,519 @@
+{
+	"description": "Japanese Aura Seeker (ハドウシーカー).",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"M7": {
+			"official": 78,
+			"total": 114
+		}
+	},
+	"method": [
+		"The first 78 cards follow the official Japanese card search. Each URL and digest identifies a source page. Evolution names refer to the immediate preceding stage.",
+		"The 36 higher numbers use their own printed identity, rarity and artist. Only gameplay fields are shared with the named source printings. Cards 099 and 105–107 are reprints from outside M7.",
+		"All 114 collector numbers and denominators match TCGplayer group 24956. The Japanese source takes precedence over the group’s reversed common and uncommon labels at 032 and 047. Common and uncommon cards are non-holo. The remaining 52 are holo. Unverified marketplace IDs and artwork URLs are omitted.",
+		"AR, SR, SAR and MUR follow the existing Japanese MEGA rarity vocabulary. The regulation mark is J except for Pokégear 3.0 (099), which retains I."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/ex/m7/",
+		"https://gamebase.jp/pokeka/52635/",
+		"https://tcgcsv.com/tcgplayer/85/24956/products"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"aura-seeker": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/aura-seeker.json",
+				"sha256": "130e2652fe2f01b534e0cf0e08cc7b0d75a30fd10b2da89a8d2150e935884e69"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"M7-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50856/regu/all",
+			"sha256": "45848c40abe82042c99188f3959b5b3f680edb91dfc1b526898389457703ba4d"
+		},
+		"M7-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50857/regu/all",
+			"sha256": "ac32bdc7833fa1f6192eab6dfbae7e6470f528aa06a6780e11e6721c1ecc9f8a"
+		},
+		"M7-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50858/regu/all",
+			"sha256": "5e1cc57ed52442285e426b1870d06a954d8d399cd51d61141101cb178e1f4632"
+		},
+		"M7-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50859/regu/all",
+			"sha256": "6f0cb68b356cd4a8c632cf1d39af7cef0ee6fe9a593fe265445238c1baddbff8"
+		},
+		"M7-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50860/regu/all",
+			"sha256": "6d0c4363e86d88a9190376344e737918a108cbd16e1ff5a3127abce5777293f9"
+		},
+		"M7-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50861/regu/all",
+			"sha256": "c2eb9c70fe492746ea60139d45bc3b609541e0ac7b27a094eeee703bde62ff19"
+		},
+		"M7-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50862/regu/all",
+			"sha256": "a290a398d5ef7b64a8d21c84023cb88bdac3ed14b5f82ae87e3a6ea305616a53"
+		},
+		"M7-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50863/regu/all",
+			"sha256": "92a9e73367245cf1b57dd385225c73046aa0269deb38a7a55250ec42277a965b"
+		},
+		"M7-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50864/regu/all",
+			"sha256": "28c890e8f7a907117ae1a2c7b65d915728eedcbe501ba62703f9f3eb692f7df2"
+		},
+		"M7-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50865/regu/all",
+			"sha256": "e7ca22bb4d62eb86999927f460581adc9af2603b2ffa1f6b875c99ab1b7753db"
+		},
+		"M7-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50866/regu/all",
+			"sha256": "bb347609d7c73b1bc4e17b5f3dbd9c87a092ab1a71694a9a1b69f8f65e6ecd00"
+		},
+		"M7-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50867/regu/all",
+			"sha256": "914b3ec449a0a764ad5158088a6af7c329f394b086805807cb01e71ca12c0f3f"
+		},
+		"M7-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50868/regu/all",
+			"sha256": "08aa5ab7c438bdbd2497c14e041c5b77f8b907716d06acc9d74e9900561baac9"
+		},
+		"M7-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50869/regu/all",
+			"sha256": "d9a1ea392ed12dc6a277a35967cc6a1a093a44e8f93b803d7f19a42f3e3ed84b"
+		},
+		"M7-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50870/regu/all",
+			"sha256": "fefbc527b587ab58c24b8437f1f434fd35ddd55917dfd1be2bb2a96d93ee8931"
+		},
+		"M7-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50871/regu/all",
+			"sha256": "0b982825ace1e1ec1ecde29efcddd3532d626eb86398ba1cc721975157d8632e"
+		},
+		"M7-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50872/regu/all",
+			"sha256": "edc807b4f3bcfc3baf5ddd9d2ebcaa527fd8fd7e1de2e91f68ea6e40cbfa5c0b"
+		},
+		"M7-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50873/regu/all",
+			"sha256": "e5294e8ef52fef2e707b5a30a6a614516d83b17ca8e39183c2ff717233483ff9"
+		},
+		"M7-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50874/regu/all",
+			"sha256": "8922261cbf14961590d20031835b1d9ffd493272d4459ec019da0020e9418a83"
+		},
+		"M7-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50875/regu/all",
+			"sha256": "e06566c04508bc221295cc2511fb8b54bad426ec0eed40614d99d895c4cb8e4b"
+		},
+		"M7-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50876/regu/all",
+			"sha256": "d88a9b17c75a2652662068120986c5014187c84ae31f8fabb27d0a21781cf3af"
+		},
+		"M7-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50877/regu/all",
+			"sha256": "6aab0522e7f0f4d06073a4398317f527a4c2d8ef85316b313501d6e8207be001"
+		},
+		"M7-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50878/regu/all",
+			"sha256": "96fb3d54bc9a1ad5f4874beccc5a32664fa40918e1c3c15dc774c32daadfc040"
+		},
+		"M7-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50879/regu/all",
+			"sha256": "2ff50153af73f9e1fca0269adb7bf2f6aba01222e4adae1d53476af27dd44805"
+		},
+		"M7-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50880/regu/all",
+			"sha256": "3972ba837acb1f5f1c6c07b22cab438eab31a1cebf0414f12bf9b1cfc48388da"
+		},
+		"M7-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50881/regu/all",
+			"sha256": "e0399f9039ed6ae2c50c24ebb4d4bc848e7f80e0b86442e51749cc829036a8e4"
+		},
+		"M7-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50882/regu/all",
+			"sha256": "845ae91caeb069cd2348806a2ff1c412f32211a761c3f282f47d15f9758df26a"
+		},
+		"M7-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50883/regu/all",
+			"sha256": "ba6ec98e4cb6a26ff05ee55c916e4a9043461683e1e0d24b8c511baa2c84f264"
+		},
+		"M7-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50884/regu/all",
+			"sha256": "beddc11acdcb64a8952ee505b6321fdcf7b89201ee2c929fac9abe5e76020de1"
+		},
+		"M7-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50885/regu/all",
+			"sha256": "152799945b0873cdf9177e5e38a2a62830f382e577718c4ad74d91650c812c2b"
+		},
+		"M7-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50886/regu/all",
+			"sha256": "b9686c052bab4beaadf6482064c39b6b7e6dba4c420fb8a23f2fa941a10a38c4"
+		},
+		"M7-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50887/regu/all",
+			"sha256": "9ec941b3e1eca7029e9df2818fdbb96de64d860d1346f7952cc46e1c3b1c7359"
+		},
+		"M7-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50888/regu/all",
+			"sha256": "fafcf2d8d87874dffc58417b375b5a06df65e6d4dd7e4ffffb48c5dfbc047e94"
+		},
+		"M7-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50889/regu/all",
+			"sha256": "923fae03b923f4a1351ef037dca4a3f142b9c50e19054acc9734bebb69ef3e68"
+		},
+		"M7-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50890/regu/all",
+			"sha256": "ffcf4e962c8bf2a216534084fc41393ae0805ac537f1ac75239000f75437eab9"
+		},
+		"M7-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50891/regu/all",
+			"sha256": "5fdf2e8efe61334939ec4c9ea68ad16f842c781c23af2148cbcedcb7874ebf8c"
+		},
+		"M7-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50892/regu/all",
+			"sha256": "2e80f529c03c75206f4f86220c5a1b54016099f8a50a640904de10a4d9a64686"
+		},
+		"M7-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50893/regu/all",
+			"sha256": "583ac8afb38f94068ba5c379bc46191835fa1577591e3331d1fc9d2f5bf427cf"
+		},
+		"M7-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50894/regu/all",
+			"sha256": "54201a0bdf825ea3d543a75d08cc54c19609c046f092350ac7d7fc39562309f4"
+		},
+		"M7-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50895/regu/all",
+			"sha256": "896585b05f28a4baf9c7008cbcdd3d12616a13cde6de0f0bcd72235c072cdf5b"
+		},
+		"M7-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50896/regu/all",
+			"sha256": "fec1cd7131ce1dada661592f9cea3134a448de1f664dc921899489a67b1aca3d"
+		},
+		"M7-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50897/regu/all",
+			"sha256": "969ee65cf26fcb78dd3246d4e3341617996827bd539af9bdc4cc0079b748292a"
+		},
+		"M7-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50898/regu/all",
+			"sha256": "d04c4c81e4223b49ce8902aaaf808186f1c7a2f313c8ceba5766ad5997a4b89e"
+		},
+		"M7-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50899/regu/all",
+			"sha256": "1320a295b0e0f80c44d8474ae24f9ff1070538c934d6e4b53b1618efc195cb92"
+		},
+		"M7-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50900/regu/all",
+			"sha256": "29c96f52228727664e76bac529ebd00fc1049f904a21882d05ee25f2993b30f5"
+		},
+		"M7-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50901/regu/all",
+			"sha256": "976a357a1a064bce6ddbe5276bacaba5db2a4518c1ea5a5fdbab18c0e4bee21e"
+		},
+		"M7-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50902/regu/all",
+			"sha256": "145bb94e97ec91a962833f420ed8277ad4380f9f456df4421a7fbf800b381a84"
+		},
+		"M7-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50903/regu/all",
+			"sha256": "e84d50b5ead945e880aa4aa376db305cd5081e157a92108d9801b248e66f9028"
+		},
+		"M7-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50904/regu/all",
+			"sha256": "529c6c2251f83c2c7fb30f4397b2105a5711d0bcd4931b09bbb2b300cce5da14"
+		},
+		"M7-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50905/regu/all",
+			"sha256": "6326f2033583ccb89c7754d9beb1c85d650a79121bb2a61ed5917268c5742f28"
+		},
+		"M7-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50906/regu/all",
+			"sha256": "fccc5d7ca62150d135e2acf93061d182d274dc97c57cd412c460720548077262"
+		},
+		"M7-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50907/regu/all",
+			"sha256": "53ddff95a01f8361fc21f52b4b73b70da986700c86fd65c0a19b7466c34438ff"
+		},
+		"M7-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50908/regu/all",
+			"sha256": "26702473acf19789e7263cf7df65dfa5ad475211889f75c5faf856ce4d0fba7c"
+		},
+		"M7-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50909/regu/all",
+			"sha256": "91570d0801fb44b8ec969a950f29e984644698cd4f22314dae3bd42e209674e8"
+		},
+		"M7-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50910/regu/all",
+			"sha256": "7eb66967a93e24e1658d96f749ede5dabcb8dcf1e6edba9d0cd3509fec1ac1ef"
+		},
+		"M7-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50911/regu/all",
+			"sha256": "a8a68cd5cb68e2578115bf0599270016e6565d91b2b36c58df9651d6120e56a5"
+		},
+		"M7-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50912/regu/all",
+			"sha256": "a74c1cdd0285ac8d1bba0fac05291bd20cd0a18d3edd6429db2db282ba358a8e"
+		},
+		"M7-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50913/regu/all",
+			"sha256": "215b78b2ba5e47d5b6d37c4cab2498a83130b611fa21ae98d6ca65efca725724"
+		},
+		"M7-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50914/regu/all",
+			"sha256": "e302261ad8480eae22dc434024c88e08a6c3cd5cff27fa863295818f9ee93d18"
+		},
+		"M7-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50915/regu/all",
+			"sha256": "8098a45acbed8543b691f3152c1dab16291582197fede054a7832a80ed2186b5"
+		},
+		"M7-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50916/regu/all",
+			"sha256": "93bb85e316ec8d498409edebafbb8cddd32d57b1013ea4a443c5f2298468a777"
+		},
+		"M7-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50917/regu/all",
+			"sha256": "0205ece95a93edc7ed8be0b74e193de3babbfa2cded5ed0c27d71b75a02e1ada"
+		},
+		"M7-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50918/regu/all",
+			"sha256": "8feee75e05ec7a24d2335127bba28d55bc87280b36fabd3d598ad07178adcd01"
+		},
+		"M7-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50919/regu/all",
+			"sha256": "833fe8fca67bff516d9805e3274ed98be5d4b5ad40bd444b5ed9bdbe8e65d4d4"
+		},
+		"M7-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50920/regu/all",
+			"sha256": "698d7a8569b66f16c534ec777a6f560d4db5aead7fb2df6e206dfc99ebd9983c"
+		},
+		"M7-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50921/regu/all",
+			"sha256": "3c3151ca6f04b2456f8db1723238d600b6e2e1d1b1ce8f07141471f5a844f292"
+		},
+		"M7-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50922/regu/all",
+			"sha256": "3683a75ecb9e4e04fbaf310e1cd5ad5fdb8eadd2f43c520f06cf9944a2faa59d"
+		},
+		"M7-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50923/regu/all",
+			"sha256": "1b794d1fcbb69bf1d3d51fb5fb79045decbed03e2898da69fcc0454923bd35cd"
+		},
+		"M7-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50924/regu/all",
+			"sha256": "f6ece2067839f0fa078cecb43a8e19f0d1861259f2a74402b62d4d41a971f449"
+		},
+		"M7-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50925/regu/all",
+			"sha256": "b5422a12188ec09bbaa426e543fdb661418162a9728f102bee8ea819cd185a26"
+		},
+		"M7-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50926/regu/all",
+			"sha256": "99dcf7a55a4ff433a511d3df9d5731780d873da5920bc5600cecd459b3ed2b19"
+		},
+		"M7-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50927/regu/all",
+			"sha256": "0fd7735cfc57bcd355972e1a9cb1b509465cec38e352ff2913842383e652d272"
+		},
+		"M7-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50928/regu/all",
+			"sha256": "00cd0c7b2cf6dffe424c5beed9691bcb50a02a2d901be3dc0607d8e918cb214d"
+		},
+		"M7-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50929/regu/all",
+			"sha256": "743c24e8e622ebf6f2fbdf8808826341020d6c1f6abaabf3350a7c3e0a7b89aa"
+		},
+		"M7-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50930/regu/all",
+			"sha256": "37c17f6c88a399c8283530b0c30618472da8d365126bb9288ff85d049f1ffc63"
+		},
+		"M7-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50931/regu/all",
+			"sha256": "65c1c21c8ac903cd127357ff7fb4c28b71c3ba51ffd2fe5fc72f7fd1a4890f95"
+		},
+		"M7-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50932/regu/all",
+			"sha256": "4e27bbc98152e2c49f61b442613380a9fad72337e2a8062ea443034c893c4954"
+		},
+		"M7-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50933/regu/all",
+			"sha256": "65dd357d0e94d82dd868427331cda9049ac6db134d89dfa460f4def112fa7638"
+		},
+		"M7-079": {
+			"printed": "079/078",
+			"gameplayFrom": "M7-001"
+		},
+		"M7-080": {
+			"printed": "080/078",
+			"gameplayFrom": "M7-013"
+		},
+		"M7-081": {
+			"printed": "081/078",
+			"gameplayFrom": "M7-016"
+		},
+		"M7-082": {
+			"printed": "082/078",
+			"gameplayFrom": "M7-019"
+		},
+		"M7-083": {
+			"printed": "083/078",
+			"gameplayFrom": "M7-033"
+		},
+		"M7-084": {
+			"printed": "084/078",
+			"gameplayFrom": "M7-036"
+		},
+		"M7-085": {
+			"printed": "085/078",
+			"gameplayFrom": "M7-044"
+		},
+		"M7-086": {
+			"printed": "086/078",
+			"gameplayFrom": "M7-046"
+		},
+		"M7-087": {
+			"printed": "087/078",
+			"gameplayFrom": "M7-047"
+		},
+		"M7-088": {
+			"printed": "088/078",
+			"gameplayFrom": "M7-053"
+		},
+		"M7-089": {
+			"printed": "089/078",
+			"gameplayFrom": "M7-070"
+		},
+		"M7-090": {
+			"printed": "090/078",
+			"gameplayFrom": "M7-073"
+		},
+		"M7-091": {
+			"printed": "091/078",
+			"gameplayFrom": "M7-008"
+		},
+		"M7-092": {
+			"printed": "092/078",
+			"gameplayFrom": "M7-020"
+		},
+		"M7-093": {
+			"printed": "093/078",
+			"gameplayFrom": "M7-030"
+		},
+		"M7-094": {
+			"printed": "094/078",
+			"gameplayFrom": "M7-031"
+		},
+		"M7-095": {
+			"printed": "095/078",
+			"gameplayFrom": "M7-054"
+		},
+		"M7-096": {
+			"printed": "096/078",
+			"gameplayFrom": "M7-057"
+		},
+		"M7-097": {
+			"printed": "097/078",
+			"gameplayFrom": "M7-059"
+		},
+		"M7-098": {
+			"printed": "098/078",
+			"gameplayFrom": "M7-067"
+		},
+		"M7-099": {
+			"printed": "099/078",
+			"gameplayFrom": "https://www.pokemon-card.com/card-search/details.php/card/49376"
+		},
+		"M7-100": {
+			"printed": "100/078",
+			"gameplayFrom": "M7-074"
+		},
+		"M7-101": {
+			"printed": "101/078",
+			"gameplayFrom": "M7-075"
+		},
+		"M7-102": {
+			"printed": "102/078",
+			"gameplayFrom": "M7-076"
+		},
+		"M7-103": {
+			"printed": "103/078",
+			"gameplayFrom": "M7-077"
+		},
+		"M7-104": {
+			"printed": "104/078",
+			"gameplayFrom": "M7-078"
+		},
+		"M7-105": {
+			"printed": "105/078",
+			"gameplayFrom": "https://www.pokemon-card.com/card-search/details.php/card/49712"
+		},
+		"M7-106": {
+			"printed": "106/078",
+			"gameplayFrom": "https://www.pokemon-card.com/card-search/details.php/card/50300"
+		},
+		"M7-107": {
+			"printed": "107/078",
+			"gameplayFrom": "https://www.pokemon-card.com/card-search/details.php/card/50167"
+		},
+		"M7-108": {
+			"printed": "108/078",
+			"gameplayFrom": "M7-030"
+		},
+		"M7-109": {
+			"printed": "109/078",
+			"gameplayFrom": "M7-031"
+		},
+		"M7-110": {
+			"printed": "110/078",
+			"gameplayFrom": "M7-057"
+		},
+		"M7-111": {
+			"printed": "111/078",
+			"gameplayFrom": "M7-067"
+		},
+		"M7-112": {
+			"printed": "112/078",
+			"gameplayFrom": "M7-075"
+		},
+		"M7-113": {
+			"printed": "113/078",
+			"gameplayFrom": "M7-076"
+		},
+		"M7-114": {
+			"printed": "114/078",
+			"gameplayFrom": "M7-057"
+		}
+	}
+}

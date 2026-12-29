@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "デデンネ",
 		'zh-tw': "咚咚鼠",
 		th: "เดเด็นเนะ",
 		id: "Dedenne"
@@ -16,6 +17,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "体が 小さく 発電器官が 未熟なので 人家の 電気を 尻尾で 吸い取り 充電する。",
 		'zh-tw': "由於體型嬌小，發電器官尚未發達，因此會用尾巴 吸取住家的電力來充電。",
 		th: "อวัยวะผลิตกระแสไฟฟ้ามีขนาดเล็กและยังไม่พัฒนาเต็มที่ เลยชอบเอาหางไปดูดไฟฟ้าจากบ้านคนเพื่อชาร์จไฟฟ้า",
 		id: "Dedenne mengecas dan menyerap listrik dari rumah manusia menggunakan ekornya karena tubuhnya kecil dan organ pembangkit listriknya masih belum sempurna."
@@ -25,12 +27,14 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "きずにかみつく",
 			'zh-tw': "咬住傷口",
 			th: "กัดติดบาดแผล",
 			id: "Menggigit Luka"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンにのっているダメカンの数×10ダメージ追加。",
 			'zh-tw': "增加對手的戰鬥寶可夢身上放置的傷害指示物的數量×10點傷害。",
 			th: "แดเมจจะเพิ่มตามจำนวนตัวนับแดเมจที่วางอยู่บนโปเกมอนบนตำแหน่งต่อสู้ฝ่ายตรงข้าม x10",
 			id: "Kerusakan yang diberikan bertambah sejumlah 10 untuk tiap Token Kerusakan yang dimiliki Pokémon Bertarung lawan."
@@ -46,7 +50,19 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 692948,
+				tcgplayer: 591225,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [702]
 }
 
 export default card

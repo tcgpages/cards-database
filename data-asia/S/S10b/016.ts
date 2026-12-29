@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カメール",
 		'zh-tw': "卡咪龜"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "長生きの シンボルと されている。 甲羅に 苔が ついているのは とくに 長生きの カメールだ。",
 		'zh-tw': "被視為長壽的象徵。如果卡咪龜的殼上長著苔蘚，那就代表牠已經活了非常久。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "みずでっぽう",
 			'zh-tw': "水槍"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "ハイドロポンプ",
 			'zh-tw': "水炮"
 		},
 
 		effect: {
+			ja: "このポケモンについている水エネルギーの数×10ダメージ追加。",
 			'zh-tw': "增加這隻寶可夢身上附加的【水】能量的數量×10點傷害。"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ゼニガメ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 576746 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Uncommon",
+	dexId: [8]
 }
 
 export default card

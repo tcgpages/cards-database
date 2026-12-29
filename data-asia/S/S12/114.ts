@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Ryuta Fuse",
+	rarity: "Ultra Rare",
 	category: "Trainer",
 
 	effect: {

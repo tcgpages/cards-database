@@ -1,0 +1,18 @@
+meta {
+  name: Japanese S9-015 stage
+  type: http
+  seq: 610
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9-015
+  res.body.name: eq リザードンVSTAR
+  res.body.stage: eq VSTAR
+}

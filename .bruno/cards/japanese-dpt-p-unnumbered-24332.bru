@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DPt-P-unnumbered-24332 printing
+  type: http
+  seq: 760
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-P-unnumbered-24332
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt-P-unnumbered-24332
+  res.body.name: eq ギザみみピチューM[ムービー]
+  res.body.dexId[0]: eq 172
+  res.body.illustrator: eq Shunsuke Takemori
+}

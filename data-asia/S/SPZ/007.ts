@@ -13,7 +13,7 @@ const card: Card = {
 	category: "Pokemon",
 	hp: 270,
 	types: ["Lightning"],
-	stage: "VMAX",
+	stage: "VSTAR",
 
 	attacks: [{
 		name: {
@@ -48,7 +48,20 @@ const card: Card = {
 	}],
 
 	retreat: 0,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ゼラオラV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667527,
+				tcgplayer: 594063,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [807]
 }
 
 export default card

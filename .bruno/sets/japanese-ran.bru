@@ -1,0 +1,31 @@
+meta {
+  name: Japanese Ran checklist
+  type: http
+  seq: 698
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/Ran
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Ran
+  res.body.name: eq 乱戦！ポケモンスクランブル×ポケモンカードゲーム
+  res.body.cardCount.official: eq 16
+  res.body.cardCount.total: eq 19
+  res.body.cards.length: eq 19
+}
+
+tests {
+  test("Japanese Ran has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 19 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "Ran-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("フシギバナ")
+    expect(cards.find(card => card.localId === "019").name).to.equal("イーブイ")
+    expect(cards.find(card => card.localId === "016").name).to.equal("ビーダル")
+  })
+}

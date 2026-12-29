@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SVLN checklist
+  type: http
+  seq: 237
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SVLN
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLN
+  res.body.name: eq スターターセット テラスタイプ：ステラ ニンフィアex
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 25
+  res.body.cards.length: eq 25
+}
+
+tests {
+  test("Japanese SVLN has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 22 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("LIG", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SVLN-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("マンタイン")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "022").name).to.equal("ボスの指令")
+  })
+}

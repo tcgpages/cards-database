@@ -1,0 +1,18 @@
+meta {
+  name: Japanese neo4-113 title
+  type: http
+  seq: 637
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/neo4-113
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq neo4-113
+  res.body.name: eq ミラクルエネルギー
+  res.body.energyType: eq Special
+}

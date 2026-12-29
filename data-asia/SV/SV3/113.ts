@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "HYOGONOSUKE",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [173],
 	hp: 30,

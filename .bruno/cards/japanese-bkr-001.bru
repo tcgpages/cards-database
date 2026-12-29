@@ -1,0 +1,24 @@
+meta {
+  name: Japanese BKR-001 printing
+  type: http
+  seq: 467
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BKR-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKR-001
+  res.body.name: eq ガーディ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 58
+  res.body.attacks[0].name: eq かえん
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 604686
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569383
+}

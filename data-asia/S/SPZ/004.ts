@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "若希望，從自己的手牌選擇1張【雷】能量卡，附於備戰寶可夢身上。",
-			ja: "のぞむなら、自分の手札からエネルギーを1枚選び、ベンチポケモンにつける。"
+			ja: "のぞむなら、自分の手札から雷エネルギーを1枚選び、ベンチポケモンにつける。"
 		},
 
 		damage: 30,
@@ -56,7 +56,18 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "E",
-	dexId: [642]
+	dexId: [642],
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667523,
+				tcgplayer: 594052,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

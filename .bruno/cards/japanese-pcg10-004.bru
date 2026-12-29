@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PCG10-004 fossil
+  type: http
+  seq: 1044
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG10-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG10-004
+  res.body.name: eq リリーラ
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ねっこの化石
+}

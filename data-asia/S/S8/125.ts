@@ -14,14 +14,19 @@ const card: Card = {
 
 	stage: "Stage1",
 
+	abilities: [
+		{
+			type: "Ability",
+			name: { ja: "エレキダイナモ" },
+			effect: { ja: "自分の番に1回使える。自分のトラッシュから[雷]エネルギーを1枚選び、ベンチポケモンにつける。" },
+		},
+	],
+
 	attacks: [
 		{
-			name: { ja: "でんじしょうがい" },
-			damage: 40,
-			cost: ["Lightning", "Colorless"],
-			effect: {
-				ja: "次の相手の番、相手は手札からグッズを出して使えない。",
-			},
+			cost: ["Lightning", "Lightning", "Colorless"],
+			name: { ja: "エレキボール" },
+			damage: 50,
 		},
 	],
 
@@ -43,7 +48,7 @@ const card: Card = {
 	},
 
 	retreat: 2,
-	regulationMark: "J",
+	regulationMark: "E",
 	rarity: "Secret Rare",
 	dexId: [180],
 };

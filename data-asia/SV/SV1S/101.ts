@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Jiro Sasumo",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [282],
 	hp: 310,
 	types: ["Psychic"],
 	stage: "Stage2",

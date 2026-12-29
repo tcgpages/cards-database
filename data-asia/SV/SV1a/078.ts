@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "kantaro",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [909],
 	hp: 90,

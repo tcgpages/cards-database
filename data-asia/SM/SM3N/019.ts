@@ -27,7 +27,7 @@ const card: Card = {
 			},
 		},
 		{
-			name: { ja: "Attack 2" },
+			name: { ja: "ホロウショット" },
 			damage: 20,
 			cost: ["Psychic", "Colorless"],
 		},

@@ -1,0 +1,23 @@
+meta {
+  name: Japanese M7-105 printing
+  type: http
+  seq: 65
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M7-105
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M7-105
+  res.body.name: eq テレパス超エネルギー
+  res.body.category: eq Energy
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq J
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 735491
+  res.body.energyType: eq Special
+}

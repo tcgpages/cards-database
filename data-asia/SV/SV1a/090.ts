@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Ayaka Yoshida",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [745],
 	hp: 260,
 	types: ["Fighting"],
 	stage: "Stage1",

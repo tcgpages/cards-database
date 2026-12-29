@@ -4,6 +4,7 @@ import serie from '../SV'
 const set: Set = {
 	id: 'SVEM',
 	name: {
+		ja: "スターターセット テラスタル ミュウツーex",
 		'zh-tw': '超夢ex'
 	},
 
@@ -13,6 +14,7 @@ const set: Set = {
 		official: 20
 	},
 	releaseDate: {
+		ja: "2023-09-22",
 		'zh-tw': '2023-09-29'
 	}
 }

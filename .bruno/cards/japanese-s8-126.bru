@@ -1,0 +1,24 @@
+meta {
+  name: Japanese S8-126 printing
+  type: http
+  seq: 54
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8-126
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8-126
+  res.body.name: eq パワータブレット
+  res.body.category: eq Trainer
+  res.body.illustrator: eq Toyste Beach
+  res.body.trainerType: eq Item
+  res.body.regulationMark: eq E
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 576207
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 569627
+}

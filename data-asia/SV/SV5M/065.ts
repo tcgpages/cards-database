@@ -29,7 +29,7 @@ const card: Card = {
 	],
 
 	trainerType: "Tool",
-	regulationMark: "H",
+	regulationMark: "G",
 	rarity: "Uncommon",
 };
 

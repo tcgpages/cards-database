@@ -1,0 +1,30 @@
+meta {
+  name: Japanese S8b checklist
+  type: http
+  seq: 142
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/S8b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8b
+  res.body.cardCount.official: eq 184
+  res.body.cardCount.total: eq 293
+  res.body.cards.length: eq 293
+}
+
+tests {
+  test("Japanese S8b has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 285 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "S8b-" + n))
+    expect(cards.find(card => card.localId === "GRA").name).to.equal("基本草エネルギー")
+    expect(cards.find(card => card.localId === "MET").name).to.equal("基本鋼エネルギー")
+  })
+}

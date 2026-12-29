@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PMCG5-010 printing
+  type: http
+  seq: 790
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG5-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG5-010
+  res.body.name: eq エリカのマダツボミ
+  res.body.hp: eq 40
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 576778
+}

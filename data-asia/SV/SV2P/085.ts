@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "aky CG Works",
+	rarity: "Ultra Rare",
 	category: "Pokemon",
+	dexId: [1002],
 	hp: 220,
 	types: ["Water"],
 	stage: "Basic",

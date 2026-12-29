@@ -4,7 +4,7 @@ import Set from "../neo2"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "壁を台無しにする[aerodactyl]",
+		ja: "遺跡の石版",
 	},
 
 	rarity: "Uncommon",
@@ -15,6 +15,7 @@ const card: Card = {
 			type: "normal",
 		},
 	],
+	trainerType: "Item",
 };
 
 export default card

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese MMB-S-024 printing
+  type: http
+  seq: 439
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MMB-S-024
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MMB-S-024
+  res.body.name: eq サザンドラ
+  res.body.hp: eq 140
+  res.body.dexId[0]: eq 635
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese web1-039 printing
+  type: http
+  seq: 223
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/web1-039
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq web1-039
+  res.body.name: eq ロケット団のニャース
+  res.body.hp: eq 40
+  res.body.dexId[0]: eq 52
+}

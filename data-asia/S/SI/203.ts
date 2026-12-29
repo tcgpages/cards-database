@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "こくばバドレックスV",
 		'zh-tw': "黑馬蕾冠王V"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "シャドーミスト",
 			'zh-tw': "暗影薄霧"
 		},
 
 		effect: {
+			ja: "次の相手の番、相手は手札から、「特殊エネルギー」を出してつけられず「スタジアム」も出せない。",
 			'zh-tw': "在下個對手的回合，對手無法從手牌附上「特殊能量」，也無法使出「競技場」。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "アストラルビット",
 			'zh-tw': "星碎"
 		},
 
 		effect: {
+			ja: "相手のポケモン2匹に、それぞれダメカンを5個のせる。",
 			'zh-tw': "在對手的2隻寶可夢身上各放置5個傷害指示物。"
 		},
 
@@ -49,7 +54,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587913,
+				tcgplayer: 595766,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [898]
 }
 
 export default card

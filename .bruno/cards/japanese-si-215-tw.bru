@@ -1,0 +1,20 @@
+meta {
+  name: Traditional Chinese SI-215
+  type: http
+  seq: 359
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SI-215
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-215
+  res.body.name: eq 嘎啦嘎啦
+  res.body.abilities[0].name: eq 戰鬥盔甲
+  res.body.attacks[0].name: eq 骨頭回力鏢
+  res.body.attacks.length: eq 1
+}

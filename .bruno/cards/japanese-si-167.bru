@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SI-167 printing
+  type: http
+  seq: 353
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SI-167
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SI-167
+  res.body.name: eq スターミー
+  res.body.types[0]: eq Psychic
+  res.body.regulationMark: eq F
+  res.body.retreat: eq 0
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[1].type: eq reverse
+  res.body.variants_detailed[1].foil: eq mirror
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 595725
+}

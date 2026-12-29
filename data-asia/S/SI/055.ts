@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "エンテイ",
 		'zh-tw': "炎帝"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ヒートダッシュ",
 			'zh-tw': "高溫衝刺"
 		},
 
 		effect: {
+			ja: "のぞむなら、自分の手札から炎エネルギーを1枚選び、このポケモンにつける。",
 			'zh-tw': "若希望，從自己的手牌選擇1張【火】能量卡，附於這隻寶可夢身上。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Fire"]
 	}, {
 		name: {
+			ja: "ほのおのキバ",
 			'zh-tw': "火焰牙"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンをやけどにする。",
 			'zh-tw': "將對手的戰鬥寶可夢【灼傷】。"
 		},
 
@@ -44,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "エンテイが ほえると 世界の どこかの 火山が 噴火すると 言われている。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587765,
+				tcgplayer: 595585,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [244]
 }
 
 export default card

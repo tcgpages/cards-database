@@ -1,0 +1,17 @@
+meta {
+  name: Japanese HS plus with encoded dash
+  type: http
+  seq: 499
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/HS+%2D001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq HS+-001
+  res.body.set.id: eq HS+
+}

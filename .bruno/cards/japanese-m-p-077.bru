@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-077 printing
+  type: http
+  seq: 81
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-077
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-077
+  res.body.name: eq ジャンボアイス
+  res.body.category: eq Trainer
+  res.body.rarity: eq Promo
+  res.body.trainerType: eq Item
+  res.body.regulationMark: eq I
+  res.body.variants_detailed[0].type: eq normal
+}

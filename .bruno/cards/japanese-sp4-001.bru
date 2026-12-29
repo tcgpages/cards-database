@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SP4-001 printing
+  type: http
+  seq: 319
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SP4-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SP4-001
+  res.body.name: eq ブースターVMAX
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 320
+  res.body.dexId[0]: eq 136
+  res.body.attacks[0].name: eq ダイバクレツ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 564177
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 594230
+}

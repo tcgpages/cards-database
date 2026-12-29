@@ -14,6 +14,7 @@ const card: Card = {
 	illustrator: "Uta",
 	rarity: "Double rare",
 	category: "Pokemon",
+	dexId: [879],
 	hp: 300,
 	types: ["Metal"],
 	stage: "Stage1",

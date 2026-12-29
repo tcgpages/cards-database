@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S9a-074 printed rarity
+  type: http
+  seq: 605
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9a-074
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9a-074
+  res.body.name: eq ビリジオンV
+  res.body.rarity: eq Ultra Rare
+  res.body.dexId[0]: eq 640
+}

@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "モロバレル",
 		'zh-tw': "敗露球菇"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Grass"],
 
 	description: {
+		ja: "吹き出す 毒の胞子に 注意。 浴びた 部分から モロバレルの カサに 似た キノコが 生えてくる。",
 		'zh-tw': "小心牠噴出的毒孢子。因為被噴到的地方會長出蘑菇， 形狀像是敗露球菇的菌傘。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "あぶないほうし",
 			'zh-tw': "險惡孢子"
 		},
 
 		effect: {
+			ja: "コインを1回投げオモテなら、相手のバトルポケモンをどくとマヒにする。",
 			'zh-tw': "擲1次硬幣若為正面，則將對手的戰鬥寶可夢【中毒】與【麻痺】。"
 		},
 
@@ -38,7 +42,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	evolveFrom: { ja: "タマゲタケ" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 721012,
+				tcgplayer: 588862,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [591]
 }
 
 export default card

@@ -1,0 +1,26 @@
+meta {
+  name: Japanese CP6-102 printing
+  type: http
+  seq: 177
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CP6-102
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CP6-102
+  res.body.name: eq イマクニ?のドードー
+  res.body.dexId[0]: eq 84
+  res.body.hp: eq 50
+  res.body.rarity: eq Uncommon
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 562558
+  res.body.abilities[0].name: eq 【特殊能力】にげまくり
+  res.body.attacks[0].name: eq ハモる
+}

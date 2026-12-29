@@ -1,0 +1,19 @@
+meta {
+  name: Damage on zh-cn SV8-031
+  type: http
+  seq: 902
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-cn/cards/SV8-031
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV8-031
+  res.body.name: eq 鐵包袱
+  res.body.attacks[0].name: eq 瞬風衝激
+  res.body.attacks[0].damage: eq 200-
+}

@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Jerky",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [887],
 	hp: 320,
 	types: ["Dragon"],
 	stage: "Stage2",

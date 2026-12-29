@@ -1,0 +1,30 @@
+meta {
+  name: Japanese DPt3-Sl checklist
+  type: http
+  seq: 691
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/DPt3-Sl
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPt3-Sl
+  res.body.name: eq 対戦スターターパックSP「ガブリアスVSリザードン」（リザードンデッキ）
+  res.body.cardCount.official: eq 16
+  res.body.cardCount.total: eq 16
+  res.body.cards.length: eq 16
+}
+
+tests {
+  test("Japanese DPt3-Sl has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 16 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "DPt3-Sl-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("リザードンG")
+    expect(cards.find(card => card.localId === "016").name).to.equal("SPエネルギー")
+  })
+}

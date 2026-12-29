@@ -1,0 +1,19 @@
+meta {
+  name: Printed Japanese details S-P-282
+  type: http
+  seq: 864
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S-P-282
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S-P-282
+  res.body.name: eq ガチグマV
+  res.body.attacks[0].name: eq ピートショルダー
+  res.body.attacks[0].damage: eq 220-
+}

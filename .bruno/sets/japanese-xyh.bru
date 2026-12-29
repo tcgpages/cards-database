@@ -1,0 +1,32 @@
+meta {
+  name: Japanese XYH checklist
+  type: http
+  seq: 434
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XYH
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XYH
+  res.body.name: eq メガバトルデッキ60「メガタブンネEX」
+  res.body.cardCount.official: eq 26
+  res.body.cardCount.total: eq 27
+  res.body.cards.length: eq 27
+}
+
+tests {
+  test("Japanese XYH has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 26 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FAI")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XYH-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("シキジカ")
+    expect(cards.find(card => card.localId === "FAI").name).to.equal("基本フェアリーエネルギー")
+    expect(cards.find(card => card.localId === "026").name).to.equal("ダブル無色エネルギー")
+  })
+}

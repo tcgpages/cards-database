@@ -1,0 +1,32 @@
+meta {
+  name: Japanese KK checklist
+  type: http
+  seq: 481
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/KK
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq KK
+  res.body.name: eq 最強爆流コンボデッキ60 カメックス＋キュレムEX
+  res.body.cardCount.official: eq 18
+  res.body.cardCount.total: eq 19
+  res.body.cards.length: eq 19
+}
+
+tests {
+  test("Japanese KK has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 18 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "KK-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ゼニガメ")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "018").name).to.equal("ダブル無色エネルギー")
+  })
+}

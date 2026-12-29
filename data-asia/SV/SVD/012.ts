@@ -5,15 +5,17 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "パルデア ケンタロス",
 		'zh-tw': "帕底亞 肯泰羅"
 	},
 
 	illustrator: "AKIRA EGAWA",
 	category: "Pokemon",
 	hp: 130,
-	types: ["Fighting"],
+	types: ["Fire"],
 
 	description: {
+		ja: "高温の 鼻息を 吹きだすので ブレイズ種と 名づけられた。 ３本の 尻尾を 束ねている。",
 		'zh-tw': "噴出的鼻息溫度很高，因此被命名為火熾種。 ３根尾巴總是束在一起。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "いかりのつの",
 			'zh-tw': "憤怒之角"
 		},
 
 		effect: {
+			ja: "このポケモンにのっているダメカンの数×10ダメージ追加。",
 			'zh-tw': "增加這隻寶可夢身上放置的傷害指示物的數量×10點傷害。"
 		},
 
@@ -32,10 +36,12 @@ const card: Card = {
 		cost: ["Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "ブレイズダッシュ",
 			'zh-tw': "火焰衝刺"
 		},
 
 		effect: {
+			ja: "このポケモンについているエネルギーを1個選び、トラッシュする。",
 			'zh-tw': "選擇1個這隻寶可夢身上附加的能量，將其丟棄。"
 		},
 
@@ -43,13 +49,19 @@ const card: Card = {
 		cost: ["Fire", "Fire", "Colorless"]
 	}],
 
-	weaknesses: [{
-		type: "Psychic",
-		value: "×2"
-	}],
+	weaknesses: [{ type: "Water", value: "×2" }],
 
 	retreat: 2,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 721023 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [128]
 }
 
 export default card

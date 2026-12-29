@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PPP-007 printing
+  type: http
+  seq: 522
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PPP-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PPP-007
+  res.body.name: eq ダークライ
+  res.body.dexId[0]: eq 491
+}

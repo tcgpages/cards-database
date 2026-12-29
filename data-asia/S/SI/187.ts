@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ゴルーグ",
 		'zh-tw': "泥偶巨人"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "きょうかパンチ",
 			'zh-tw': "強化拳"
 		},
 
 		effect: {
+			ja: "このポケモンに「ポケモンのどうぐ」がついているなら、90ダメージ追加。",
 			'zh-tw': "若這隻寶可夢身上附有「寶可夢道具」，則增加90點傷害。"
 		},
 
@@ -27,10 +30,12 @@ const card: Card = {
 		cost: ["Psychic", "Colorless", "Colorless"]
 	}, {
 		name: {
+			ja: "メガトンフォール",
 			'zh-tw': "百萬噸墜落"
 		},
 
 		effect: {
+			ja: "このポケモンにも30ダメージ。",
 			'zh-tw': "這隻寶可夢也受到30點傷害。"
 		},
 
@@ -49,7 +54,21 @@ const card: Card = {
 	}],
 
 	retreat: 4,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "体内に エネルギーを 生み出す 永久機関が あると いうが 未だに 解明は されていない。" },
+	evolveFrom: { ja: "ゴビット" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587897,
+				tcgplayer: 595747,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [623]
 }
 
 export default card

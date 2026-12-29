@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "takashi shiraishi",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [489],
 	hp: 70,

@@ -1,0 +1,20 @@
+meta {
+  name: Japanese M3-101 printing
+  type: http
+  seq: 928
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M3-101
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M3-101
+  res.body.name: eq エネルギーリサイクル
+  res.body.rarity: eq Ultra Rare
+  res.body.regulationMark: eq I
+  res.body.legal.standard: eq true
+}

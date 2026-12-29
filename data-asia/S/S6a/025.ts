@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "グレイシアVMAX",
 		'zh-tw': "冰伊布VMAX"
 	},
 
@@ -18,20 +19,24 @@ const card: Card = {
 		type: "Ability",
 
 		name: {
+			ja: "クリスタルヴェール",
 			'zh-tw': "水晶之幕"
 		},
 
 		effect: {
+			ja: "このポケモンは、相手の「ポケモンVMAX」（「グレイシアVMAX」をのぞく）からワザのダメージを受けない。",
 			'zh-tw': "這隻寶可夢不會受到對手的「寶可夢【VMAX】」（「冰伊布【VMAX】」 除外）招式的傷害。"
 		}
 	}],
 
 	attacks: [{
 		name: {
+			ja: "ダイツララ",
 			'zh-tw': "極巨冰柱"
 		},
 
 		effect: {
+			ja: "相手のベンチポケモン1匹にも、30ダメージ。［ベンチは弱点・抵抗力を計算しない。］",
 			'zh-tw': "對手的1隻備戰寶可夢也受到30點傷害。[在備戰區不計算弱點・抵抗力。]"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	evolveFrom: { ja: "グレイシアV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 570488 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Holo Rare VMAX",
+	dexId: [471]
 }
 
 export default card

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SVB-006 printing
+  type: http
+  seq: 260
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVB-006
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVB-006
+  res.body.name: eq こだわりベルト
+  res.body.regulationMark: eq G
+  res.body.trainerType: eq Tool
+}

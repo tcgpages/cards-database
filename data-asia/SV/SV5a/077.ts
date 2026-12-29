@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Katsunori Sato",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [840],
 	hp: 40,

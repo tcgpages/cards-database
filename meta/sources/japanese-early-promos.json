@@ -1,0 +1,1349 @@
+{
+	"description": "Numbered Japanese promotions from the e-Card through Diamond and Pearl eras.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"P": {
+			"official": 0,
+			"total": 47
+		},
+		"J": {
+			"official": 0,
+			"total": 2
+		},
+		"ADV-P": {
+			"official": 0,
+			"total": 63
+		},
+		"PLAY": {
+			"official": 0,
+			"total": 32
+		},
+		"T": {
+			"official": 0,
+			"total": 24
+		},
+		"PPP": {
+			"official": 0,
+			"total": 7
+		}
+	},
+	"method": [
+		"Use the printed /P, /J, /T, /ADV-P, /PLAY and /PPP marks as set IDs. Keep the zero denominator convention of DP-P and use the original three-digit promo numbers. Group each running sequence in its debut series. In particular, P spans e, VS and Web designs, T runs into ADV and PLAY runs into PCG.",
+		"Use the first numbered card dates. PLAY uses the January 2003 Players Club opening month, with first-kit delivery documented in early March. PPP uses the May 2007 release month. Day one on these two series is a month-level date.",
+		"Cross-check Japanese names and numbers with the Japanese promo lists, Pokumon printings and the Japanese products. Use the two oversized card fronts for J, including both Latias and Latios on 002. Omit the stage of its special movie designation. Keep mirror and cosmos foil markings where documented.",
+		"Match evolution names against the fronts for the split lines from Eevee and Slowpoke. Preserve the write-in prompts on T 023 and 024. Historical rule and ability text and stamp differences are partial. No images or prices included."
+	],
+	"checklists": [
+		"https://pokeboon.com/jp/list-of-promotional-series/",
+		"https://bulbapedia.bulbagarden.net/wiki/PLAY_Promotional_cards_%28TCG%29",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json",
+		"https://pokeboon.com/jp/001p-kecleon-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24143/products",
+		"https://pokeboon.com/jp/001j-timelesscelebi-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24142/products",
+		"https://pokeboon.com/jp/001advp-kyogreex-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24140/products",
+		"https://pokeboon.com/jp/001play-regiceex-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24155/products",
+		"https://pokeboon.com/jp/001t-flareon-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24157/products",
+		"https://pokeboon.com/jp/001ppp-turtwig-promo/",
+		"https://tcgcsv.com/tcgplayer/85/24152/products"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"p-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/p-promos.json",
+				"sha256": "37df13bf8463d8adf2451a2628963600d9ec61f9ecad575d7e8b38ab820bda14"
+			},
+			"j-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/j-promos.json",
+				"sha256": "611c8346621523f645f423f277ffe979619ea153e5152d69fa6d1069f68a6e30"
+			},
+			"adv-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/adv-promos.json",
+				"sha256": "60377fdb371dc2f0bd7f369c84c89684900421ce1009029e3d3f114dc49f3a6c"
+			},
+			"play-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/play-promos.json",
+				"sha256": "bafc2d0c59476cbc3bc9662cc626b4fbb127341b92950fcce438604d2e881620"
+			},
+			"t-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/t-promos.json",
+				"sha256": "ed2382e0e9f6c8af967bd8ebf5134cff12f66e1c2f57812efba01d572594c34e"
+			},
+			"ppp-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ppp-promos.json",
+				"sha256": "1b6f71841076cbe3ef5c6030be08f50a76446141ed061b0fbcfd2df6a5e2d8a7"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"cards": {
+		"P-001": {
+			"url": "https://pcg-search.com/card/e/ep001.php",
+			"printed": "001/P",
+			"printingCheck": [
+				"https://pokumon.com/card/kecleon-001-p-japanese-promo/"
+			]
+		},
+		"P-002": {
+			"url": "https://pcg-search.com/card/vs/vsp002.php",
+			"printed": "002/P",
+			"printingCheck": [
+				"https://pokumon.com/card/rockets-scizor-002-p-japanese-promo/"
+			]
+		},
+		"P-003": {
+			"url": "https://pcg-search.com/card/vs/vsp003.php",
+			"printed": "003/P",
+			"printingCheck": [
+				"https://pokumon.com/card/rockets-sneasel-003-p-japanese-promo/"
+			]
+		},
+		"P-004": {
+			"url": "https://pcg-search.com/card/e/ep004.php",
+			"printed": "004/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-004-p-japanese-promo/"
+			]
+		},
+		"P-005": {
+			"url": "https://pcg-search.com/card/e/ep005.php",
+			"printed": "005/P",
+			"printingCheck": [
+				"https://pokumon.com/card/larvitar-005-p-japanese-promo/"
+			]
+		},
+		"P-006": {
+			"url": "https://pcg-search.com/card/e/ep006.php",
+			"printed": "006/P",
+			"printingCheck": [
+				"https://pokumon.com/card/celebi-006-p-japanese-promo/"
+			]
+		},
+		"P-007": {
+			"url": "https://pcg-search.com/card/e/ep007.php",
+			"printed": "007/P",
+			"printingCheck": [
+				"https://pokumon.com/card/celebi-007-p-japanese-promo/"
+			]
+		},
+		"P-008": {
+			"url": "https://pcg-search.com/card/vs/vsp008.php",
+			"printed": "008/P",
+			"printingCheck": [
+				"https://pokumon.com/card/tropical-wind-008-p-japanese-promo/"
+			],
+			"sourceFront": "4cecf8decf38c07a11fbd134ab437d1b"
+		},
+		"P-009": {
+			"url": "https://pcg-search.com/card/web/webp009.php",
+			"printed": "009/P",
+			"printingCheck": [
+				"https://pokumon.com/card/bill-009-p-japanese-promo/"
+			]
+		},
+		"P-010": {
+			"url": "https://pcg-search.com/card/e/ep010.php",
+			"printed": "010/P",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-010-p-japanese-promo/"
+			]
+		},
+		"P-011": {
+			"url": "https://pcg-search.com/card/e/ep011.php",
+			"printed": "011/P",
+			"printingCheck": [
+				"https://pokumon.com/card/rapidash-011-p-japanese-promo/"
+			]
+		},
+		"P-012": {
+			"url": "https://pcg-search.com/card/e/ep012.php",
+			"printed": "012/P",
+			"printingCheck": [
+				"https://pokumon.com/card/venusaur-012-p-japanese-promo/"
+			]
+		},
+		"P-013": {
+			"url": "https://pcg-search.com/card/e/ep013.php",
+			"printed": "013/P",
+			"printingCheck": [
+				"https://pokumon.com/card/blastoise-013-p-japanese-promo/"
+			]
+		},
+		"P-014": {
+			"url": "https://pcg-search.com/card/e/ep014.php",
+			"printed": "014/P",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-014-p-japanese-promo/"
+			]
+		},
+		"P-015": {
+			"url": "https://pcg-search.com/card/e/ep015.php",
+			"printed": "015/P",
+			"printingCheck": [
+				"https://pokumon.com/card/meganium-015-p-japanese-promo/"
+			]
+		},
+		"P-016": {
+			"url": "https://pcg-search.com/card/e/ep016.php",
+			"printed": "016/P",
+			"printingCheck": [
+				"https://pokumon.com/card/feraligatr-016-p-japanese-promo/"
+			]
+		},
+		"P-017": {
+			"url": "https://pcg-search.com/card/e/ep017.php",
+			"printed": "017/P",
+			"printingCheck": [
+				"https://pokumon.com/card/typhlosion-017-p-japanese-promo/"
+			]
+		},
+		"P-018": {
+			"url": "https://pcg-search.com/card/e/ep018.php",
+			"printed": "018/P",
+			"printingCheck": [
+				"https://pokumon.com/card/shining-imakuni-018-p-japanese-promo/"
+			]
+		},
+		"P-019": {
+			"url": "https://pcg-search.com/card/e/ep019.php",
+			"printed": "019/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pokemon-center-tokyo-019-p-japanese-promo/"
+			]
+		},
+		"P-020": {
+			"url": "https://pcg-search.com/card/e/ep020.php",
+			"printed": "020/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pokemon-center-osaka-020-p-japanese-promo/"
+			]
+		},
+		"P-021": {
+			"url": "https://pcg-search.com/card/e/ep021.php",
+			"printed": "021/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-021-p-japanese-promo/"
+			]
+		},
+		"P-022": {
+			"url": "https://pcg-search.com/card/e/ep022.php",
+			"printed": "022/P",
+			"printingCheck": [
+				"https://pokumon.com/card/wooper-022-p-japanese-promo/"
+			]
+		},
+		"P-023": {
+			"url": "https://pcg-search.com/card/e/ep023.php",
+			"printed": "023/P",
+			"printingCheck": [
+				"https://pokumon.com/card/tyrogue-023-p-japanese-promo/"
+			]
+		},
+		"P-024": {
+			"url": "https://pcg-search.com/card/e/ep024.php",
+			"printed": "024/P",
+			"printingCheck": [
+				"https://pokumon.com/card/zapdos-024-p-japanese-promo/"
+			]
+		},
+		"P-025": {
+			"url": "https://pcg-search.com/card/e/ep025.php",
+			"printed": "025/P",
+			"printingCheck": [
+				"https://pokumon.com/card/umbreon-025-p-japanese-promo/"
+			],
+			"sourceFront": "5f3b33f96c0efbebeb9c31e8da942984"
+		},
+		"P-026": {
+			"url": "https://pcg-search.com/card/e/ep026.php",
+			"printed": "026/P",
+			"printingCheck": [
+				"https://pokumon.com/card/suicune-026-p-japanese-promo/"
+			]
+		},
+		"P-027": {
+			"url": "https://pcg-search.com/card/e/ep027.php",
+			"printed": "027/P",
+			"printingCheck": [
+				"https://pokumon.com/card/touch-generation-change-027-p-japanese-promo/"
+			]
+		},
+		"P-028": {
+			"url": "https://pcg-search.com/card/e/ep028.php",
+			"printed": "028/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pichu-bros-028-p-japanese-promo/"
+			]
+		},
+		"P-029": {
+			"url": "https://pcg-search.com/card/e/ep029.php",
+			"printed": "029/P",
+			"printingCheck": [
+				"https://pokumon.com/card/hoppip-029-p-japanese-promo/"
+			]
+		},
+		"P-030": {
+			"url": "https://pcg-search.com/card/e/ep030.php",
+			"printed": "030/P",
+			"printingCheck": [
+				"https://pokumon.com/card/growlithe-030-p-japanese-promo/"
+			]
+		},
+		"P-031": {
+			"url": "https://pcg-search.com/card/e/ep031.php",
+			"printed": "031/P",
+			"printingCheck": [
+				"https://pokumon.com/card/lanturn-031-p-japanese-promo/"
+			]
+		},
+		"P-032": {
+			"url": "https://pcg-search.com/card/e/ep032.php",
+			"printed": "032/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pichu-032-p-japanese-promo/"
+			]
+		},
+		"P-033": {
+			"url": "https://pcg-search.com/card/e/ep033.php",
+			"printed": "033/P",
+			"printingCheck": [
+				"https://pokumon.com/card/mew-033-p-japanese-promo/"
+			]
+		},
+		"P-034": {
+			"url": "https://pcg-search.com/card/e/ep034.php",
+			"printed": "034/P",
+			"printingCheck": [
+				"https://pokumon.com/card/donphan-034-p-japanese-promo/"
+			]
+		},
+		"P-035": {
+			"url": "https://pcg-search.com/card/e/ep035.php",
+			"printed": "035/P",
+			"printingCheck": [
+				"https://pokumon.com/card/togepi-035-p-japanese-promo/"
+			]
+		},
+		"P-036": {
+			"url": "https://pcg-search.com/card/e/ep036.php",
+			"printed": "036/P",
+			"printingCheck": [
+				"https://pokumon.com/card/sneasel-036-p-japanese-promo/"
+			]
+		},
+		"P-037": {
+			"url": "https://pcg-search.com/card/e/ep037.php",
+			"printed": "037/P",
+			"printingCheck": [
+				"https://pokumon.com/card/scizor-037-p-japanese-promo/"
+			]
+		},
+		"P-038": {
+			"url": "https://pcg-search.com/card/e/ep038.php",
+			"printed": "038/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-038-p-japanese-promo/"
+			]
+		},
+		"P-039": {
+			"url": "https://pcg-search.com/card/e/ep039.php",
+			"printed": "039/P",
+			"printingCheck": [
+				"https://pokumon.com/card/crystal-energy-039-p-japanese-promo/"
+			]
+		},
+		"P-040": {
+			"url": "https://pcg-search.com/card/e/ep040.php",
+			"printed": "040/P",
+			"printingCheck": [
+				"https://pokumon.com/card/boost-energy-040-p-japanese-promo/"
+			]
+		},
+		"P-041": {
+			"url": "https://pcg-search.com/card/e/ep041.php",
+			"printed": "041/P",
+			"printingCheck": [
+				"https://pokumon.com/card/warp-energy-041-p-japanese-promo/"
+			]
+		},
+		"P-042": {
+			"url": "https://pcg-search.com/card/e/ep042.php",
+			"printed": "042/P",
+			"printingCheck": [
+				"https://pokumon.com/card/celebi-042-p-japanese-promo/"
+			]
+		},
+		"P-043": {
+			"url": "https://pcg-search.com/card/e/ep043.php",
+			"printed": "043/P",
+			"printingCheck": [
+				"https://pokumon.com/card/entei-043-p-japanese-promo/"
+			]
+		},
+		"P-044": {
+			"url": "https://pcg-search.com/card/e/ep044.php",
+			"printed": "044/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-044-p-japanese-promo/"
+			]
+		},
+		"P-045": {
+			"url": "https://pcg-search.com/card/e/ep045.php",
+			"printed": "045/P",
+			"printingCheck": [
+				"https://pokumon.com/card/pichu-045-p-japanese-promo/"
+			]
+		},
+		"P-046": {
+			"url": "https://pcg-search.com/card/e/ep046.php",
+			"printed": "046/P",
+			"printingCheck": [
+				"https://pokumon.com/card/mewtwo-046-p-japanese-promo/"
+			]
+		},
+		"P-047": {
+			"url": "https://pcg-search.com/card/e/ep047.php",
+			"printed": "047/P",
+			"printingCheck": [
+				"https://pokumon.com/card/lugia-047-p-japanese-promo/"
+			]
+		},
+		"J-001": {
+			"url": "https://pokeboon.com/jp/001j-timelesscelebi-promo/",
+			"printed": "001/J",
+			"printingCheck": [
+				"https://pokumon.com/card/timeless-celebi-001-j-japanese-promo/"
+			],
+			"sourceFront": "b9277e4e19b2708f923a036ed1895be3"
+		},
+		"J-002": {
+			"url": "https://pokeboon.com/jp/002j-latiasandlatios-promo/",
+			"printed": "002/J",
+			"printingCheck": [
+				"https://pokumon.com/card/latias-and-latios-002-j-japanese-promo/"
+			],
+			"sourceFront": "90385b64b93615d6b02db1ef20feb129"
+		},
+		"ADV-P-001": {
+			"url": "https://pcg-search.com/card/adv/advp001.php",
+			"printed": "001/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-ex-001-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-002": {
+			"url": "https://pcg-search.com/card/adv/advp002.php",
+			"printed": "002/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-ex-002-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-003": {
+			"url": "https://pcg-search.com/card/adv/advp003.php",
+			"printed": "003/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/treecko-003-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-004": {
+			"url": "https://pcg-search.com/card/adv/advp004.php",
+			"printed": "004/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/torchic-004-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-005": {
+			"url": "https://pcg-search.com/card/adv/advp005.php",
+			"printed": "005/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/mudkip-005-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-006": {
+			"url": "https://pcg-search.com/card/adv/advp006.php",
+			"printed": "006/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/latias-006-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-007": {
+			"url": "https://pcg-search.com/card/adv/advp007.php",
+			"printed": "007/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/latios-007-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-008": {
+			"url": "https://pcg-search.com/card/adv/advp008.php",
+			"printed": "008/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/grovyle-008-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-009": {
+			"url": "https://pcg-search.com/card/adv/advp009.php",
+			"printed": "009/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/combusken-009-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-010": {
+			"url": "https://pcg-search.com/card/adv/advp010.php",
+			"printed": "010/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/marshtomp-010-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-011": {
+			"url": "https://pcg-search.com/card/adv/advp011.php",
+			"printed": "011/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-ex-011-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-012": {
+			"url": "https://pcg-search.com/card/adv/advp012.php",
+			"printed": "012/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-ex-012-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-013": {
+			"url": "https://pcg-search.com/card/adv/advp013.php",
+			"printed": "013/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/armaldo-ex-013-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-014": {
+			"url": "https://pcg-search.com/card/adv/advp014.php",
+			"printed": "014/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/jirachi-014-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-015": {
+			"url": "https://pcg-search.com/card/adv/advp015.php",
+			"printed": "015/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/treecko-015-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-016": {
+			"url": "https://pcg-search.com/card/adv/advp016.php",
+			"printed": "016/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/treecko-016-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-017": {
+			"url": "https://pcg-search.com/card/adv/advp017.php",
+			"printed": "017/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/torchic-017-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-018": {
+			"url": "https://pcg-search.com/card/adv/advp018.php",
+			"printed": "018/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/torchic-018-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-019": {
+			"url": "https://pcg-search.com/card/adv/advp019.php",
+			"printed": "019/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/mudkip-019-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-020": {
+			"url": "https://pcg-search.com/card/adv/advp020.php",
+			"printed": "020/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/mudkip-020-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-021": {
+			"url": "https://pcg-search.com/card/adv/advp021.php",
+			"printed": "021/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/ludicolo-021-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-022": {
+			"url": "https://pcg-search.com/card/adv/advp022.php",
+			"printed": "022/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/ludicolo-022-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-023": {
+			"url": "https://pcg-search.com/card/adv/advp023.php",
+			"printed": "023/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-023-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-024": {
+			"url": "https://pcg-search.com/card/adv/advp024.php",
+			"printed": "024/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-024-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-025": {
+			"url": "https://pcg-search.com/card/adv/advp025.php",
+			"printed": "025/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/jirachi-025-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-026": {
+			"url": "https://pcg-search.com/card/adv/advp026.php",
+			"printed": "026/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-026-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-027": {
+			"url": "https://pcg-search.com/card/adv/advp027.php",
+			"printed": "027/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-027-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-028": {
+			"url": "https://pcg-search.com/card/adv/advp028.php",
+			"printed": "028/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/meowth-028-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-029": {
+			"url": "https://pcg-search.com/card/adv/advp029.php",
+			"printed": "029/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/meowth-029-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-030": {
+			"url": "https://pcg-search.com/card/adv/advp030.php",
+			"printed": "030/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/whismur-030-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-031": {
+			"url": "https://pcg-search.com/card/adv/advp031.php",
+			"printed": "031/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/whismur-031-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-032": {
+			"url": "https://pcg-search.com/card/adv/advp032.php",
+			"printed": "032/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/flygon-032-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-033": {
+			"url": "https://pcg-search.com/card/adv/advp033.php",
+			"printed": "033/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/flygon-033-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-034": {
+			"url": "https://pcg-search.com/card/adv/advp034.php",
+			"printed": "034/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/absol-034-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-035": {
+			"url": "https://pcg-search.com/card/adv/advp035.php",
+			"printed": "035/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/absol-035-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-036": {
+			"url": "https://pcg-search.com/card/adv/advp036.php",
+			"printed": "036/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/ashs-treecko-036-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-037": {
+			"url": "https://pcg-search.com/card/adv/advp037.php",
+			"printed": "037/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/mays-torchic-037-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-038": {
+			"url": "https://pcg-search.com/card/adv/advp038.php",
+			"printed": "038/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/brocks-mudkip-038-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-039": {
+			"url": "https://pcg-search.com/card/adv/advp039.php",
+			"printed": "039/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/butlers-kirlia-039-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-040": {
+			"url": "https://pcg-search.com/card/adv/advp040.php",
+			"printed": "040/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/forinas-absol-040-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-041": {
+			"url": "https://pcg-search.com/card/adv/advp041.php",
+			"printed": "041/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/chimecho-041-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-042": {
+			"url": "https://pcg-search.com/card/adv/advp042.php",
+			"printed": "042/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/multi-energy-042-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-043": {
+			"url": "https://pcg-search.com/card/adv/advp043.php",
+			"printed": "043/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/oran-berry-043-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-044": {
+			"url": "https://pcg-search.com/card/adv/advp044.php",
+			"printed": "044/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/metang-044-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-045": {
+			"url": "https://pcg-search.com/card/adv/advp045.php",
+			"printed": "045/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/beldum-045-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-046": {
+			"url": "https://pcg-search.com/card/adv/advp046.php",
+			"printed": "046/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/sceptile-046-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-047": {
+			"url": "https://pcg-search.com/card/adv/advp047.php",
+			"printed": "047/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/blaziken-047-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-048": {
+			"url": "https://pcg-search.com/card/adv/advp048.php",
+			"printed": "048/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/swampert-048-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-049": {
+			"url": "https://pcg-search.com/card/adv/advp049.php",
+			"printed": "049/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/plusle-049-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-050": {
+			"url": "https://pcg-search.com/card/adv/advp050.php",
+			"printed": "050/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/minun-050-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-051": {
+			"url": "https://pcg-search.com/card/adv/advp051.php",
+			"printed": "051/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/bulbasaur-051-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-052": {
+			"url": "https://pcg-search.com/card/adv/advp052.php",
+			"printed": "052/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/charmander-052-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-053": {
+			"url": "https://pcg-search.com/card/adv/advp053.php",
+			"printed": "053/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/charmeleon-053-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-054": {
+			"url": "https://pcg-search.com/card/adv/advp054.php",
+			"printed": "054/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/charizard-054-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-055": {
+			"url": "https://pcg-search.com/card/adv/advp055.php",
+			"printed": "055/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/squirtle-055-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-056": {
+			"url": "https://pcg-search.com/card/adv/advp056.php",
+			"printed": "056/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/psyduck-056-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-057": {
+			"url": "https://pcg-search.com/card/adv/advp057.php",
+			"printed": "057/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/pikachu-057-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-058": {
+			"url": "https://pcg-search.com/card/adv/advp058.php",
+			"printed": "058/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/raichu-058-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-059": {
+			"url": "https://pcg-search.com/card/adv/advp059.php",
+			"printed": "059/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/slowpoke-059-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-060": {
+			"url": "https://pcg-search.com/card/adv/advp060.php",
+			"printed": "060/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/cubone-060-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-061": {
+			"url": "https://pcg-search.com/card/adv/advp061.php",
+			"printed": "061/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/jigglypuff-061-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-062": {
+			"url": "https://pcg-search.com/card/adv/advp062.php",
+			"printed": "062/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/meowth-062-adv-p-japanese-promo/"
+			]
+		},
+		"ADV-P-063": {
+			"url": "https://pcg-search.com/card/adv/advp063.php",
+			"printed": "063/ADV-P",
+			"printingCheck": [
+				"https://pokumon.com/card/metang-063-adv-p-japanese-promo/"
+			]
+		},
+		"PLAY-001": {
+			"url": "https://pcg-search.com/card/adv/advplay001.php",
+			"printed": "001/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/regice-ex-001-play-japanese-promo/"
+			]
+		},
+		"PLAY-002": {
+			"url": "https://pcg-search.com/card/adv/advplay002.php",
+			"printed": "002/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/regirock-ex-002-play-japanese-promo/"
+			]
+		},
+		"PLAY-003": {
+			"url": "https://pcg-search.com/card/adv/advplay003.php",
+			"printed": "003/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/registeel-ex-003-play-japanese-promo/"
+			]
+		},
+		"PLAY-004": {
+			"url": "https://pcg-search.com/card/adv/advplay004.php",
+			"printed": "004/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/plusle-004-play-japanese-promo/"
+			]
+		},
+		"PLAY-005": {
+			"url": "https://pcg-search.com/card/adv/advplay005.php",
+			"printed": "005/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/minun-005-play-japanese-promo/"
+			]
+		},
+		"PLAY-006": {
+			"url": "https://pcg-search.com/card/adv/advplay006.php",
+			"printed": "006/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/celebi-ex-006-play-japanese-promo/"
+			]
+		},
+		"PLAY-007": {
+			"url": "https://pcg-search.com/card/adv/advplay007.php",
+			"printed": "007/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/mew-ex-007-play-japanese-promo/"
+			]
+		},
+		"PLAY-008": {
+			"url": "https://pcg-search.com/card/adv/advplay008.php",
+			"printed": "008/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/pokemon-card-fan-008-play-japanese-promo/"
+			]
+		},
+		"PLAY-009": {
+			"url": "https://pcg-search.com/card/adv/advplay009.php",
+			"printed": "009/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/moltres-ex-009-play-japanese-promo/"
+			]
+		},
+		"PLAY-010": {
+			"url": "https://pcg-search.com/card/adv/advplay010.php",
+			"printed": "010/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/articuno-ex-010-play-japanese-promo/"
+			]
+		},
+		"PLAY-011": {
+			"url": "https://pcg-search.com/card/adv/advplay011.php",
+			"printed": "011/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/zapdos-ex-011-play-japanese-promo/"
+			]
+		},
+		"PLAY-012": {
+			"url": "https://pcg-search.com/card/adv/advplay012.php",
+			"printed": "012/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-celebi-012-play-japanese-promo/"
+			]
+		},
+		"PLAY-013": {
+			"url": "https://pcg-search.com/card/adv/advplay013.php",
+			"printed": "013/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-mew-013-play-japanese-promo/"
+			]
+		},
+		"PLAY-014": {
+			"url": "https://pcg-search.com/card/adv/advplay014.php",
+			"printed": "014/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-jirachi-014-play-japanese-promo/"
+			]
+		},
+		"PLAY-015": {
+			"url": "https://pcg-search.com/card/adv/advplay015.php",
+			"printed": "015/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/cyclone-energy-015-play-japanese-promo/"
+			]
+		},
+		"PLAY-016": {
+			"url": "https://pcg-search.com/card/adv/advplay016.php",
+			"printed": "016/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/boost-energy-016-play-japanese-promo/"
+			]
+		},
+		"PLAY-017": {
+			"url": "https://pcg-search.com/card/adv/advplay017.php",
+			"printed": "017/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/warp-energy-017-play-japanese-promo/"
+			]
+		},
+		"PLAY-018": {
+			"url": "https://pcg-search.com/card/adv/advplay018.php",
+			"printed": "018/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/master-ball-018-play-japanese-promo/"
+			]
+		},
+		"PLAY-019": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay019.php",
+			"printed": "019/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-kyogre-019-play-japanese-promo/"
+			]
+		},
+		"PLAY-020": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay020.php",
+			"printed": "020/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-groudon-020-play-japanese-promo/"
+			]
+		},
+		"PLAY-021": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay021.php",
+			"printed": "021/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/_____s-rayquaza-021-play-japanese-promo/"
+			]
+		},
+		"PLAY-022": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay022.php",
+			"printed": "022/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/vaporeon-gold-star-022-play-japanese-promo/"
+			]
+		},
+		"PLAY-023": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay023.php",
+			"printed": "023/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/jolteon-gold-star-023-play-japanese-promo/"
+			]
+		},
+		"PLAY-024": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay024.php",
+			"printed": "024/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/flareon-gold-star-024-play-japanese-promo/"
+			]
+		},
+		"PLAY-025": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay025.php",
+			"printed": "025/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/espeon-gold-star-025-play-japanese-promo/"
+			]
+		},
+		"PLAY-026": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay026.php",
+			"printed": "026/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/umbreon-gold-star-026-play-japanese-promo/"
+			]
+		},
+		"PLAY-027": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay027.php",
+			"printed": "027/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/kyogre-ex-027-play-japanese-promo/"
+			]
+		},
+		"PLAY-028": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay028.php",
+			"printed": "028/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/groudon-ex-028-play-japanese-promo/"
+			]
+		},
+		"PLAY-029": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay029.php",
+			"printed": "029/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/rayquaza-ex-029-play-japanese-promo/"
+			]
+		},
+		"PLAY-030": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay030.php",
+			"printed": "030/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/ho-oh-ex-030-play-japanese-promo/"
+			]
+		},
+		"PLAY-031": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay031.php",
+			"printed": "031/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/lugia-ex-031-play-japanese-promo/"
+			]
+		},
+		"PLAY-032": {
+			"url": "https://pcg-search.com/card/pcg/pcgplay032.php",
+			"printed": "032/PLAY",
+			"printingCheck": [
+				"https://pokumon.com/card/jirachi-ex-032-play-japanese-promo/"
+			]
+		},
+		"T-001": {
+			"url": "https://pcg-search.com/card/e/et001.php",
+			"printed": "001/T",
+			"printingCheck": [
+				"https://pokumon.com/card/flareon-001-t-japanese-promo/"
+			],
+			"sourceFront": "c3ae69074e6b53912db64bda6757f513"
+		},
+		"T-002": {
+			"url": "https://pcg-search.com/card/e/et002.php",
+			"printed": "002/T",
+			"printingCheck": [
+				"https://pokumon.com/card/vaporeon-002-t-japanese-promo/"
+			]
+		},
+		"T-003": {
+			"url": "https://pcg-search.com/card/e/et003.php",
+			"printed": "003/T",
+			"printingCheck": [
+				"https://pokumon.com/card/jolteon-003-t-japanese-promo/"
+			],
+			"sourceFront": "1e8e7ece464cea949e759cbf9eb1cf57"
+		},
+		"T-004": {
+			"url": "https://pcg-search.com/card/e/et004.php",
+			"printed": "004/T",
+			"printingCheck": [
+				"https://pokumon.com/card/slowpoke-004-t-japanese-promo/"
+			]
+		},
+		"T-005": {
+			"url": "https://pcg-search.com/card/e/et005.php",
+			"printed": "005/T",
+			"printingCheck": [
+				"https://pokumon.com/card/slowbro-005-t-japanese-promo/"
+			]
+		},
+		"T-006": {
+			"url": "https://pcg-search.com/card/e/et006.php",
+			"printed": "006/T",
+			"printingCheck": [
+				"https://pokumon.com/card/slowking-006-t-japanese-promo/"
+			],
+			"sourceFront": "011cb76532249bdda82ebbb58ca9ceb7"
+		},
+		"T-007": {
+			"url": "https://pcg-search.com/card/e/et007.php",
+			"printed": "007/T",
+			"printingCheck": [
+				"https://pokumon.com/card/bayleef-007-t-japanese-promo/"
+			]
+		},
+		"T-008": {
+			"url": "https://pcg-search.com/card/e/et008.php",
+			"printed": "008/T",
+			"printingCheck": [
+				"https://pokumon.com/card/quilava-008-t-japanese-promo/"
+			]
+		},
+		"T-009": {
+			"url": "https://pcg-search.com/card/e/et009.php",
+			"printed": "009/T",
+			"printingCheck": [
+				"https://pokumon.com/card/croconaw-009-t-japanese-promo/"
+			]
+		},
+		"T-010": {
+			"url": "https://pcg-search.com/card/e/et010.php",
+			"printed": "010/T",
+			"printingCheck": [
+				"https://pokumon.com/card/ivysaur-010-t-japanese-promo/"
+			]
+		},
+		"T-011": {
+			"url": "https://pcg-search.com/card/e/et011.php",
+			"printed": "011/T",
+			"printingCheck": [
+				"https://pokumon.com/card/charmeleon-011-t-japanese-promo/"
+			]
+		},
+		"T-012": {
+			"url": "https://pcg-search.com/card/e/et012.php",
+			"printed": "012/T",
+			"printingCheck": [
+				"https://pokumon.com/card/wartortle-012-t-japanese-promo/"
+			]
+		},
+		"T-013": {
+			"url": "https://pcg-search.com/card/e/et013.php",
+			"printed": "013/T",
+			"printingCheck": [
+				"https://pokumon.com/card/moltres-013-t-japanese-promo/"
+			]
+		},
+		"T-014": {
+			"url": "https://pcg-search.com/card/e/et014.php",
+			"printed": "014/T",
+			"printingCheck": [
+				"https://pokumon.com/card/articuno-014-t-japanese-promo/"
+			]
+		},
+		"T-015": {
+			"url": "https://pcg-search.com/card/e/et015.php",
+			"printed": "015/T",
+			"printingCheck": [
+				"https://pokumon.com/card/zapdos-015-t-japanese-promo/"
+			]
+		},
+		"T-016": {
+			"url": "https://pcg-search.com/card/e/et016.php",
+			"printed": "016/T",
+			"printingCheck": [
+				"https://pokumon.com/card/dratini-016-t-japanese-promo/"
+			]
+		},
+		"T-017": {
+			"url": "https://pcg-search.com/card/e/et017.php",
+			"printed": "017/T",
+			"printingCheck": [
+				"https://pokumon.com/card/dragonair-017-t-japanese-promo/"
+			]
+		},
+		"T-018": {
+			"url": "https://pcg-search.com/card/e/et018.php",
+			"printed": "018/T",
+			"printingCheck": [
+				"https://pokumon.com/card/dragonite-018-t-japanese-promo/"
+			]
+		},
+		"T-019": {
+			"url": "https://pcg-search.com/card/adv/advt019.php",
+			"printed": "019/T",
+			"printingCheck": [
+				"https://pokumon.com/card/larvitar-019-t-japanese-promo/"
+			]
+		},
+		"T-020": {
+			"url": "https://pcg-search.com/card/adv/advt020.php",
+			"printed": "020/T",
+			"printingCheck": [
+				"https://pokumon.com/card/pupitar-020-t-japanese-promo/"
+			]
+		},
+		"T-021": {
+			"url": "https://pcg-search.com/card/adv/advt021.php",
+			"printed": "021/T",
+			"printingCheck": [
+				"https://pokumon.com/card/tyranitar-ex-021-t-japanese-promo/"
+			]
+		},
+		"T-022": {
+			"url": "https://pcg-search.com/card/adv/advt022.php",
+			"printed": "022/T",
+			"printingCheck": [
+				"https://pokumon.com/card/imakunis-whismur-022-t-japanese-promo/"
+			]
+		},
+		"T-023": {
+			"url": "https://pcg-search.com/card/adv/advt023.php",
+			"printed": "023/T",
+			"printingCheck": [
+				"https://pokumon.com/card/imakunis-loudred-023-t-japanese-promo/"
+			],
+			"sourceFront": "34d55fd1bdc1a865fa4bdcce4f4f1c58"
+		},
+		"T-024": {
+			"url": "https://pcg-search.com/card/adv/advt024.php",
+			"printed": "024/T",
+			"printingCheck": [
+				"https://pokumon.com/card/imakunis-exploud-ex-024-t-japanese-promo/"
+			],
+			"sourceFront": "fbd07f7400a6ef82ac274ff03e9b557c"
+		},
+		"PPP-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8000",
+			"printed": "001/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/turtwig-001-ppp-japanese-promo/"
+			]
+		},
+		"PPP-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8001",
+			"printed": "002/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/chimchar-002-ppp-japanese-promo/"
+			]
+		},
+		"PPP-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8002",
+			"printed": "003/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/piplup-003-ppp-japanese-promo/"
+			]
+		},
+		"PPP-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8003",
+			"printed": "004/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/manaphy-004-ppp-japanese-promo/"
+			]
+		},
+		"PPP-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8004",
+			"printed": "005/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/dialga-005-ppp-japanese-promo/"
+			]
+		},
+		"PPP-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/8005",
+			"printed": "006/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/palkia-006-ppp-japanese-promo/"
+			]
+		},
+		"PPP-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/20027",
+			"printed": "007/PPP",
+			"printingCheck": [
+				"https://pokumon.com/card/darkrai-007-ppp-japanese-promo/"
+			]
+		}
+	}
+}

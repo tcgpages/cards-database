@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ハギギシリ",
 		'zh-tw': "磨牙彩皮魚"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かみつく",
 			'zh-tw': "咬住"
 		},
 
@@ -23,6 +25,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "なみのり",
 			'zh-tw': "衝浪"
 		},
 
@@ -36,7 +39,26 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "ヒドイデの ハリも 通さないほど 分厚い 皮膚。 丈夫な 歯で ボリボリと ハリを かじって 食う。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587824,
+				tcgplayer: 595655,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595656 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [779]
 }
 
 export default card

@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "takuyoa",
-	rarity: "None",
+	rarity: "Secret Rare",
 	category: "Pokemon",
+	dexId: [1009],
 	hp: 220,
 	types: ["Water"],
 	stage: "Basic",

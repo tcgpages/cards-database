@@ -1,0 +1,23 @@
+meta {
+  name: Japanese SVAM-009 printing
+  type: http
+  seq: 253
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVAM-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVAM-009
+  res.body.name: eq ルカリオex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 260
+  res.body.dexId[0]: eq 448
+  res.body.attacks[0].name: eq ローキック
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 692880
+}

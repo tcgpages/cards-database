@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "Ryota Murayama",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1007],
 	hp: 230,
 	types: ["Fighting"],
 	stage: "Basic",

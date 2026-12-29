@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SC2 checklist
+  type: http
+  seq: 315
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SC2
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SC2
+  res.body.name: eq スターターセットVMAX リザードン
+  res.body.cardCount.official: eq 21
+  res.body.cardCount.total: eq 21
+  res.body.cards.length: eq 21
+}
+
+tests {
+  test("Japanese SC2 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 21 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SC2-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("リザードンV")
+    expect(cards.find(card => card.localId === "021").name).to.equal("ヤロー")
+  })
+}

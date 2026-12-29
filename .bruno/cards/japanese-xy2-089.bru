@@ -1,0 +1,20 @@
+meta {
+  name: Japanese XY2-089 printing
+  type: http
+  seq: 179
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY2-089
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY2-089
+  res.body.hp: eq 230
+  res.body.name: eq メガリザードンEX
+  res.body.types[0]: eq Dragon
+  res.body.attacks[0].name: eq ワイルドブレイズ
+}

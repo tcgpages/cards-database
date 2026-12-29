@@ -1,0 +1,25 @@
+meta {
+  name: Japanese S1W-073 printing
+  type: http
+  seq: 91
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S1W-073
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S1W-073
+  res.body.name: eq ザシアンV
+  res.body.dexId[0]: eq 888
+  res.body.hp: eq 220
+  res.body.rarity: eq Secret Rare
+  res.body.regulationMark: eq D
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 568586
+  res.body.abilities[0].name: eq ふとうのつるぎ
+  res.body.attacks[0].name: eq ブレイブキャリバー
+}

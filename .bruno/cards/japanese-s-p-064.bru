@@ -1,0 +1,19 @@
+meta {
+  name: Japanese S-P-064 printing
+  type: http
+  seq: 303
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S-P-064
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S-P-064
+  res.body.name: eq 基本超エネルギー
+  res.body.energyType: eq Normal
+  res.body.category: eq Energy
+}

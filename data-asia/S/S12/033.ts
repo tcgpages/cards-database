@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "Eske Yoshinob",
 	category: "Pokemon",
+	dexId: [894],
 	hp: 200,
 	types: ["Lightning"],
 	stage: "Basic",

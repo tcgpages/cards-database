@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "タツベイ",
 		'zh-tw': "寶貝龍"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Dragon"],
 
 	description: {
+		ja: "頭を 強く 打ちつける ことで 進化に 影響する 細胞を 刺激している という説も ある。",
 		'zh-tw': "也有說法是，牠會藉由用力地撞擊頭部來刺激影響進化的細胞。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "かじる",
 			'zh-tw': "咬"
 		},
 
@@ -28,6 +31,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ずつき",
 			'zh-tw': "頭錘"
 		},
 
@@ -36,7 +40,16 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569455 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [371]
 }
 
 export default card

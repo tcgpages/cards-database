@@ -1,0 +1,24 @@
+meta {
+  name: Japanese CS1-001 printing
+  type: http
+  seq: 460
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CS1-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CS1-001
+  res.body.name: eq ツタージャ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 60
+  res.body.dexId[0]: eq 495
+  res.body.attacks[0].name: eq たたきつける
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 604647
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569844
+}

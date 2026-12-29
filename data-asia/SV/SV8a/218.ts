@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Shinji Kanda",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1005],
 	hp: 230,
 	types: ["Darkness"],
 	stage: "Basic",

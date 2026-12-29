@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Toyste Beach",
+	rarity: "ACE SPEC Rare",
 	category: "Trainer",
 
 	effect: {

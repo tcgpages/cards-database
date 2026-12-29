@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "ピカチュウex",
 	},
 
-	illustrator: "5ban Graphics",
+	illustrator: "YOSHIROTTEN",
 	category: "Pokemon",
 	hp: 190,
 	types: ["Lightning"],
@@ -17,10 +17,12 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "ピカピカパレード" },
+			effect: { ja: "自分の山札からたねポケモンを好きなだけ選び、ベンチに出す。そして山札を切る。" },
 			cost: ["Colorless"],
 		},
 		{
 			name: { ja: "１０まんボルト" },
+			effect: { ja: "このポケモンについているエネルギーを、すべてトラッシュする。" },
 			damage: 200,
 			cost: ["Lightning", "Lightning", "Colorless"],
 		},
@@ -39,6 +41,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [25],
 

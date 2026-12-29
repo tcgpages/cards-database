@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY10-015 fossil
+  type: http
+  seq: 1053
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY10-015
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY10-015
+  res.body.name: eq オムナイト
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq かいの化石 オムナイト
+}

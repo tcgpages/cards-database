@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "從自己的牌庫選擇最多2張【鬥】能量卡，以任意方式附於備戰寶可夢身上。並且重洗牌庫。",
-			ja: "自分の山札からエネルギーを2枚まで選び、ベンチポケモンに好きなようにつける。そして山札を切る。"
+			ja: "自分の山札から闘エネルギーを2枚まで選び、ベンチポケモンに好きなようにつける。そして山札を切る。"
 		},
 
 		damage: 50,
@@ -43,7 +43,19 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "F",
-	dexId: [308]
+	dexId: [308],
+	evolveFrom: { ja: "アサナン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609670,
+				tcgplayer: 594126,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

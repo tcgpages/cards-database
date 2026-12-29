@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "密勒頓ex",
@@ -53,4 +54,45 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "オーベム" },
+	illustrator: "Shinya Komatsu",
+	category: "Pokemon",
+	hp: 100,
+	types: ["Psychic"],
+
+	description: { ja: "オーベムが 現れた 牧場  からは いつの間にか バイウールーが  １匹 姿を 消してしまう。" },
+	stage: "Stage1",
+	evolveFrom: { ja: "リグレー" },
+
+	attacks: [
+		{
+			name: { ja: "コスモビート" },
+			damage: "20×",
+			cost: ["Psychic"],
+			effect: { ja: "自分の場のポケモンの数×20ダメージ。" },
+		},
+	],
+
+	weaknesses: [{ type: "Darkness", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-30" }],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752327,
+				tcgplayer: 588758,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [606],
+}
+
+export const localized = { ja }
 export default card

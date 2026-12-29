@@ -1,0 +1,22 @@
+meta {
+  name: Japanese SMP2-007 printing
+  type: http
+  seq: 126
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SMP2-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMP2-007
+  res.body.name: eq リザードンGX
+  res.body.category: eq Pokemon
+  res.body.rarity: eq Double rare
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 596446
+  res.body.dexId[0]: eq 6
+}

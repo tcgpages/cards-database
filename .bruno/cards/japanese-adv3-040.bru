@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV3-040 printing
+  type: http
+  seq: 227
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV3-040
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV3-040
+  res.body.name: eq ビブラーバ
+  res.body.rarity: eq Rare
+  res.body.dexId[0]: eq 329
+}

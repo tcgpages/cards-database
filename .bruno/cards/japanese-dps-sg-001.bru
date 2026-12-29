@@ -1,0 +1,24 @@
+meta {
+  name: Japanese DPs-Sg-001 printing
+  type: http
+  seq: 681
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPs-Sg-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DPs-Sg-001
+  res.body.name: eq キモリ
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 252
+  res.body.attacks[0].name: eq たすけをよぶ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 690546
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 609083
+}

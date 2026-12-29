@@ -12,8 +12,9 @@ const card: Card = {
 	},
 
 	illustrator: "Kamome Shirahama",
-	rarity: "None",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [471],
 	hp: 270,
 	types: ["Water"],
 	stage: "Stage1",

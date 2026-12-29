@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "タンドン",
 		'zh-tw': "小炭仔"
 	},
 
@@ -16,10 +17,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "とつげき",
 			'zh-tw': "突擊"
 		},
 
 		effect: {
+			ja: "このポケモンにも10ダメージ。",
 			'zh-tw': "這隻寶可夢也受到10點傷害。"
 		},
 
@@ -33,7 +36,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "岩だらけの 悪路を ものともせず 一輪車のように 走りまわる。 石炭を 燃やして 生きている。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587948,
+				tcgplayer: 595805,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [837]
 }
 
 export default card

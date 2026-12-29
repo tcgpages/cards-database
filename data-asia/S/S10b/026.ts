@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "グソクムシャ",
 		'zh-tw': "具甲武者"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "勝つためには 手段を 問わない。 相手の 隙を ついて 前脚の 小さな ツメで とどめを 刺す。",
 		'zh-tw': "為了勝利不擇手段。會看準敵人疏忽的時機，用前腳上的小爪子解決對方。"
 	},
 
@@ -21,10 +23,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "であいがしら",
 			'zh-tw': "迎頭一擊"
 		},
 
 		effect: {
+			ja: "この番、このポケモンがベンチからバトル場に出ていたなら、90ダメージ追加。",
 			'zh-tw': "在這個回合，若從備戰區將這隻寶可夢放置於戰鬥場，則增加90點傷害。"
 		},
 
@@ -32,6 +36,7 @@ const card: Card = {
 		cost: ["Water"]
 	}, {
 		name: {
+			ja: "きりさく",
 			'zh-tw': "劈開"
 		},
 
@@ -45,7 +50,17 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "コソクムシ" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576692 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Rare",
+	dexId: [768]
 }
 
 export default card

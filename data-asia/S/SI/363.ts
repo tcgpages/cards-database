@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "イエッサン",
 		'zh-tw': "愛管侍"
 	},
 
@@ -16,20 +17,24 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "もってくる",
 			'zh-tw': "呼喚"
 		},
 
 		effect: {
+			ja: "自分の山札を2枚引く。",
 			'zh-tw': "從自己的牌庫抽出2張卡。"
 		},
 
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ハンドキネシス",
 			'zh-tw': "手中強念"
 		},
 
 		effect: {
+			ja: "自分の手札の枚数×10ダメージ。",
 			'zh-tw': "造成自己的手牌的張數×10點傷害。"
 		},
 
@@ -43,7 +48,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "ツノで 近くの 生き物の 気持ちを 感じとる。 ポジティブな 感情が 力の 源。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588073,
+				tcgplayer: 595961,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [876]
 }
 
 export default card

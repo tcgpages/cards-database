@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キュウコン",
 		'zh-tw': "九尾"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "あやかしのほのお",
 			'zh-tw': "靈異火焰"
 		},
 
@@ -29,7 +31,27 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "頭が良くて 執念深い。 ふざけて しっぽを つかむと １０００年 たたられるという。" },
+	evolveFrom: { ja: "ロコン" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587757,
+				tcgplayer: 595574,
+			},
+			languages: ["ja"],
+		},
+		{
+			type: "reverse",
+			foil: "mirror",
+			thirdParty: { tcgplayer: 595575 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [38]
 }
 
 export default card

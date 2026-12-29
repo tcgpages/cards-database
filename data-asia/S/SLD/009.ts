@@ -50,7 +50,18 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "F",
-	dexId: [686]
+	dexId: [686],
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609698,
+				tcgplayer: 596238,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

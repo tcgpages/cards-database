@@ -1,0 +1,20 @@
+meta {
+  name: Existing th SVHK-005
+  type: http
+  seq: 276
+}
+
+get {
+  url: {{BASE_URL}}/v2/th/cards/SVHK-005
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVHK-005
+  res.body.name: eq หางตะเบ็ง
+  res.body.hp: eq 90
+  res.body.set.cardCount.official: eq 22
+  res.body.set.cardCount.total: eq 24
+}

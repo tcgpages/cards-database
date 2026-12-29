@@ -1,0 +1,1248 @@
+{
+	"description": "Japanese printings in Asian sets whose titles, checklists or card identities differ between languages. Include the documented unnumbered S-P promotional cards.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"SVHK": {
+			"official": 53,
+			"total": 53
+		},
+		"SVHM": {
+			"official": 53,
+			"total": 53
+		},
+		"SH": {
+			"official": 53,
+			"total": 59
+		},
+		"SP5": {
+			"official": 13,
+			"total": 13
+		},
+		"S-P": {
+			"official": 0,
+			"total": 343
+		}
+	},
+	"method": [
+		"Use the upstream SVHK and SVHM paths, set IDs and zero-padded local IDs. The Japanese products each have 53 numbered cards. Traditional Chinese, Thai and Indonesian have different 22-card lists plus two unnumbered Energy cards.",
+		"Only use the localized export where the same path already identifies another checklist. The default exports stay in place with an explicit None rarity for unmarked deck cards. Japanese-only numbers use a normal default export. Keep moves, credits, market references and finishes separate.",
+		"Use matching card and printing references only. No artwork or generated files.",
+		"SH uses the Japanese 53-card denominator plus six Basic Energy. Preserve deck silhouettes in the references and do not pick a single TCGplayer link for cards sold under multiple separate stamp IDs. SP5 follows the four-part V-UNION numbering used on Japanese S8a. For each piece, use the full Japanese gameplay data from its combined entry.",
+		"S-P keeps the existing promo ID and zero denominator. Use the visible collector number on the 2023 Energy scans. Numbers 064 through 067 have unrelated Traditional Chinese source records, so use the same language-specific export as the decks. Keep 134, 194 through 207, 222 and 233 out absent an issued Japanese printing. No invented IDs for prizes.",
+		"Check S-P against the Japanese fronts, distribution listings and product groups. Normalize mirror prints as reverse with mirror foil. No separate variants for event stamps. No artwork copied.",
+		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
+		"Use the three tournament groups and the Worlds 2022 participant card. The nine Victory Proof cards carry D. The Champions Festival print carries F. Japanese database images 42936 through 42943 already show 329 through 336/S-P. Do not duplicate them."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/products/sv/svh.html",
+		"https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json",
+		"https://www.pokemon-card.com/ex/sh/",
+		"https://www.pokemon-card.com/products/s/sp5.html",
+		"https://www.pokemon-card.com/info/2000/20000219_002811.html",
+		"https://www.pokemon-card.com/info/003526.html",
+		"https://bulbapedia.bulbagarden.net/wiki/S-P_Promotional_cards_(TCG)",
+		"https://www.suruga-ya.jp/product/detail/GL554030"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"ancient-koraidon-ex-starter-deck-build-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/ancient-koraidon-ex-starter-deck-build-set.json",
+				"sha256": "3289abc0935130063f4293e16dbfc20a36fa495da422e86d0bc2f6f289a5053b"
+			},
+			"future-miraidon-ex-starter-deck-build-set": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/future-miraidon-ex-starter-deck-build-set.json",
+				"sha256": "67239ca6b693fc256ceb0e3e1117303224ace731fea980dd7e393e0e8ad796c5"
+			},
+			"sword-shield-family-pokemon-card-game": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sword-shield-family-pokemon-card-game.json",
+				"sha256": "dd6f672ab47d4a8bdfa04a47e089afa7d2b0345569be96022ece544be0946345"
+			},
+			"v-union-special-card-sets": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/v-union-special-card-sets.json",
+				"sha256": "a49ee54c38d2e41ac3bc9355b93cad7d6bfb1dacd934f268dfcd1ef52f1f3a7b"
+			},
+			"sword-shield-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sword-shield-promos.json",
+				"sha256": "02a82888b8909b13f68137f926b53f3c26aae32219f5321d45c411b9763ea6de"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"SVHK": "https://tcgcsv.com/tcgplayer/85/23810/products",
+		"SVHM": "https://tcgcsv.com/tcgplayer/85/23811/products",
+		"SH": "https://tcgcsv.com/tcgplayer/85/23865/products",
+		"SP5": "https://tcgcsv.com/tcgplayer/85/23840/products",
+		"S-P": "https://tcgcsv.com/tcgplayer/85/23876/products"
+	},
+	"cards": {
+		"SVHK-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45289"
+		},
+		"SVHK-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45290"
+		},
+		"SVHK-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45291"
+		},
+		"SVHK-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45292"
+		},
+		"SVHK-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45293"
+		},
+		"SVHK-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45294"
+		},
+		"SVHK-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45295"
+		},
+		"SVHK-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45296"
+		},
+		"SVHK-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45297"
+		},
+		"SVHK-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45298"
+		},
+		"SVHK-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45299"
+		},
+		"SVHK-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45300"
+		},
+		"SVHK-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45301"
+		},
+		"SVHK-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45302"
+		},
+		"SVHK-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45303"
+		},
+		"SVHK-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45304"
+		},
+		"SVHK-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45305"
+		},
+		"SVHK-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45306"
+		},
+		"SVHK-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45307"
+		},
+		"SVHK-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45308"
+		},
+		"SVHK-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45309"
+		},
+		"SVHK-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45310"
+		},
+		"SVHK-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45311"
+		},
+		"SVHK-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45312"
+		},
+		"SVHK-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45313"
+		},
+		"SVHK-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45314"
+		},
+		"SVHK-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45315"
+		},
+		"SVHK-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45316"
+		},
+		"SVHK-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45317"
+		},
+		"SVHK-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45318"
+		},
+		"SVHK-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45319"
+		},
+		"SVHK-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45320"
+		},
+		"SVHK-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45321"
+		},
+		"SVHK-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45322"
+		},
+		"SVHK-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45323"
+		},
+		"SVHK-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45324"
+		},
+		"SVHK-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45325"
+		},
+		"SVHK-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45326"
+		},
+		"SVHK-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45327"
+		},
+		"SVHK-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45328"
+		},
+		"SVHK-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45329"
+		},
+		"SVHK-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45330"
+		},
+		"SVHK-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45331"
+		},
+		"SVHK-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45332"
+		},
+		"SVHK-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45333"
+		},
+		"SVHK-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45334"
+		},
+		"SVHK-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45335"
+		},
+		"SVHK-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45336"
+		},
+		"SVHK-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45337"
+		},
+		"SVHK-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45338"
+		},
+		"SVHK-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45339"
+		},
+		"SVHK-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45340"
+		},
+		"SVHK-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45341"
+		},
+		"SVHM-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45342"
+		},
+		"SVHM-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45343"
+		},
+		"SVHM-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45344"
+		},
+		"SVHM-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45345"
+		},
+		"SVHM-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45346"
+		},
+		"SVHM-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45347"
+		},
+		"SVHM-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45348"
+		},
+		"SVHM-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45349"
+		},
+		"SVHM-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45350"
+		},
+		"SVHM-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45351"
+		},
+		"SVHM-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45352"
+		},
+		"SVHM-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45353"
+		},
+		"SVHM-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45354"
+		},
+		"SVHM-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45355"
+		},
+		"SVHM-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45356"
+		},
+		"SVHM-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45357"
+		},
+		"SVHM-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45358"
+		},
+		"SVHM-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45359"
+		},
+		"SVHM-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45360"
+		},
+		"SVHM-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45361"
+		},
+		"SVHM-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45362"
+		},
+		"SVHM-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45363"
+		},
+		"SVHM-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45364"
+		},
+		"SVHM-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45365"
+		},
+		"SVHM-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45366"
+		},
+		"SVHM-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45367"
+		},
+		"SVHM-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45368"
+		},
+		"SVHM-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45369"
+		},
+		"SVHM-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45370"
+		},
+		"SVHM-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45371"
+		},
+		"SVHM-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45372"
+		},
+		"SVHM-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45373"
+		},
+		"SVHM-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45374"
+		},
+		"SVHM-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45375"
+		},
+		"SVHM-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45376"
+		},
+		"SVHM-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45377"
+		},
+		"SVHM-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45378"
+		},
+		"SVHM-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45379"
+		},
+		"SVHM-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45380"
+		},
+		"SVHM-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45381"
+		},
+		"SVHM-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45382"
+		},
+		"SVHM-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45383"
+		},
+		"SVHM-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45384"
+		},
+		"SVHM-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45385"
+		},
+		"SVHM-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45386"
+		},
+		"SVHM-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45387"
+		},
+		"SVHM-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45388"
+		},
+		"SVHM-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45389"
+		},
+		"SVHM-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45390"
+		},
+		"SVHM-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45391"
+		},
+		"SVHM-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45392"
+		},
+		"SVHM-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45393"
+		},
+		"SVHM-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/45394"
+		},
+		"SH-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39804",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39805",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39806",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39807",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39808",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39809",
+			"prints": [
+				"non-holo-cinderace-15-silhouette-stamp"
+			]
+		},
+		"SH-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39810",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39811",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39812",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39813",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39814",
+			"prints": [
+				"non-holo-cinderace-1-silhouette-stamp",
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39815",
+			"prints": [
+				"non-holo-cinderace-17-silhouette-stamp",
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39830",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39831",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp",
+				"holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39832",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39833",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39834",
+			"prints": [
+				"non-holo-pikachu-16-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39835",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39836",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp",
+				"holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39837",
+			"prints": [
+				"non-holo-pikachu-1-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39838",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39839",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39840",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39841",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39856",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39857",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39858",
+			"prints": [
+				"holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39859",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39860",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39861",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39862",
+			"prints": [
+				"holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39863",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39864",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39865",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39866",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39867",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39816",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39842",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39868",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39817",
+			"prints": [
+				"non-holo-cinderace-16-silhouette-stamp",
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701555,
+				"non-holo-pikachu-silhouette-stamp": 596167
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39843"
+			]
+		},
+		"SH-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39869",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39818",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701557,
+				"non-holo-pikachu-silhouette-stamp": 701556,
+				"non-holo-tyranitar-silhouette-stamp": 596169
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39844",
+				"https://www.pokemon-card.com/card-search/details.php/card/39870"
+			]
+		},
+		"SH-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39819",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701558,
+				"non-holo-pikachu-silhouette-stamp": 596168
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39845",
+				"https://www.pokemon-card.com/card-search/details.php/card/39871"
+			]
+		},
+		"SH-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39820",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701560,
+				"non-holo-pikachu-silhouette-stamp": 701561,
+				"non-holo-tyranitar-silhouette-stamp": 596171
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39846",
+				"https://www.pokemon-card.com/card-search/details.php/card/39872"
+			]
+		},
+		"SH-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39821",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701562,
+				"non-holo-pikachu-silhouette-stamp": 701563,
+				"non-holo-tyranitar-silhouette-stamp": 596173
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39847",
+				"https://www.pokemon-card.com/card-search/details.php/card/39873"
+			]
+		},
+		"SH-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39822",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39823",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 596174,
+				"non-holo-pikachu-silhouette-stamp": 701564
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39848",
+				"https://www.pokemon-card.com/card-search/details.php/card/39874"
+			]
+		},
+		"SH-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39824",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701566,
+				"non-holo-pikachu-silhouette-stamp": 701567,
+				"non-holo-tyranitar-silhouette-stamp": 596170
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39849",
+				"https://www.pokemon-card.com/card-search/details.php/card/39875"
+			]
+		},
+		"SH-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39876",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39825",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 701568,
+				"non-holo-pikachu-silhouette-stamp": 596177
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39850",
+				"https://www.pokemon-card.com/card-search/details.php/card/39877"
+			]
+		},
+		"SH-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39851",
+			"prints": [
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39826",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-15-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 596176,
+				"non-holo-pikachu-silhouette-stamp": 701570
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39852",
+				"https://www.pokemon-card.com/card-search/details.php/card/39878"
+			]
+		},
+		"SH-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39827",
+			"prints": [
+				"non-holo-cinderace-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp",
+				"non-holo-tyranitar-silhouette-stamp"
+			],
+			"stampProducts": {
+				"non-holo-cinderace-silhouette-stamp": 596175,
+				"non-holo-pikachu-silhouette-stamp": 701572
+			},
+			"otherPrints": [
+				"https://www.pokemon-card.com/card-search/details.php/card/39853",
+				"https://www.pokemon-card.com/card-search/details.php/card/39879"
+			]
+		},
+		"SH-DAR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39881",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-FIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39880",
+			"prints": [
+				"non-holo-tyranitar-silhouette-stamp"
+			]
+		},
+		"SH-FIR": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39829",
+			"prints": [
+				"non-holo-cinderace-10-silhouette-stamp",
+				"non-holo-cinderace-14-silhouette-stamp",
+				"non-holo-cinderace-2-silhouette-stamp",
+				"non-holo-cinderace-3-silhouette-stamp",
+				"non-holo-cinderace-4-silhouette-stamp",
+				"non-holo-cinderace-8-silhouette-stamp",
+				"non-holo-cinderace-9-silhouette-stamp",
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-GRA": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39828",
+			"prints": [
+				"non-holo-cinderace-11-silhouette-stamp",
+				"non-holo-cinderace-12-silhouette-stamp",
+				"non-holo-cinderace-13-silhouette-stamp",
+				"non-holo-cinderace-5-silhouette-stamp",
+				"non-holo-cinderace-6-silhouette-stamp",
+				"non-holo-cinderace-7-silhouette-stamp",
+				"non-holo-cinderace-silhouette-stamp"
+			]
+		},
+		"SH-LIG": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39855",
+			"prints": [
+				"non-holo-pikachu-10-silhouette-stamp",
+				"non-holo-pikachu-18-silhouette-stamp",
+				"non-holo-pikachu-5-silhouette-stamp",
+				"non-holo-pikachu-6-silhouette-stamp",
+				"non-holo-pikachu-7-silhouette-stamp",
+				"non-holo-pikachu-8-silhouette-stamp",
+				"non-holo-pikachu-9-silhouette-stamp",
+				"non-holo-pikachu-silhouette-stamp"
+			]
+		},
+		"SH-WAT": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39854",
+			"prints": [
+				"non-holo-pikachu-11-silhouette-stamp",
+				"non-holo-pikachu-12-silhouette-stamp",
+				"non-holo-pikachu-13-silhouette-stamp",
+				"non-holo-pikachu-14-silhouette-stamp",
+				"non-holo-pikachu-17-silhouette-stamp",
+				"non-holo-pikachu-19-silhouette-stamp",
+				"non-holo-pikachu-2-silhouette-stamp",
+				"non-holo-pikachu-3-silhouette-stamp",
+				"non-holo-pikachu-4-silhouette-stamp"
+			]
+		},
+		"SP5-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39921",
+			"printed": "001/013",
+			"unionStart": "001"
+		},
+		"SP5-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39921",
+			"printed": "002/013",
+			"unionStart": "001"
+		},
+		"SP5-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39921",
+			"printed": "003/013",
+			"unionStart": "001"
+		},
+		"SP5-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39921",
+			"printed": "004/013",
+			"unionStart": "001"
+		},
+		"SP5-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39922",
+			"printed": "005/013",
+			"unionStart": "005"
+		},
+		"SP5-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39922",
+			"printed": "006/013",
+			"unionStart": "005"
+		},
+		"SP5-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39922",
+			"printed": "007/013",
+			"unionStart": "005"
+		},
+		"SP5-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39922",
+			"printed": "008/013",
+			"unionStart": "005"
+		},
+		"SP5-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39923",
+			"printed": "009/013",
+			"unionStart": "009"
+		},
+		"SP5-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39923",
+			"printed": "010/013",
+			"unionStart": "009"
+		},
+		"SP5-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39923",
+			"printed": "011/013",
+			"unionStart": "009"
+		},
+		"SP5-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39923",
+			"printed": "012/013",
+			"unionStart": "009"
+		},
+		"SP5-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39924"
+		},
+		"S-P-060": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "060/S-P",
+			"sourceFront": "020400338c587317265de3bf69be20f5"
+		},
+		"S-P-061": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "061/S-P",
+			"sourceFront": "fecd3504eecc2c68792b54ca220b32bf"
+		},
+		"S-P-062": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "062/S-P",
+			"sourceFront": "abbd8a805a513ad36f98dd2972ba7bb7"
+		},
+		"S-P-063": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "063/S-P",
+			"sourceFront": "d266e9a999c9b7ad86e14105f9d529b3"
+		},
+		"S-P-064": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "064/S-P",
+			"sourceFront": "522174b0a53ba4e28d9150081192c194"
+		},
+		"S-P-065": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "065/S-P",
+			"sourceFront": "3c1d857a9962a64d189833617309fca9"
+		},
+		"S-P-066": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "066/S-P",
+			"sourceFront": "d8b2b5297184a2a13048fe77dc52c978"
+		},
+		"S-P-067": {
+			"url": "https://www.pokemon-card.com/info/2000/20000219_002811.html",
+			"printed": "067/S-P",
+			"sourceFront": "9811cabb391b0342f9fd492f9b82d2fb"
+		},
+		"S-P-165": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/39210",
+			"printed": "165/S-P",
+			"sourceFront": "5102c03c3fea734543f290d6225f20b2"
+		},
+		"S-P-277": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/43321",
+			"printed": "277/S-P",
+			"sourceFront": "f898b5b8a68fa4ef7976826c0a26ee73"
+		},
+		"S-P-303": {
+			"url": "https://www.pokemon-card.com/info/003526.html",
+			"printed": "303/S-P",
+			"sourceFront": "c43bcdaa7fab6ac852008a4d7a5b3e70"
+		},
+		"S-P-304": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42922",
+			"printed": "304/S-P",
+			"sourceFront": "c6fcb1943d8362d5966174be496b30ff"
+		},
+		"S-P-305": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42923",
+			"printed": "305/S-P",
+			"sourceFront": "86b5de860e595533332534e5bf5494da"
+		},
+		"S-P-306": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42924",
+			"printed": "306/S-P",
+			"sourceFront": "2232327ba7351045fc0c74f5d9edfb68"
+		},
+		"S-P-307": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42925",
+			"printed": "307/S-P",
+			"sourceFront": "5c69225648e1f6f5afe82b41aad8525b"
+		},
+		"S-P-308": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42926",
+			"printed": "308/S-P",
+			"sourceFront": "f2089685ce5699f4bf1f9f11544afba5"
+		},
+		"S-P-309": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42927",
+			"printed": "309/S-P",
+			"sourceFront": "28f9a191e32faf944cac2dcb4194b628"
+		},
+		"S-P-323": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42928",
+			"printed": "323/S-P",
+			"sourceFront": "6ca99c1a99b25ecd1a0db1c6998c14bc"
+		},
+		"S-P-329": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42936",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042936_E_KIHONKUSAENERUGI.jpg",
+			"printed": "329/S-P",
+			"sourceFront": "cb54753db80c4f328091b199599ab37b"
+		},
+		"S-P-330": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42937",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042937_E_KIHONHONOOENERUGI.jpg",
+			"printed": "330/S-P",
+			"sourceFront": "645af81f0d6091dcce90f30542ae64db"
+		},
+		"S-P-331": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42938",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042938_E_KIHONMIZUENERUGI.jpg",
+			"printed": "331/S-P",
+			"sourceFront": "2e7f1026abf39919ac6cbdb2320835e4"
+		},
+		"S-P-332": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42939",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042939_E_KIHONKAMINARIENERUGI.jpg",
+			"printed": "332/S-P",
+			"sourceFront": "05c0fc518f94ff822cc609a1813745c4"
+		},
+		"S-P-333": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42940",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042940_E_KIHONCHIXYOUENERUGI.jpg",
+			"printed": "333/S-P",
+			"sourceFront": "eb7d27f45ce4cae527051fdd6e21f379"
+		},
+		"S-P-334": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42941",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042941_E_KIHONTOUENERUGI.jpg",
+			"printed": "334/S-P",
+			"sourceFront": "e9b397c550f71a73fd8eef9f45d55526"
+		},
+		"S-P-335": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42942",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042942_E_KIHONAKUENERUGI.jpg",
+			"printed": "335/S-P",
+			"sourceFront": "19ddb7ff7bf5d9e18b2fb1c2982ec837"
+		},
+		"S-P-336": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42943",
+			"front": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042943_E_KIHONHAGANEENERUGI.jpg",
+			"printed": "336/S-P",
+			"sourceFront": "32d09e8b4f6d72bf3c57300d4613205b"
+		},
+		"S-P-340": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42929",
+			"printed": "340/S-P",
+			"sourceFront": "49c59958eeba7d2a672e2f52a2faa3b9"
+		},
+		"S-P-341": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42904",
+			"printed": "341/S-P",
+			"sourceFront": "c0288292737b477bba057e0f74f887ef"
+		},
+		"S-P-342": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42905",
+			"printed": "342/S-P",
+			"sourceFront": "c8705d3ddcdc3fa683aa07f2583caf5d"
+		},
+		"S-P-343": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42906",
+			"printed": "343/S-P",
+			"sourceFront": "507faca0bda08a8815d98211ce65cc21"
+		},
+		"S-P-344": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42907",
+			"printed": "344/S-P",
+			"sourceFront": "2365135163e2c8f7454cc65c08bc06b6"
+		},
+		"S-P-345": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42908",
+			"printed": "345/S-P",
+			"sourceFront": "b1e6b26384e4e1e785274edba747b5fe"
+		},
+		"S-P-346": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42909",
+			"printed": "346/S-P",
+			"sourceFront": "5a5e06ac481ab1021734eeb7d88d9def"
+		},
+		"S-P-347": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42910",
+			"printed": "347/S-P",
+			"sourceFront": "f370128b37cf0a51c2fce6079a34c6b9"
+		},
+		"S-P-348": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42911",
+			"printed": "348/S-P",
+			"sourceFront": "7f97345acf6bb50447d09189c304c1a4"
+		},
+		"S-P-349": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42912",
+			"printed": "349/S-P",
+			"sourceFront": "39a9c3f132a394fdf2ebea6d83e53e30"
+		},
+		"S-P-350": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42913",
+			"printed": "350/S-P",
+			"sourceFront": "1271d73d14926ad39938fc228679f7bd"
+		},
+		"S-P-unnumbered-37794": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37794",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037794_T_SHOURINOSHOUYUUSHOU.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "champion_champions_league_2020_aichi_stamp",
+			"checklist": "no-353"
+		},
+		"S-P-unnumbered-37795": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37795",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037795_T_SHOURINOSHOUKURAI.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "2nd_place_champions_league_2020_aichi_stamp",
+			"checklist": "no-352"
+		},
+		"S-P-unnumbered-37796": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37796",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/037796_T_SHOURINOSHOUKURAI.jpg",
+			"distribution": "チャンピオンズリーグ2020 愛知",
+			"checklistStamp": "3rd_place_champions_league_2020_aichi_stamp",
+			"checklist": "no-351"
+		},
+		"S-P-unnumbered-42092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42092",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042092_T_CHIXYANPIONZUFUESUTEIBARU.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2022",
+			"checklist": "no-365"
+		},
+		"S-P-unnumbered-42930": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42930",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042930_T_SHIXYOURINOAKASHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "champion_champions_league_2023_yokohama_stamp",
+			"checklist": "no-371"
+		},
+		"S-P-unnumbered-42931": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42931",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042931_T_SHIXYOURINOAKASHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "2nd_place_champions_league_2023_yokohama_stamp",
+			"checklist": "no-370"
+		},
+		"S-P-unnumbered-42932": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42932",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042932_T_SHIXYOURINOAKASHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 横浜",
+			"checklistStamp": "3rd_place_champions_league_2023_yokohama_stamp",
+			"checklist": "no-369"
+		},
+		"S-P-unnumbered-42933": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42933",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042933_T_SHIXYOURINOAKASHIYUUSHIXYOU.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "champion_champions_league_2023_kyoto_stamp",
+			"checklist": "no-368"
+		},
+		"S-P-unnumbered-42934": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42934",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042934_T_SHIXYOURINOAKASHI2I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "2nd_place_champions_league_2023_kyoto_stamp",
+			"checklist": "no-367"
+		},
+		"S-P-unnumbered-42935": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/42935",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/S-P/042935_T_SHIXYOURINOAKASHI3I.jpg",
+			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2023 京都",
+			"checklistStamp": "3rd_place_champions_league_2023_kyoto_stamp",
+			"checklist": "no-366"
+		}
+	}
+}

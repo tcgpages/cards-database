@@ -1,0 +1,30 @@
+meta {
+  name: Japanese SMM checklist
+  type: http
+  seq: 404
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMM
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMM
+  res.body.name: eq スターターセット TAG TEAM GX
+  res.body.cardCount.official: eq 31
+  res.body.cardCount.total: eq 31
+  res.body.cards.length: eq 31
+}
+
+tests {
+  test("Japanese SMM has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 31 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMM-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("エーフィ&デオキシスGX")
+    expect(cards.find(card => card.localId === "031").name).to.equal("ダブル無色エネルギー")
+  })
+}

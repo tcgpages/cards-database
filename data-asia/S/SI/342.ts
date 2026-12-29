@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "カビゴン",
 		'zh-tw': "卡比獸"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ヘビーインパクト",
 			'zh-tw': "重磅衝擊"
 		},
 
@@ -29,7 +31,20 @@ const card: Card = {
 	}],
 
 	retreat: 3,
-	regulationMark: "E"
+	regulationMark: "E",
+	description: { ja: "頑丈な 胃袋は カビの 生えたものや 腐ったものを 食べても 壊れることはない。" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588052,
+				tcgplayer: 595934,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [143]
 }
 
 export default card

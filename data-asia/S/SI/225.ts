@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ルカリオV",
 		'zh-tw': "路卡利歐V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "はどうだん",
 			'zh-tw': "波導彈"
 		},
 
@@ -30,7 +32,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587935,
+				tcgplayer: 595791,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [448]
 }
 
 export default card

@@ -29,7 +29,7 @@ const card: Card = {
 
 		effect: {
 			'zh-tw': "從自己的牌庫選擇1張【惡】能量卡，附於自己的寶可夢身上。並且重洗牌庫。",
-			ja: "自分の山札からエネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。"
+			ja: "自分の山札から悪エネルギーを1枚選び、自分のポケモンにつける。そして山札を切る。"
 		},
 
 		cost: ["Darkness"]
@@ -50,7 +50,18 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "F",
-	dexId: [720]
+	dexId: [720],
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 609699,
+				tcgplayer: 596239,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

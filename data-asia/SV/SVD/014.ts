@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ビクティニex",
 		'zh-tw': "比克提尼ex"
 	},
 
@@ -17,10 +18,12 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ひるがえす",
 			'zh-tw': "狡兔三窟"
 		},
 
 		effect: {
+			ja: "のぞむなら、このポケモンをベンチポケモンと入れ替える。",
 			'zh-tw': "若希望，將這隻寶可夢與備戰寶可夢互換。"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Fire"]
 	}, {
 		name: {
+			ja: "ビクトリーフレイム",
 			'zh-tw': "勝利火焰"
 		},
 
 		effect: {
+			ja: "次の自分の番、このポケモンはワザが使えない。",
 			'zh-tw': "在下個自己的回合，這隻寶可夢無法使用招式。"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "G"
+	regulationMark: "G",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 721025 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [494]
 }
 
 export default card

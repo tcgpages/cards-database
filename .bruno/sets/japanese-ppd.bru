@@ -1,0 +1,32 @@
+meta {
+  name: Japanese PPD checklist
+  type: http
+  seq: 476
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/PPD
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PPD
+  res.body.name: eq プラズマ団パワードデッキ30
+  res.body.cardCount.official: eq 17
+  res.body.cardCount.total: eq 19
+  res.body.cards.length: eq 19
+}
+
+tests {
+  test("Japanese PPD has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 17 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("MET", "PSY")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "PPD-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ズバット")
+    expect(cards.find(card => card.localId === "PSY").name).to.equal("基本超エネルギー")
+    expect(cards.find(card => card.localId === "017").name).to.equal("プラズマエネルギー")
+  })
+}

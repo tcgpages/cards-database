@@ -16,9 +16,11 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "Attack" },
-			damage: 1,
+			name: { ja: "リターンチャージ" },
 			cost: ["Lightning"],
+			effect: {
+				ja: "このポケモンをベンチポケモンと入れ替える。その後、自分の手札から「基本雷エネルギー」を2枚まで選び、このポケモンにつける。",
+			},
 		},
 		{
 			name: { ja: "サンダーランス" },
@@ -48,7 +50,7 @@ const card: Card = {
 	},
 
 	retreat: 0,
-	regulationMark: "G",
+	regulationMark: "H",
 	rarity: "Promo",
 	dexId: [941],
 

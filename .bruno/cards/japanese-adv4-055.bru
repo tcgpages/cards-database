@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV4-055 fossil
+  type: http
+  seq: 1026
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV4-055
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV4-055
+  res.body.name: eq プテラex
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq なにかの化石
+}

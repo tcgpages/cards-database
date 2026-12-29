@@ -1,0 +1,24 @@
+meta {
+  name: Japanese BKc-001 printing
+  type: http
+  seq: 462
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BKc-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BKc-001
+  res.body.name: eq ゾロア
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 50
+  res.body.dexId[0]: eq 570
+  res.body.attacks[0].name: eq ぶつかる
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 605003
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 569830
+}

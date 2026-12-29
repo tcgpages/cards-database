@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP1b-006 evolution
+  type: http
+  seq: 1037
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP1b-006
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP1b-006
+  res.body.name: eq ドクケイル
+  res.body.stage: eq Stage2
+  res.body.evolveFrom: eq マユルド
+}

@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "NC Empire",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [294],
 	hp: 100,

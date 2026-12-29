@@ -1,0 +1,24 @@
+meta {
+  name: Japanese CLF-017 printing
+  type: http
+  seq: 280
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/CLF-017
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq CLF-017
+  res.body.name: eq ルギアex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 230
+  res.body.dexId[0]: eq 249
+  res.body.attacks[0].name: eq ふきあがる
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 743181
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 591959
+}

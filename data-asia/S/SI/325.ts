@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ジュラルドンV",
 		'zh-tw': "鋁鋼龍V"
 	},
 
@@ -17,6 +18,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "メタルクロー",
 			'zh-tw': "金屬爪"
 		},
 
@@ -24,10 +26,12 @@ const card: Card = {
 		cost: ["Fighting", "Metal"]
 	}, {
 		name: {
+			ja: "ワイドブレイカー",
 			'zh-tw': "廣域破壞"
 		},
 
 		effect: {
+			ja: "次の相手の番、このワザを受けたポケモンが使うワザのダメージは「-30」される。",
 			'zh-tw': "在下個對手的回合，受到這個招式的寶可夢使用招式的傷害「-30」點。"
 		},
 
@@ -36,7 +40,19 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 588035,
+				tcgplayer: 595914,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [884]
 }
 
 export default card

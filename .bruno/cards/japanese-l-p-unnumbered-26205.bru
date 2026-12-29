@@ -1,0 +1,22 @@
+meta {
+  name: Japanese L-P-unnumbered-26205 printing
+  type: http
+  seq: 837
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L-P-unnumbered-26205
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L-P-unnumbered-26205
+  res.body.name: eq 幻影のゾロアーク
+  res.body.rarity: eq Promo
+  res.body.hp: eq 80
+  res.body.dexId[0]: eq 571
+  res.body.illustrator: eq Kozue Omi
+  res.body.stage: eq Basic
+}

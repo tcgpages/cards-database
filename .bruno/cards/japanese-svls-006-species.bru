@@ -1,0 +1,19 @@
+meta {
+  name: Japanese SVLS-006 species
+  type: http
+  seq: 548
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVLS-006
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVLS-006
+  res.body.name: eq ソウブレイズex
+  res.body.dexId.length: eq 1
+  res.body.dexId[0]: eq 937
+}

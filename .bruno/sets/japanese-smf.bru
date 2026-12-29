@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SMF checklist
+  type: http
+  seq: 396
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMF
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMF
+  res.body.name: eq プレミアムトレーナーボックス ウルトラサン・ウルトラムーン
+  res.body.cardCount.official: eq 20
+  res.body.cardCount.total: eq 29
+  res.body.cards.length: eq 29
+}
+
+tests {
+  test("Japanese SMF has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("DAR", "FAI", "FIG", "FIR", "GRA", "LIG", "MET", "PSY", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMF-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("アクアパッチ")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "020").name).to.equal("ストロングエネルギー")
+  })
+}

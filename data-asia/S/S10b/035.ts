@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ニンフィア",
 		'zh-tw': "仙子伊布"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Psychic"],
 
 	description: {
+		ja: "リボンのような 触角から 敵意を 消す 波動を 発して 争いを やめさせる。",
 		'zh-tw': "會從蝴蝶結般的觸角裡釋放能夠消除敵意的波動，藉此平息紛爭。"
 	},
 
@@ -21,20 +23,24 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "おみやげ",
 			'zh-tw': "伴手禮"
 		},
 
 		effect: {
+			ja: "自分の山札から好きなカードを2枚まで選び、手札に加える。そして山札を切る。",
 			'zh-tw': "從自己的牌庫任意選擇最多2張卡加入手牌。並且重洗牌庫。"
 		},
 
 		cost: ["Psychic"]
 	}, {
 		name: {
+			ja: "ワンダーフラッシュ",
 			'zh-tw': "奇跡閃光"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンが竜ポケモンなら、90ダメージ追加。",
 			'zh-tw': "若對手的戰鬥寶可夢為【龍】寶可夢，則增加90點傷害。"
 		},
 
@@ -48,7 +54,17 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "イーブイ" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { tcgplayer: 576741 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Rare",
+	dexId: [700]
 }
 
 export default card

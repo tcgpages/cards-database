@@ -20,7 +20,7 @@ const card: Card = {
 
 	attacks: [
 		{
-			name: { ja: "ヒット&amp;アウェー" },
+			name: { ja: "ヒット&アウェー" },
 			damage: 30,
 			cost: ["Fighting"],
 			effect: {

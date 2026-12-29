@@ -11,7 +11,9 @@ const card: Card = {
 	},
 
 	illustrator: "Oswaldo KATO",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [445],
 	hp: 320,
 	types: ["Water"],
 	stage: "Stage2",

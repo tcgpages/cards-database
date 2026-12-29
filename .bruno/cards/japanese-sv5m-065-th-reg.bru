@@ -1,0 +1,19 @@
+meta {
+  name: SV5M 065 regulation th
+  type: http
+  seq: 945
+}
+
+get {
+  url: {{BASE_URL}}/v2/th/cards/SV5M-065
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV5M-065
+  res.body.name: eq บูสต์เอนเนอร์จี้ อนาคต
+  res.body.regulationMark: eq G
+  res.body.legal.standard: eq false
+}

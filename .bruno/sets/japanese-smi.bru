@@ -1,0 +1,32 @@
+meta {
+  name: Japanese SMI checklist
+  type: http
+  seq: 399
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SMI
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SMI
+  res.body.name: eq スターターセット「炎のブースターGX」「水のシャワーズGX」「雷のサンダースGX」
+  res.body.cardCount.official: eq 38
+  res.body.cardCount.total: eq 41
+  res.body.cards.length: eq 41
+}
+
+tests {
+  test("Japanese SMI has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 38 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FIR", "LIG", "WAT")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "SMI-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ブースターGX")
+    expect(cards.find(card => card.localId === "WAT").name).to.equal("基本水エネルギー")
+    expect(cards.find(card => card.localId === "038").name).to.equal("リーリエ")
+  })
+}

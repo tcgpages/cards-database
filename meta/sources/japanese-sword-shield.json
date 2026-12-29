@@ -1,0 +1,1813 @@
+{
+	"description": "Japanese Sword & Shield expansion checklists.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"S1H": {
+			"official": 60,
+			"total": 75
+		},
+		"S1W": {
+			"official": 60,
+			"total": 75
+		},
+		"S1a": {
+			"official": 70,
+			"total": 86
+		},
+		"S2a": {
+			"official": 70,
+			"total": 86
+		},
+		"S3": {
+			"official": 100,
+			"total": 119
+		},
+		"S3a": {
+			"official": 76,
+			"total": 94
+		}
+	},
+	"method": [
+		"Keep the upstream Japanese set IDs, paths, titles, printed denominators and release dates. Three-digit numbers include all higher-numbered cards.",
+		"The records link to Japanese card search detail pages. Higher-numbered printings outside the regular search results use a named source for matching gameplay, with their own collector number, illustrator, rarity and finish.",
+		"Each numbered card is compared with the Japanese product group and independent checklist. SR, HR and UR use the existing Japanese Ultra Rare, Hyper rare and Secret Rare values. No images or inferred product sequences are supplied."
+	],
+	"checklists": [
+		"https://www.pokemon-card.com/ex/s1/",
+		"https://www.pokemon-card.com/products/s/s1a.html",
+		"https://www.pokemon-card.com/products/s/s2a.html",
+		"https://www.pokemon-card.com/ex/s3/",
+		"https://www.pokemon-card.com/products/s/s3a.html"
+	],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"shield": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/shield.json",
+				"sha256": "6865ec87b76fac2166a9a2555056e14bd05f0de845bff7b1b5fc373d9d75cc2e"
+			},
+			"sword": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/sword.json",
+				"sha256": "13a93c0ca6c92bec358c51470bb210dad5f09f20c419f573ba45acd35306dcc9"
+			},
+			"vmax-rising": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/vmax-rising.json",
+				"sha256": "6e67e496b5abe3907b9616bbad32c38593383487e30e42b7b3760ae90fee6514"
+			},
+			"explosive-flame-walker": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/explosive-flame-walker.json",
+				"sha256": "72d09210c5f267d0ffd14103e2794260913835b1108a3035c7398af8adde933b"
+			},
+			"infinity-zone": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/infinity-zone.json",
+				"sha256": "1ae9160af55afdfac27d29ae241b7234738b0dcc10defc90cc28397fc6abfbb8"
+			},
+			"legendary-heartbeat": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/legendary-heartbeat.json",
+				"sha256": "f1208e7223c7f378dfe5ed1ca46367f4f6742f637c5c1803b8d64a33289786f5"
+			}
+		}
+	},
+	"japaneseCardRecords": {
+		"source": "https://github.com/type-null/PTCG-database/tree/18e0de2feb7a35ebe4296ede0ba6cc768961489b/data_jp",
+		"changes": "Selected Japanese card fields were normalized into the tcgdex schema. Card URLs identify the corresponding Pokémon Card Game Japan records.",
+		"license": [
+			"MIT License",
+			"",
+			"Copyright (c) 2025 Weihang Ren",
+			"",
+			"Permission is hereby granted, free of charge, to any person obtaining a copy",
+			"of this software and associated documentation files (the \"Software\"), to deal",
+			"in the Software without restriction, including without limitation the rights",
+			"to use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+			"copies of the Software, and to permit persons to whom the Software is",
+			"furnished to do so, subject to the following conditions:",
+			"",
+			"The above copyright notice and this permission notice shall be included in all",
+			"copies or substantial portions of the Software.",
+			"",
+			"THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR",
+			"IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,",
+			"FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE",
+			"AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+			"LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,",
+			"OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE",
+			"SOFTWARE."
+		]
+	},
+	"japaneseProductGroups": {
+		"S1H": "https://tcgcsv.com/tcgplayer/85/23617/products",
+		"S1W": "https://tcgcsv.com/tcgplayer/85/23616/products",
+		"S1a": "https://tcgcsv.com/tcgplayer/85/23633/products",
+		"S2a": "https://tcgcsv.com/tcgplayer/85/23634/products",
+		"S3": "https://tcgcsv.com/tcgplayer/85/23619/products",
+		"S3a": "https://tcgcsv.com/tcgplayer/85/23635/products"
+	},
+	"cards": {
+		"S1H-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37671"
+		},
+		"S1H-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37672"
+		},
+		"S1H-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37673"
+		},
+		"S1H-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37674"
+		},
+		"S1H-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37675"
+		},
+		"S1H-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37676"
+		},
+		"S1H-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37677"
+		},
+		"S1H-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37678"
+		},
+		"S1H-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37679"
+		},
+		"S1H-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37680"
+		},
+		"S1H-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37681"
+		},
+		"S1H-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37682"
+		},
+		"S1H-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37683"
+		},
+		"S1H-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37684"
+		},
+		"S1H-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37685"
+		},
+		"S1H-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37686"
+		},
+		"S1H-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37687"
+		},
+		"S1H-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37688"
+		},
+		"S1H-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37689"
+		},
+		"S1H-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37690"
+		},
+		"S1H-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37691"
+		},
+		"S1H-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37692"
+		},
+		"S1H-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37693"
+		},
+		"S1H-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37694"
+		},
+		"S1H-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37695"
+		},
+		"S1H-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37696"
+		},
+		"S1H-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37697"
+		},
+		"S1H-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37698"
+		},
+		"S1H-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37699"
+		},
+		"S1H-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37700"
+		},
+		"S1H-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37701"
+		},
+		"S1H-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37702"
+		},
+		"S1H-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37703"
+		},
+		"S1H-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37704"
+		},
+		"S1H-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37705"
+		},
+		"S1H-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37706"
+		},
+		"S1H-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37707"
+		},
+		"S1H-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37708"
+		},
+		"S1H-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37709"
+		},
+		"S1H-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37710"
+		},
+		"S1H-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37711"
+		},
+		"S1H-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37712"
+		},
+		"S1H-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37713"
+		},
+		"S1H-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37714"
+		},
+		"S1H-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37715"
+		},
+		"S1H-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37716"
+		},
+		"S1H-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37717"
+		},
+		"S1H-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37718"
+		},
+		"S1H-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37719"
+		},
+		"S1H-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37720"
+		},
+		"S1H-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37721"
+		},
+		"S1H-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37722"
+		},
+		"S1H-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37723"
+		},
+		"S1H-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37724"
+		},
+		"S1H-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37725"
+		},
+		"S1H-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37726"
+		},
+		"S1H-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37727"
+		},
+		"S1H-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37728"
+		},
+		"S1H-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37729"
+		},
+		"S1H-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37730"
+		},
+		"S1H-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37876"
+		},
+		"S1H-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37877"
+		},
+		"S1H-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37878"
+		},
+		"S1H-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37879"
+		},
+		"S1H-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37880"
+		},
+		"S1H-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37881"
+		},
+		"S1H-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37882"
+		},
+		"S1H-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37883"
+		},
+		"S1H-069": {
+			"printed": "069/060",
+			"gameplayFrom": "S1H-020",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37690"
+		},
+		"S1H-070": {
+			"printed": "070/060",
+			"gameplayFrom": "S1H-046",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37716"
+		},
+		"S1H-071": {
+			"printed": "071/060",
+			"gameplayFrom": "S1H-058",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37728"
+		},
+		"S1H-072": {
+			"printed": "072/060",
+			"gameplayFrom": "S1H-059",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37729"
+		},
+		"S1H-073": {
+			"printed": "073/060",
+			"gameplayFrom": "S1H-044",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37714"
+		},
+		"S1H-074": {
+			"printed": "074/060",
+			"gameplayFrom": "S1H-052",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37722"
+		},
+		"S1H-075": {
+			"printed": "075/060",
+			"gameplayFrom": "S1H-054",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37724"
+		},
+		"S1W-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37611"
+		},
+		"S1W-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37612"
+		},
+		"S1W-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37613"
+		},
+		"S1W-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37614"
+		},
+		"S1W-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37615"
+		},
+		"S1W-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37616"
+		},
+		"S1W-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37617"
+		},
+		"S1W-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37618"
+		},
+		"S1W-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37619"
+		},
+		"S1W-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37620"
+		},
+		"S1W-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37621"
+		},
+		"S1W-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37622"
+		},
+		"S1W-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37623"
+		},
+		"S1W-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37624"
+		},
+		"S1W-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37625"
+		},
+		"S1W-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37626"
+		},
+		"S1W-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37627"
+		},
+		"S1W-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37628"
+		},
+		"S1W-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37629"
+		},
+		"S1W-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37630"
+		},
+		"S1W-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37631"
+		},
+		"S1W-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37632"
+		},
+		"S1W-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37633"
+		},
+		"S1W-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37634"
+		},
+		"S1W-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37635"
+		},
+		"S1W-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37636"
+		},
+		"S1W-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37637"
+		},
+		"S1W-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37638"
+		},
+		"S1W-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37639"
+		},
+		"S1W-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37640"
+		},
+		"S1W-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37641"
+		},
+		"S1W-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37642"
+		},
+		"S1W-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37643"
+		},
+		"S1W-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37644"
+		},
+		"S1W-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37645"
+		},
+		"S1W-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37646"
+		},
+		"S1W-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37647"
+		},
+		"S1W-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37648"
+		},
+		"S1W-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37649"
+		},
+		"S1W-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37650"
+		},
+		"S1W-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37651"
+		},
+		"S1W-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37652"
+		},
+		"S1W-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37653"
+		},
+		"S1W-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37654"
+		},
+		"S1W-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37655"
+		},
+		"S1W-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37656"
+		},
+		"S1W-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37657"
+		},
+		"S1W-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37658"
+		},
+		"S1W-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37659"
+		},
+		"S1W-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37660"
+		},
+		"S1W-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37661"
+		},
+		"S1W-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37662"
+		},
+		"S1W-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37663"
+		},
+		"S1W-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37664"
+		},
+		"S1W-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37665"
+		},
+		"S1W-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37666"
+		},
+		"S1W-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37667"
+		},
+		"S1W-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37668"
+		},
+		"S1W-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37669"
+		},
+		"S1W-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37670"
+		},
+		"S1W-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37868"
+		},
+		"S1W-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37869"
+		},
+		"S1W-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37870"
+		},
+		"S1W-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37871"
+		},
+		"S1W-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37872"
+		},
+		"S1W-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37873"
+		},
+		"S1W-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37874"
+		},
+		"S1W-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37875"
+		},
+		"S1W-069": {
+			"printed": "069/060",
+			"gameplayFrom": "S1W-015",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37625"
+		},
+		"S1W-070": {
+			"printed": "070/060",
+			"gameplayFrom": "S1W-035",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37645"
+		},
+		"S1W-071": {
+			"printed": "071/060",
+			"gameplayFrom": "S1W-059",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37669"
+		},
+		"S1W-072": {
+			"printed": "072/060",
+			"gameplayFrom": "S1W-060",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37670"
+		},
+		"S1W-073": {
+			"printed": "073/060",
+			"gameplayFrom": "S1W-046",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37656"
+		},
+		"S1W-074": {
+			"printed": "074/060",
+			"gameplayFrom": "S1W-054",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37664"
+		},
+		"S1W-075": {
+			"printed": "075/060",
+			"gameplayFrom": "S1W-057",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37667"
+		},
+		"S1a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37798"
+		},
+		"S1a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37799"
+		},
+		"S1a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37800"
+		},
+		"S1a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37801"
+		},
+		"S1a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37802"
+		},
+		"S1a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37803"
+		},
+		"S1a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37804"
+		},
+		"S1a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37805"
+		},
+		"S1a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37806"
+		},
+		"S1a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37807"
+		},
+		"S1a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37808"
+		},
+		"S1a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37809"
+		},
+		"S1a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37810"
+		},
+		"S1a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37811"
+		},
+		"S1a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37812"
+		},
+		"S1a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37813"
+		},
+		"S1a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37814"
+		},
+		"S1a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37815"
+		},
+		"S1a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37816"
+		},
+		"S1a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37817"
+		},
+		"S1a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37818"
+		},
+		"S1a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37819"
+		},
+		"S1a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37820"
+		},
+		"S1a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37821"
+		},
+		"S1a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37822"
+		},
+		"S1a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37823"
+		},
+		"S1a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37824"
+		},
+		"S1a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37825"
+		},
+		"S1a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37826"
+		},
+		"S1a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37827"
+		},
+		"S1a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37828"
+		},
+		"S1a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37829"
+		},
+		"S1a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37830"
+		},
+		"S1a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37831"
+		},
+		"S1a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37832"
+		},
+		"S1a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37833"
+		},
+		"S1a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37834"
+		},
+		"S1a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37835"
+		},
+		"S1a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37836"
+		},
+		"S1a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37837"
+		},
+		"S1a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37838"
+		},
+		"S1a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37839"
+		},
+		"S1a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37840"
+		},
+		"S1a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37841"
+		},
+		"S1a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37842"
+		},
+		"S1a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37843"
+		},
+		"S1a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37844"
+		},
+		"S1a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37845"
+		},
+		"S1a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37846"
+		},
+		"S1a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37847"
+		},
+		"S1a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37848"
+		},
+		"S1a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37849"
+		},
+		"S1a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37850"
+		},
+		"S1a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37851"
+		},
+		"S1a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37852"
+		},
+		"S1a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37853"
+		},
+		"S1a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37854"
+		},
+		"S1a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37855"
+		},
+		"S1a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37856"
+		},
+		"S1a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37857"
+		},
+		"S1a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37858"
+		},
+		"S1a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37859"
+		},
+		"S1a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37860"
+		},
+		"S1a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37861"
+		},
+		"S1a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37862"
+		},
+		"S1a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37863"
+		},
+		"S1a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37864"
+		},
+		"S1a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37865"
+		},
+		"S1a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37866"
+		},
+		"S1a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37867"
+		},
+		"S1a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37981"
+		},
+		"S1a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37982"
+		},
+		"S1a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37983"
+		},
+		"S1a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37984"
+		},
+		"S1a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37985"
+		},
+		"S1a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37986"
+		},
+		"S1a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37987"
+		},
+		"S1a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37988"
+		},
+		"S1a-079": {
+			"printed": "079/070",
+			"gameplayFrom": "S1a-009",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37806"
+		},
+		"S1a-080": {
+			"printed": "080/070",
+			"gameplayFrom": "S1a-017",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37814"
+		},
+		"S1a-081": {
+			"printed": "081/070",
+			"gameplayFrom": "S1a-023",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37820"
+		},
+		"S1a-082": {
+			"printed": "082/070",
+			"gameplayFrom": "S1a-065",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37862"
+		},
+		"S1a-083": {
+			"printed": "083/070",
+			"gameplayFrom": "S1a-067",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37864"
+		},
+		"S1a-084": {
+			"printed": "084/070",
+			"gameplayFrom": "S1H-016",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37686"
+		},
+		"S1a-085": {
+			"printed": "085/070",
+			"gameplayFrom": "S1W-056",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37666"
+		},
+		"S1a-086": {
+			"printed": "086/070",
+			"gameplayFrom": "S1a-070",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37867"
+		},
+		"S2a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38063"
+		},
+		"S2a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38064"
+		},
+		"S2a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38065"
+		},
+		"S2a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38066"
+		},
+		"S2a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38067"
+		},
+		"S2a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38068"
+		},
+		"S2a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38069"
+		},
+		"S2a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38070"
+		},
+		"S2a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38071"
+		},
+		"S2a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38072"
+		},
+		"S2a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38073"
+		},
+		"S2a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38074"
+		},
+		"S2a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38075"
+		},
+		"S2a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38076"
+		},
+		"S2a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38077"
+		},
+		"S2a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38078"
+		},
+		"S2a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38079"
+		},
+		"S2a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38080"
+		},
+		"S2a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38081"
+		},
+		"S2a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38082"
+		},
+		"S2a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38083"
+		},
+		"S2a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38084"
+		},
+		"S2a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38085"
+		},
+		"S2a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38086"
+		},
+		"S2a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38087"
+		},
+		"S2a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38088"
+		},
+		"S2a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38089"
+		},
+		"S2a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38090"
+		},
+		"S2a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38091"
+		},
+		"S2a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38092"
+		},
+		"S2a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38093"
+		},
+		"S2a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38094"
+		},
+		"S2a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38095"
+		},
+		"S2a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38096"
+		},
+		"S2a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38097"
+		},
+		"S2a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38098"
+		},
+		"S2a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38099"
+		},
+		"S2a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38100"
+		},
+		"S2a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38101"
+		},
+		"S2a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38102"
+		},
+		"S2a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38103"
+		},
+		"S2a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38104"
+		},
+		"S2a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38105"
+		},
+		"S2a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38106"
+		},
+		"S2a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38107"
+		},
+		"S2a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38108"
+		},
+		"S2a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38109"
+		},
+		"S2a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38110"
+		},
+		"S2a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38111"
+		},
+		"S2a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38112"
+		},
+		"S2a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38113"
+		},
+		"S2a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38114"
+		},
+		"S2a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38115"
+		},
+		"S2a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38116"
+		},
+		"S2a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38117"
+		},
+		"S2a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38118"
+		},
+		"S2a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38119"
+		},
+		"S2a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38120"
+		},
+		"S2a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38121"
+		},
+		"S2a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38122"
+		},
+		"S2a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38123"
+		},
+		"S2a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38124"
+		},
+		"S2a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38125"
+		},
+		"S2a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38126"
+		},
+		"S2a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38127"
+		},
+		"S2a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38128"
+		},
+		"S2a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38129"
+		},
+		"S2a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38130"
+		},
+		"S2a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38131"
+		},
+		"S2a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38132"
+		},
+		"S2a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38239"
+		},
+		"S2a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38240"
+		},
+		"S2a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38241"
+		},
+		"S2a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38242"
+		},
+		"S2a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38243"
+		},
+		"S2a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38244"
+		},
+		"S2a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38245"
+		},
+		"S2a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38246"
+		},
+		"S2a-079": {
+			"printed": "079/070",
+			"gameplayFrom": "S2a-002",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38064"
+		},
+		"S2a-080": {
+			"printed": "080/070",
+			"gameplayFrom": "S2a-017",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38079"
+		},
+		"S2a-081": {
+			"printed": "081/070",
+			"gameplayFrom": "S2a-031",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38093"
+		},
+		"S2a-082": {
+			"printed": "082/070",
+			"gameplayFrom": "S2a-067",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38129"
+		},
+		"S2a-083": {
+			"printed": "083/070",
+			"gameplayFrom": "S2a-068",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38130"
+		},
+		"S2a-084": {
+			"printed": "084/070",
+			"gameplayFrom": "S1W-007",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37617"
+		},
+		"S2a-085": {
+			"printed": "085/070",
+			"gameplayFrom": "S2a-063",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38125"
+		},
+		"S2a-086": {
+			"printed": "086/070",
+			"gameplayFrom": "S2a-066",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38128"
+		},
+		"S3-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38139"
+		},
+		"S3-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38140"
+		},
+		"S3-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38141"
+		},
+		"S3-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38142"
+		},
+		"S3-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38143"
+		},
+		"S3-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38144"
+		},
+		"S3-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38145"
+		},
+		"S3-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38146"
+		},
+		"S3-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38147"
+		},
+		"S3-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38148"
+		},
+		"S3-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38149"
+		},
+		"S3-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38150"
+		},
+		"S3-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38151"
+		},
+		"S3-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38152"
+		},
+		"S3-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38153"
+		},
+		"S3-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38154"
+		},
+		"S3-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38155"
+		},
+		"S3-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38156"
+		},
+		"S3-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38157"
+		},
+		"S3-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38158"
+		},
+		"S3-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38159"
+		},
+		"S3-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38160"
+		},
+		"S3-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38161"
+		},
+		"S3-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38162"
+		},
+		"S3-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38163"
+		},
+		"S3-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38164"
+		},
+		"S3-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38165"
+		},
+		"S3-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38166"
+		},
+		"S3-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38167"
+		},
+		"S3-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38168"
+		},
+		"S3-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38169"
+		},
+		"S3-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38170"
+		},
+		"S3-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38171"
+		},
+		"S3-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38172"
+		},
+		"S3-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38173"
+		},
+		"S3-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38174"
+		},
+		"S3-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38175"
+		},
+		"S3-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38176"
+		},
+		"S3-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38177"
+		},
+		"S3-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38178"
+		},
+		"S3-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38179"
+		},
+		"S3-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38180"
+		},
+		"S3-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38181"
+		},
+		"S3-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38182"
+		},
+		"S3-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38183"
+		},
+		"S3-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38184"
+		},
+		"S3-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38185"
+		},
+		"S3-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38186"
+		},
+		"S3-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38187"
+		},
+		"S3-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38188"
+		},
+		"S3-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38189"
+		},
+		"S3-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38190"
+		},
+		"S3-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38191"
+		},
+		"S3-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38192"
+		},
+		"S3-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38193"
+		},
+		"S3-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38194"
+		},
+		"S3-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38195"
+		},
+		"S3-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38196"
+		},
+		"S3-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38197"
+		},
+		"S3-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38198"
+		},
+		"S3-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38199"
+		},
+		"S3-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38200"
+		},
+		"S3-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38201"
+		},
+		"S3-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38202"
+		},
+		"S3-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38203"
+		},
+		"S3-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38204"
+		},
+		"S3-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38205"
+		},
+		"S3-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38206"
+		},
+		"S3-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38207"
+		},
+		"S3-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38208"
+		},
+		"S3-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38209"
+		},
+		"S3-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38210"
+		},
+		"S3-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38211"
+		},
+		"S3-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38212"
+		},
+		"S3-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38213"
+		},
+		"S3-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38214"
+		},
+		"S3-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38215"
+		},
+		"S3-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38216"
+		},
+		"S3-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38217"
+		},
+		"S3-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38218"
+		},
+		"S3-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38219"
+		},
+		"S3-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38220"
+		},
+		"S3-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38221"
+		},
+		"S3-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38222"
+		},
+		"S3-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38223"
+		},
+		"S3-086": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38224"
+		},
+		"S3-087": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38225"
+		},
+		"S3-088": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38226"
+		},
+		"S3-089": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38227"
+		},
+		"S3-090": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38228"
+		},
+		"S3-091": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38229"
+		},
+		"S3-092": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38230"
+		},
+		"S3-093": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38231"
+		},
+		"S3-094": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38232"
+		},
+		"S3-095": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38233"
+		},
+		"S3-096": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38234"
+		},
+		"S3-097": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38235"
+		},
+		"S3-098": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38236"
+		},
+		"S3-099": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38237"
+		},
+		"S3-100": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38238"
+		},
+		"S3-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38483"
+		},
+		"S3-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38484"
+		},
+		"S3-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38485"
+		},
+		"S3-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38486"
+		},
+		"S3-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38487"
+		},
+		"S3-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38488"
+		},
+		"S3-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38489"
+		},
+		"S3-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38490"
+		},
+		"S3-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38491"
+		},
+		"S3-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38492"
+		},
+		"S3-111": {
+			"printed": "111/100",
+			"gameplayFrom": "S3-027",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38165"
+		},
+		"S3-112": {
+			"printed": "112/100",
+			"gameplayFrom": "S3-065",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38203"
+		},
+		"S3-113": {
+			"printed": "113/100",
+			"gameplayFrom": "S3-067",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38205"
+		},
+		"S3-114": {
+			"printed": "114/100",
+			"gameplayFrom": "S3-081",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38219"
+		},
+		"S3-115": {
+			"printed": "115/100",
+			"gameplayFrom": "S3-095",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38233"
+		},
+		"S3-116": {
+			"printed": "116/100",
+			"gameplayFrom": "S3-096",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38234"
+		},
+		"S3-117": {
+			"printed": "117/100",
+			"gameplayFrom": "S2-060",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37944"
+		},
+		"S3-118": {
+			"printed": "118/100",
+			"gameplayFrom": "S3-090",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38228"
+		},
+		"S3-119": {
+			"printed": "119/100",
+			"gameplayFrom": "S2-096",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37980"
+		},
+		"S3a-001": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38407"
+		},
+		"S3a-002": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38408"
+		},
+		"S3a-003": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38409"
+		},
+		"S3a-004": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38410"
+		},
+		"S3a-005": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38411"
+		},
+		"S3a-006": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38412"
+		},
+		"S3a-007": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38413"
+		},
+		"S3a-008": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38414"
+		},
+		"S3a-009": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38415"
+		},
+		"S3a-010": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38416"
+		},
+		"S3a-011": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38417"
+		},
+		"S3a-012": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38418"
+		},
+		"S3a-013": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38419"
+		},
+		"S3a-014": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38420"
+		},
+		"S3a-015": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38421"
+		},
+		"S3a-016": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38422"
+		},
+		"S3a-017": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38423"
+		},
+		"S3a-018": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38424"
+		},
+		"S3a-019": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38425"
+		},
+		"S3a-020": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38426"
+		},
+		"S3a-021": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38427"
+		},
+		"S3a-022": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38428"
+		},
+		"S3a-023": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38429"
+		},
+		"S3a-024": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38430"
+		},
+		"S3a-025": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38431"
+		},
+		"S3a-026": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38432"
+		},
+		"S3a-027": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38433"
+		},
+		"S3a-028": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38434"
+		},
+		"S3a-029": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38435"
+		},
+		"S3a-030": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38436"
+		},
+		"S3a-031": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38437"
+		},
+		"S3a-032": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38438"
+		},
+		"S3a-033": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38439"
+		},
+		"S3a-034": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38440"
+		},
+		"S3a-035": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38441"
+		},
+		"S3a-036": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38442"
+		},
+		"S3a-037": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38443"
+		},
+		"S3a-038": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38444"
+		},
+		"S3a-039": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38445"
+		},
+		"S3a-040": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38446"
+		},
+		"S3a-041": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38447"
+		},
+		"S3a-042": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38448"
+		},
+		"S3a-043": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38449"
+		},
+		"S3a-044": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38450"
+		},
+		"S3a-045": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38451"
+		},
+		"S3a-046": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38452"
+		},
+		"S3a-047": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38453"
+		},
+		"S3a-048": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38454"
+		},
+		"S3a-049": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38455"
+		},
+		"S3a-050": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38456"
+		},
+		"S3a-051": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38457"
+		},
+		"S3a-052": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38458"
+		},
+		"S3a-053": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38459"
+		},
+		"S3a-054": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38460"
+		},
+		"S3a-055": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38461"
+		},
+		"S3a-056": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38462"
+		},
+		"S3a-057": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38463"
+		},
+		"S3a-058": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38464"
+		},
+		"S3a-059": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38465"
+		},
+		"S3a-060": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38466"
+		},
+		"S3a-061": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38467"
+		},
+		"S3a-062": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38468"
+		},
+		"S3a-063": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38469"
+		},
+		"S3a-064": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38470"
+		},
+		"S3a-065": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38471"
+		},
+		"S3a-066": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38472"
+		},
+		"S3a-067": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38473"
+		},
+		"S3a-068": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38474"
+		},
+		"S3a-069": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38475"
+		},
+		"S3a-070": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38476"
+		},
+		"S3a-071": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38477"
+		},
+		"S3a-072": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38478"
+		},
+		"S3a-073": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38479"
+		},
+		"S3a-074": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38480"
+		},
+		"S3a-075": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38481"
+		},
+		"S3a-076": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38482"
+		},
+		"S3a-077": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38599"
+		},
+		"S3a-078": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38600"
+		},
+		"S3a-079": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38601"
+		},
+		"S3a-080": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38602"
+		},
+		"S3a-081": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38603"
+		},
+		"S3a-082": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38604"
+		},
+		"S3a-083": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38605"
+		},
+		"S3a-084": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38606"
+		},
+		"S3a-085": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38607"
+		},
+		"S3a-086": {
+			"printed": "086/076",
+			"gameplayFrom": "S3a-032",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38438"
+		},
+		"S3a-087": {
+			"printed": "087/076",
+			"gameplayFrom": "S3a-043",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38449"
+		},
+		"S3a-088": {
+			"printed": "088/076",
+			"gameplayFrom": "S3a-059",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38465"
+		},
+		"S3a-089": {
+			"printed": "089/076",
+			"gameplayFrom": "S3a-070",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38476"
+		},
+		"S3a-090": {
+			"printed": "090/076",
+			"gameplayFrom": "S3a-071",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38477"
+		},
+		"S3a-091": {
+			"printed": "091/076",
+			"gameplayFrom": "S3a-072",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38478"
+		},
+		"S3a-092": {
+			"printed": "092/076",
+			"gameplayFrom": "S1H-049",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/37719"
+		},
+		"S3a-093": {
+			"printed": "093/076",
+			"gameplayFrom": "S3a-068",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38474"
+		},
+		"S3a-094": {
+			"printed": "094/076",
+			"gameplayFrom": "S3-092",
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/38230"
+		}
+	}
+}

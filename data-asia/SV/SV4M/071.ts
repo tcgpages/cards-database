@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "Teeziro",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [991],
 	hp: 100,

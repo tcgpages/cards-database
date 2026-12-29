@@ -1,0 +1,22 @@
+meta {
+  name: Japanese S8-128 printing
+  type: http
+  seq: 56
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S8-128
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S8-128
+  res.body.name: eq 基本草エネルギー
+  res.body.category: eq Energy
+  res.body.energyType: eq Normal
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 576205
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 577430
+}

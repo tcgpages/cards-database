@@ -1,0 +1,19 @@
+meta {
+  name: Japanese Pt1-042 evolution
+  type: http
+  seq: 1047
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-042
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-042
+  res.body.name: eq ドクケイル
+  res.body.stage: eq Stage2
+  res.body.evolveFrom: eq マユルド
+}

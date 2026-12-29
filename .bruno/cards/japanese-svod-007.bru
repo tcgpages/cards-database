@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SVOD-007 printing
+  type: http
+  seq: 240
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SVOD-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SVOD-007
+  res.body.name: eq ダイゴのメタグロスex
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 340
+  res.body.dexId[0]: eq 376
+  res.body.attacks[0].name: eq メタルスタンプ
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 812466
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 619280
+}

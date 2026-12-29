@@ -1,0 +1,31 @@
+meta {
+  name: Japanese WCS23-001 printing
+  type: http
+  seq: 793
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/WCS23-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq WCS23-001
+  res.body.name: eq ピカチュウex
+  res.body.illustrator: eq kantaro
+  res.body.hp: eq 190
+  res.body.types[0]: eq Lightning
+  res.body.dexId[0]: eq 25
+  res.body.cameoDexIds[0]: eq 1007
+  res.body.cameoDexIds[1]: eq 1008
+  res.body.attacks[0].name: eq ピカパンチ
+  res.body.attacks[1].name: eq ダイナミックボルト
+  res.body.attacks[1].damage: eq 220
+  res.body.retreat: eq 0
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 719832
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 593325
+}

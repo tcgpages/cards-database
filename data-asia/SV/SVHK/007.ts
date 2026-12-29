@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHK"
+import Set, { localized as localSets } from "../SVHK"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "鬃岩狼人",
@@ -49,4 +50,45 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "サケブシッポ" },
+	illustrator: "kawayoo",
+	category: "Pokemon",
+	hp: 90,
+	types: ["Psychic"],
+
+	description: { ja: "目撃例は 過去 １件のみ。 古い 探検記に 記された 謎の 生物に 似た ポケモン。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "うたいはげます" },
+			cost: ["Colorless"],
+			effect: { ja: "自分のベンチの「古代」のポケモン1匹のHPを「100」回復する。" },
+		},
+		{
+			name: { ja: "ハイパーボイス" },
+			damage: 40,
+			cost: ["Colorless", "Colorless"],
+		},
+	],
+
+	weaknesses: [{ type: "Darkness", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-30" }],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { cardmarket: 752258 },
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [985],
+}
+
+export const localized = { ja }
 export default card

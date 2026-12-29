@@ -1,0 +1,19 @@
+meta {
+  name: Japanese BW9-003 fossil
+  type: http
+  seq: 1031
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW9-003
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW9-003
+  res.body.name: eq リリーラ
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq ねっこの化石 リリーラ
+}

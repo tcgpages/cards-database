@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "キバニア",
 		'zh-tw': "利牙魚",
 		th: "คิบาเนีย"
 	},
@@ -15,6 +16,7 @@ const card: Card = {
 	types: ["Water"],
 
 	description: {
+		ja: "丈夫なアゴと キバは 木造の 船 なら 簡単に 噛み砕く。 エサを巡り バスラオと 争う。",
 		'zh-tw': "結實的下巴和牙齒能夠輕易地咬碎木造的船隻。與野蠻鱸魚互相爭奪著食物。",
 		th: "กรามและเขี้ยวที่แข็งแรงนั้นสามารถบดทำลายเรือไม้ได้อย่างง่ายดาย มักแย่งชิงเหยื่อกับบาสราโอ"
 	},
@@ -23,6 +25,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "ぶつかる",
 			'zh-tw': "衝撞",
 			th: "กระแทก"
 		},
@@ -31,6 +34,7 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ひれカッター",
 			'zh-tw': "鰭快刀",
 			th: "ครีบใบมีด"
 		},
@@ -45,7 +49,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 570379 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [318]
 }
 
 export default card

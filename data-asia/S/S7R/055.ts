@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "オドシシ",
 		'zh-tw': "驚角鹿"
 	},
 
@@ -14,6 +15,7 @@ const card: Card = {
 	types: ["Colorless"],
 
 	description: {
+		ja: "ツノの 曲がり具合が まわりの 空気の 流れを 微妙に 変え 不思議な 空間を 作り出す。",
 		'zh-tw': "角彎曲的幅度可以微妙地改變周圍空氣的流動，製造出奇異的空間。"
 	},
 
@@ -21,6 +23,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "うしろげり",
 			'zh-tw': "後踢"
 		},
 
@@ -28,10 +31,12 @@ const card: Card = {
 		cost: ["Colorless"]
 	}, {
 		name: {
+			ja: "ワイルドダイブ",
 			'zh-tw': "瘋狂奇襲"
 		},
 
 		effect: {
+			ja: "相手のバトルポケモンについているエネルギーの数×30ダメージ。",
 			'zh-tw': "造成對手的戰鬥寶可夢身上附加的能量的數量×30點傷害。"
 		},
 
@@ -45,7 +50,16 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "E"
+	regulationMark: "E",
+	variants: [
+		{
+			type: "normal",
+			thirdParty: { tcgplayer: 569467 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "Common",
+	dexId: [234]
 }
 
 export default card

@@ -1,0 +1,22 @@
+meta {
+  name: Arceus V ja resistance
+  type: http
+  seq: 820
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/S9-083
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq S9-083
+  res.body.name: eq アルセウスV
+  res.body.hp: eq 220
+  res.body.types[0]: eq Colorless
+  res.body.dexId[0]: eq 493
+  res.body.resistances.length: eq 0
+  res.body.weaknesses[0].type: eq Fighting
+}

@@ -1,0 +1,24 @@
+meta {
+  name: Japanese SJ-010 printing
+  type: http
+  seq: 330
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SJ-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SJ-010
+  res.body.name: eq ムゲンダイナV
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.hp: eq 220
+  res.body.dexId[0]: eq 890
+  res.body.attacks[0].name: eq パワーアクセル
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 583224
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 594203
+}

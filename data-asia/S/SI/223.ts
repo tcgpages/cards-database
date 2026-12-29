@@ -5,6 +5,7 @@ const card: Card = {
 	set: Set,
 
 	name: {
+		ja: "ビブラーバ",
 		'zh-tw': "超音波幼蟲"
 	},
 
@@ -16,6 +17,7 @@ const card: Card = {
 
 	attacks: [{
 		name: {
+			ja: "するどいはね",
 			'zh-tw': "銳利羽"
 		},
 
@@ -29,7 +31,21 @@ const card: Card = {
 	}],
 
 	retreat: 1,
-	regulationMark: "F"
+	regulationMark: "F",
+	description: { ja: "２枚の ハネを 高速で 振動させて だす 超音波は 激しい 頭痛を ひきおこす。" },
+	evolveFrom: { ja: "ナックラー" },
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 587933,
+				tcgplayer: 595789,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [329]
 }
 
 export default card

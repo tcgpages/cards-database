@@ -19,10 +19,11 @@ const card: Card = {
 	attacks: [
 		{
 			name: {
-				ja: "キョダイローリング 250-",
+				ja: "キョダイローリング",
 				'zh-tw': "超極巨滾翻回轉",
 				th: "กิกะโรลลิ่ง",
 			},
+			damage: "250-",
 			cost: ["Grass", "Colorless", "Colorless"],
 			effect: {
 				ja: "このポケモンにのっているダメカンの数×10ダメージぶん、このワザのダメージは小さくなる。",

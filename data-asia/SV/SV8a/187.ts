@@ -12,7 +12,7 @@ const card: Card = {
 		'zh-cn': "古舊能量"
 	},
 
-	rarity: "None",
+	rarity: "ACE SPEC Rare",
 	category: "Energy",
 
 	effect: {

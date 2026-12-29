@@ -4,28 +4,22 @@ import Set from "../S8";
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "パワータブレット",
+		ja: "基本炎エネルギー",
 	},
 
-	illustrator: "",
-	category: "Trainer",
-
-	effect: {
-		ja: "この番、自分の「フュージョン」のポケモンが使うワザの、相手のバトルポケモンへのダメージは「+30」される。",
-	},
+	category: "Energy",
+	energyType: "Normal",
 
 	variants: [
 		{
 			type: "holo",
 			thirdParty: {
-				cardmarket: 576207,
+				cardmarket: 576206,
 				tcgplayer: 577431,
 			},
 		},
 	],
 
-	trainerType: "Item",
-	regulationMark: "E",
 	rarity: "Secret Rare",
 };
 

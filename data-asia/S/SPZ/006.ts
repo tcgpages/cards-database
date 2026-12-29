@@ -49,7 +49,20 @@ const card: Card = {
 	}],
 
 	retreat: 2,
-	regulationMark: "F"
+	regulationMark: "F",
+	evolveFrom: { ja: "ゼラオラV" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: {
+				cardmarket: 667525,
+				tcgplayer: 594062,
+			},
+			languages: ["ja"],
+		},
+	],
+	rarity: "None",
+	dexId: [807]
 }
 
 export default card

@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "takuyoa",
+	rarity: "Special illustration rare",
 	category: "Pokemon",
+	dexId: [1001],
 	hp: 230,
 	types: ["Grass"],
 	stage: "Basic",

@@ -12,6 +12,7 @@ const card: Card = {
 
 	illustrator: "PLANETA Mochizuki",
 	category: "Pokemon",
+	dexId: [927],
 	hp: 250,
 	types: ["Psychic"],
 	stage: "Stage1",
@@ -68,7 +69,7 @@ const card: Card = {
 		}
 	}],
 
-	rarity: "None"
+	rarity: "Ultra Rare"
 }
 
 export default card

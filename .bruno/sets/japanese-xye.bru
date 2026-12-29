@@ -1,0 +1,32 @@
+meta {
+  name: Japanese XYE checklist
+  type: http
+  seq: 427
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/XYE
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XYE
+  res.body.name: eq 対戦スタートセット30「エンブオーEX VS トゲキッスEX」
+  res.body.cardCount.official: eq 22
+  res.body.cardCount.total: eq 26
+  res.body.cards.length: eq 26
+}
+
+tests {
+  test("Japanese XYE has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 22 }, (_, i) => String(i + 1).padStart(3, "0"))
+    numbers.push("FAI", "FIR", "LIG", "PSY")
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "XYE-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("ガーディ")
+    expect(cards.find(card => card.localId === "PSY").name).to.equal("基本超エネルギー")
+    expect(cards.find(card => card.localId === "022").name).to.equal("ダブル無色エネルギー")
+  })
+}

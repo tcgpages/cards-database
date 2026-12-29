@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PMCG4-010 title
+  type: http
+  seq: 623
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PMCG4-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PMCG4-010
+  res.body.name: eq わるいラフレシア
+}

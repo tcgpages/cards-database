@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "Jiro Sasumo",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [280],
 	hp: 70,

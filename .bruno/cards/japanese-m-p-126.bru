@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-126 printing
+  type: http
+  seq: 970
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-126
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-126
+  res.body.name: eq ホゲータ
+  res.body.hp: eq 90
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq Saboteri
+  res.body.attacks[0].effect: eq このポケモンについているエネルギーを1個選び、トラッシュする。
+}

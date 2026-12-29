@@ -1,0 +1,18 @@
+meta {
+  name: Printed Japanese details SM12-010
+  type: http
+  seq: 877
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM12-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM12-010
+  res.body.name: eq ジュナイパー
+  res.body.attacks[0].name: eq ねらいうち
+}

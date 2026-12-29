@@ -1,0 +1,31 @@
+meta {
+  name: Japanese L3 checklist
+  type: http
+  seq: 188
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/L3
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L3
+  res.body.name: eq 頂上大激突
+  res.body.cardCount.official: eq 80
+  res.body.cardCount.total: eq 81
+  res.body.cards.length: eq 81
+}
+
+tests {
+  test("Japanese L3 has exactly the expected collector IDs", function () {
+    const cards = res.getBody().cards
+    const numbers = Array.from({ length: 81 }, (_, i) => String(i + 1).padStart(3, "0"))
+    expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "L3-" + n))
+    expect(cards.find(card => card.localId === "001").name).to.equal("マダツボミ")
+    expect(cards.find(card => card.localId === "080").name).to.equal("レスキューエネルギー")
+    expect(cards.find(card => card.localId === "081").name).to.equal("アルフの石版")
+  })
+}

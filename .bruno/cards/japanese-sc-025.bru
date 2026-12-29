@@ -1,0 +1,26 @@
+meta {
+  name: Japanese SC-025 printing
+  type: http
+  seq: 157
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SC-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SC-025
+  res.body.name: eq メロエッタEX
+  res.body.dexId[0]: eq 648
+  res.body.hp: eq 110
+  res.body.rarity: eq Ultra Rare
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq holo
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 567623
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 602860
+  res.body.attacks[0].name: eq シャイニーボイス
+}

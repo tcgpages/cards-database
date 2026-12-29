@@ -1,0 +1,19 @@
+meta {
+  name: Japanese Pt1-062 fossil
+  type: http
+  seq: 1049
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-062
+  res.body.name: eq タテトプス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq たての化石
+}

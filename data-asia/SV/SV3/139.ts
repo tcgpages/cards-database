@@ -9,7 +9,9 @@ const card: Card = {
 	},
 
 	illustrator: "5ban Graphics",
+	rarity: "Secret Rare",
 	category: "Pokemon",
+	dexId: [6],
 	hp: 330,
 	types: ["Darkness"],
 	stage: "Stage2",

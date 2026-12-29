@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "GIDORA",
+	rarity: "Special illustration rare",
 	category: "Trainer",
 
 	effect: {

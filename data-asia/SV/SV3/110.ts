@@ -11,6 +11,7 @@ const card: Card = {
 	},
 
 	illustrator: "SIE NANAHARA",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [38],
 	hp: 120,

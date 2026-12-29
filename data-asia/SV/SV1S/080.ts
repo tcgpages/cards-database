@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "nagimiso",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [936],
 	hp: 130,

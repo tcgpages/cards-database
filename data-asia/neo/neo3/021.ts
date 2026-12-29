@@ -4,7 +4,7 @@ import Set from "../neo3"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "suicune",
+		ja: "スイクン",
 	},
 
 	rarity: "Holo Rare",
@@ -22,6 +22,7 @@ const card: Card = {
 			effect: {
 				ja: "Suicuneに対して行われた損害以外の相手の攻撃のすべての影響を防ぎます。 Suicuneが眠っている、混乱し、麻痺している間、このパワーは機能しなくなります。",
 			},
+			type: "Pokemon Power",
 		}],
 
 	attacks: [

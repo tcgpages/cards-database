@@ -1,0 +1,18 @@
+meta {
+  name: Japanese EP08-042 printing
+  type: http
+  seq: 740
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/EP08-042
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq EP08-042
+  res.body.name: eq きずぐすり
+  res.body.variants_detailed[0].stamp[0]: eq 1st-edition
+}

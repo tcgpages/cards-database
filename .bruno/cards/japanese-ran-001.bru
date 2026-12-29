@@ -1,0 +1,23 @@
+meta {
+  name: Japanese Ran-001 printing
+  type: http
+  seq: 698
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Ran-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Ran-001
+  res.body.name: eq フシギバナ
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.hp: eq 140
+  res.body.dexId[0]: eq 3
+  res.body.attacks[0].name: eq ギガドレイン
+  res.body.variants_detailed[0].thirdParty.cardmarket: eq 675942
+}

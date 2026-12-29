@@ -1,0 +1,18 @@
+meta {
+  name: Japanese L-P-061 printing
+  type: http
+  seq: 377
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/L-P-061
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq L-P-061
+  res.body.name: eq ライコウ
+  res.body.dexId[0]: eq 243
+}

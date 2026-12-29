@@ -10,6 +10,7 @@ const card: Card = {
 
 	illustrator: "5ban Graphics",
 	category: "Pokemon",
+	dexId: [1024],
 	hp: 230,
 	types: ["Colorless"],
 	stage: "Basic",
@@ -57,7 +58,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
-	rarity: "None"
+	rarity: "Secret Rare"
 }
 
 export default card

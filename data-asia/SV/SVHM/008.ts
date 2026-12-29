@@ -1,8 +1,9 @@
 import { Card } from "../../../interfaces"
-import Set from "../SVHM"
+import Set, { localized as localSets } from "../SVHM"
 
 const card: Card = {
 	set: Set,
+	rarity: "None",
 
 	name: {
 		'zh-tw': "鐵武者",
@@ -64,4 +65,43 @@ const card: Card = {
 	regulationMark: "H"
 }
 
+const ja: Card = {
+	set: localSets.ja,
+	name: { ja: "リグレー" },
+	illustrator: "Tomokazu Komiya",
+	category: "Pokemon",
+	hp: 60,
+	types: ["Psychic"],
+
+	description: { ja: "テレビのそばに いると モニターに  奇妙な 景色が 映る。  リグレーの 故郷だと いわれる。" },
+	stage: "Basic",
+
+	attacks: [
+		{
+			name: { ja: "かくれる" },
+			cost: ["Psychic"],
+			effect: { ja: "コインを1回投げオモテなら、次の相手の番、このポケモンはワザのダメージや効果を受けない。" },
+		},
+	],
+
+	weaknesses: [{ type: "Darkness", value: "×2" }],
+	resistances: [{ type: "Fighting", value: "-30" }],
+
+	retreat: 1,
+
+	variants: [
+		{
+			type: "normal",
+			thirdParty: {
+				cardmarket: 752326,
+				tcgplayer: 588757,
+			},
+		},
+	],
+	regulationMark: "H",
+	rarity: "None",
+	dexId: [605],
+}
+
+export const localized = { ja }
 export default card

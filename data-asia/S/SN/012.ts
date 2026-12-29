@@ -56,7 +56,16 @@ const card: Card = {
 
 	retreat: 1,
 	regulationMark: "F",
-	dexId: [832]
+	dexId: [832],
+	evolveFrom: { ja: "ウールー" },
+	variants: [
+		{
+			type: "holo",
+			thirdParty: { cardmarket: 606635 },
+			languages: ["ja"],
+		},
+	],
+	rarity: "None"
 }
 
 export default card

@@ -10,6 +10,7 @@ const card: Card = {
 	},
 
 	illustrator: "Souichirou Gunjima",
+	rarity: "Radiant Rare",
 	category: "Pokemon",
 	hp: 130,
 	types: ["Water"],

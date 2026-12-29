@@ -10,6 +10,7 @@ const card: Card = {
 
 	illustrator: "Shinya Mizuno",
 	category: "Pokemon",
+	dexId: [1018],
 	hp: 300,
 	types: ["Metal"],
 	stage: "Stage1",
@@ -62,7 +63,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
-	rarity: "None"
+	rarity: "Special illustration rare"
 }
 
 export default card

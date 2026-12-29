@@ -1,0 +1,23 @@
+meta {
+  name: Japanese M-P-137 printing
+  type: http
+  seq: 975
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-137
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-137
+  res.body.name: eq メガエルレイドex
+  res.body.hp: eq 350
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq AKIRA EGAWA
+  res.body.attacks[0].effect: eq このポケモンにダメカンがのっていないなら、150ダメージ追加。
+  res.body.evolveFrom: eq キルリア
+}

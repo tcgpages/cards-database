@@ -9,6 +9,7 @@ const card: Card = {
 	},
 
 	illustrator: "You Iribi",
+	rarity: "Illustration rare",
 	category: "Pokemon",
 	dexId: [960],
 	hp: 50,
