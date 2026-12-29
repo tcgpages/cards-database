@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "なんでも 溶かしてしまう 粘液を 分泌して 敵を 撃退する。 目玉は 退化して 見えていない。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "ヒスイ ヌメイル" },
+	evolveFrom: { ja: "ヌメラ" },
 
 	attacks: [
 		{

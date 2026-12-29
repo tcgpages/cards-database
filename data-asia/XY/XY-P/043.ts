@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "化石から 復活した ポケモン。 気に入らない ことが あると かんしゃくを 起こして 大暴れ。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "アゴの化石" },
 
 	attacks: [
 		{
