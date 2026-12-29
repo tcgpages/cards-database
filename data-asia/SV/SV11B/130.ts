@@ -26,7 +26,7 @@ const card: Card = {
 	weaknesses: [{ type: "Grass", value: "x2" }],
 	resistances: [],
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", thirdParty: { tcgplayer: 636484 } }],
 
 	retreat: 1,
 	regulationMark: "I",

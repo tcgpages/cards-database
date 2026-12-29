@@ -53,9 +53,11 @@ const card: Card = {
 		},
 	],
 	retreat: 1,
+	thirdParty: { tcgplayer: 613526 },
 	variants: [
 		{
 			type: "normal",
+			thirdParty: { tcgplayer: 613526 },
 			stamp: [
 				"pokemon-center",
 			],

@@ -37,7 +37,7 @@ const card: Card = {
 	weaknesses: [{ type: "Darkness", value: "x2" }],
 	resistances: [{ type: "Fighting", value: "-30" }],
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", thirdParty: { tcgplayer: 636479 } }],
 
 	evolveFrom: {
 		ja: "ダブラン",

@@ -1,0 +1,22 @@
+meta {
+  name: Mirage Forest Grimer retains both edition IDs
+  type: http
+  seq: 711
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG5-004
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.name: eq ベトベター
+  res.body.thirdParty.tcgplayer: eq 611726
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[0].variantId: eq 3a83wf50tz7q114spsx7dw6v5
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 611726
+  res.body.variants_detailed[1].variantId: eq 2fnyg4g532wu18r396n1ly75loy
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 611726
+}

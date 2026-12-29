@@ -37,14 +37,17 @@ const card: Card = {
 
 	retreat: 1,
 
+	thirdParty: { tcgplayer: 611733 },
 	variants: [
 		{
 			type: "normal",
 			stamp: ["1st edition"],
+			thirdParty: { tcgplayer: 611733 },
 		},
 		{
 			type: "normal",
 			subtype: "unlimited",
+			thirdParty: { tcgplayer: 611733 },
 		},
 	],
 };
