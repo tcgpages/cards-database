@@ -39,6 +39,28 @@ const endpointToField: Record<string, keyof SDKCard> = {
 	variants: "variants",
 }
 
+// Match the decoded route like Express, but only escape literal pluses in
+// the original ID segment. Names and queries still use + for spaces.
+function literalPlusKey(path: string) {
+	const parts = path.split('/', 4)
+	const key = parts[3]
+	if (!key?.includes('+')) return
+	let decoded: string[]
+	try {
+		decoded = parts.map(decodeURIComponent)
+	} catch {
+		// Let the router handle malformed percent escapes as usual.
+		return
+	}
+	const [, lang, endpoint, value] = decoded
+	if (!checkLanguage(lang) || (endpoint !== 'sets' && endpoint !== 'cards')) return
+	const id = value.toLowerCase().replace(/\.json$/, '')
+	const literal = sets[lang].some(set => set.id.includes('+') && (endpoint === 'sets'
+		? id === set.id.toLowerCase()
+		: id.startsWith(set.id.toLowerCase() + '-')))
+	return literal ? key : undefined
+}
+
 server
 	// Midleware that handle caching only in production and on GET requests
 	.use(apicache.middleware('1 day', (req: CustomRequest, res: Response) => !req.DO_NOT_CACHE && res.status < 400 && process.env.NODE_ENV === 'production' && req.method === 'GET', {}))
@@ -54,19 +76,8 @@ server
 
 	// Midleware that handle url transformation
 	.use((req: CustomRequest, _, next) => {
-		// Preserve literal set codes such as HS+ before decoding spaces in names and queries.
-		if (req.path.includes('+')) {
-			const [, lang, endpoint, key] = req.path.split('/')
-			if (key && checkLanguage(lang) && (endpoint === 'sets' || endpoint === 'cards')) {
-				const id = key.toLowerCase().replace(/\.json$/, '')
-				const literal = sets[lang].some(set => set.id.includes('+') && (endpoint === 'sets'
-					? id === set.id.toLowerCase()
-					: id.startsWith(set.id.toLowerCase() + '-')))
-				if (literal) {
-					req.url = req.url.replace(key, () => key.replaceAll('+', '%2B'))
-				}
-			}
-		}
+		const key = req.path.includes('+') && literalPlusKey(req.path)
+		if (key) req.url = req.url.replace(key, () => key.replaceAll('+', '%2B'))
 		req.url = req.url.replace(/\+/g, ' ')
 		next()
 	})
