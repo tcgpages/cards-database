@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "恐竜時代の 大空を 飛び回っていた ポケモン。 ノコギリのような キバを 持つ。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ひみつのコハク プテラ" },
 
 	abilities: [
 		{

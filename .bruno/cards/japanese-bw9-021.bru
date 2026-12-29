@@ -1,0 +1,19 @@
+meta {
+  name: Japanese BW9-021 fossil
+  type: http
+  seq: 1032
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/BW9-021
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq BW9-021
+  res.body.name: eq プロトーガ
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq ふたの化石
+}

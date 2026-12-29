@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "古代の 化石から 復活した。 木の上で 暮らしているが 飛べず 枝から 枝を 飛び移っていた。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "はねの化石" },
 
 	abilities: [
 		{

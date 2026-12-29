@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "およそ １億年前の 海底で 暮らしていた 古代の ポケモン。 科学の 力で 復活した。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ねっこの化石 リリーラ" },
 
 	abilities: [
 		{

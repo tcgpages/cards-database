@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "化石から 復活した ポケモン。 達者に 泳いで 深さ １０００メートルまで 潜っていた。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ふたの化石" },
 
 	abilities: [
 		{
