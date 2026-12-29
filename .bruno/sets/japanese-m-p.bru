@@ -15,8 +15,8 @@ assert {
   res.body.id: eq M-P
   res.body.name: eq メガ プロモカード
   res.body.cardCount.official: eq 0
-  res.body.cardCount.total: eq 190
-  res.body.cards.length: eq 190
+  res.body.cardCount.total: eq 191
+  res.body.cards.length: eq 191
 }
 
 tests {
@@ -44,10 +44,11 @@ tests {
       "166", "167", "168", "169", "170", "171", "172", "unnumbered-48318", "unnumbered-48319",
       "unnumbered-48320", "unnumbered-50042", "unnumbered-50043", "unnumbered-50044", "unnumbered-50045", "unnumbered-50046", "unnumbered-50047", "unnumbered-50168", "unnumbered-50169",
       "unnumbered-50170", "unnumbered-50180", "unnumbered-50181", "unnumbered-50182", "unnumbered-50503", "unnumbered-50504", "unnumbered-50505", "unnumbered-50506", "unnumbered-50507",
-      "unnumbered-50508",
+      "unnumbered-50508", "unnumbered-50989",
     ]
     expect(cards.map(card => card.id)).to.have.members(numbers.map(n => "M-P-" + n))
     expect(cards.find(card => card.localId === "unnumbered-48318").name).to.equal("勝利のしるし")
     expect(cards.find(card => card.localId === "unnumbered-50508").name).to.equal("勝利のしるし")
+    expect(cards.find(card => card.localId === "unnumbered-50989").name).to.equal("パラダイスリゾート")
   })
 }

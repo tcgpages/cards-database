@@ -1,0 +1,26 @@
+meta {
+  name: Japanese M-P-unnumbered-50989 printing
+  type: http
+  seq: 775
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-unnumbered-50989
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-unnumbered-50989
+  res.body.localId: eq unnumbered-50989
+  res.body.set.id: eq M-P
+  res.body.name: eq パラダイスリゾート
+  res.body.illustrator: eq Naoki Saito
+  res.body.rarity: eq Promo
+  res.body.regulationMark: eq J
+  res.body.trainerType: eq Stadium
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].type: eq normal
+  res.body.variants_detailed[0].stamp[0]: eq worlds-2026
+}

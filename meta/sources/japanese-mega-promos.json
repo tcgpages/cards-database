@@ -4,7 +4,7 @@
 	"setCounts": {
 		"M-P": {
 			"official": 0,
-			"total": 190
+			"total": 191
 		}
 	},
 	"method": [
@@ -13,7 +13,8 @@
 		"Use the Japanese number on Mega Heatran ex (169). The corresponding marketplace title says 165, so the product link is omitted. Product references are included for new printings only when the group and number agree.",
 		"Leave 128–130 open pending a confirmed Japanese release. Keep the trophy prints separate from the numbered checklist.",
 		"Follow BW-P for unnumbered prints. Use unnumbered-<Japanese card ID> for the local ID and the original promo mark for the set. The card source entries link the Japanese record and printed front. Keep the printed title and place the trophy rank on the variant.",
-		"Include first, second and third for all five 2026 season tournaments, plus Yokohama and Chiba in the 2027 season. Both took place in 2026. As of 28 December 2026 the Miyagi, Osaka and Aichi events in the 2027 season are still ahead. Exclude the nine advance listings. The regulation mark printed on all 21 cards is I."
+		"Include first, second and third for all five 2026 season tournaments, plus Yokohama and Chiba in the 2027 season. Both took place in 2026. As of 28 December 2026 the Miyagi, Osaka and Aichi events in the 2027 season are still ahead. Exclude the nine advance listings. The regulation mark printed on all 21 cards is I.",
+		"Paradise Resort has the M-P mark without a printed collector number. Use the official Japanese ID 50989, the printed J and the worlds-2026 stamp already named in upstream. The 2023 to 2025 prints belong to SV-P."
 	],
 	"checklists": [
 		"https://www.pokemon-card.com/info/005705.html",
@@ -22,7 +23,8 @@
 		"https://bulbapedia.bulbagarden.net/wiki/M-P_Promotional_cards_(TCG)",
 		"https://tcgcsv.com/tcgplayer/85/24423/products",
 		"https://www.pokemon-card.com/event/championshipseries/?information=cl",
-		"https://www.pokemon-card.com/info/005517.html?pubDate=20260920"
+		"https://www.pokemon-card.com/info/005517.html?pubDate=20260920",
+		"https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/interfaces.d.ts#L48"
 	],
 	"cardCorpus": {
 		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
@@ -333,6 +335,13 @@
 			"distribution": "ポケモンカードゲーム チャンピオンズリーグ2027 千葉",
 			"checklistStamp": "3rd_place_champions_league_2027_chiba_stamp",
 			"checklist": "no-500"
+		},
+		"M-P-unnumbered-50989": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50989/regu/all",
+			"officialScan": "https://www.pokemon-card.com/assets/images/card_images/large/M-P/050989_T_PARADAISURIZOTO.jpg",
+			"distribution": "ポケモンワールドチャンピオンシップス2026",
+			"checklist": "m-p",
+			"checklistSource": "https://github.com/cardcorpus/pokemon-card-dataset/blob/98dd957651e10cdd4161cbe3018b9a8de2251ea3/v1/sets/japanese/mega-evolution-promos.json"
 		}
 	},
 	"japaneseCardRecords": {
