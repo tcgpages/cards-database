@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PCG10-051 fossil
+  type: http
+  seq: 1045
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG10-051
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG10-051
+  res.body.name: eq アノプス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ツメの化石
+}

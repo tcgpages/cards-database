@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 100,
 	types: ["Colorless"],
 	stage: "Stage1",
-	evolveFrom: { ja: "ちていのかせき" },
+	evolveFrom: { ja: "なにかの化石" },
 	suffix: "ex",
 
 	attacks: [

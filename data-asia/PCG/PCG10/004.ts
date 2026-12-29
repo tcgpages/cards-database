@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 80,
 	types: ["Grass"],
 	stage: "Stage1",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ねっこの化石" },
 
 	attacks: [
 		{

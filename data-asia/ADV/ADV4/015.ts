@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 80,
 	types: ["Fire"],
 	stage: "Stage1",
-	evolveFrom: { ja: "サンダース" },
+	evolveFrom: { ja: "イーブイ" },
 
 	attacks: [
 		{

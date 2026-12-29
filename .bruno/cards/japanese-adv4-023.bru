@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV4-023 fossil
+  type: http
+  seq: 1022
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV4-023
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV4-023
+  res.body.name: eq オムナイト
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq なにかの化石
+}

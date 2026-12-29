@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 60,
 	types: ["Water"],
 	stage: "Stage1",
-	evolveFrom: { ja: "ちていのかせき" },
+	evolveFrom: { ja: "なにかの化石" },
 
 	abilities: [
 		{

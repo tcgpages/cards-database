@@ -1,0 +1,19 @@
+meta {
+  name: Japanese ADV4-062 evolution
+  type: http
+  seq: 1027
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/ADV4-062
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq ADV4-062
+  res.body.name: eq ブラッキー
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq イーブイ
+}
