@@ -1,0 +1,19 @@
+meta {
+  name: Japanese MPS08-007 fossil
+  type: http
+  seq: 1043
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/MPS08-007
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq MPS08-007
+  res.body.name: eq タテトプス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq たての化石
+}
