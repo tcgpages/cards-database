@@ -13,7 +13,7 @@ const set: Set = {
 		official: 0,
 	},
 	releaseDate: {
-		ja: "2025-07-28",
+		ja: "2025-08-01",
 	},
 };
 

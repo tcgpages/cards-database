@@ -38,8 +38,15 @@ export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Ar
 		// Filter sets
 		.filter((set) => isSetAvailable(set, lang))
 		// Sort sets by release date
+		// Series also compare these dates. Localize copies so the module cache stays shared.
+		.map(set => typeof set.releaseDate === 'object' ? { ...set, releaseDate: releaseDateFor(set, lang) } : set)
 		.sort((a, b) => a.releaseDate > b.releaseDate ? 1 : -1)
 	return sets
+}
+
+function releaseDateFor(set: Set, lang: SupportedLanguages) {
+	const date = set.releaseDate
+	return typeof date === 'object' ? date[lang] ?? date[objectKeys(date)[0]]! : date
 }
 
 export async function getSetPictures(set: Set, lang: SupportedLanguages): Promise<[string | undefined, string | undefined]> {
@@ -99,7 +106,7 @@ export async function setToSetSingle(set: Set, lang: SupportedLanguages): Promis
 		},
 		logo: pics[0],
 		name: resolveText(set.name, lang),
-		releaseDate: typeof set.releaseDate === 'object' ? set.releaseDate[lang] ?? set.releaseDate[objectKeys(set.releaseDate)[0]]! : set.releaseDate,
+		releaseDate: releaseDateFor(set, lang),
 		serie: {
 			id: set.serie.id,
 			name: resolveText(set.serie.name, lang)

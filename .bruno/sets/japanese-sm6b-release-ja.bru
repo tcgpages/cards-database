@@ -1,0 +1,21 @@
+meta {
+  name: SM6b release in ja
+  type: http
+  seq: 1010
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/SM6b
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM6b
+  res.body.name: eq チャンピオンロード
+  res.body.releaseDate: eq 2018-05-03
+  res.body.cardCount.official: eq 66
+  res.body.cardCount.total: eq 86
+  res.body.cards.length: eq 86
+}

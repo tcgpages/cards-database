@@ -1,0 +1,29 @@
+meta {
+  name: Release chronology for M in ja
+  type: http
+  seq: 1022
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/series/M
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M
+  res.body.releaseDate: eq 2025-08-01
+}
+
+tests {
+  test("Orders the releases by their dates in ja", function () {
+    const ids = res.getBody().sets.map(set => set.id)
+    const launch = ["M-P", "M1L", "M1S"]
+    if (ids.includes("MA")) launch.push("MA")
+    expect(ids.slice(0, launch.length).sort()).to.deep.equal(launch)
+    expect(res.getBody().firstSet.id).to.equal(ids[0])
+    const expected = ["M1L", "M2a", "M6", "M6a"]
+    expect(ids.filter(id => expected.includes(id))).to.deep.equal(expected)
+  })
+}

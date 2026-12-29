@@ -1,0 +1,21 @@
+meta {
+  name: Japanese SM7a-061 printing
+  type: http
+  seq: 1017
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SM7a-061
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SM7a-061
+  res.body.name: eq ビリジオンGX
+  res.body.localId: eq "061"
+  res.body.set.id: eq SM7a
+  res.body.set.cardCount.official: eq 60
+  res.body.set.cardCount.total: eq 73
+}
