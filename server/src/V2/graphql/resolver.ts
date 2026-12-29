@@ -49,7 +49,9 @@ const middleware = (fn: (lang: SupportedLanguages, query: Query<object>, id?: st
 		return undefined
 	}
 
-	return fn(lang, query, filters.id, filters.name)
+	// A client can still send the legacy id alongside a name filter.
+	// Prefer an explicit filters.id, and never bypass the filtered result list.
+	return fn(lang, query, filters.id ?? data.id, filters.name)
 }
 
 // A plain id filter also matches substrings. Keep other filters and explicit patterns
