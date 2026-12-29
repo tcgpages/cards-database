@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "きょうれつな ずつきの こうげきは どんなに がんじょうな ものでも いちげきで ふんさいする いりょく。" },
 	stage: "Stage2",
-	evolveFrom: { ja: "ずがいの化石" },
+	evolveFrom: { ja: "ズガイドス" },
 	level: 48,
 
 	attacks: [

@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "かせきから ふっかつした ポケモンの せんぞの いっしゅ。うみで くらし ツメで えものを つかまえる。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ツメの化石" },
 	level: 29,
 
 	attacks: [

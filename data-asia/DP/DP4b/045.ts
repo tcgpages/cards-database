@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "こだいの どろにんぎょうが かいこうせんを あびたことで いのちが やどり ポケモンとなった。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "ヤジロン?" },
+	evolveFrom: { ja: "ヤジロン" },
 	level: 45,
 
 	abilities: [

@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP2-108 fossil
+  type: http
+  seq: 1039
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP2-108
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP2-108
+  res.body.name: eq タテトプス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq たての化石
+}

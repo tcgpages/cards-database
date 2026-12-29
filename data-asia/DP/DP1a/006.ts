@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "やこうせいの ポケモン。あかりに さそわれた ドクケイルが がいろじゅの はを くいちらかす。" },
 	stage: "Stage2",
-	evolveFrom: { ja: "カラサリス" },
+	evolveFrom: { ja: "マユルド" },
 	level: 34,
 
 	attacks: [

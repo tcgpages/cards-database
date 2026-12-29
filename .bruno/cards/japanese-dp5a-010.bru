@@ -1,0 +1,19 @@
+meta {
+  name: Japanese DP5a-010 fossil
+  type: http
+  seq: 1041
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DP5a-010
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq DP5a-010
+  res.body.name: eq リリーラ
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ねっこの化石
+}

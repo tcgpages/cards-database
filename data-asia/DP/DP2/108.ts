@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "およそ 1おくねんまえに みつりんで くらしていた ポケモン。 かおの ひふが ひじょうに かたい。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "たての化石" },
 	level: 26,
 
 	attacks: [

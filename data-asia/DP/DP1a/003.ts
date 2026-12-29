@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "からだから のびる いとを えだに まきつけて おちないように こてい。 じっと うごかずに しんかを まつ。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "マユルド" },
+	evolveFrom: { ja: "ケムッソ" },
 	level: 8,
 
 	attacks: [
