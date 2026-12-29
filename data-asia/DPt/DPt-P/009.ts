@@ -27,7 +27,8 @@ const card: Card = {
 	resistances: [],
 	retreat: 1,
 	dexId: [7],
-	variants: [{ type: "normal", stamp: ["pokemon-center"] }],
+	thirdParty: { tcgplayer: 613244 },
+	variants: [{ type: "normal", stamp: ["pokemon-center"], thirdParty: { tcgplayer: 613244 } }],
 	rarity: "Promo",
 };
 

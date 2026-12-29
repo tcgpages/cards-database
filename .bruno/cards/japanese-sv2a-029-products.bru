@@ -1,0 +1,28 @@
+meta {
+  name: Nidoran female has three distinct Japanese products
+  type: http
+  seq: 713
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/SV2a-029
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.variants_detailed.length: eq 3
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 566374
+  res.body.variants_detailed[1].foil: eq pokeball
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 566577
+  res.body.variants_detailed[2].foil: eq masterball
+  res.body.variants_detailed[2].thirdParty.tcgplayer: eq 566730
+  res.body.variants_detailed[2].thirdParty.cardmarket: eq 837280
+}
+
+tests {
+  test("no common product across treatments", function () {
+    expect(res.getBody().thirdParty?.tcgplayer).to.be.undefined
+  })
+}

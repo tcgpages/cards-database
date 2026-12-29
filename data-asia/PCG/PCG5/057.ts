@@ -46,6 +46,7 @@ const card: Card = {
 		{
 			type: "normal",
 			subtype: "unlimited",
+			thirdParty: { tcgplayer: 611779 },
 		},
 	],
 };

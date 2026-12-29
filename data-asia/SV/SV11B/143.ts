@@ -36,7 +36,7 @@ const card: Card = {
 	weaknesses: [{ type: "Grass", value: "x2" }],
 	resistances: [],
 
-	variants: [{ type: "holo" }],
+	variants: [{ type: "holo", thirdParty: { tcgplayer: 636497 } }],
 
 	evolveFrom: {
 		ja: "ワルビル",

@@ -1,0 +1,19 @@
+meta {
+  name: Squirtle retains its Pokémon Center stamp
+  type: http
+  seq: 710
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/DPt-P-009
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.thirdParty.tcgplayer: eq 613244
+  res.body.variants_detailed.length: eq 1
+  res.body.variants_detailed[0].stamp[0]: eq pokemon-center
+  res.body.variants_detailed[0].thirdParty.tcgplayer: eq 613244
+}

@@ -32,9 +32,11 @@ const card: Card = {
 	],
 	resistances: [],
 	retreat: 1,
+	thirdParty: { tcgplayer: 613260 },
 	variants: [
 		{
 			type: "normal",
+			thirdParty: { tcgplayer: 613260 },
 			stamp: ["pokemon-center"],
 		},
 	],

@@ -1,0 +1,25 @@
+meta {
+  name: Traditional Chinese Nidoran keeps its original references
+  type: http
+  seq: 714
+}
+
+get {
+  url: {{BASE_URL}}/v2/zh-tw/cards/SV2a-029
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.variants_detailed.length: eq 3
+  res.body.variants_detailed[2].thirdParty.cardmarket: eq 837280
+}
+
+tests {
+  test("Japanese products stay on Japanese cards", function () {
+    for (const row of res.getBody().variants_detailed) {
+      expect(row.thirdParty.tcgplayer).to.be.undefined
+    }
+  })
+}

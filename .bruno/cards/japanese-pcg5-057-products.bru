@@ -1,0 +1,26 @@
+meta {
+  name: Mirage Forest Anorith has only an Unlimited product
+  type: http
+  seq: 712
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG5-057
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.variants_detailed.length: eq 2
+  res.body.variants_detailed[1].subtype: eq unlimited
+  res.body.variants_detailed[1].thirdParty.tcgplayer: eq 611779
+}
+
+tests {
+  test("the first edition and card root remain unassigned", function () {
+    const card = res.getBody()
+    expect(card.thirdParty?.tcgplayer).to.be.undefined
+    expect(card.variants_detailed[0].thirdParty?.tcgplayer).to.be.undefined
+  })
+}
