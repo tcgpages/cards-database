@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Zapdos -038/092",
+		ja: "サンダー",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "ライトニング対策",
+				ja: "アンチライトニング",
 			},
 			effect: {
 				ja: "手からザプドスに稲妻エネルギーカードを取り付けることはできません。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

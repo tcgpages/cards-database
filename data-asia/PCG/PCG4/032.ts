@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG4"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Suicune Star",
+		ja: "スイクン☆",
 	},
 
 	rarity: "Shiny rare",
@@ -12,7 +12,7 @@ const card: Card = {
 	dexId: [245],
 	hp: 80,
 	types: ["Water"],
-	stage: "Stage1",
+	stage: "Basic",
 
 	attacks: [
 		{

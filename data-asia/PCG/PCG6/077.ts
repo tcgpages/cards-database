@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG6"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ホロン科学者",
+		ja: "ホロンの科学者",
 	},
 
 	rarity: "Uncommon",
@@ -20,6 +20,7 @@ const card: Card = {
 			stamp: ["1st edition"],
 		},
 	],
+	trainerType: "Supporter",
 };
 
 export default card

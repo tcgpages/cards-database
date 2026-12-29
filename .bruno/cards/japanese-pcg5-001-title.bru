@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG5-001 title
+  type: http
+  seq: 581
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG5-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG5-001
+  res.body.name: eq マダツボミ
+}

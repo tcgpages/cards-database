@@ -4,7 +4,7 @@ import Set from "../VS1"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ランスのテクニカルマシン01",
+		ja: "ワタルのワザマシン01",
 	},
 
 	rarity: "Uncommon",
@@ -19,6 +19,7 @@ const card: Card = {
 			stamp: ["1st-edition"],
 		},
 	],
+	trainerType: "Technical Machine",
 };
 
 export default card

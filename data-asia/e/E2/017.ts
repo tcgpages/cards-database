@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "アルカニン-017/092",
+		ja: "ウインディ",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "極端な速度",
+				ja: "しんそく",
 			},
 			effect: {
 				ja: "あなたはそれに取り付けられた各エネルギーについてアルカニンを後退させるために無色の少ない支払いをします。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

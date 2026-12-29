@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "アズマリル-025/092",
+		ja: "マリルリ",
 	},
 
 	rarity: "Rare",
@@ -22,6 +22,7 @@ const card: Card = {
 			effect: {
 				ja: "ターン中に（攻撃の前に）</em> </em>、アズマリルがベンチにいる場合、コインをひっくり返すことができます。頭の場合は、Azumarillとそれに取り付けられたすべてのカードをあなたの手に返します。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

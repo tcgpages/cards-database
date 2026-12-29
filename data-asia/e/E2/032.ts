@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "マグネマイト-032/092",
+		ja: "コイル",
 	},
 
 	rarity: "Common",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "導電性ボディ",
+				ja: "ひきあうからだ",
 			},
 			effect: {
 				ja: "ベンチ上の各マグナイトにこのポケモンを支払います。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

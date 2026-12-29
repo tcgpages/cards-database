@@ -1,0 +1,18 @@
+meta {
+  name: Japanese VS1-103 title
+  type: http
+  seq: 556
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/VS1-103
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq VS1-103
+  res.body.name: eq ハヤトのワザマシン01
+  res.body.trainerType: eq Technical Machine
+}

@@ -1,0 +1,17 @@
+meta {
+  name: Japanese web1-016 title
+  type: http
+  seq: 560
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/web1-016
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq web1-016
+  res.body.name: eq 新ポケモン図鑑HANDY808
+}

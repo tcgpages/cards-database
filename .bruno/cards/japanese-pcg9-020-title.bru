@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG9-020 title
+  type: http
+  seq: 586
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG9-020
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG9-020
+  res.body.name: eq タツベイδ-デルタ種
+  res.body.hp: eq 40
+}

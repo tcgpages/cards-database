@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Umbreon -067/092",
+		ja: "ブラッキー",
 	},
 
 	rarity: "Rare",
@@ -22,6 +22,7 @@ const card: Card = {
 			effect: {
 				ja: "Umbreonがあなたのアクティブなポクモンであり、それに闇のエネルギーが付いている限り、ターン<em>の間に（攻撃の前に）</em> </em>になると、相手の手を見ることができます。それから、Umbreonに取り付けられた暗闇のエネルギーの数まで多くのカードを選択し、それらを相手のデッキにシャッフルします。その後、相手は自分のデッキから同じ数のカードを描きます。 Umbreonが特別な状態の影響を受けている場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

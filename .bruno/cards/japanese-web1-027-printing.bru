@@ -1,0 +1,18 @@
+meta {
+  name: Japanese web1-027 printing
+  type: http
+  seq: 652
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/web1-027
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq web1-027
+  res.body.abilities[0].type: eq Poke-POWER
+  res.body.abilities[0].name: eq ぶっしつこうかん
+}

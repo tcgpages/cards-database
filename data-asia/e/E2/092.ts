@@ -8,7 +8,8 @@ const card: Card = {
 	},
 
 	rarity: "Uncommon",
-	category: "Trainer",
+	category: "Energy",
+	energyType: "Special",
 
 };
 

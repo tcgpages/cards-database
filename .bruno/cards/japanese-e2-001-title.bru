@@ -1,0 +1,17 @@
+meta {
+  name: Japanese E2-001 title
+  type: http
+  seq: 562
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E2-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E2-001
+  res.body.name: eq ニドラン♂
+}

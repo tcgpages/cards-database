@@ -1,0 +1,19 @@
+meta {
+  name: Japanese E2-090 title
+  type: http
+  seq: 563
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E2-090
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E2-090
+  res.body.name: eq 悪エネルギー
+  res.body.category: eq Energy
+  res.body.energyType: eq Special
+}

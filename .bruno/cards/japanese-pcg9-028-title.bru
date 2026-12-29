@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG9-028 title
+  type: http
+  seq: 587
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG9-028
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG9-028
+  res.body.name: eq レックウザexδ-デルタ種
+  res.body.dexId[0]: eq 384
+}

@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG5"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "奇妙な洞窟",
+		ja: "妖しい洞窟",
 	},
 
 	rarity: "Uncommon",
@@ -20,6 +20,7 @@ const card: Card = {
 			subtype: "unlimited",
 		},
 	],
+	trainerType: "Stadium",
 };
 
 export default card

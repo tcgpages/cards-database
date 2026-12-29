@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Porygon2",
+		ja: "ポリゴン2",
 	},
 
 	rarity: "Uncommon",
@@ -22,6 +22,7 @@ const card: Card = {
 			effect: {
 				ja: "それぞれのターンの間に（攻撃の前に）</em> </em>、手に2枚以下のカードがある場合は、手に3枚のカードがあるまでカードからカードを描くことができます。 Porygon2が特別な状態の影響を受ける場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

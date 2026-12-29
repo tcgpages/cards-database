@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "Hypno -041/092",
+		ja: "スリーパー",
 	},
 
 	rarity: "Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "睡眠振り子",
+				ja: "ねむりのふりこ",
 			},
 			effect: {
 				ja: "ターン中に（攻撃の前に）</em> </em>、催眠がアクティブなポケモンである場合、防御するポケモンを眠らせることができます。 Hypnoが特別な状態の影響を受ける場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

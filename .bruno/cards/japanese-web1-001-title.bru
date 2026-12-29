@@ -1,0 +1,18 @@
+meta {
+  name: Japanese web1-001 title
+  type: http
+  seq: 559
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/web1-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq web1-001
+  res.body.name: eq フシギソウ
+  res.body.dexId[0]: eq 2
+}

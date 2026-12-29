@@ -1,0 +1,18 @@
+meta {
+  name: Japanese PCG6-001 title
+  type: http
+  seq: 582
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG6-001
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG6-001
+  res.body.name: eq ビードル
+  res.body.dexId[0]: eq 13
+}

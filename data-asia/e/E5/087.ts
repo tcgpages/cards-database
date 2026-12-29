@@ -1,14 +1,14 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E5"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "エネルギーを跳ね返します",
+		ja: "バウンスエネルギー",
 	},
 
 	rarity: "Uncommon",
-	category: "Trainer",
+	category: "Energy",
 
 	variants: [
 		{
@@ -21,6 +21,7 @@ const card: Card = {
 			stamp: ["1st Edition"],
 		},
 	],
+	energyType: "Special",
 };
 
 export default card

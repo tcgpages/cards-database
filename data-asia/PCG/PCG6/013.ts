@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../PCG6"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "larvitar（デルタ種）",
+		ja: "ヨーギラスδ-デルタ種",
 	},
 
 	rarity: "Common",

@@ -1,0 +1,18 @@
+meta {
+  name: Japanese E3-085 title
+  type: http
+  seq: 564
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E3-085
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E3-085
+  res.body.name: eq クリスタルエネルギー
+  res.body.category: eq Energy
+}

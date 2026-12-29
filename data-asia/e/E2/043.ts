@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E2"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "マイムさん",
+		ja: "バリヤード",
 	},
 
 	rarity: "Common",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "エネルギー障壁",
+				ja: "エナジーバリア",
 			},
 			effect: {
 				ja: "Mime氏が攻撃によって損傷を受けた場合、Mime氏に取り付けられた基本エネルギーカードごとにそのダメージを10倍に減らします。エネルギー障壁によって減少する可能性のある損傷の最大量は20です。",
 			},
+			type: "Poke-BODY",
 		}],
 
 	attacks: [

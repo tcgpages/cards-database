@@ -1,0 +1,17 @@
+meta {
+  name: Japanese PCG1-077 title
+  type: http
+  seq: 576
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG1-077
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG1-077
+  res.body.name: eq ポケモン図鑑HANDY909
+}

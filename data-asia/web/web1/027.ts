@@ -1,10 +1,10 @@
-import { Card } from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../web1"
 
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "暗いカダブラ",
+		ja: "わるいユンゲラー",
 	},
 
 	rarity: "Uncommon",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "物質交換",
+				ja: "ぶっしつこうかん",
 			},
 			effect: {
 				ja: "順番<em>（攻撃の前）</em>中に、手からカードを捨てることができます。もしそうなら、カードを描きます。  このポケモンが特別な状態の影響を受けている場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

@@ -4,11 +4,11 @@ import Set from "../E3"
 const card: Card = {
     set: Set,
     name: {
-        ja: "エネルギーを高めます",
+        ja: "ブーストエネルギー",
     },
 
     rarity: "Uncommon",
-    category: "Trainer",
+    category: "Energy",
 
     variants: [
         {
@@ -16,6 +16,7 @@ const card: Card = {
             subtype: "unlimited",
         },
     ],
+	energyType: "Special",
 };
 
 export default card

@@ -1,4 +1,4 @@
-import {Card} from "../../../interfaces"
+import type { LegacyJapaneseCard as Card } from "../../../meta/japanese"
 import Set from "../E3"
 
 const card: Card = {
@@ -19,6 +19,7 @@ const card: Card = {
             stamp: ["1st edition"],
         },
     ],
+	trainerType: "Supporter",
 };
 
 export default card

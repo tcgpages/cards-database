@@ -4,7 +4,7 @@ import Set from "../E2"
 const card: Card = {
 	set: Set,
 	name: {
-		ja: "ニドギング-049/092",
+		ja: "ニドキング",
 	},
 
 	rarity: "Holo Rare",
@@ -17,11 +17,12 @@ const card: Card = {
 	abilities: [
 		{
 			name: {
-				ja: "地球の怒り",
+				ja: "だいちのいかり",
 			},
 			effect: {
 				ja: "ターン中に（攻撃の前に）</em> </em>、nidkingがアクティブなポクモンである場合、コインをひっくり返すことができます。頭の場合は、相手のベンチポクモンのそれぞれにダメージカウンターを置きます。ニドキングが特別な状態の影響を受ける場合、このパワーは使用できません。",
 			},
+			type: "Poke-POWER",
 		}],
 
 	attacks: [

@@ -1,0 +1,17 @@
+meta {
+  name: Japanese E1-032 title
+  type: http
+  seq: 561
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/E1-032
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq E1-032
+  res.body.name: eq デルビル
+}

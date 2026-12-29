@@ -1,0 +1,19 @@
+meta {
+  name: Japanese PCG8-075 title
+  type: http
+  seq: 585
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/PCG8-075
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq PCG8-075
+  res.body.name: eq Wレインボーエネルギー
+  res.body.category: eq Energy
+  res.body.energyType: eq Special
+}
