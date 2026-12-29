@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "古代の 化石から 復活。 殻の 中に ためた 空気で 水中を 浮き沈みしていた。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "かいの化石 オムナイト" },
 
 	attacks: [
 		{

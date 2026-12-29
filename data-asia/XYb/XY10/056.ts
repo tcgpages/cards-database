@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "甲高い 声で 叫びながら 古代の 大空を 飛んでいたとされる どうもうな ポケモン。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ひみつのコハク プテラ" },
 
 	attacks: [
 		{

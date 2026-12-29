@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "１億年前の 地層から 掘り出された 化石から 生まれた。 とても 頑丈な 顔を 持つ。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "たての化石 タテトプス" },
 
 	attacks: [
 		{

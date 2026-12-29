@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "古代生物の 化石から 再生した ポケモン。 硬い 殻で 身を 守っている。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "こうらの化石 カブト" },
 
 	attacks: [
 		{

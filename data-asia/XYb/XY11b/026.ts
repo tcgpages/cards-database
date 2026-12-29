@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "化石から 復活した ポケモンの 先祖の 一種。 海で 暮らし ツメで 獲物を 捕まえる。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ツメの化石 アノプス" },
 
 	abilities: [
 		{
