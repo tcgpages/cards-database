@@ -17,9 +17,16 @@ export async function getCardPictures(cardId: string, card: Card, lang: Supporte
 
 	try {
 		const file = await fetchRemoteFile('https://assets.tcgdex.net/datas.json')
-		const fileExists = Boolean(file[lang]?.[card.set.serie.id]?.[card.set.id]?.[cardId])
-		if (fileExists) {
-			return `https://assets.tcgdex.net/${lang}/${card.set.serie.id}/${card.set.id}/${cardId}`
+		const seriesId = card.set.serie.id
+		const folders = file[lang]?.[seriesId]
+		let folder = card.set.id
+		// Two Japanese image folders differ from the printed codes. Prefer canonical files as they appear.
+		if (lang === 'ja' && !folders?.[folder]?.[cardId]) {
+			if (seriesId === 'S' && folder === 'SO') folder = 'S0'
+			if (seriesId === 'SV' && folder === 'SV5M') folder = 'SVSM'
+		}
+		if (folders?.[folder]?.[cardId]) {
+			return `https://assets.tcgdex.net/${lang}/${seriesId}/${folder}/${cardId}`
 		}
 	} catch {
 		return undefined
