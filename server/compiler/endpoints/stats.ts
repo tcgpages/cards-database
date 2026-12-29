@@ -9,7 +9,7 @@ interface Stats {
 	count: number
 	total: number
 	images: number
-	sets: Record<string, Record<string, {name: string, count: number, images: number}>>
+	sets: Record<string, Record<string, {name: string, count: number, images: number, localTotal?: number}>>
 }
 
 const fn: FileFunction = async (lang: SupportedLanguages) => {
@@ -18,7 +18,10 @@ const fn: FileFunction = async (lang: SupportedLanguages) => {
 	// temporary fix until a better solution is found
 	const referenceLang = ['ja', 'ko', 'zh-tw', 'id', 'th', 'zh-cn'].includes(lang) ? 'ja' : 'en'
 
-	const langSets = await Promise.all(await getSets(undefined, lang).then((sets) => sets.map(async (set) => await setToSetSingle(set, lang))))
+	const langSets = await Promise.all((await getSets(undefined, lang)).map(async set => ({
+		...await setToSetSingle(set, lang),
+		separateChecklist: set.separateChecklist
+	})))
 	const englishSets = await Promise.all(await getSets(undefined, referenceLang).then((sets) => sets.map(async (set) => await setToSetSingle(set, referenceLang))))
 	function max(lSet?: Set, refSet?: Set) {
 		if (!lSet) return refSet!.cardCount.total
@@ -28,7 +31,9 @@ const fn: FileFunction = async (lang: SupportedLanguages) => {
 		}
 		return refSet.cardCount.total
 	}
-	stats.total = langSets.reduce((p, set) => p + max(set, englishSets.find((s) => set.id === s.id)), 0)
+	stats.total = langSets.reduce((total, set) => total + (set.separateChecklist
+		? set.cardCount.total
+		: max(set, englishSets.find(s => set.id === s.id))), 0)
 	stats.images = langSets.reduce((p1, set) => p1 + (set.cards.reduce((p2, card) => p2 + (card.image ? 1 : 0), 0)), 0)
 	stats.sets = {}
 
@@ -39,6 +44,7 @@ const fn: FileFunction = async (lang: SupportedLanguages) => {
 		for (const set of langSets.filter((set) => set.serie.id === serie.id)) {
 			stats.sets[serie.id][set.id] = {
 				name: set.name,
+				...(set.separateChecklist ? { localTotal: set.cardCount.total } : {}),
 				count: set.cards.length,
 				images: set.cards.reduce((p, card) => p + (card.image ? 1 : 0), 0)
 			}

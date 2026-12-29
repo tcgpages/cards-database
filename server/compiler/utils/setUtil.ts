@@ -8,13 +8,15 @@ import { DB_PATH, type DataModule, dataForLanguage, fetchRemoteFile, getDataFold
 
 const setCache = new Map<string, DataModule<Set>>()
 
-async function loadSet(file: string, lang: SupportedLanguages): Promise<Set> {
-	const cached = setCache.get(file)
-	if (cached) return dataForLanguage(cached, lang)
+type LoadedSet = Set & { separateChecklist?: boolean }
 
-	const source: DataModule<Set> = await import(`../../${file}`)
-	setCache.set(file, source)
-	return dataForLanguage(source, lang)
+async function loadSet(file: string, lang: SupportedLanguages): Promise<LoadedSet> {
+	const cached = setCache.get(file)
+	const source: DataModule<Set> = cached ?? await import(`../../${file}`)
+	if (!cached) setCache.set(file, source)
+	const set = dataForLanguage(source, lang)
+	// Both sides of a split code have their own totals, including the default export.
+	return source.localized ? { ...set, separateChecklist: true } : set
 }
 
 export function isSetAvailable(set: Set, lang: SupportedLanguages): boolean {
@@ -32,7 +34,7 @@ export async function getSet(name: string, serie = '*', lang: SupportedLanguages
 	return loadSet(file, lang)
 }
 
-export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Array<Set>> {
+export async function getSets(serie = '*', lang: SupportedLanguages): Promise<Array<LoadedSet>> {
 	const files = await smartGlob(`${DB_PATH}/${getDataFolder(lang)}/${serie}/*.ts`)
 	const sets = (await Promise.all(files.map(file => loadSet(file, lang))))
 		// Filter sets
