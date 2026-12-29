@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "かえんほうしゃ" },
+			effect: { ja: "このポケモンについているエネルギーを1個選び、トラッシュする。" },
 			damage: 70,
 			cost: ["Fire", "Fire", "Colorless"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 3,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [909],
 };

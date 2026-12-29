@@ -1,0 +1,23 @@
+meta {
+  name: Japanese M-P-164 printing
+  type: http
+  seq: 977
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-164
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-164
+  res.body.name: eq メガゼラオラex
+  res.body.hp: eq 270
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq 5ban Graphics
+  res.body.attacks[0].effect: eq このポケモンについている雷エネルギーの数×60ダメージ。
+  res.body.attacks[1].effect: eq このポケモンをベンチポケモンと入れ替える。
+}

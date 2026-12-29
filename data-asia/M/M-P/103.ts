@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "あわ" },
+			effect: { ja: "コインを1回投げオモテなら、相手のバトルポケモンをマヒにする。" },
 			damage: 10,
 			cost: ["Water"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [7],
 };

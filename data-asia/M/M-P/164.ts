@@ -17,11 +17,13 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "サンダーフィスト" },
+			effect: { ja: "このポケモンについている雷エネルギーの数×60ダメージ。" },
 			damage: "60×",
 			cost: ["Lightning"],
 		},
 		{
 			name: { ja: "ゼプトターン" },
+			effect: { ja: "このポケモンをベンチポケモンと入れ替える。" },
 			damage: 150,
 			cost: ["Lightning", "Lightning", "Lightning"],
 		},
@@ -33,6 +35,7 @@ const card: Card = {
 	variants: [{ type: "normal" }],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [807],
 

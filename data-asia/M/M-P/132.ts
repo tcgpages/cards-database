@@ -7,7 +7,7 @@ const card: Card = {
 		ja: "ピカチュウex",
 	},
 
-	illustrator: "takuyoa",
+	illustrator: "YOSHIROTTEN",
 	category: "Pokemon",
 	hp: 190,
 	types: ["Lightning"],
@@ -17,10 +17,12 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "ビリビリフィーバー" },
+			effect: { ja: "自分の手札から基本エネルギーを好きなだけ選び、自分のポケモンに好きなようにつける。" },
 			cost: ["Lightning"],
 		},
 		{
 			name: { ja: "かみなり" },
+			effect: { ja: "このポケモンにも30ダメージ。" },
 			damage: 200,
 			cost: ["Lightning", "Lightning", "Colorless"],
 		},
@@ -39,6 +41,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [25],
 

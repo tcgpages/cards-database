@@ -21,6 +21,7 @@ const card: Card = {
 	attacks: [
 		{
 			name: { ja: "チャームボイス" },
+			effect: { ja: "相手のバトルポケモンをこんらんにする。" },
 			damage: 20,
 			cost: ["Water", "Water"],
 		},
@@ -39,6 +40,7 @@ const card: Card = {
 	],
 
 	retreat: 1,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [728],
 };

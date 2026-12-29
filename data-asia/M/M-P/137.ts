@@ -7,16 +7,18 @@ const card: Card = {
 		ja: "メガエルレイドex",
 	},
 
-	illustrator: "5ban Graphics",
+	illustrator: "AKIRA EGAWA",
 	category: "Pokemon",
 	hp: 350,
 	types: ["Fighting"],
 
 	stage: "Stage2",
+	evolveFrom: { ja: "キルリア" },
 
 	attacks: [
 		{
 			name: { ja: "はやてぎり" },
+			effect: { ja: "このポケモンにダメカンがのっていないなら、150ダメージ追加。" },
 			damage: "50+",
 			cost: ["Fighting"],
 		},
@@ -40,6 +42,7 @@ const card: Card = {
 	],
 
 	retreat: 2,
+	regulationMark: "J",
 	rarity: "Promo",
 	dexId: [475],
 

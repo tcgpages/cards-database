@@ -1,0 +1,22 @@
+meta {
+  name: Japanese M-P-134 printing
+  type: http
+  seq: 974
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/M-P-134
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq M-P-134
+  res.body.name: eq イーブイ
+  res.body.hp: eq 70
+  res.body.regulationMark: eq J
+  res.body.legal.standard: eq true
+  res.body.illustrator: eq HACCAN
+  res.body.attacks[0].effect: eq このポケモンのHPを「20」回復する。
+}

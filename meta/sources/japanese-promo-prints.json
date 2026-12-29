@@ -1,0 +1,295 @@
+{
+	"description": "Restore printed fields on existing M-P anniversary cards and other promos.",
+	"upstreamBase": "68ce2ec130c85782431d6798b32c405078be243d",
+	"setCounts": {
+		"M-P": {
+			"official": 0,
+			"total": 132
+		}
+	},
+	"method": [
+		"Compare all 33 marks and illustration credits with the Japanese fronts and the Japanese card search entries linked per collector number. These prints have no regulation mark in the original data. Riolu 155 carries I. The other 32 carry J.",
+		"Restore missing effects on 20 attacks. Use the printed Double Kick on Scorbunny 123. Preserve the original full-width digits on Pikachu ex 131. Include the printed evolution from Kirlia on Mega Gallade ex 137.",
+		"Retain the existing variant IDs, product assignments, set count and finishes. Treat any change to the recorded foil or stamp as a separate variant review."
+	],
+	"checklists": [],
+	"cardCorpus": {
+		"revision": "8f38962ca08d6b105aebc7d4a76f3fb20a045d38",
+		"attribution": "CardCorpus dataset, Copyright 2026 The CardCorpus Authors",
+		"license": "https://creativecommons.org/licenses/by/4.0/",
+		"notice": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/NOTICE",
+		"changes": "Checklist data, printing and species references were cross-checked and adapted to tcgdex identifiers, categories, rarity and variant fields. No images are distributed.",
+		"sets": {
+			"mega-evolution-promos": {
+				"url": "https://github.com/cardcorpus/pokemon-card-dataset/blob/8f38962ca08d6b105aebc7d4a76f3fb20a045d38/v1/sets/japanese/mega-evolution-promos.json",
+				"sha256": "3e570c5b7412610adf35e59dbd6ae2299f3fc415bc26e4f2617dbc0f7eea3bf9"
+			}
+		}
+	},
+	"cards": {
+		"M-P-101": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50785/regu/all",
+			"sha256": "7c39e1aaa717131bf1c9b29040806e689355b97b12a3ed24f81c1432f13bafe1",
+			"number": "101/M-P",
+			"sourceFront": "f2f7af80e86a2a4e93b8db60be1ee008",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-102": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50786/regu/all",
+			"sha256": "8b8e029180016fdbd67a1507f690e171a74fcb8af39841ded7e1f48f3a2b2e0e",
+			"number": "102/M-P",
+			"sourceFront": "84c287593bffc3b35585a66cdb7c9793",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-103": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50787/regu/all",
+			"sha256": "565317088875d72e4d4a5d38849bcfc4ed0a7b18af6e69e52a8c9ef1abbf51d3",
+			"number": "103/M-P",
+			"sourceFront": "7ed80e0d1700066442ddb065e1864a43",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-104": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50788/regu/all",
+			"sha256": "08908834c58d21c6e5016cc5c4cf88b65bd7d0e3641d49c34db61462245e1245",
+			"number": "104/M-P",
+			"sourceFront": "d2269a8c889ed4fe51efd1bc5f3488ef",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-105": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50789/regu/all",
+			"sha256": "44fec1acf1751cba5b955461a6da570afde5b27931f9d7300d383c3eb7e0c178",
+			"number": "105/M-P",
+			"sourceFront": "588f170b22b6ad25977c1f5280100372",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-106": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50790/regu/all",
+			"sha256": "86aed2a369e71412cbcb12173fbf75cbc085ba0a540ee834b398c3f3b30c8ee2",
+			"number": "106/M-P",
+			"sourceFront": "3ec187b0b2208eed3ba9e2a3ddb249f3",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-107": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50791/regu/all",
+			"sha256": "e3f0a5e074ccdf1e4aefdce25c794ef64e4b708717a9e7e63c18aff12ebed6b4",
+			"number": "107/M-P",
+			"sourceFront": "417db125d83a868a580adc9f9466f09d",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-108": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50792/regu/all",
+			"sha256": "6d77f51a73c43f5faf80d8f4b254088268a590098d9d056150c2fd92ff5e40e7",
+			"number": "108/M-P",
+			"sourceFront": "43be954552dd440b4c973889b2deb1a8",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-109": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50793/regu/all",
+			"sha256": "fc5aec218a0910549cb62bd6c436fb73854d41708fe673aab677b9e8f44a39d0",
+			"number": "109/M-P",
+			"sourceFront": "035c448f60a939151339992137dc545f",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-110": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50794/regu/all",
+			"sha256": "3b12060893423a75e29ba611734534ada66a294e31d87b4eea6dd7143c7b8fc7",
+			"number": "110/M-P",
+			"sourceFront": "9dca061a885f83640700a8132c5082a6",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-111": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50795/regu/all",
+			"sha256": "7cc1e64c8256892bcae02ed301980441f170f0bc90f92decaeb46a162537f79b",
+			"number": "111/M-P",
+			"sourceFront": "bac28f072c7909111a1cbb7713e411b3",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-112": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50796/regu/all",
+			"sha256": "1c9f59440241c5d19620ea4ffd39d4fcad7d75c0e6cc9b76954c8e0dc1f18fa1",
+			"number": "112/M-P",
+			"sourceFront": "5b478486ad934f9ad2ee9c6e57367024",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-113": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50797/regu/all",
+			"sha256": "ec0d5830ff5318c074d088a461ae416478f1a6f1d009cb257d5046e9ae603b9b",
+			"number": "113/M-P",
+			"sourceFront": "97ed6b60c1d37498d6bbfd3673366130",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-114": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50798/regu/all",
+			"sha256": "dc0d9889b36202b8a6bcfc52722eece941ff1ad522ea8d8479097cf687cd7b04",
+			"number": "114/M-P",
+			"sourceFront": "afbaa234e94581e28ad6d84d99cf1db0",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-115": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50799/regu/all",
+			"sha256": "cf8f6b74ed5788d16f318fb9d6096185ed93308421a52dc00acca6af667d3bec",
+			"number": "115/M-P",
+			"sourceFront": "b5d6e69411ed9bcfd5fbc943b6998eb1",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-116": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50800/regu/all",
+			"sha256": "b835be2f539bf61b572bdc929c27770826375e9944ae9bd4d1bba7ae461d8ecb",
+			"number": "116/M-P",
+			"sourceFront": "9a660b518c8ace5d14f75ebb32713b5b",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-117": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50801/regu/all",
+			"sha256": "cdd72843352c0e51c9705dc081b76a6321511d26b848746bdbd69d0f30481ff8",
+			"number": "117/M-P",
+			"sourceFront": "d6898d35d596efc7d901eaf108e6c68c",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-118": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50802/regu/all",
+			"sha256": "d84b66227dc71803a2334734648fbcd32401f9105d0e494f2baad78fbe9568aa",
+			"number": "118/M-P",
+			"sourceFront": "9b62157f65ac1514a68a080477473f1f",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-119": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50803/regu/all",
+			"sha256": "915d70fb7e0af16cbcc05334420cf8890c21100cabe937d7e713c9d3f27c77ce",
+			"number": "119/M-P",
+			"sourceFront": "9453697da8ba101522d7b234062621f4",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-120": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50804/regu/all",
+			"sha256": "8ce3baf73fae91d6537ce1fbc177873180ea6d7168f5470b531b4a81fab266a4",
+			"number": "120/M-P",
+			"sourceFront": "356c19c81452952e1c266b1cf74a501c",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-121": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50805/regu/all",
+			"sha256": "8a6bca2991bce5c73c74492ff2533f28baea9611a2412dd3b104d8ce9e13d0c2",
+			"number": "121/M-P",
+			"sourceFront": "c779ca5ae86c53aa70143eaf356d604f",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-122": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50806/regu/all",
+			"sha256": "d6f85b6e694a98cde753c27ce0d1b7aacfe187bde1e79c32504dc7a23238ccf7",
+			"number": "122/M-P",
+			"sourceFront": "f01c8f799b87bf464254da886736c79b",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-123": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50807/regu/all",
+			"sha256": "1cd174143950a13cd40aa9e4677b60da6d743e4f893a7c80c5e91e7c533687f3",
+			"number": "123/M-P",
+			"sourceFront": "d331b98bb2f35036bb45fdab1bf4d9eb",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-124": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50808/regu/all",
+			"sha256": "4c0c8ee4e8088086784c1e953d2f71a2744119e0997770c58418449bd25db205",
+			"number": "124/M-P",
+			"sourceFront": "824bef086f1984bb85f785fa1e64defb",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-125": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50809/regu/all",
+			"sha256": "97dae1bd7271f3ed950b151cf469adefd6fc54b3147fdc6602dd6b821bbf6505",
+			"number": "125/M-P",
+			"sourceFront": "c652724ee6f5cb7177371ca1019c99ce",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-126": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50810/regu/all",
+			"sha256": "59c21273c05f85433726ed2cd6967a1e04a888a39a5eb631c946e2dc1c075c66",
+			"number": "126/M-P",
+			"sourceFront": "e29b1b1102e17b1bda59de3da493f1a4",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-127": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50811/regu/all",
+			"sha256": "a950650c5d0830f7944236a5e5803d7f3631ac57d4d2c0a1993ade62dd40caca",
+			"number": "127/M-P",
+			"sourceFront": "d641b3ec61622ccdadd892d1d0aa372a",
+			"artist": "Saboteri",
+			"regulationMark": "J"
+		},
+		"M-P-131": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50555/regu/all",
+			"sha256": "8f2cca9c1e4f84a0f2b106961444ddc591f844dc76a53e56f122fb93290f4555",
+			"number": "131/M-P",
+			"sourceFront": "99c97fc2cf46a83f5eda4de36813acd8",
+			"artist": "YOSHIROTTEN",
+			"regulationMark": "J"
+		},
+		"M-P-132": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50556/regu/all",
+			"sha256": "90336609d0c2417b0dfa6b6cf7c806c9053f91c54da1c262c8446817d1efb890",
+			"number": "132/M-P",
+			"sourceFront": "3aca5a3352a9ac11402707c6c997fa88",
+			"artist": "YOSHIROTTEN",
+			"regulationMark": "J"
+		},
+		"M-P-134": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50485/regu/all",
+			"sha256": "8ce82a46cb39d1a8856d353b94d33bab5aee3e16bdb695e299b2545feb8c1fb2",
+			"number": "134/M-P",
+			"sourceFront": "d6013a933ba801c05b18600f0749cc0d",
+			"artist": "HACCAN",
+			"regulationMark": "J"
+		},
+		"M-P-137": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50488/regu/all",
+			"sha256": "569da1c5e3e29d0b7f94b3b99e5d0c2313d869cefa77acd8b237feb307f41caf",
+			"number": "137/M-P",
+			"sourceFront": "e1c30fa6f7a512ebe4e6e94fb905357e",
+			"artist": "AKIRA EGAWA",
+			"regulationMark": "J"
+		},
+		"M-P-155": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50492/regu/all",
+			"sha256": "d79adb3e337f1f14453cdac62d4b00d7e3ccebb846157247b76a4a903942c90e",
+			"number": "155/M-P",
+			"sourceFront": "4fd37622047ee81de04500d7f417f7df",
+			"artist": "hncl",
+			"regulationMark": "I"
+		},
+		"M-P-164": {
+			"url": "https://www.pokemon-card.com/card-search/details.php/card/50501/regu/all",
+			"sha256": "8930ed2e7f0b5247d9a144a50fc9a9279a6b72eccdb7fc1cfb6e861ec305c88f",
+			"number": "164/M-P",
+			"sourceFront": "f1b7d6541bb736d583866142e108615e",
+			"artist": "5ban Graphics",
+			"regulationMark": "J"
+		}
+	}
+}
