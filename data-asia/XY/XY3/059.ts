@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "分厚い 鉄板を 紙のように かみちぎる おおあごで 古代の 世界では 無敵を 誇った。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "チゴラス" },
 
 	attacks: [
 		{

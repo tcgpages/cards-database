@@ -1,0 +1,19 @@
+meta {
+  name: Japanese XY3-025 fossil
+  type: http
+  seq: 1059
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/XY3-025
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq XY3-025
+  res.body.name: eq アマルス
+  res.body.stage: eq RESTORED
+  res.body.evolveFrom: eq ヒレの化石
+}

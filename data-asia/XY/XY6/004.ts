@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "糸に ついた 朝露を 飲んで 進化の ときを 待ち続ける。 硬い 繭が 攻撃を 防ぐ。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "マユルド" },
+	evolveFrom: { ja: "ケムッソ" },
 
 	attacks: [
 		{

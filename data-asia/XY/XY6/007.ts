@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "襲われると 激しく 羽ばたいて 猛毒の 粉を まき散らす。 日が暮れると 行動を はじめる。" },
 	stage: "Stage2",
-	evolveFrom: { ja: "カラサリス" },
+	evolveFrom: { ja: "マユルド" },
 
 	attacks: [
 		{

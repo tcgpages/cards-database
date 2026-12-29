@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "１億年前から 氷漬けに なっていた 体の 一部から 復活した 古代の ポケモン。" },
 	stage: "RESTORED",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "ヒレの化石" },
 
 	attacks: [
 		{

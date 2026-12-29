@@ -11,7 +11,7 @@ const card: Card = {
 
 	description: { ja: "４本の ツノは 高性能の レーダー。 耳や 鼻の かわりに 音や においを 感じ取る。" },
 	stage: "Stage1",
-	evolveFrom: { ja: "ヒスイ ヌメイル" },
+	evolveFrom: { ja: "ヌメラ" },
 
 	attacks: [
 		{
