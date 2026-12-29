@@ -3,7 +3,7 @@ import { type Query, Sort } from '../../libs/QueryEngine/filter'
 import { recordToQuery } from '../../libs/QueryEngine/parsers'
 import { checkLanguage } from '../../util'
 import { findCards } from '../Components/Card'
-import { findSets, getAllSets } from '../Components/Set'
+import { findOneSet, findSets, getAllSets } from '../Components/Set'
 import { findSeries } from '../Components/Serie'
 
 // TODO: make a better way to find the language
@@ -21,7 +21,7 @@ function getLang(e: any): SupportedLanguages {
 	return langArgument.value
 }
 
-const middleware = (fn: (lang: SupportedLanguages, query: Query<object>, id?: string) => unknown) => (
+const middleware = (fn: (lang: SupportedLanguages, query: Query<object>, id?: string, name?: string) => unknown) => (
 	data: Record<string, any>,
 	_: any,
 	e: any
@@ -49,7 +49,7 @@ const middleware = (fn: (lang: SupportedLanguages, query: Query<object>, id?: st
 		return undefined
 	}
 
-	return fn(lang, query, filters.id)
+	return fn(lang, query, filters.id, filters.name)
 }
 
 // A plain id filter also matches substrings. Keep other filters and explicit patterns
@@ -80,8 +80,9 @@ export default {
 	}),
 
 	// Set Endpoints
-	set: middleware(async (lang, query, id) => {
-		return firstMatch(await findSets(lang, query), id)
+	set: middleware(async (lang, query, id, name) => {
+		if (id) return firstMatch(await findSets(lang, query), id)
+		return findOneSet(lang, query, name)
 	}),
 	sets: middleware((lang, query) => {
 		return findSets(lang, query)

@@ -1,0 +1,18 @@
+meta {
+  name: Japanese set by title before empty translations
+  type: http
+  seq: 1066
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/sets/%E3%83%88%E3%83%AA%E3%83%97%E3%83%AC%E3%83%83%E3%83%88%E3%83%93%E3%83%BC%E3%83%88
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq SV1a
+  res.body.name: eq トリプレットビート
+  res.body.cards.length: eq 103
+}

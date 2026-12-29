@@ -16,6 +16,11 @@ body:graphql {
     lowercase: set(filters: {id: "m6"}) @locale(lang: "ja") { id }
     older: set(filters: {id: "SM6"}) @locale(lang: "ja") { id serie { id } }
     constrained: set(filters: {id: "M6", name: "禁断の光"}) @locale(lang: "ja") { id }
+    expansion: set(filters: {name: "30th celebration"}) @locale(lang: "ja") { id }
+    populated: set(filters: {name: "トリプレットビート"}) @locale(lang: "ja") { id }
+    explicit: set(filters: {id: "MF", name: "30th CELEBRATION"}) @locale(lang: "ja") { id }
+    pattern: set(filters: {name: "like:30th CELEBRATION"}) @locale(lang: "ja") { id }
+    matches: sets(filters: {name: "30th CELEBRATION"}) @locale(lang: "ja") { id }
     megaSeries: serie(id: "M") @locale(lang: "ja") { id }
     swordSeries: serie(filters: {id: "S"}) @locale(lang: "ja") { id }
     partial: set(filters: {name: "ストームエメラ"}) @locale(lang: "ja") { id }
@@ -31,7 +36,18 @@ assert {
   res.body.data.older.id: eq SM6
   res.body.data.older.serie.id: eq SM
   res.body.data.constrained.id: eq SM6
+  res.body.data.expansion.id: eq M6a
+  res.body.data.populated.id: eq SV1a
+  res.body.data.explicit.id: eq MF
   res.body.data.megaSeries.id: eq M
   res.body.data.swordSeries.id: eq S
   res.body.data.partial.id: eq M6
+}
+
+tests {
+  test("retains all matches and the first result for an explicit pattern", function () {
+    const { pattern, matches } = res.getBody().data
+    expect(matches.map(set => set.id)).to.include.members(["M6a", "MF"])
+    expect(pattern.id).to.equal(matches[0].id)
+  })
 }
