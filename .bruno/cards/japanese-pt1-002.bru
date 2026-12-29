@@ -1,0 +1,19 @@
+meta {
+  name: Japanese Pt1-002 evolution
+  type: http
+  seq: 1046
+}
+
+get {
+  url: {{BASE_URL}}/v2/ja/cards/Pt1-002
+  body: none
+  auth: none
+}
+
+assert {
+  res.status: eq 200
+  res.body.id: eq Pt1-002
+  res.body.name: eq カラサリス
+  res.body.stage: eq Stage1
+  res.body.evolveFrom: eq ケムッソ
+}

@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 80,
 	types: ["Metal"],
 	stage: "Stage1",
-	evolveFrom: { ja: "復元" },
+	evolveFrom: { ja: "たての化石" },
 	level: 21,
 
 	attacks: [

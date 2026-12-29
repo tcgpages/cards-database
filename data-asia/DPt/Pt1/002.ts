@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 80,
 	types: ["Grass"],
 	stage: "Stage1",
-	evolveFrom: { ja: "マユルド" },
+	evolveFrom: { ja: "ケムッソ" },
 	level: 10,
 
 	attacks: [

@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 130,
 	types: ["Psychic"],
 	stage: "Stage2",
-	evolveFrom: { ja: "カラサリス" },
+	evolveFrom: { ja: "マユルド" },
 	level: 42,
 
 	abilities: [

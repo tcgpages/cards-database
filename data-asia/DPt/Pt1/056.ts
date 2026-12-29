@@ -9,7 +9,7 @@ const card: Card = {
 	hp: 130,
 	types: ["Fighting"],
 	stage: "Stage2",
-	evolveFrom: { ja: "ずがいの化石" },
+	evolveFrom: { ja: "ズガイドス" },
 	level: 54,
 
 	abilities: [
