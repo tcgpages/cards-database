@@ -1,0 +1,37 @@
+meta {
+  name: Japanese exact sets
+  type: graphql
+  seq: 7
+}
+
+post {
+  url: {{BASE_URL}}/v2/graphql
+  body: graphql
+  auth: none
+}
+
+body:graphql {
+  query JapaneseExactSets {
+    mega: set(id: "M6") @locale(lang: "ja") { id name serie { id } }
+    lowercase: set(filters: {id: "m6"}) @locale(lang: "ja") { id }
+    older: set(filters: {id: "SM6"}) @locale(lang: "ja") { id serie { id } }
+    constrained: set(filters: {id: "M6", name: "禁断の光"}) @locale(lang: "ja") { id }
+    megaSeries: serie(id: "M") @locale(lang: "ja") { id }
+    swordSeries: serie(filters: {id: "S"}) @locale(lang: "ja") { id }
+    partial: set(filters: {name: "ストームエメラ"}) @locale(lang: "ja") { id }
+  }
+}
+
+assert {
+  res.status: eq 200
+  res.body.data.mega.id: eq M6
+  res.body.data.mega.name: eq ストームエメラルダ
+  res.body.data.mega.serie.id: eq M
+  res.body.data.lowercase.id: eq M6
+  res.body.data.older.id: eq SM6
+  res.body.data.older.serie.id: eq SM
+  res.body.data.constrained.id: eq SM6
+  res.body.data.megaSeries.id: eq M
+  res.body.data.swordSeries.id: eq S
+  res.body.data.partial.id: eq M6
+}
