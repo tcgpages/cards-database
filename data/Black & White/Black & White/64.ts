@@ -101,8 +101,19 @@ const card: Card = {
 		{
 			type: 'holo',
 			stamp: ['player-rewards-program'],
+			languages: ['fr', 'es', 'it', 'pt', 'de'],
 			thirdParty: {
 				cardmarket: 371586
+			}
+		},
+		{
+			type: 'reverse',
+			foil: 'player-reward',
+			stamp: ['player-rewards-program'],
+			languages: ['en'],
+			thirdParty: {
+				cardmarket: 371586,
+				tcgplayer: 164211
 			}
 		},
 		{
